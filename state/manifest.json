@@ -3582,7 +3582,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '2026112817371998BFA378F6EE35762AF5'}}"
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '2026112819543856BC7E2AF35F5280B0DC'}}"
    },
    "media_tag": "media",
    "scheduled_at": "2026-11-28T07:43",
@@ -3599,7 +3599,7 @@
    "posted_at": "2026-11-28T08:00",
    "tiktok_retry": true,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-11-28T19:37"
+   "tiktok_wait_until": "2026-11-28T21:54"
   },
   {
    "file": "KT_VITAMINFACT/01_WHY-SCURVY-EXPOSED-YOUR-VITAMIN-C_98s.mp4",
@@ -3975,13 +3975,30 @@
    "caption": "Kevin Trudeau keeps raw, unhomogenized dairy at home - milk where the cream still separates naturally, and cheese made from raw milk out of France and Switzerland.\n\nHis reasoning: homogenized dairy, he says, scars the arteries over time, disrupts hormones and adds to weight gain, and shows up as gas, bloating, diarrhea or constipation.\n\nHis swap is grass-fed, raw and unhomogenized wherever he can find it - a little less convenient, bought in small batches, but worth it to him.\n\nIs the milk and cheese in your fridge homogenized?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #dairy #rawmilk #labelreading #healthtruth #wbo",
    "hook": "Why homogenized dairy scars your arteries",
    "bytes": 58412528,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261128195746E6091DD1D48540829B97'}}"
+   },
    "media_tag": "media",
    "scheduled_at": "2026-11-28T14:34",
    "cta_keyword": "HEALTH",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/4211109865689083/",
+    "instagram": "https://www.instagram.com/reel/DgTDdsGhUAc/",
+    "youtube": "https://youtube.com/shorts/mIrey_QYifI"
+   },
+   "caption_at_post": "Kevin Trudeau keeps raw, unhomogenized dairy at home - milk where the cream still separates naturally, and cheese made from raw milk out of France and Switzerland.\n\nHis reasoning: homogenized dairy, he says, scars the arteries over time, disrupts hormones and adds to weight gain, and shows up as gas, bloating, diarrhea or constipation.\n\nHis swap is grass-fed, raw and unhomogenized wherever he can find it - a little less convenient, bought in small batches, but worth it to him.\n\nIs the milk and cheese in your fridge homogenized?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #dairy #rawmilk #labelreading #healthtruth #wbo",
+   "posted_at": "2026-11-28T14:57",
+   "tiktok_retry": true,
+   "tiktok_resend": true,
+   "tiktok_wait_until": "2026-11-28T21:57"
   }
  ]
 }
