@@ -1,16 +1,26 @@
 {
- "at": "2026-11-28T13:52",
+ "at": "2026-11-28T19:33",
  "account": "wb_organics",
  "profile": {
-  "video_count": 91,
-  "follower_count": 93,
+  "follower_count": 94,
   "following_count": 4,
-  "likes_count": 941
+  "likes_count": 949,
+  "video_count": 92
  },
  "videos": {
+  "KT_TRUTHFILEW/01_WHAT-FLUORIDE-DOES-TO-YOUR-THYROID_46s.mp4": {
+   "id": "7713262971744505118",
+   "view_count": 251,
+   "like_count": 8,
+   "comment_count": 0,
+   "share_count": 2,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7713262971744505118?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 48,
+   "posted": "2026-11-28T16:40"
+  },
   "KT_SCALETRUTH/02_THE-GINGER-TEA-THAT-BURNS-FAT_47s.mp4": {
    "id": "7713074640582708493",
-   "view_count": 59,
+   "view_count": 60,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -20,7 +30,7 @@
   },
   "KT_VITAMINFACT/02_WHY-YOUR-PILL-WONT-DISSOLVE_71s.mp4": {
    "id": "7712978566438210830",
-   "view_count": 35,
+   "view_count": 36,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +40,7 @@
   },
   "KT_HEARTFACTS/01_WHY-YOUR-WATER-HAS-HIDDEN-CHLORINE_42s.mp4": {
    "id": "7712935190150270238",
-   "view_count": 14,
+   "view_count": 17,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -40,7 +50,7 @@
   },
   "KT_HYDRATEFIXR4/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4": {
    "id": "7712874400923651358",
-   "view_count": 295,
+   "view_count": 296,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
@@ -220,7 +230,7 @@
   },
   "KT_SLEEPFILEWO/02_THE-CHEMICALS-IN-YOUR-LAUNDRY-SOAP_56s.mp4": {
    "id": "7709335804014775566",
-   "view_count": 327,
+   "view_count": 328,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 1,
@@ -690,7 +700,7 @@
   },
   "KT_BIOHACK/01_WHY-YOUR-TESTOSTERONE-IS-DROPPING_58s.mp4": {
    "id": "7702260712034340126",
-   "view_count": 167,
+   "view_count": 168,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
