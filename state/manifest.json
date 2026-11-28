@@ -3980,7 +3980,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261128195746E6091DD1D48540829B97'}}"
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261128223406DA2957B9AAE7578FFEB0'}}"
    },
    "media_tag": "media",
    "scheduled_at": "2026-11-28T14:34",
@@ -3997,7 +3997,7 @@
    "posted_at": "2026-11-28T14:57",
    "tiktok_retry": true,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-11-28T21:57"
+   "tiktok_wait_until": "2026-11-29T00:34"
   }
  ]
 }
