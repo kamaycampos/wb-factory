@@ -3173,7 +3173,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261128211355254680243A025787D9F8'}}"
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261128231352B6DFB4DC95A19D946D2A'}}"
    },
    "media_tag": "media",
    "scheduled_at": "2026-11-24T07:33",
@@ -3191,7 +3191,7 @@
    "tiktok_retry": true,
    "tiktok_tries": 0,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-11-28T23:13"
+   "tiktok_wait_until": "2026-11-29T01:13"
   },
   {
    "file": "KT_FOODFILE/02_WHAT-NO-MSG-ADDED-REALLY-MEANS_47s.mp4",
@@ -3692,13 +3692,27 @@
    "caption": "Kevin Trudeau says the high-gluten wheat grown in America and Canada is often fermented for only about 8 hours before it's milled into flour.\n\nHis fix: he shops for bread and pasta labeled \"Product of Italy.\" He says that wheat is traditionally fermented for 48 hours, with nothing genetically modified and no hybrid seed.\n\nHis test at Whole Foods: he picks the crostini that names Italy as the country of origin, checks for durum wheat on the label, and skips the rest.\n\nNext time you're at the store, does your bread name where the wheat actually came from?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #wheat #glutenfacts #readthelabel #wholefood #healthtruth",
    "hook": "Why your bread fails Italy's test",
    "bytes": 57682070,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "not for TikTok - GMO (state/tiktok_avoid.json)"
+   },
    "media_tag": "media",
    "scheduled_at": "2026-11-28T18:04",
    "cta_keyword": "HEALTH",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1031010346719620/",
+    "instagram": "https://www.instagram.com/reel/DgTaRNRsX-B/",
+    "youtube": "https://youtube.com/shorts/pxgT8gnl2Bg"
+   },
+   "caption_at_post": "Kevin Trudeau says the high-gluten wheat grown in America and Canada is often fermented for only about 8 hours before it's milled into flour.\n\nHis fix: he shops for bread and pasta labeled \"Product of Italy.\" He says that wheat is traditionally fermented for 48 hours, with nothing genetically modified and no hybrid seed.\n\nHis test at Whole Foods: he picks the crostini that names Italy as the country of origin, checks for durum wheat on the label, and skips the rest.\n\nNext time you're at the store, does your bread name where the wheat actually came from?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #wheat #glutenfacts #readthelabel #wholefood #healthtruth",
+   "posted_at": "2026-11-28T18:16"
   },
   {
    "file": "KT_FOODRULES/02_WHY-SOY-LOWERS-YOUR-TESTOSTERONE_65s.mp4",
