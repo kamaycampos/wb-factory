@@ -3004,7 +3004,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261128201348BC9A68E052245782B6F2'}}"
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
    },
    "media_tag": "media",
    "scheduled_at": "2026-11-21T16:42",
@@ -3019,10 +3019,9 @@
    },
    "caption_at_post": "Kevin Trudeau walks through what poor circulation can look like long before anyone connects it to the heart: cold feet, a cut that's slow to close up, skin that starts to sag, trouble sleeping, low energy, and feeling irritable for no clear reason.\n\nHis view: these aren't random, separate problems. They're the same blood flow issue showing up in different places in the body.\n\nHe says the real warning isn't one symptom on its own - it's noticing a few of them show up together.\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #hearthealth #healthfacts #cholesterol #circulation #naturalhealth",
    "posted_at": "2026-11-21T16:46",
-   "tiktok_retry": true,
-   "tiktok_tries": 0,
+   "tiktok_tries": 1,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-11-28T22:13"
+   "tiktok_at": "2026-11-28T22:14"
   },
   {
    "file": "KT_HEARTFACTS/01_WHAT-YOUR-DOCTOR-MUST-PRESCRIBE_63s.mp4",
@@ -3582,7 +3581,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '2026112819543856BC7E2AF35F5280B0DC'}}"
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261128221541CA99115D329DED8DD57E'}}"
    },
    "media_tag": "media",
    "scheduled_at": "2026-11-28T07:43",
@@ -3599,7 +3598,7 @@
    "posted_at": "2026-11-28T08:00",
    "tiktok_retry": true,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-11-28T21:54"
+   "tiktok_wait_until": "2026-11-29T00:15"
   },
   {
    "file": "KT_VITAMINFACT/01_WHY-SCURVY-EXPOSED-YOUR-VITAMIN-C_98s.mp4",
