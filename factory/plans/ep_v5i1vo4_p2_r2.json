@@ -1,0 +1,22 @@
+{
+  "source": "v5i1vo4.mp4",
+  "brand": "KT_TENFOODSR2",
+  "test": false,
+  "note": "29 Nov 2026 - 'The Deep State's Plans ... & The 10 Foods You Should Never Eat' (Rumble v5i1vo4). Weekly agent, second chance retry of ep_v5i1vo4_p2/WHAT-DIET-SODA-DOES-TO-YOU - the plan's 'out' landed one cue early, so the end-words search for 'make you anxious, stressed, and depressed' fell outside its 9s window and missed. Fixed to the true end of that cue (4289.22).",
+  "clips": [
+    {
+      "slug": "WHAT-DIET-SODA-DOES-TO-YOU",
+      "in": 4186.5,
+      "out": 4289.22,
+      "start_words": "You take two people",
+      "end_words": "make you anxious, stressed, and depressed",
+      "retry_of": "ep_v5i1vo4_p2/WHAT-DIET-SODA-DOES-TO-YOU",
+      "hook": [
+        "What diet soda does",
+        "to you"
+      ],
+      "send": "A dieter sends this to a friend who just ordered a diet soda - anger at being tricked into gaining weight.",
+      "caption": "Kevin Trudeau tells of a simple test: one person drinks regular Coca-Cola, sweetened with sugar cane. Another drinks the diet version, with aspartame instead.\n\nThe diet drinker takes in far fewer calories all day. After 30 days, Kevin says the diet drinker is the one who gained weight.\n\nHis explanation: artificial sweeteners like aspartame and sucralose are, in his words, chemically addictive, acting on the same brain chemistry tied to mood.\n\nIf \"diet\" was supposed to mean lighter, why did the diet drinker gain?\n\n#kevintrudeau #dietsoda #sweeteners #labelreading #healthtruth #wbo"
+    }
+  ]
+}
