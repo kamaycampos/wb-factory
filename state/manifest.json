@@ -3173,7 +3173,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '202611290114008C2C7A1E0D74949E0A2B'}}"
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
    },
    "media_tag": "media",
    "scheduled_at": "2026-11-24T07:33",
@@ -3188,10 +3188,9 @@
    },
    "caption_at_post": "Kevin Trudeau's grocery rule for dark chocolate: flip the bag over first.\n\nReal dark chocolate needs two or three ingredients, max - organic cacao, maybe sugar, maybe lecithin. That's it.\n\nA longer ingredient list, in his view, means it isn't really dark chocolate anymore - it's candy wearing a health label.\n\nHis other tell: the darker and more bitter it is, the higher the cacao, and the better it is for you.\n\nHow many ingredients does your bar actually have?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #darkchocolate #ingredients #labelreading #realfood #healthtips",
    "posted_at": "2026-11-24T07:51",
-   "tiktok_retry": true,
-   "tiktok_tries": 0,
+   "tiktok_tries": 1,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-11-29T03:14"
+   "tiktok_at": "2026-11-29T07:08"
   },
   {
    "file": "KT_FOODFILE/02_WHAT-NO-MSG-ADDED-REALLY-MEANS_47s.mp4",
@@ -3641,7 +3640,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261129015439C4869071831952A05694'}}"
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
    },
    "media_tag": "media",
    "scheduled_at": "2026-11-24T19:51",
@@ -3656,10 +3655,9 @@
    },
    "caption_at_post": "Kevin Trudeau explained on his show why so many vitamin pills are coated in shellac, the same resin used on wood furniture.\n\nIt's there to help the pill survive the bottle, not to help your body absorb it. Chemical binders hold the pill's shape the same way glue does.\n\nHis simple test: drop one in a glass of water overnight. If it hasn't dissolved by morning, he says it likely didn't dissolve inside you either.\n\nHe tells of a family whose septic tank was packed with undigested pills after years of swallowing supplements whole.\n\nHave you ever tried the glass-of-water test on your own vitamins?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #vitamins #supplementfacts #readthelabel #wholefood #healthtruth",
    "posted_at": "2026-11-24T20:11",
-   "tiktok_retry": true,
-   "tiktok_tries": 0,
+   "tiktok_tries": 1,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-11-29T03:54"
+   "tiktok_at": "2026-11-29T07:10"
   },
   {
    "file": "KT_FOODRULES/01_WHAT-OIL-DOES-TO-YOUR-ARTERIES_47s.mp4",
@@ -4008,7 +4006,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261129025647545A09D5727342A879E6'}}"
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '202611290710551FFAE62D4852D2BD77A2'}}"
    },
    "media_tag": "media",
    "scheduled_at": "2026-11-28T14:34",
@@ -4025,7 +4023,7 @@
    "posted_at": "2026-11-28T14:57",
    "tiktok_retry": true,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-11-29T04:56"
+   "tiktok_wait_until": "2026-11-29T09:10"
   },
   {
    "file": "KT_GUTHACKS/01_WHY-YOUR-FRUIT-IS-ACTUALLY-A-CARB_43s.mp4",
@@ -4034,7 +4032,11 @@
    "bytes": 40840014,
    "done": false,
    "status": {},
-   "media_tag": "media"
+   "media_tag": "media",
+   "scheduled_at": "2026-12-02T17:11",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_NUTRIENTWATCH/01_WHAT-SCIENCE-MISSES-IN-YOUR-FOOD_47s.mp4",
@@ -4043,7 +4045,11 @@
    "bytes": 43908382,
    "done": false,
    "status": {},
-   "media_tag": "media"
+   "media_tag": "media",
+   "scheduled_at": "2026-12-03T08:40",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_REALFAST/01_WHY-YOUR-JUICE-ISNT-REALLY-FASTING_82s.mp4",
@@ -4052,7 +4058,11 @@
    "bytes": 80319279,
    "done": false,
    "status": {},
-   "media_tag": "media"
+   "media_tag": "media",
+   "scheduled_at": "2026-12-02T20:11",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
