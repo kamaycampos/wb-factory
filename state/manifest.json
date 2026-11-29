@@ -3581,7 +3581,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '202611290035080AFD72724977D899E920'}}"
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
    },
    "media_tag": "media",
    "scheduled_at": "2026-11-28T07:43",
@@ -3596,9 +3596,9 @@
    },
    "caption_at_post": "Kevin Trudeau broke down the two kinds of juice machines people use for a juice fast or cleanse, on his show.\n\nA centrifugal juicer spins a blade fast enough to create heat and friction while it pulls the juice out. A press or gear juicer squeezes slowly instead, with no spinning blade at all.\n\nHis point: that heat and friction can damage the enzymes you're juicing for in the first place, even though the juice in the glass looks exactly the same.\n\nHis own pick is the slow, gear-driven press, every time.\n\nWhich kind of juicer is sitting in your kitchen right now?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #juicing #juicefast #wholefood #healthtruth #cleaneating",
    "posted_at": "2026-11-28T08:00",
-   "tiktok_retry": true,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-11-29T02:35"
+   "tiktok_at": "2026-11-29T02:55",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_VITAMINFACT/01_WHY-SCURVY-EXPOSED-YOUR-VITAMIN-C_98s.mp4",
@@ -4008,7 +4008,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261129005415EE290E2BDB5BE69B90BE'}}"
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261129025647545A09D5727342A879E6'}}"
    },
    "media_tag": "media",
    "scheduled_at": "2026-11-28T14:34",
@@ -4025,7 +4025,7 @@
    "posted_at": "2026-11-28T14:57",
    "tiktok_retry": true,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-11-29T02:54"
+   "tiktok_wait_until": "2026-11-29T04:56"
   }
  ]
 }
