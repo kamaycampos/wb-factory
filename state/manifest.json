@@ -3173,7 +3173,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261128231352B6DFB4DC95A19D946D2A'}}"
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '202611290114008C2C7A1E0D74949E0A2B'}}"
    },
    "media_tag": "media",
    "scheduled_at": "2026-11-24T07:33",
@@ -3191,7 +3191,7 @@
    "tiktok_retry": true,
    "tiktok_tries": 0,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-11-29T01:13"
+   "tiktok_wait_until": "2026-11-29T03:14"
   },
   {
    "file": "KT_FOODFILE/02_WHAT-NO-MSG-ADDED-REALLY-MEANS_47s.mp4",
@@ -3745,13 +3745,27 @@
    "caption": "Kevin Trudeau grew up Italian, with pork chops and sausage on the table every week. He didn't give it up overnight.\n\nHis point on the show: a pig will eat almost anything in its path, and whatever it eats turns to meat on its bones. He says pork can take about 48 hours to digest, longer than most meat, which he calls a heavier load on the body.\n\nAfter a few months without it, Kevin says his own energy and mental clarity went up.\n\nWould you notice a difference after 48 hours, or only after a few months?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #pork #digestion #wholefood #healthtruth #foodfacts",
    "hook": "What pork does inside your body",
    "bytes": 43283016,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "not for TikTok - pork / kosher (state/tiktok_avoid.json)"
+   },
    "media_tag": "media",
    "scheduled_at": "2026-11-28T20:12",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1454880119528102/",
+    "instagram": "https://www.instagram.com/reel/DgTn_9yR0em/",
+    "youtube": "https://youtube.com/shorts/qmykiJuNlHY"
+   },
+   "caption_at_post": "Kevin Trudeau grew up Italian, with pork chops and sausage on the table every week. He didn't give it up overnight.\n\nHis point on the show: a pig will eat almost anything in its path, and whatever it eats turns to meat on its bones. He says pork can take about 48 hours to digest, longer than most meat, which he calls a heavier load on the body.\n\nAfter a few months without it, Kevin says his own energy and mental clarity went up.\n\nWould you notice a difference after 48 hours, or only after a few months?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #pork #digestion #wholefood #healthtruth #foodfacts",
+   "posted_at": "2026-11-28T20:15"
   },
   {
    "file": "KT_FOODRULESR2/02_WHY-YOUR-DIET-SODA-ADDS-WEIGHT_51s.mp4",
