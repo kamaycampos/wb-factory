@@ -3568,7 +3568,7 @@
    "plan": "ep_v5i1vo4_p2_r2",
    "source": "v5i1vo4.mp4",
    "brand": "KT_TENFOODSR2",
-   "tries": 2,
+   "tries": 3,
    "why": [
     "FAIL 01_WHAT-DIET-SODA-DOES-TO-YOU_97s.mp4: ends off the planned words: plan ends 'make you anxious, stressed, and depressed', clip ends 'us know in the comments below'"
    ],
@@ -3622,6 +3622,7 @@
   "ep_v5y9n6n_r2": 2,
   "ep_v55bpjb_p2": 2,
   "ep_v55bpjb_p2_r2": 2,
-  "ep_v5i1vo4_p2_r2": 2
+  "ep_v5i1vo4_p2_r2": 3,
+  "ep_v71ktjy_r2": 1
  }
 }
