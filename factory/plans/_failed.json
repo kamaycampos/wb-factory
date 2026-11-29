@@ -3563,6 +3563,24 @@
     "Why cheap supplements",
     "lie to you"
    ]
+  },
+  "ep_v5i1vo4_p2_r2/WHAT-DIET-SODA-DOES-TO-YOU": {
+   "plan": "ep_v5i1vo4_p2_r2",
+   "source": "v5i1vo4.mp4",
+   "brand": "KT_TENFOODSR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_WHAT-DIET-SODA-DOES-TO-YOU_97s.mp4: ends off the planned words: plan ends 'make you anxious, stressed, and depressed', clip ends 'us know in the comments below'"
+   ],
+   "slug": "WHAT-DIET-SODA-DOES-TO-YOU",
+   "in": 4186.5,
+   "out": 4289.22,
+   "start_words": "You take two people",
+   "end_words": "make you anxious, stressed, and depressed",
+   "hook": [
+    "What diet soda does",
+    "to you"
+   ]
   }
  },
  "attempts": {
@@ -3604,6 +3622,6 @@
   "ep_v5y9n6n_r2": 2,
   "ep_v55bpjb_p2": 2,
   "ep_v55bpjb_p2_r2": 2,
-  "ep_v5i1vo4_p2_r2": 1
+  "ep_v5i1vo4_p2_r2": 2
  }
 }
