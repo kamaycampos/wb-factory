@@ -3509,6 +3509,60 @@
     "Why shellfish",
     "isn't safe for you"
    ]
+  },
+  "ep_v5bjssb_p2/THE-BUBBLES-THAT-WEAKEN-YOUR-IMMUNITY": {
+   "plan": "ep_v5bjssb_p2",
+   "source": "v5bjssb.mp4",
+   "brand": "KT_GUTHACKS",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-BUBBLES-THAT-WEAKEN-YOUR-IMMUNITY_94s.mp4: ends off the planned words: plan ends 'man-made added carbonation does', clip ends 'artificial or man made added carbonation'"
+   ],
+   "slug": "THE-BUBBLES-THAT-WEAKEN-YOUR-IMMUNITY",
+   "in": 923.1,
+   "out": 1019.04,
+   "start_words": "Kombucha is normally just",
+   "end_words": "man-made added carbonation does",
+   "hook": [
+    "Why bubbles weaken",
+    "your immune system"
+   ]
+  },
+  "ep_v5bjssb_p2/WHY-YOUR-DIGESTION-NEEDS-LESS-NOT-MORE": {
+   "plan": "ep_v5bjssb_p2",
+   "source": "v5bjssb.mp4",
+   "brand": "KT_GUTHACKS",
+   "tries": 1,
+   "why": [
+    "FAIL 02_WHY-YOUR-DIGESTION-NEEDS-LESS-NOT-MORE_148s.mp4: ends off the planned words: plan ends 'opposed to being overtaxed', clip ends 'correct'"
+   ],
+   "slug": "WHY-YOUR-DIGESTION-NEEDS-LESS-NOT-MORE",
+   "in": 1990.64,
+   "out": 2141.2,
+   "start_words": "If you put your",
+   "end_words": "opposed to being overtaxed",
+   "hook": [
+    "Your digestion needs",
+    "less, not more"
+   ]
+  },
+  "ep_v71ktjy_p4/WHY-CHEAP-SUPPLEMENTS-LIE-TO-YOU": {
+   "plan": "ep_v71ktjy_p4",
+   "source": "v71ktjy.mp4",
+   "brand": "KT_NUTRIENTWATCH",
+   "tries": 1,
+   "why": [
+    "FAIL 02_WHY-CHEAP-SUPPLEMENTS-LIE-TO-YOU_44s.mp4: ends off the planned words: plan ends 'anything from certain countries', clip ends 'trust anything from a certain country'"
+   ],
+   "slug": "WHY-CHEAP-SUPPLEMENTS-LIE-TO-YOU",
+   "in": 4313.0,
+   "out": 4357.92,
+   "start_words": "I'm making supplements that",
+   "end_words": "anything from certain countries",
+   "hook": [
+    "Why cheap supplements",
+    "lie to you"
+   ]
   }
  },
  "attempts": {
@@ -3549,6 +3603,7 @@
   "ep_v5kg9ip_r3": 3,
   "ep_v5y9n6n_r2": 2,
   "ep_v55bpjb_p2": 2,
-  "ep_v55bpjb_p2_r2": 2
+  "ep_v55bpjb_p2_r2": 2,
+  "ep_v5i1vo4_p2_r2": 1
  }
 }
