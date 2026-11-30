@@ -46,6 +46,11 @@
    "at": "2026-11-30T20:23:26.596091+00:00",
    "platform": "facebook",
    "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v21.0/1386275604564439/video_reels?fields=id&limit=6&access_token=EAATjEqrJbqcBSqmYDoqKr3fwUsBsqUoyFoZARdbQ2SiMgAF1ZAQWeeqkLF8KDTzZCVgeREahegLSr8YCP9IHbR3Dl7m95WQnyqL4fIBQBU50U0TVK5G9hVwGkWL6wZCTM4XBpwVrPH5LZBxX4ZAFH3RZBN2vRVlyPtUmdZAy31mZAeqZCpm51Cu5THANngP6gisr9pi7ZC3 (Caused by NameResolutionError(\"HTTPSConnection(host='graph.facebook.com', port=443): Failed to resolve 'graph.facebook.com' ([Errno -3] Temporary failure in name resolution)\"))"
+  },
+  {
+   "at": "2026-11-30T20:29:26.686298+00:00",
+   "platform": "instagram",
+   "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v21.0/17841434702172989/media?fields=id%2Ctimestamp%2Ccomments_count%2Cpermalink&limit=25&access_token=EAATjEqrJbqcBSqmYDoqKr3fwUsBsqUoyFoZARdbQ2SiMgAF1ZAQWeeqkLF8KDTzZCVgeREahegLSr8YCP9IHbR3Dl7m95WQnyqL4fIBQBU50U0TVK5G9hVwGkWL6wZCTM4XBpwVrPH5LZBxX4ZAFH3RZBN2vRVlyPtUmdZAy31mZAeqZCpm51Cu5THANngP6gisr9pi7ZC3 (Caused by NameResolutionError(\"HTTPSConnection(host='graph.facebook.com', port=443): Failed to resolve 'graph.facebook.com' ([Errno -3] Temporary failure in name resolution)\"))"
   }
  ],
  "withheld": {}
