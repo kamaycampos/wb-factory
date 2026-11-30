@@ -3581,6 +3581,42 @@
     "What diet soda does",
     "to you"
    ]
+  },
+  "ep_v5sykye_p2/WHY-ALCOHOL-WRECKS-YOUR-SLEEP": {
+   "plan": "ep_v5sykye_p2",
+   "source": "v5sykye.mp4",
+   "brand": "KT_NIGHTCAP",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_WHY-ALCOHOL-WRECKS-YOUR-SLEEP_79s.mp4` - opens mid-sentence on \"alcohol\""
+   ],
+   "slug": "WHY-ALCOHOL-WRECKS-YOUR-SLEEP",
+   "in": 2587.44,
+   "out": 2665.44,
+   "start_words": "Alcohol is going to ruin",
+   "end_words": "go to sleep as possible",
+   "hook": [
+    "Why alcohol wrecks",
+    "your sleep tonight"
+   ]
+  },
+  "ep_v71ktjy_r2/WHY-CHEAP-SUPPLEMENTS-LIE-TO-YOU": {
+   "plan": "ep_v71ktjy_r2",
+   "source": "v71ktjy.mp4",
+   "brand": "KT_NUTRIENTWATCHR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_WHY-CHEAP-SUPPLEMENTS-LIE-TO-YOU_50s.mp4: [FAIL] 01_WHY-CHEAP-SUPPLEMENTS-LIE-TO-YOU_50s.mp4            10 captions vs the sound  median -0.00s  worst-10% 0.52s  | words captioned 100%"
+   ],
+   "slug": "WHY-CHEAP-SUPPLEMENTS-LIE-TO-YOU",
+   "in": 4313.0,
+   "out": 4357.92,
+   "start_words": "I'm making supplements that",
+   "end_words": "trust anything from a certain country",
+   "hook": [
+    "Why cheap supplements",
+    "lie to you"
+   ]
   }
  },
  "attempts": {
@@ -3623,6 +3659,6 @@
   "ep_v55bpjb_p2": 2,
   "ep_v55bpjb_p2_r2": 2,
   "ep_v5i1vo4_p2_r2": 3,
-  "ep_v71ktjy_r2": 1
+  "ep_v71ktjy_r2": 2
  }
 }
