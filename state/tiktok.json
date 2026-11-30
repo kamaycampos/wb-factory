@@ -1,13 +1,33 @@
 {
- "at": "2026-11-30T11:28",
+ "at": "2026-11-30T17:09",
  "account": "wb_organics",
  "profile": {
+  "likes_count": 1035,
+  "video_count": 101,
   "follower_count": 99,
-  "following_count": 4,
-  "likes_count": 1015,
-  "video_count": 99
+  "following_count": 4
  },
  "videos": {
+  "KT_REALFAST/01_WHY-YOUR-JUICE-ISNT-REALLY-FASTING_82s.mp4": {
+   "id": "7713988880734735647",
+   "view_count": 269,
+   "like_count": 18,
+   "comment_count": 1,
+   "share_count": 4,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7713988880734735647?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 81,
+   "posted": "2026-11-30T15:36"
+  },
+  "KT_FOODRULES/02_WHY-SOY-LOWERS-YOUR-TESTOSTERONE_65s.mp4": {
+   "id": "7713937262500662559",
+   "view_count": 31,
+   "like_count": 2,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7713937262500662559?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 66,
+   "posted": "2026-11-30T12:16"
+  },
   "KT_BREATHRULER2/01_STRESS-HORMONE-GIVES-YOU-BELLY-FAT_45s.mp4": {
    "id": "7713594174251076895",
    "view_count": 292,
@@ -40,7 +60,7 @@
   },
   "KT_HORMONEFACTS/02_WHY-GRASS-FED-BEEF-RAISES-TESTOSTERONE_100s.mp4": {
    "id": "7713560270236372255",
-   "view_count": 265,
+   "view_count": 267,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 1,
@@ -70,7 +90,7 @@
   },
   "KT_TRUTHFILEW/01_WHAT-FLUORIDE-DOES-TO-YOUR-THYROID_46s.mp4": {
    "id": "7713262971744505118",
-   "view_count": 390,
+   "view_count": 396,
    "like_count": 15,
    "comment_count": 0,
    "share_count": 5,
@@ -100,7 +120,7 @@
   },
   "KT_HYDRATEFIXR4/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4": {
    "id": "7712874400923651358",
-   "view_count": 299,
+   "view_count": 300,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
