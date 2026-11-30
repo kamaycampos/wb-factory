@@ -1,0 +1,18 @@
+{
+ "source": "v5sykye.mp4",
+ "brand": "KT_NIGHTCAP",
+ "test": false,
+ "note": "30 Nov 2026 - SECOND PASS by weekly agent (PLANNING.md step 2d). 'Conquer Your Sleep Insomnia' (Rumble v5sykye), 62 min, 6 clips already cut (WHY-AMERICAN-MEN-NEED-ED-PILLS 1477-1536s, FIVE-MINUTES-REVEALS-YOUR-SLEEP 1799-1852s, WHY-YOUR-PHONE-DISRUPTS-YOUR-SLEEP 2884-2966s, THE-CHEMICALS-IN-YOUR-LAUNDRY-SOAP 3215-3268s, HOW-TO-TRIGGER-YOUR-YOUTH-HORMONE 3402-3459s, per work/v5sykye_blocks.txt USED markers). One new arc from the unused alcohol/sleep stretch (2587-2665s), which does not touch any used range. Skipped as weak/off-law/repeat: the ultra-processed-food/corn/soy/excitotoxin stretch (2040-2340s) - the same excitotoxin lesson is already the strongest beat of KT_JUICERULE/THE-SHAKE-RAISING-YOUR-BLOOD-PRESSURE planned this run from a different episode, and the corn/soy part leans on unverified GMO-disease claims; the supplement list (2947-3032s) names specific commercial products (Mag-8, Kalmag, Dead Sea Soak) with no clean way to cut around the brand names and still reach the 40s floor; the breathing technique (3090-3150s) repeats, almost word for word, the breathing clip already planned this run in KT_JUICERULE/2-HABITS-FOR-YOUR-BLOOD-PRESSURE; the bedroom-temperature/darkness stretch (3150-3210s) overlaps the melatonin/darkness lesson already in the used WHY-YOUR-PHONE-DISRUPTS-YOUR-SLEEP range.",
+ "clips": [
+  {
+   "slug": "WHY-ALCOHOL-WRECKS-YOUR-SLEEP",
+   "in": 2587.44,
+   "out": 2665.44,
+   "start_words": "Alcohol is going to ruin",
+   "end_words": "go to sleep as possible",
+   "hook": ["Why alcohol wrecks", "your sleep tonight"],
+   "send": "Someone who always has 'just one glass of wine to relax' before bed sends this to the friend who does the same - the anxiety of realizing their nightly ritual is the problem, not the fix.",
+   "caption": "Kevin Trudeau explains why that nightly glass of wine backfires: your liver has to work all night just to process the alcohol, on top of the fact that alcohol dehydrates you.\n\nA dehydrated throat is also more likely to snore - the dry tissue rubbing together is what makes the sound.\n\nHis simple fix: if you're going to drink, finish it as early in the evening as possible, far from bedtime.\n\nDo you drink closer to dinner, or closer to bed?\n\n#kevintrudeau #sleep #alcohol #hydration #healthtruth #wbdaily"
+  }
+ ]
+}

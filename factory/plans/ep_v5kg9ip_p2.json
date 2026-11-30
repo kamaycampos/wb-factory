@@ -1,0 +1,37 @@
+{
+ "source": "v5kg9ip.mp4",
+ "brand": "KT_JUICERULE",
+ "test": false,
+ "note": "30 Nov 2026 - SECOND PASS by weekly agent (PLANNING.md step 2d). This episode's title line is about money, but the first ~2,070s is a full high-blood-pressure segment; 5 clips already cut (KT_PRESSUREFIX/R2/R3 + KT_PRESSUREFIXW) used 919-973, 1145-1203, 1425-1471, 1558-1607 and 1998-2054s (per work/v5kg9ip_blocks.txt USED markers). Two new arcs from the unused stretch between them, neither re-using more than a border second of an already-cut range: THE-SHAKE-RAISING-YOUR-BLOOD-PRESSURE (1654.6-1751.5s: beet/celery/carrot juice, then the corn/wheat/excitotoxin turn) and 2-HABITS-FOR-YOUR-BLOOD-PRESSURE (1883.5-1949.5s: the breathing technique and meditation). Skipped as repeats or off-law: 1290-1410s (magnesium/calcium/vitamin E/omega-3 deficiencies - same lesson as the already-cut THE-BATH-THAT-LOWERS-BLOOD-PRESSURE); 960-1110s (doctor-malpractice/medication framing - reads as advice to distrust or stop a medication, WB law #4); 1500-1530s (erectile dysfunction - off-brand tone, too thin alone); 1751-1795s (DNA testing promoted by a named third-party practitioner, Dr. Jeff McCombs - not a WB offer); 1795-1830s (histamine blocker - repeats the histamine lesson already cut in WHY-YOUR-DORITOS-RAISE-BLOOD-PRESSURE); 1830-1869s (generic walking/rebounder/exercise - thin, not novel enough to earn a clip). The other 17 second-pass-eligible episodes were not downloaded this run (--max 4 was spent on second chances and this episode).",
+ "clips": [
+  {
+   "slug": "THE-SHAKE-RAISING-YOUR-BLOOD-PRESSURE",
+   "in": 1654.6,
+   "out": 1751.52,
+   "start_words": "If you get organic beets",
+   "end_words": "increasing your blood pressure",
+   "hook": ["The chemical hiding", "in your shake"],
+   "trial_hooks": [
+    ["2 hidden chemicals", "in your shake"],
+    ["Your shake has", "a hidden villain"],
+    ["The juice that", "raises your oxygen"],
+    ["If you're missing", "this blood pressure fix"],
+    ["The rule Kevin", "Trudeau swears by"],
+    ["What Kevin Trudeau", "eats before his shake"],
+    ["2 excitotoxins are", "wrecking your blood pressure"]
+   ],
+   "send": "A home cook who feels proud of their 'healthy' morning shake sends this to a friend doing the same routine - the anger of finding out the shake was quietly working against them.",
+   "caption": "Kevin Trudeau's picks for blood pressure start in the produce aisle: organic beets, celery and carrots, juiced fresh (or a 100% organic beet crystal powder if you skip the juicer).\n\nBut he says the bigger problem hides in the \"healthy\" protein shake. Check the label: sucralose and aspartame are excitotoxins, and he ties them to brain fog, weight gain and rising blood pressure.\n\nMost people never read that far down the ingredient list.\n\nHave you checked what's really in your shake?\n\n#kevintrudeau #bloodpressure #labelreading #healthtruth #excitotoxins #wbdaily"
+  },
+  {
+   "slug": "2-HABITS-FOR-YOUR-BLOOD-PRESSURE",
+   "in": 1883.52,
+   "out": 1949.52,
+   "start_words": "How to put your attention",
+   "end_words": "to reduce blood pressure",
+   "hook": ["2 habits lower", "your blood pressure"],
+   "send": "A friend who's always stressed about their blood pressure numbers gets sent this before their next doctor visit - hope that something free might actually move the number.",
+   "caption": "Kevin Trudeau teaches a simple breathing reset: in through the nose with your attention two inches below your belly button, stomach pushing out, then exhale slowly through the nose. Do just 10 breaths, two to four times a day.\n\nHis other daily habit is meditation - he points to transcendental meditation specifically, which he says has been studied in roughly a hundred tests worldwide for its effect on blood pressure.\n\nNo equipment, no cost, just a few minutes you already have.\n\nWhich one would you actually stick with - the breathing or the meditation?\n\n#kevintrudeau #bloodpressure #breathing #meditation #stressrelief #wbdaily"
+  }
+ ]
+}
