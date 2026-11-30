@@ -3617,6 +3617,42 @@
     "Why cheap supplements",
     "lie to you"
    ]
+  },
+  "ep_v64asb7_p4/WHY-COLD-SHOWERS-WAKE-YOUR-THYROID": {
+   "plan": "ep_v64asb7_p4",
+   "source": "v64asb7.mp4",
+   "brand": "KT_CLEANROUTINE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WHY-COLD-SHOWERS-WAKE-YOUR-THYROID_54s.mp4: ends off the planned words: plan ends 'elated and full of energy', clip ends 'we going to talk about money'"
+   ],
+   "slug": "WHY-COLD-SHOWERS-WAKE-YOUR-THYROID",
+   "in": 1704.5,
+   "out": 1762.92,
+   "start_words": "They had a shower",
+   "end_words": "elated and full of energy",
+   "hook": [
+    "Why cold showers",
+    "wake your thyroid"
+   ]
+  },
+  "ep_v64asb7_p4/WHAT-TO-DRINK-WHILE-YOURE-FASTING": {
+   "plan": "ep_v64asb7_p4",
+   "source": "v64asb7.mp4",
+   "brand": "KT_CLEANROUTINE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_WHAT-TO-DRINK-WHILE-YOURE-FASTING_101s.mp4` - sentence starts with no stop: \"herbal But\""
+   ],
+   "slug": "WHAT-TO-DRINK-WHILE-YOURE-FASTING",
+   "in": 1779.7,
+   "out": 1886.44,
+   "start_words": "What kind of water",
+   "end_words": "flushing out toxins properly",
+   "hook": [
+    "What to drink",
+    "while you're fasting"
+   ]
   }
  },
  "attempts": {
