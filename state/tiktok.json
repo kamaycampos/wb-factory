@@ -1,11 +1,11 @@
 {
- "at": "2026-11-30T05:48",
+ "at": "2026-11-30T08:57",
  "account": "wb_organics",
  "profile": {
-  "video_count": 99,
-  "follower_count": 98,
   "following_count": 4,
-  "likes_count": 1011
+  "likes_count": 1014,
+  "video_count": 99,
+  "follower_count": 99
  },
  "videos": {
   "KT_BREATHRULER2/01_STRESS-HORMONE-GIVES-YOU-BELLY-FAT_45s.mp4": {
@@ -30,8 +30,8 @@
   },
   "KT_STINKFACTS/01_IF-YOU-STINK-YOURE-TOXIC_107s.mp4": {
    "id": "7713631009320832286",
-   "view_count": 289,
-   "like_count": 6,
+   "view_count": 318,
+   "like_count": 8,
    "comment_count": 2,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7713631009320832286?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,8 +40,8 @@
   },
   "KT_HORMONEFACTS/02_WHY-GRASS-FED-BEEF-RAISES-TESTOSTERONE_100s.mp4": {
    "id": "7713560270236372255",
-   "view_count": 256,
-   "like_count": 10,
+   "view_count": 262,
+   "like_count": 11,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7713560270236372255?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -60,7 +60,7 @@
   },
   "KT_FOODRULESR2/01_WHAT-PORK-DOES-INSIDE-YOUR-BODY_45s.mp4": {
    "id": "7713355259933920542",
-   "view_count": 345,
+   "view_count": 346,
    "like_count": 24,
    "comment_count": 0,
    "share_count": 2,
@@ -70,7 +70,7 @@
   },
   "KT_TRUTHFILEW/01_WHAT-FLUORIDE-DOES-TO-YOUR-THYROID_46s.mp4": {
    "id": "7713262971744505118",
-   "view_count": 384,
+   "view_count": 389,
    "like_count": 15,
    "comment_count": 0,
    "share_count": 5,
@@ -120,7 +120,7 @@
   },
   "KT_VITAMINFACT/01_WHY-SCURVY-EXPOSED-YOUR-VITAMIN-C_98s.mp4": {
    "id": "7712588285578726670",
-   "view_count": 49,
+   "view_count": 50,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
