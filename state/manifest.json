@@ -4170,7 +4170,11 @@
    "bytes": 88297443,
    "done": false,
    "status": {},
-   "media_tag": "media"
+   "media_tag": "media",
+   "scheduled_at": "2026-12-03T17:38",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_JUICERULE/02_2-HABITS-FOR-YOUR-BLOOD-PRESSURE_66s.mp4",
@@ -4179,7 +4183,11 @@
    "bytes": 60166443,
    "done": false,
    "status": {},
-   "media_tag": "media"
+   "media_tag": "media",
+   "scheduled_at": "2026-12-03T14:49",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
