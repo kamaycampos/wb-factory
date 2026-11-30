@@ -1,18 +1,28 @@
 {
- "at": "2026-11-30T17:09",
+ "at": "2026-11-30T22:49",
  "account": "wb_organics",
  "profile": {
-  "likes_count": 1035,
-  "video_count": 101,
   "follower_count": 99,
-  "following_count": 4
+  "following_count": 4,
+  "likes_count": 1036,
+  "video_count": 102
  },
  "videos": {
+  "KT_AIRFIXR2/01_THE-FRIDGE-CARD-BREATHING-TRICK_109s.mp4": {
+   "id": "7714085304608623902",
+   "view_count": 13,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7714085304608623902?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 109,
+   "posted": "2026-11-30T21:50"
+  },
   "KT_REALFAST/01_WHY-YOUR-JUICE-ISNT-REALLY-FASTING_82s.mp4": {
    "id": "7713988880734735647",
-   "view_count": 269,
-   "like_count": 18,
-   "comment_count": 1,
+   "view_count": 282,
+   "like_count": 19,
+   "comment_count": 2,
    "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7713988880734735647?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 81,
@@ -20,7 +30,7 @@
   },
   "KT_FOODRULES/02_WHY-SOY-LOWERS-YOUR-TESTOSTERONE_65s.mp4": {
    "id": "7713937262500662559",
-   "view_count": 31,
+   "view_count": 32,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -50,7 +60,7 @@
   },
   "KT_STINKFACTS/01_IF-YOU-STINK-YOURE-TOXIC_107s.mp4": {
    "id": "7713631009320832286",
-   "view_count": 320,
+   "view_count": 321,
    "like_count": 9,
    "comment_count": 2,
    "share_count": 1,
@@ -60,7 +70,7 @@
   },
   "KT_HORMONEFACTS/02_WHY-GRASS-FED-BEEF-RAISES-TESTOSTERONE_100s.mp4": {
    "id": "7713560270236372255",
-   "view_count": 267,
+   "view_count": 268,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 1,
@@ -80,7 +90,7 @@
   },
   "KT_FOODRULESR2/01_WHAT-PORK-DOES-INSIDE-YOUR-BODY_45s.mp4": {
    "id": "7713355259933920542",
-   "view_count": 346,
+   "view_count": 349,
    "like_count": 24,
    "comment_count": 0,
    "share_count": 2,
