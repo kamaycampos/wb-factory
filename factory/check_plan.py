@@ -367,6 +367,29 @@ for path in sys.argv[1:]:
             elif re.search(r"\b(movie|film|scene|trailer|nba|nfl|celebrity|logo|jordan|kevin|trudeau)\b", op):
                 errs.append(f"{s}: opener '{op}' names a film/brand/person - describe the picture instead")
         errs += lane_problems(p, c)
+    # TIKTOK NEEDS ITS SHARE (30 Nov 2026, Kamay: "WB is not getting more clips"). The hold list
+    # (state/tiktok_avoid.json, two strikes on the account) is right to keep pork, shellfish, GMO,
+    # 'poison', drugs and disease off TikTok - but 12 of the 16 queued WB clips hit it, so his TikTok
+    # inbox got ~1 a day while every other platform got 5. The list does not move; the planner
+    # writes around it: at least half of every plan's clips must be TikTok-safe (hook + caption).
+    try:
+        _topics = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                              "state", "tiktok_avoid.json"))).get("topics", {})
+    except (OSError, ValueError):
+        _topics = {}
+    if _topics and fam != "AR" and p.get("clips"):
+        _held = []
+        for c in p["clips"]:
+            _t = (" ".join(c.get("hook") or []) + " " + (c.get("caption") or "")).lower()
+            _hit = next((f"{k_} ('{mm.group(0)}')" for k_, rx in _topics.items() for mm in [re.search(rx, _t)] if mm), None)
+            if _hit:
+                _held.append(f"{c.get('slug')}: {_hit}")
+        if len(_held) * 2 > len(p["clips"]):
+            _msg = (f"only {len(p['clips']) - len(_held)} of {len(p['clips'])} clips can go to TikTok - at least "
+                    f"half must. Held: {'; '.join(_held)}. Pick arcs on everyday food, water, sleep, breathing, "
+                    f"labels and habits, and keep these words out of hook AND caption (state/tiktok_avoid.json)")
+            if STAKES_WARN: print("   ~ " + _msg)
+            else: errs.append(_msg)
     print(f"{name}: {'OK' if not errs else 'PROBLEMS'} ({len(slugs)} clips)")
     for e in errs: print("   -", e)
     bad += bool(errs)
