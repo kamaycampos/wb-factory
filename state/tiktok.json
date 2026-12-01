@@ -1,16 +1,26 @@
 {
- "at": "2026-12-01T10:09",
+ "at": "2026-12-01T15:50",
  "account": "wb_organics",
  "profile": {
   "follower_count": 100,
   "following_count": 4,
-  "likes_count": 1042,
-  "video_count": 103
+  "likes_count": 1043,
+  "video_count": 104
  },
  "videos": {
+  "KT_CLEANROUTINE/01_THE-WATER-TRICK-FOR-YOUR-POTASSIUM_45s.mp4": {
+   "id": "7714336162332167454",
+   "view_count": 7,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7714336162332167454?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 44,
+   "posted": "2026-12-01T14:04"
+  },
   "KT_CLEANROUTINE/02_WHAT-SQUEEZING-DOES-TO-YOUR-LIVER_51s.mp4": {
    "id": "7714168473076763918",
-   "view_count": 218,
+   "view_count": 220,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
@@ -20,7 +30,7 @@
   },
   "KT_AIRFIXR2/01_THE-FRIDGE-CARD-BREATHING-TRICK_109s.mp4": {
    "id": "7714085304608623902",
-   "view_count": 33,
+   "view_count": 48,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -30,8 +40,8 @@
   },
   "KT_REALFAST/01_WHY-YOUR-JUICE-ISNT-REALLY-FASTING_82s.mp4": {
    "id": "7713988880734735647",
-   "view_count": 283,
-   "like_count": 19,
+   "view_count": 284,
+   "like_count": 20,
    "comment_count": 2,
    "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7713988880734735647?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +60,7 @@
   },
   "KT_BREATHRULER2/01_STRESS-HORMONE-GIVES-YOU-BELLY-FAT_45s.mp4": {
    "id": "7713594174251076895",
-   "view_count": 292,
+   "view_count": 293,
    "like_count": 12,
    "comment_count": 0,
    "share_count": 1,
@@ -80,7 +90,7 @@
   },
   "KT_HORMONEFACTS/02_WHY-GRASS-FED-BEEF-RAISES-TESTOSTERONE_100s.mp4": {
    "id": "7713560270236372255",
-   "view_count": 268,
+   "view_count": 269,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 1,
