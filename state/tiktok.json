@@ -1,17 +1,17 @@
 {
- "at": "2026-12-01T15:50",
+ "at": "2026-12-01T21:30",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 100,
+  "follower_count": 99,
   "following_count": 4,
-  "likes_count": 1043,
-  "video_count": 104
+  "likes_count": 1045,
+  "video_count": 105
  },
  "videos": {
   "KT_CLEANROUTINE/01_THE-WATER-TRICK-FOR-YOUR-POTASSIUM_45s.mp4": {
    "id": "7714336162332167454",
-   "view_count": 7,
-   "like_count": 0,
+   "view_count": 39,
+   "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7714336162332167454?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,7 +20,7 @@
   },
   "KT_CLEANROUTINE/02_WHAT-SQUEEZING-DOES-TO-YOUR-LIVER_51s.mp4": {
    "id": "7714168473076763918",
-   "view_count": 220,
+   "view_count": 221,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
@@ -30,8 +30,8 @@
   },
   "KT_AIRFIXR2/01_THE-FRIDGE-CARD-BREATHING-TRICK_109s.mp4": {
    "id": "7714085304608623902",
-   "view_count": 48,
-   "like_count": 1,
+   "view_count": 57,
+   "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7714085304608623902?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -80,7 +80,7 @@
   },
   "KT_STINKFACTS/01_IF-YOU-STINK-YOURE-TOXIC_107s.mp4": {
    "id": "7713631009320832286",
-   "view_count": 323,
+   "view_count": 324,
    "like_count": 9,
    "comment_count": 2,
    "share_count": 1,
@@ -90,7 +90,7 @@
   },
   "KT_HORMONEFACTS/02_WHY-GRASS-FED-BEEF-RAISES-TESTOSTERONE_100s.mp4": {
    "id": "7713560270236372255",
-   "view_count": 269,
+   "view_count": 270,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 1,
@@ -560,7 +560,7 @@
   },
   "KT_SCIENCESAYS/01_WHOSE-SCIENCE-ON-YOUR-TAP-WATER_55s.mp4": {
    "id": "7706220050268704030",
-   "view_count": 269,
+   "view_count": 270,
    "like_count": 10,
    "comment_count": 2,
    "share_count": 0,
@@ -930,7 +930,7 @@
   },
   "unmatched/7674279779981413646": {
    "id": "7674279779981413646",
-   "view_count": 116,
+   "view_count": 117,
    "like_count": 3,
    "comment_count": 2,
    "share_count": 0,
