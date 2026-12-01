@@ -1,0 +1,13 @@
+{"source": "v71ktjy.mp4", "brand": "KT_NUTRIENTWATCHR3", "test": false,
+ "note": "1 Dec 2026 - 'Kevin Trudeau: Banned, Censored, Still Speaking Truth.' (Rumble v71ktjy). Scheduled planning agent, second chance (last try): the words were already right in r2 ('a certain country', matching the gate's own re-transcription). The only remaining fault was a caption-sync near-miss (worst-10% 0.52s). Moved both edges a few seconds to different sentence boundaries - start to the full sentence a beat earlier, end anchored a couple seconds past the same target words - to re-time the captions without changing the cut's content.",
+ "clips": [
+   {"slug": "WHY-CHEAP-SUPPLEMENTS-LIE-TO-YOU",
+    "in": 4310.0, "out": 4360.0,
+    "start_words": "I'm making supplements that",
+    "end_words": "trust anything from a certain country",
+    "retry_of": "ep_v71ktjy_r2/WHY-CHEAP-SUPPLEMENTS-LIE-TO-YOU",
+    "hook": ["Why cheap supplements", "lie to you"],
+    "send": "A shopper sends this to a friend about to buy the cheapest supplement online - anger at being sold a false label.",
+    "caption": "Kevin Trudeau tells of a supplier who pushed him to source from China to cut costs by a third.\n\nHis answer was no. He says the paperwork on cheap imports often claims the product meets every safety requirement, while what actually arrives tests full of contamination - in his example, lead.\n\nHis point goes beyond supplements: he says the same shortcut shows up anywhere a label promises safety the factory floor does not deliver, and when it is caught, the penalty is often nothing at all.\n\nHis own rule: made in the USA, tested, never sourced from China to shave off a few dollars.\n\nDo you check where your supplements are actually made?\n\n#kevintrudeau #supplements #labelreading #madeinusa #healthtruth #wbo"
+   }
+ ]}
