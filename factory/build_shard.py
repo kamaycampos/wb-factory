@@ -76,6 +76,27 @@ else:
         if not hits:
             continue                                # failed a gate (moved to _failed) or dropped
         result["clips"].append(c)
+        # YOUTUBE GETS THE FULL-SCREEN CUT (WB 1 Dec 2026, KT since 19-22 Nov). WB Studio, last 28 days:
+        # 37.4% of Shorts viewers stayed to watch, 62.6% swiped away, median Short 1 view; KT's
+        # full-screen Shorts kept 90-92%. Instagram, Facebook and TikTok keep WB's look; only YouTube
+        # gets "<clip>__ytfull.mp4" (run_once.py fetches it, poster.youtube prefers it). YT_FULL_LOOK=off stops it.
+        _yl = (os.environ.get("YT_FULL_LOOK") or "cinema").lower()
+        if (os.environ.get("KT_LOOK") or "").lower() == "archive" and _yl != "off":
+            try:
+                import subprocess as _sp2
+                _yd = f"/tmp/ytfull/{c['slug']}"
+                os.makedirs(_yd, exist_ok=True)
+                _sp2.run([sys.executable, os.path.join(R.K, "kt_render.py"), key, "--apply", "--only", c["slug"]],
+                         cwd=R.K, env=dict(os.environ, KT_LOOK=_yl, KT_OUT=_yd), timeout=3600)
+                _main = [f for f in glob.glob(os.path.join(_yd, "*.mp4")) if "__" not in os.path.basename(f)]
+                _pick = (_main or [None])[0]
+                if _pick:
+                    shutil.copy(_pick, os.path.join(bdir, os.path.basename(hits[0])[:-4] + "__ytfull.mp4"))
+                    print(f"youtube full-screen cut ({_yl}) made for {c['slug']}")
+                else:
+                    print(f"youtube full-screen cut NOT made for {c['slug']} - YouTube gets the wide clip")
+            except Exception as _e:
+                print(f"youtube full-screen cut skipped for {c['slug']}: {type(_e).__name__}: {_e}")
         for f in glob.glob(os.path.join(bdir, os.path.basename(hits[0])[:-4] + "*")):
             shutil.copy(f, out)
             result["files"].append(os.path.basename(f))

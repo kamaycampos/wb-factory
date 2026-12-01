@@ -317,6 +317,20 @@ def main():
             except Exception as e:
                 log(f"  could not fetch: {e}")
                 continue
+        # YOUTUBE'S FULL-SCREEN COPY (WB 1 Dec 2026, as KT 22 Nov). WB Studio, 28 days: 37% of Shorts
+        # viewers stayed, 63% swiped (the wide look); KT's full-screen Shorts keep 90-92%. The factory
+        # stores "<clip>__ytfull.mp4"; a clip without one (404) posts exactly as before.
+        _ytf = os.path.splitext(path)[0] + "__ytfull.mp4"
+        if not os.path.exists(_ytf):
+            import urllib.request
+            try:
+                urllib.request.urlretrieve(media_url(clip["file"]).replace(".mp4", "__ytfull.mp4"), _ytf)
+                log(f"  youtube full-screen copy fetched ({os.path.getsize(_ytf) / 1e6:.0f} MB)")
+            except Exception as e:
+                if os.path.exists(_ytf):
+                    os.remove(_ytf)
+                if "404" not in str(e):
+                    log(f"  youtube full-screen copy not fetched: {e}")
         result, links = poster.publish(
             clip, path, media_url(clip["file"]), only=clip.get("retry_only"))
         if any(v == "posted" for v in (result or {}).values()):

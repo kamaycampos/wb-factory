@@ -749,10 +749,15 @@ def youtube(path, caption, public_url, clip=None):
     blocks outright. The identical file posts fine to Instagram, Facebook and
     TikTok, so the fix belongs here and nowhere else - one platform, one rule.
     """
-    yt = os.path.splitext(path)[0] + "__yt59" + os.path.splitext(path)[1]
-    if os.path.exists(yt):
-        path = yt
-    cover = os.path.splitext(path)[0] + "__thumb.jpg"
+    _main_path = path
+    # "__ytfull" = the same clip rendered full-screen for YouTube (KT 22 Nov, WB 1 Dec 2026; run_once.py
+    # fetches it beside the clip). "__yt59" is the old local-only 59-second cut.
+    for _sfx in ("__ytfull", "__yt59"):
+        yt = os.path.splitext(_main_path)[0] + _sfx + os.path.splitext(_main_path)[1]
+        if os.path.exists(yt) and os.path.getsize(yt) > 1_000_000:
+            path = yt
+            break
+    cover = os.path.splitext(_main_path)[0] + "__thumb.jpg"
     (cid, secret, refresh), missing = _cfg(
         "YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN",
         brand=brand_of(clip))
