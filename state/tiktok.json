@@ -1,13 +1,23 @@
 {
- "at": "2026-12-01T03:07",
+ "at": "2026-12-01T04:29",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 99,
+  "video_count": 103,
+  "follower_count": 100,
   "following_count": 4,
-  "likes_count": 1037,
-  "video_count": 102
+  "likes_count": 1042
  },
  "videos": {
+  "KT_CLEANROUTINE/02_WHAT-SQUEEZING-DOES-TO-YOUR-LIVER_51s.mp4": {
+   "id": "7714168473076763918",
+   "view_count": 210,
+   "like_count": 5,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7714168473076763918?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 50,
+   "posted": "2026-12-01T03:13"
+  },
   "KT_AIRFIXR2/01_THE-FRIDGE-CARD-BREATHING-TRICK_109s.mp4": {
    "id": "7714085304608623902",
    "view_count": 24,
@@ -130,7 +140,7 @@
   },
   "KT_HYDRATEFIXR4/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4": {
    "id": "7712874400923651358",
-   "view_count": 300,
+   "view_count": 301,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
