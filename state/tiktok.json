@@ -1,16 +1,16 @@
 {
- "at": "2026-12-01T04:29",
+ "at": "2026-12-01T10:09",
  "account": "wb_organics",
  "profile": {
-  "video_count": 103,
   "follower_count": 100,
   "following_count": 4,
-  "likes_count": 1042
+  "likes_count": 1042,
+  "video_count": 103
  },
  "videos": {
   "KT_CLEANROUTINE/02_WHAT-SQUEEZING-DOES-TO-YOUR-LIVER_51s.mp4": {
    "id": "7714168473076763918",
-   "view_count": 210,
+   "view_count": 218,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
@@ -20,7 +20,7 @@
   },
   "KT_AIRFIXR2/01_THE-FRIDGE-CARD-BREATHING-TRICK_109s.mp4": {
    "id": "7714085304608623902",
-   "view_count": 24,
+   "view_count": 33,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -110,7 +110,7 @@
   },
   "KT_TRUTHFILEW/01_WHAT-FLUORIDE-DOES-TO-YOUR-THYROID_46s.mp4": {
    "id": "7713262971744505118",
-   "view_count": 401,
+   "view_count": 403,
    "like_count": 15,
    "comment_count": 0,
    "share_count": 5,
