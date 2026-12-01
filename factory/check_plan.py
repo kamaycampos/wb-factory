@@ -384,9 +384,9 @@ for path in sys.argv[1:]:
             _hit = next((f"{k_} ('{mm.group(0)}')" for k_, rx in _topics.items() for mm in [re.search(rx, _t)] if mm), None)
             if _hit:
                 _held.append(f"{c.get('slug')}: {_hit}")
-        if len(_held) * 2 > len(p["clips"]):
+        if len(_held) * 5 > len(p["clips"]) * 2:      # 1 Dec: 3 of every 5 (TikTok 3 a day of 5), was half
             _msg = (f"only {len(p['clips']) - len(_held)} of {len(p['clips'])} clips can go to TikTok - at least "
-                    f"half must. Held: {'; '.join(_held)}. Pick arcs on everyday food, water, sleep, breathing, "
+                    f"3 of every 5 must. Held: {'; '.join(_held)}. Pick arcs on everyday food, water, sleep, breathing, "
                     f"labels and habits, and keep these words out of hook AND caption (state/tiktok_avoid.json)")
             if STAKES_WARN: print("   ~ " + _msg)
             else: errs.append(_msg)

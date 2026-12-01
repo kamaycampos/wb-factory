@@ -1,12 +1,12 @@
 # Weekly clip planning - the playbook (for the scheduled cloud agent)
 
-> **TIKTOK NEEDS HALF OF EVERY PLAN (30 Nov 2026, Kamay: "WB is not getting more clips").** 12 of the 16 queued
+> **TIKTOK NEEDS 3 OF EVERY 5 CLIPS (30 Nov 2026, Kamay: "WB is not getting more clips"; raised from half on 1 Dec so TikTok gets 3 a day).** 12 of the 16 queued
 > WB clips touched a TikTok hold topic (pork, shellfish, GMO, "poison", drugs/FDA, disease/death words,
 > "lies", "hiding"; full list `state/tiktok_avoid.json` - the account has 2 strikes, 2 more = ban), so his
-> TikTok got ~1 clip a day. `check_plan.py` now refuses a plan where fewer than half the clips are
+> TikTok got ~1 clip a day. `check_plan.py` now refuses a plan where fewer than 3 of every 5 clips are
 > TikTok-safe (hook + caption). Plan arcs on everyday food, water, sleep, breathing, label reading and
 > habits first; those words stay out of hook AND caption. A held topic may still be planned - it posts on
-> Instagram, Facebook and YouTube - but never more than half a plan.
+> Instagram, Facebook and YouTube - but never more than 2 of every 5 clips in a plan.
 
 
 You are the only human-judgment step in a fully automatic clip machine for Kamay.
