@@ -3653,6 +3653,24 @@
     "What to drink",
     "while you're fasting"
    ]
+  },
+  "ep_v71ktjy_r3/WHY-CHEAP-SUPPLEMENTS-LIE-TO-YOU": {
+   "plan": "ep_v71ktjy_r3",
+   "source": "v71ktjy.mp4",
+   "brand": "KT_NUTRIENTWATCHR3",
+   "tries": 3,
+   "why": [
+    "FAIL 01_WHY-CHEAP-SUPPLEMENTS-LIE-TO-YOU_50s.mp4: [FAIL] 01_WHY-CHEAP-SUPPLEMENTS-LIE-TO-YOU_50s.mp4            10 captions vs the sound  median -0.00s  worst-10% 0.52s  | words captioned 100%"
+   ],
+   "slug": "WHY-CHEAP-SUPPLEMENTS-LIE-TO-YOU",
+   "in": 4310.0,
+   "out": 4360.0,
+   "start_words": "I'm making supplements that",
+   "end_words": "trust anything from a certain country",
+   "hook": [
+    "Why cheap supplements",
+    "lie to you"
+   ]
   }
  },
  "attempts": {
@@ -3696,6 +3714,6 @@
   "ep_v55bpjb_p2_r2": 2,
   "ep_v5i1vo4_p2_r2": 3,
   "ep_v71ktjy_r2": 2,
-  "ep_v71ktjy_r3": 1
+  "ep_v71ktjy_r3": 2
  }
 }
