@@ -1,26 +1,36 @@
 {
- "at": "2026-12-02T08:51",
+ "at": "2026-12-02T14:31",
  "account": "wb_organics",
  "profile": {
+  "video_count": 107,
   "follower_count": 99,
   "following_count": 4,
-  "likes_count": 1068,
-  "video_count": 106
+  "likes_count": 1069
  },
  "videos": {
+  "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
+   "id": "7714447727609777439",
+   "view_count": 107,
+   "like_count": 3,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7714447727609777439?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 44,
+   "posted": "2026-12-01T21:17"
+  },
   "KT_HYDRATEFIXR6/02_WHAT-WATER-DID-FOR-30000-PATIENTS_49s.mp4": {
    "id": "7714537961391492365",
-   "view_count": 251,
-   "like_count": 20,
+   "view_count": 279,
+   "like_count": 21,
    "comment_count": 0,
-   "share_count": 6,
+   "share_count": 7,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7714537961391492365?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 49,
    "posted": "2026-12-02T03:07"
   },
   "KT_CLEANROUTINE/01_THE-WATER-TRICK-FOR-YOUR-POTASSIUM_45s.mp4": {
    "id": "7714336162332167454",
-   "view_count": 77,
+   "view_count": 86,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -50,7 +60,7 @@
   },
   "KT_REALFAST/01_WHY-YOUR-JUICE-ISNT-REALLY-FASTING_82s.mp4": {
    "id": "7713988880734735647",
-   "view_count": 284,
+   "view_count": 285,
    "like_count": 20,
    "comment_count": 2,
    "share_count": 4,
