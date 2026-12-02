@@ -221,6 +221,31 @@ def main():
             if not c.get("tiktok_resend") or _sent >= 3:
                 break
 
+    # TIKTOK BACKFILL (2 Dec 2026, Kamay: "I dont understand why still Im not getting constant clips for
+    # the wb in tiktok"). Half of WB's clips touch a hold topic (state/tiktok_avoid.json, 2 strikes), so
+    # some days his inbox got 1-2. When WB TikTok had fewer than 3 drafts in the last 24 h and none in the
+    # last 3 h, the newest clip of the last 21 days that posted elsewhere, never reached TikTok and is safe
+    # today (10 were held only by the end card, which the TikTok copy now cuts) is queued as a TikTok-only
+    # retry - the block above sends it on the next run. TIKTOK_BACKFILL=off stops it.
+    if not dry and os.environ.get("TIKTOK_BACKFILL", "on") != "off":
+        _fmt = "%Y-%m-%dT%H:%M"
+        _day = time.strftime(_fmt, time.gmtime(time.time() - 86400))
+        _gap = time.strftime(_fmt, time.gmtime(time.time() - 3 * 3600))
+        _old = time.strftime(_fmt, time.gmtime(time.time() - 21 * 86400))
+        _sent = [c["tiktok_at"] for c in man["clips"] if (c.get("tiktok_at") or "") >= _day]
+        _pending = any(c.get("tiktok_retry") for c in man["clips"])
+        if len(_sent) < 3 and max(_sent, default="") <= _gap and not _pending:
+            _cand = [c for c in man["clips"]
+                     if (c.get("posted_at") or "") >= _old and not c.get("tiktok_at") and not c.get("tiktok_backfill")
+                     and str((c.get("status") or {}).get("tiktok", "")).startswith("not for TikTok")
+                     and not poster.tiktok_risk(c)]
+            if _cand:
+                _c = max(_cand, key=lambda c: c["posted_at"])
+                _c["tiktok_retry"] = True
+                _c["tiktok_backfill"] = time.strftime(_fmt, time.gmtime())
+                log(f"tiktok backfill: {_c['file']} ({len(_sent)} draft(s) in 24 h)")
+                engine.save(man)
+
     # RELEASE A LOCK NOBODY IS HOLDING.
     #
     # 14 Sept 2026, Kamay: "today felt like it was less posting". It was: three
