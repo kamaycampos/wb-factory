@@ -1,5 +1,26 @@
 # Weekly clip planning - the playbook (for the scheduled cloud agent)
 
+> **WHAT HITS ON TIKTOK - MEASURED 2 DEC 2026, PICK AND HOOK BY THIS FIRST** (Kamay: "more health oriented,
+> exposing the truth about natural ways ... figure the equation to go viral").
+> - **Our own winners:** WB's two best TikToks (2,706 and 1,287 views; median 224) both BUST A COMMON BELIEF
+>   with a concrete fact: "Kevin's view on cholesterol goes against what most people assume", "a hundred people
+>   in their late 90s, no drugs, no surgery". KT's best (63,035; median 303) is the same shape in money:
+>   a claim against what everyone believes + hard numbers ("the Forbes 400 list ... $17 billion").
+> - **The proven health account:** @healthylivingclips (Barbara O'Neill clips) - median 6,730, best 280,700.
+>   Every winner = ONE everyday body complaint + ONE natural fix, said plainly: "Progesterone, the happy
+>   hormone", "What is the best vitamin D?", "Two ways to relieve heartburn". 26-87 s. Then the product.
+> - **So every WB clip, in this order of priority:** (1) a common belief Kevin turns over (cholesterol, "healthy"
+>   foods, labels, breakfast, water, sleep hours, salt, fat) with the number/fact that proves it; (2) one
+>   everyday complaint (tired, bloated, heartburn, can't sleep, belly fat, low energy, brain fog) + Kevin's
+>   one natural fix; (3) the hook is that belief or that complaint, in the viewer's words: "The vitamin D
+>   most people take is wrong", "2 things that stop heartburn", "Why your 'healthy' breakfast makes you
+>   tired". Hard fact or number in the first 3 seconds.
+> - **This IS the truth angle, and it is TikTok-safe** when it busts a belief or fixes a complaint. What
+>   drew the 2 strikes is attacking doctors/FDA/drugs, cure or disease claims, "they're hiding/lying" - keep
+>   those for Instagram/Facebook/YouTube only (state/tiktok_avoid.json). Never say "cure".
+> - **The money path (TikTok):** at 1,000 followers WB opens TikTok Shop; the natural product Kevin names
+>   in the clip goes in the Showcase, as @healthylivingclips does. Until then the caption CTA stays as it is.
+
 > **TIKTOK NEEDS 3 OF EVERY 5 CLIPS (30 Nov 2026, Kamay: "WB is not getting more clips"; raised from half on 1 Dec so TikTok gets 3 a day).** 12 of the 16 queued
 > WB clips touched a TikTok hold topic (pork, shellfish, GMO, "poison", drugs/FDA, disease/death words,
 > "lies", "hiding"; full list `state/tiktok_avoid.json` - the account has 2 strikes, 2 more = ban), so his
