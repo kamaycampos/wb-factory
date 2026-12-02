@@ -1,17 +1,27 @@
 {
- "at": "2026-12-02T14:31",
+ "at": "2026-12-02T20:11",
  "account": "wb_organics",
  "profile": {
-  "video_count": 107,
   "follower_count": 99,
   "following_count": 4,
-  "likes_count": 1069
+  "likes_count": 1073,
+  "video_count": 108
  },
  "videos": {
+  "KT_HYDRATEFIXR6/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_94s.mp4": {
+   "id": "7714771380956400926",
+   "view_count": 30,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7714771380956400926?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 93,
+   "posted": "2026-12-02T18:13"
+  },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 107,
-   "like_count": 3,
+   "view_count": 122,
+   "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7714447727609777439?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,9 +30,9 @@
   },
   "KT_HYDRATEFIXR6/02_WHAT-WATER-DID-FOR-30000-PATIENTS_49s.mp4": {
    "id": "7714537961391492365",
-   "view_count": 279,
-   "like_count": 21,
-   "comment_count": 0,
+   "view_count": 306,
+   "like_count": 23,
+   "comment_count": 1,
    "share_count": 7,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7714537961391492365?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 49,
@@ -60,7 +70,7 @@
   },
   "KT_REALFAST/01_WHY-YOUR-JUICE-ISNT-REALLY-FASTING_82s.mp4": {
    "id": "7713988880734735647",
-   "view_count": 285,
+   "view_count": 286,
    "like_count": 20,
    "comment_count": 2,
    "share_count": 4,
@@ -120,7 +130,7 @@
   },
   "KT_LABELWATCHR2/01_WHAT-MSG-DOES-TO-YOUR-APPETITE_41s.mp4": {
    "id": "7713419118036143390",
-   "view_count": 64,
+   "view_count": 65,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -700,7 +710,7 @@
   },
   "KT_BODYLOAD/01_LEAD-PASSES-FROM-MOM-TO-BABY_58s.mp4": {
    "id": "7704482703030160671",
-   "view_count": 152,
+   "view_count": 153,
    "like_count": 6,
    "comment_count": 0,
    "share_count": 0,
@@ -860,7 +870,7 @@
   },
   "KT_NUTRIENTFIX/02_WHATS-STEALING-YOUR-SLEEP_66s.mp4": {
    "id": "7700398011343555853",
-   "view_count": 441,
+   "view_count": 442,
    "like_count": 29,
    "comment_count": 1,
    "share_count": 5,
