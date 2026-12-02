@@ -4130,13 +4130,27 @@
    "caption": "Kevin Trudeau tells the story of his friend Mike Siegel, a ten-time world champion pool player, who kept ordering mussels on the road.\n\nCity after city, restaurant after restaurant: Mike orders mussels, and the next day he's sick. Skip them, and he's fine.\n\nEven after noticing the pattern himself, Mike's answer was simply, \"I'm still going to eat them - I love them.\"\n\nKevin's lesson: shellfish are some of the easiest foods to react to, pattern or no pattern.\n\nWould you keep eating something that made you sick every single time?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #shellfish #foodsafety #healthtruth #wholefood #wbo",
    "hook": "Check your shellfish it could make you sick",
    "bytes": 73611782,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "not for TikTok - pork / kosher (state/tiktok_avoid.json)"
+   },
    "media_tag": "media",
    "scheduled_at": "2026-12-02T14:54",
    "cta_keyword": "HEALTH",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/4481913812138722/",
+    "instagram": "https://www.instagram.com/reel/DgdYnV2MEjx/",
+    "youtube": "https://youtube.com/shorts/M7FhNDXYkh8"
+   },
+   "caption_at_post": "Kevin Trudeau tells the story of his friend Mike Siegel, a ten-time world champion pool player, who kept ordering mussels on the road.\n\nCity after city, restaurant after restaurant: Mike orders mussels, and the next day he's sick. Skip them, and he's fine.\n\nEven after noticing the pattern himself, Mike's answer was simply, \"I'm still going to eat them - I love them.\"\n\nKevin's lesson: shellfish are some of the easiest foods to react to, pattern or no pattern.\n\nWould you keep eating something that made you sick every single time?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #shellfish #foodsafety #healthtruth #wholefood #wbo",
+   "posted_at": "2026-12-02T15:14"
   },
   {
    "file": "KT_TENFOODS/01_WHAT-3-MONTHS-WITHOUT-PORK-DID_50s.mp4",
