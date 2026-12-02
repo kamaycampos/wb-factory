@@ -28,6 +28,7 @@ ln -sf /usr/bin/ffprobe "$K/bin/ffprobe"
 ln -sf "$(command -v gh)" "$K/bin/gh"
 cp factory/assets/mont_black.ttf factory/assets/yunet.onnx "$K/bin/"
 cp factory/assets/cinema_*.ttf "$K/bin/" 2>/dev/null || true   # the cinema look (kt_render, 1 Nov 2026)
+cp factory/assets/proven_*.ttf "$K/bin/" 2>/dev/null || true   # bold box font for the YouTube hook (2 Dec 2026)
 # Liberation Sans is metrically identical to Arial and free to ship; Apple's
 # Arial file is not ours to publish in a public repository.
 ln -sf /usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf "$K/bin/arial_bold.ttf"
