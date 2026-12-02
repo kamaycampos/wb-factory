@@ -1,0 +1,18 @@
+{
+  "source": "v5ixx3h.mp4",
+  "brand": "KT_VITAMINGAP",
+  "test": false,
+  "note": "2 Dec 2026 - weekly agent, new arc from unused minutes (PLANNING.md 'SECOND PASS'). Replaces the TikTok takedown of KT_FOODPROOF/WHY-YOUR-SKIN-DRINKS-TOXINS-TOO (same source, same episode): same lesson - most people take the same supplement every day and still feel deficient - told from a different moment (why a supplement is only 'in addition to', not a fix on its own) and a different hook. Shares only a 5s border with the removed clip's old minutes (2644-2689), well under the 10s limit.",
+  "clips": [
+    {
+      "slug": "WHAT-YOUR-VITAMINS-ARE-MISSING",
+      "in": 2684.0,
+      "out": 2761.0,
+      "start_words": "The second cause which",
+      "end_words": "will give you the minerals you need",
+      "hook": ["What your vitamins", "are missing"],
+      "send": "A friend who takes a daily multivitamin and still feels off gets sent this, the relief of an explanation that isn't 'take more pills.'",
+      "caption": "On The Kevin Trudeau Show, Kevin Trudeau reframes what a supplement is actually for: the word itself means \"in addition to,\" not instead of.\n\nHis view: most people take the same vitamin, every single day, for years, and the body isn't built to pull the exact same nutrients from the exact same source nonstop.\n\nHis fix: whole-food supplements, mixed up and varied day to day, in different combinations and proportions, the same way a real diet naturally varies.\n\nDoes your supplement routine ever actually change?\n\n#kevintrudeau #supplements #wholefood #vitamins #nutrition #wbdaily"
+    }
+  ]
+}

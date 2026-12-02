@@ -1,0 +1,28 @@
+{
+  "source": "v5i1vo4.mp4",
+  "brand": "KT_BEEFWATCH",
+  "test": false,
+  "note": "2 Dec 2026 - 'The Deep State's Plans To Change Humanity & The 10 Foods You Should Never Eat | The Kevin Trudeau Show | Ep. 55' (Rumble v5i1vo4). Weekly agent, second pass on the health stretches only (this episode is half political 'Deep State' content, which WB never plans). Both clips sit in gaps the first pass and ep_v5i1vo4_p2/_r2 never used: the beef clip starts right after a profanity in the source audio ('Shit') and ends before the homogenized-dairy clip begins; the processed-food clip sits between the corn clip and the already-cut milk clip.",
+  "clips": [
+    {
+      "slug": "HOW-TO-BUY-HORMONE-FREE-BEEF",
+      "in": 5771.94,
+      "out": 5816.14,
+      "start_words": "You're eating protein and",
+      "end_words": "You're in good shape",
+      "hook": ["Check your beef", "label first"],
+      "send": "A home cook sends this to the friend who just started eating clean with store beef, anger at being sold meat raised this way without ever being told.",
+      "caption": "On The Kevin Trudeau Show, Kevin Trudeau explains what often happens to grocery-store beef before it reaches your plate, and why it can work against your own hormones.\n\nHis view: cattle raised the conventional way are often pushed to grow faster than nature intended, which he says can push your testosterone down and make fat easier to hold onto, even on a \"high protein\" diet.\n\nHis fix: look for 100% grass-fed, organic beef. Same protein, none of the extra chemistry.\n\nWhat's actually in the beef on your plate tonight?\n\n#kevintrudeau #grassfedbeef #organicbeef #cleaneating #foodlabels #wbdaily"
+    },
+    {
+      "slug": "WHY-YOUR-FOOD-COUNTS-AS-PROCESSED",
+      "in": 3449.98,
+      "out": 3503.62,
+      "start_words": "The evidence is now",
+      "end_words": "It's the food additives",
+      "hook": ["Why your food", "counts as processed"],
+      "send": "Sent to the friend who swears they don't eat processed food but has never actually checked the one word that defines it, the satisfaction of finally having a real test.",
+      "caption": "On The Kevin Trudeau Show, Kevin Trudeau points to the research now piling up against ultra-processed food, and asks the question most of us never actually answer: what does \"processed\" even mean?\n\nHis definition: food that has food additives in it. Not cooked, not packaged, additives.\n\nThat's the one word to hunt for on the ingredient label before anything else. If it's there, it's processed, whatever the front of the box says.\n\nWould your pantry pass that test?\n\n#kevintrudeau #processedfood #foodadditives #readthelabel #nutrition #wbdaily"
+    }
+  ]
+}

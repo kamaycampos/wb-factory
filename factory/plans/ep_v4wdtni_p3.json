@@ -1,0 +1,18 @@
+{
+  "source": "v4wdtni.mp4",
+  "brand": "KT_WILDDIET",
+  "test": false,
+  "note": "2 Dec 2026 - weekly agent, new arc from unused minutes (PLANNING.md 'SECOND PASS'). Replaces the TikTok takedown of KT_PILLFACTSO/WHY-YOUR-DIET-SHOULD-CHANGE-DAILY (same source, same episode): same lesson - vary what you eat and supplement day to day - told from a different moment (animals in the wild eating only what's local) and a different hook, never the original cut (1875-1931) or its words. The removed clip's exact minutes are untouched here.",
+  "clips": [
+    {
+      "slug": "WHAT-GORILLAS-EAT-THAT-YOU-DONT",
+      "in": 1960.0,
+      "out": 2017.0,
+      "start_words": "How come animals live",
+      "end_words": "This is how the body works best",
+      "hook": ["What gorillas eat", "that you don't"],
+      "send": "Sent to the friend who just bought an exotic superfood powder online, the surprise of hearing it compared to how wild animals actually eat.",
+      "caption": "On The Kevin Trudeau Show, Kevin Trudeau points to something simple: animals in the wild, including the primates closest to us, only eat what's actually growing around them, locally and in season.\n\nHis point: you don't need a supplement shipped from across the planet to be healthy. You need variety from what's nearby.\n\nHis rule for supplements follows the same logic: whole food, mixed up in a different combination every day, never the same one twice in a row.\n\nWhat's actually local and in season where you live?\n\n#kevintrudeau #wholefood #supplements #eatlocal #nutrition #wbdaily"
+    }
+  ]
+}
