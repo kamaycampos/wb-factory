@@ -1,16 +1,26 @@
 {
- "at": "2026-12-01T21:30",
+ "at": "2026-12-02T03:10",
  "account": "wb_organics",
  "profile": {
   "follower_count": 99,
   "following_count": 4,
-  "likes_count": 1045,
-  "video_count": 105
+  "likes_count": 1048,
+  "video_count": 106
  },
  "videos": {
+  "KT_HYDRATEFIXR6/02_WHAT-WATER-DID-FOR-30000-PATIENTS_49s.mp4": {
+   "id": "7714537961391492365",
+   "view_count": 1,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7714537961391492365?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 49,
+   "posted": "2026-12-02T03:07"
+  },
   "KT_CLEANROUTINE/01_THE-WATER-TRICK-FOR-YOUR-POTASSIUM_45s.mp4": {
    "id": "7714336162332167454",
-   "view_count": 39,
+   "view_count": 61,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -20,7 +30,7 @@
   },
   "KT_CLEANROUTINE/02_WHAT-SQUEEZING-DOES-TO-YOUR-LIVER_51s.mp4": {
    "id": "7714168473076763918",
-   "view_count": 221,
+   "view_count": 223,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +40,7 @@
   },
   "KT_AIRFIXR2/01_THE-FRIDGE-CARD-BREATHING-TRICK_109s.mp4": {
    "id": "7714085304608623902",
-   "view_count": 57,
+   "view_count": 62,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -50,7 +60,7 @@
   },
   "KT_FOODRULES/02_WHY-SOY-LOWERS-YOUR-TESTOSTERONE_65s.mp4": {
    "id": "7713937262500662559",
-   "view_count": 32,
+   "view_count": 33,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -80,7 +90,7 @@
   },
   "KT_STINKFACTS/01_IF-YOU-STINK-YOURE-TOXIC_107s.mp4": {
    "id": "7713631009320832286",
-   "view_count": 324,
+   "view_count": 325,
    "like_count": 9,
    "comment_count": 2,
    "share_count": 1,
@@ -170,7 +180,7 @@
   },
   "KT_VITAMINFACT/01_WHY-SCURVY-EXPOSED-YOUR-VITAMIN-C_98s.mp4": {
    "id": "7712588285578726670",
-   "view_count": 50,
+   "view_count": 51,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -620,7 +630,7 @@
   },
   "KT_LIPIDTRUTHR2/01_WHAT-YOUR-CHOLESTEROL-COUNT-LIES-ABOUT_53s.mp4": {
    "id": "7705406286950616351",
-   "view_count": 322,
+   "view_count": 323,
    "like_count": 6,
    "comment_count": 0,
    "share_count": 0,
@@ -690,7 +700,7 @@
   },
   "KT_BODYLOAD/01_DRY-FASTING-CLEARS-ZOMBIE-CELLS_55s.mp4": {
    "id": "7704432315786677517",
-   "view_count": 210,
+   "view_count": 212,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 2,
@@ -860,7 +870,7 @@
   },
   "KT_CHOLESTEROLR2/01_WHAT-YOUR-CHOLESTEROL-IS-REALLY-DOING_113s.mp4": {
    "id": "7699286475640179982",
-   "view_count": 2705,
+   "view_count": 2706,
    "like_count": 83,
    "comment_count": 14,
    "share_count": 33,
