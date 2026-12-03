@@ -1,16 +1,16 @@
 {
- "at": "2026-12-03T08:12",
+ "at": "2026-12-03T13:13",
  "account": "wb_organics",
  "profile": {
+  "follower_count": 99,
   "following_count": 4,
   "likes_count": 1078,
-  "video_count": 109,
-  "follower_count": 99
+  "video_count": 109
  },
  "videos": {
   "KT_TABLETGLUE/01_WHY-YOUR-VITAMIN-TABLET-HAS-GLUE_57s.mp4": {
    "id": "7714916523030220046",
-   "view_count": 11,
+   "view_count": 24,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +30,7 @@
   },
   "KT_GUTHACKS/01_WHY-YOUR-FRUIT-IS-ACTUALLY-A-CARB_43s.mp4": {
    "id": "7714711587088518431",
-   "view_count": 63,
+   "view_count": 81,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -40,7 +40,7 @@
   },
   "KT_HYDRATEFIXR6/02_WHAT-WATER-DID-FOR-30000-PATIENTS_49s.mp4": {
    "id": "7714537961391492365",
-   "view_count": 331,
+   "view_count": 332,
    "like_count": 28,
    "comment_count": 2,
    "share_count": 7,
@@ -310,7 +310,7 @@
   },
   "KT_WHOLEFOODR5/01_YOUR-STOMACH-HAS-NO-TEETH_69s.mp4": {
    "id": "7710459896222780686",
-   "view_count": 194,
+   "view_count": 197,
    "like_count": 5,
    "comment_count": 2,
    "share_count": 0,
@@ -580,7 +580,7 @@
   },
   "KT_FASTTRUTH/02_HE-SURVIVED-12-DAYS-NO-WATER_128s.mp4": {
    "id": "7706587048601308447",
-   "view_count": 291,
+   "view_count": 292,
    "like_count": 7,
    "comment_count": 2,
    "share_count": 1,
@@ -600,7 +600,7 @@
   },
   "KT_FASTTRUTH/01_THE-NUMBER-ONE-KILLER-IN-AMERICA_65s.mp4": {
    "id": "7706310300496104734",
-   "view_count": 305,
+   "view_count": 306,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 10,
@@ -870,7 +870,7 @@
   },
   "KT_TOXINWATCH/02_WHY-YOUR-COOKING-OIL-BACKFIRES_121s.mp4": {
    "id": "7701527479600581901",
-   "view_count": 207,
+   "view_count": 208,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 5,
