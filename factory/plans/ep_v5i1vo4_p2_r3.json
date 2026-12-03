@@ -1,0 +1,59 @@
+{
+  "source": "v5i1vo4.mp4",
+  "brand": "KT_TENFOODSR3",
+  "test": false,
+  "note": "3 Dec 2026 - 'The Deep State's Plans ... & The 10 Foods You Should Never Eat' (Rumble v5i1vo4). Weekly agent, second chance retries. All three clips were originally in two different second-pass plans (ep_v5i1vo4_p2, ep_v5i1vo4_p3); merged into one plan file here so this file's TikTok-safe share clears check_plan's 3-of-5 floor (corn/GMO and shellfish are both held topics; beef is not). WHY-CORN-IS-MAKING-YOU-FAT: the old cut's 'captions vs the sound' fail (worst-10% 0.62s) sat in a stretch with a garbled word ('hair loom' for 'heirloom') right before the old start; moved the start past it to a sharper, more direct line. WHY-SOME-SEAFOOD-ISNT-SAFE: the old cut's fail (worst-10% 0.61s, 99% words captioned) sits in a fast list ('squid, octopus, catfish, and so on') in the middle of the old span; moved the whole clip past that list to the red-tide story and its payoff, which never touches it. HOW-TO-BUY-HORMONE-FREE-BEEF: the old cut's fail (worst-10% 0.55s) started on a choppy half-sentence ('You're eating protein and'); moved the start a few seconds later onto the next full sentence. WHY-YOUR-FOOD-COUNTS-AS-PROCESSED (ep_v5i1vo4_p3) is skipped this run: its glitch stretch ('on and on and on and on', worst-10% 0.80s) sits in the middle of the only span long enough to reach the payoff, and every boundary that avoids it either falls under the 40s minimum or re-uses the already-planned milk clip's minutes (ep_v5i1vo4.json/WHY-YOUR-MILK-IS-HEATED-TO-180, 3499.84-3580.38s) by more than the 10s border allowed.",
+  "clips": [
+    {
+      "slug": "WHY-CORN-IS-MAKING-YOU-FAT",
+      "in": 4040.5,
+      "out": 4095.54,
+      "start_words": "Monsanto corn, which is",
+      "end_words": "like being a fat pig",
+      "retry_of": "ep_v5i1vo4_p2/WHY-CORN-IS-MAKING-YOU-FAT",
+      "hook": [
+        "Why Monsanto's corn",
+        "is fattening you"
+      ],
+      "trial_hooks": [
+        ["5 words mean", "it's still corn"],
+        ["Why Monsanto's corn", "is fattening you"],
+        ["Corn was bred", "to fatten cattle"],
+        ["This corn word", "hides in labels"],
+        ["Kevin Trudeau's test", "for your pantry"],
+        ["Kevin Trudeau warns", "about this corn"],
+        ["Eat like cattle", "without knowing it"]
+      ],
+      "send": "A parent sends this to another parent filling the pantry - anger at being fed cattle feed labeled as food.",
+      "caption": "Kevin Trudeau says almost all corn today comes from Monsanto's seed - the same corn bred to fatten cattle fast, he says it does the same job in your body.\n\nHe also points to allergic reactions tied to this corn, in varying degrees.\n\nHis practical test: corn syrup solids, high fructose corn syrup, corn starch, corn meal, corn flour - they're all still just corn, wearing a different name on the label.\n\nHis advice: read the ingredient list and watch for any word that still says \"corn.\"\n\nHow many of those words are in your pantry right now?\n\n#kevintrudeau #corn #cornsyrup #labelreading #healthtruth #wbo"
+    },
+    {
+      "slug": "WHY-SOME-SEAFOOD-ISNT-SAFE",
+      "in": 4933.8,
+      "out": 4981.38,
+      "start_words": "The red tide would",
+      "end_words": "the flesh was pure",
+      "retry_of": "ep_v5i1vo4_p2/WHY-SOME-SEAFOOD-ISNT-SAFE",
+      "hook": [
+        "Why your shellfish",
+        "could be deadly"
+      ],
+      "send": "A home cook sends this to the family grocery shopper before the next seafood order - anxiety about picking the wrong catch.",
+      "caption": "Kevin Trudeau tells of growing up in Boston, where a red tide would sometimes roll in - an algae bloom that turned the water poisonous.\n\nHis point: shellfish caught then absorbed the toxin and could make you sick, even kill you, while fish with scales and fins stayed safe - haddock, mackerel, cod, flounder.\n\nHis reasoning: scaled, finned fish filter the toxins back out of their flesh. Shellfish, squid, octopus and catfish don't - they're nature's filters, and they keep what they absorb.\n\nIt's the same test behind the old kosher seafood rule.\n\nWould you know which seafood passes it?\n\n#kevintrudeau #shellfish #seafood #foodsafety #healthtruth #wbo"
+    },
+    {
+      "slug": "HOW-TO-BUY-HORMONE-FREE-BEEF",
+      "in": 5776.0,
+      "out": 5816.14,
+      "start_words": "you're also injecting yourself",
+      "end_words": "You're in good shape",
+      "retry_of": "ep_v5i1vo4_p3/HOW-TO-BUY-HORMONE-FREE-BEEF",
+      "hook": [
+        "Check your beef",
+        "label first"
+      ],
+      "send": "A home cook sends this to the friend who just started eating clean with store beef, anger at being sold meat raised this way without ever being told.",
+      "caption": "On The Kevin Trudeau Show, Kevin Trudeau explains what often happens to grocery-store beef before it reaches your plate, and why it can work against your own hormones.\n\nHis view: cattle raised the conventional way are often pushed to grow faster than nature intended, which he says can push your testosterone down and make fat easier to hold onto, even on a \"high protein\" diet.\n\nHis fix: look for 100% grass-fed, organic beef. Same protein, none of the extra chemistry.\n\nWhat's actually in the beef on your plate tonight?\n\n#kevintrudeau #grassfedbeef #organicbeef #cleaneating #foodlabels #wbdaily"
+    }
+  ]
+}

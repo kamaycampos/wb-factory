@@ -1,0 +1,34 @@
+{
+  "source": "v4wsipz.mp4",
+  "brand": "KT_LUNGCODE",
+  "test": false,
+  "note": "3 Dec 2026 - 'Your Breathing Is Making You Sick' (Rumble v4wsipz). Weekly agent, SECOND PASS: new arcs from this episode's unused minutes (98 of 107 min unused), none repeating the lessons already cut (nose breathing, diaphragm basics, the fridge-card trick, stress hormone/belly fat, drug companies). Both clips sit in the free stretch between the diaphragm clip (ends 1147s) and the fridge-card clip (starts 1409s). A third arc (the skin as the body's biggest toxin exit, ~5068-5146s) was dropped: every boundary that reaches its payoff also plays 'crap' (harsh_words) a few seconds earlier in the same breath, and starting after that word leaves under 25s - too short and no clean way to pad it without off-lane drift into the manifesting segment that follows.",
+  "clips": [
+    {
+      "slug": "WHY-MOST-PEOPLE-BREATHE-WRONG",
+      "in": 1185.48,
+      "out": 1309.08,
+      "start_words": "Most people, if they",
+      "end_words": "be breathing all the time",
+      "hook": [
+        "Why your breathing",
+        "starts wrong"
+      ],
+      "send": "Someone who just took a 'deep breath' and felt their chest rise sends this to a friend who breathes the same way - the surprise of learning it's backwards.",
+      "caption": "Kevin Trudeau says most people get it backwards: told to take a deep breath, they lift the chest instead of moving the belly.\n\nHis fix: put your attention two inches below your belly button. On the inhale, let the stomach move out just a little - even an eighth of an inch is enough. Then let the breath continue up into the mid and upper lungs.\n\nHe says this is how a baby breathes naturally, before anyone ever taught it wrong.\n\nWhere did your last breath move first - your chest or your belly?\n\n#kevintrudeau #breathing #diaphragm #breathwork #healthtruth #wbo"
+    },
+    {
+      "slug": "THIS-BREATH-STOPS-A-CRAVING",
+      "in": 1584.9,
+      "out": 1639.2,
+      "start_words": "Don't force it. Let",
+      "end_words": "the cortisol will start going down",
+      "hook": [
+        "The breathing trick",
+        "for your cravings"
+      ],
+      "send": "Someone fighting a 3pm craving sends this to a friend on the same diet - hope that the fix costs nothing and takes five breaths.",
+      "caption": "Kevin Trudeau says this one breathing move - attention two inches below the belly button, breathing in and out through the nose, five slow rounds - does more than calm you down.\n\nHis list: it can reduce appetite and food cravings, ease alcohol and tobacco cravings, relax tense muscles, and even ease lower back pain.\n\nHis reasoning: it lowers cortisol, the stress hormone that holds onto fat, so the body stops piling more on.\n\nTry it the next time a craving hits, before you reach for anything.\n\nWhat would you use it for first?\n\n#kevintrudeau #breathing #cortisol #cravings #healthtruth #wbo"
+    }
+  ]
+}
