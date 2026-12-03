@@ -4547,7 +4547,11 @@
    "bytes": 105274914,
    "done": false,
    "status": {},
-   "media_tag": "media"
+   "media_tag": "media",
+   "scheduled_at": "2026-12-06T12:04",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_LUNGCODE/02_THIS-BREATH-STOPS-A-CRAVING_54s.mp4",
@@ -4556,7 +4560,11 @@
    "bytes": 50627692,
    "done": false,
    "status": {},
-   "media_tag": "media"
+   "media_tag": "media",
+   "scheduled_at": "2026-12-05T21:02",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_TENFOODSR3/01_HOW-TO-BUY-HORMONE-FREE-BEEF_34s.mp4",
@@ -4565,7 +4573,11 @@
    "bytes": 29886923,
    "done": false,
    "status": {},
-   "media_tag": "media"
+   "media_tag": "media",
+   "scheduled_at": "2026-12-05T17:46",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_TENFOODSR3/01_WHY-CORN-IS-MAKING-YOU-FAT_49s.mp4",
@@ -4574,7 +4586,11 @@
    "bytes": 42526003,
    "done": false,
    "status": {},
-   "media_tag": "media"
+   "media_tag": "media",
+   "scheduled_at": "2026-12-06T14:06",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_TENFOODSR3/02_WHY-SOME-SEAFOOD-ISNT-SAFE_42s.mp4",
@@ -4583,7 +4599,11 @@
    "bytes": 37338918,
    "done": false,
    "status": {},
-   "media_tag": "media"
+   "media_tag": "media",
+   "scheduled_at": "2026-12-06T08:15",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 2,
+   "cta_kind": "question"
   }
  ]
 }
