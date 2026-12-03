@@ -1,13 +1,23 @@
 {
- "at": "2026-12-03T01:52",
+ "at": "2026-12-03T07:32",
  "account": "wb_organics",
  "profile": {
   "follower_count": 99,
   "following_count": 4,
-  "likes_count": 1076,
-  "video_count": 108
+  "likes_count": 1078,
+  "video_count": 109
  },
  "videos": {
+  "KT_TABLETGLUE/01_WHY-YOUR-VITAMIN-TABLET-HAS-GLUE_57s.mp4": {
+   "id": "7714916523030220046",
+   "view_count": 6,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7714916523030220046?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 57,
+   "posted": "2026-12-03T03:36"
+  },
   "KT_HYDRATEFIXR6/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_94s.mp4": {
    "id": "7714771380956400926",
    "view_count": 30,
@@ -20,7 +30,7 @@
   },
   "KT_GUTHACKS/01_WHY-YOUR-FRUIT-IS-ACTUALLY-A-CARB_43s.mp4": {
    "id": "7714711587088518431",
-   "view_count": 44,
+   "view_count": 63,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -30,8 +40,8 @@
   },
   "KT_HYDRATEFIXR6/02_WHAT-WATER-DID-FOR-30000-PATIENTS_49s.mp4": {
    "id": "7714537961391492365",
-   "view_count": 321,
-   "like_count": 26,
+   "view_count": 331,
+   "like_count": 28,
    "comment_count": 2,
    "share_count": 7,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7714537961391492365?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +60,7 @@
   },
   "KT_CLEANROUTINE/01_THE-WATER-TRICK-FOR-YOUR-POTASSIUM_45s.mp4": {
    "id": "7714336162332167454",
-   "view_count": 86,
+   "view_count": 87,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -150,7 +160,7 @@
   },
   "KT_FOODRULESR2/01_WHAT-PORK-DOES-INSIDE-YOUR-BODY_45s.mp4": {
    "id": "7713355259933920542",
-   "view_count": 350,
+   "view_count": 351,
    "like_count": 24,
    "comment_count": 0,
    "share_count": 2,
@@ -210,7 +220,7 @@
   },
   "KT_VITAMINFACT/01_WHY-SCURVY-EXPOSED-YOUR-VITAMIN-C_98s.mp4": {
    "id": "7712588285578726670",
-   "view_count": 51,
+   "view_count": 52,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -300,7 +310,7 @@
   },
   "KT_WHOLEFOODR5/01_YOUR-STOMACH-HAS-NO-TEETH_69s.mp4": {
    "id": "7710459896222780686",
-   "view_count": 192,
+   "view_count": 193,
    "like_count": 5,
    "comment_count": 2,
    "share_count": 0,
@@ -900,7 +910,7 @@
   },
   "KT_CHOLESTEROLR2/01_WHAT-YOUR-CHOLESTEROL-IS-REALLY-DOING_113s.mp4": {
    "id": "7699286475640179982",
-   "view_count": 2706,
+   "view_count": 2707,
    "like_count": 83,
    "comment_count": 14,
    "share_count": 33,
