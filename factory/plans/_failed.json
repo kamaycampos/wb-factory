@@ -3725,6 +3725,24 @@
     "What your vitamins",
     "are missing"
    ]
+  },
+  "ep_v5ao7jx_r7/WHAT-WATER-DID-FOR-30000-PATIENTS": {
+   "plan": "ep_v5ao7jx_r7",
+   "source": "v5ao7jx.mp4",
+   "brand": "KT_HYDRATEFIXR7",
+   "tries": 3,
+   "why": [
+    "FAIL 01_WHAT-WATER-DID-FOR-30000-PATIENTS_52s.mp4: [FAIL] 01_WHAT-WATER-DID-FOR-30000-PATIENTS_52s.mp4           9 captions vs the sound  median +0.00s  worst-10% 0.55s  | words captioned 101%"
+   ],
+   "slug": "WHAT-WATER-DID-FOR-30000-PATIENTS",
+   "in": 3590.5,
+   "out": 3643.42,
+   "start_words": "Your body is 70% water",
+   "end_words": "most of them were dehydrated",
+   "hook": [
+    "What water did",
+    "for your pain"
+   ]
   }
  },
  "attempts": {
@@ -3771,6 +3789,6 @@
   "ep_v71ktjy_r3": 2,
   "ep_v5i1vo4_p3": 2,
   "ep_v5ixx3h_p6": 2,
-  "ep_v5ao7jx_r7": 1
+  "ep_v5ao7jx_r7": 2
  }
 }
