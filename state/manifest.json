@@ -4474,7 +4474,11 @@
    "bytes": 81779759,
    "done": false,
    "status": {},
-   "media_tag": "media"
+   "media_tag": "media",
+   "scheduled_at": "2026-12-05T11:56",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WILDDIET/01_WHAT-GORILLAS-EAT-THAT-YOU-DONT_57s.mp4",
@@ -4483,7 +4487,11 @@
    "bytes": 52666162,
    "done": false,
    "status": {},
-   "media_tag": "media"
+   "media_tag": "media",
+   "scheduled_at": "2026-12-05T15:03",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
