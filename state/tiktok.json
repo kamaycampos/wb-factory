@@ -1,16 +1,16 @@
 {
- "at": "2026-12-03T07:32",
+ "at": "2026-12-03T08:12",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 99,
   "following_count": 4,
   "likes_count": 1078,
-  "video_count": 109
+  "video_count": 109,
+  "follower_count": 99
  },
  "videos": {
   "KT_TABLETGLUE/01_WHY-YOUR-VITAMIN-TABLET-HAS-GLUE_57s.mp4": {
    "id": "7714916523030220046",
-   "view_count": 6,
+   "view_count": 11,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -310,7 +310,7 @@
   },
   "KT_WHOLEFOODR5/01_YOUR-STOMACH-HAS-NO-TEETH_69s.mp4": {
    "id": "7710459896222780686",
-   "view_count": 193,
+   "view_count": 194,
    "like_count": 5,
    "comment_count": 2,
    "share_count": 0,
