@@ -1,5 +1,25 @@
 # Weekly clip planning - the playbook (for the scheduled cloud agent)
 
+> **THE HOOK FORMULA - THIS OVERRIDES EVERY OTHER HOOK NOTE BELOW (3 Dec 2026, Kamay: "the hooks ... are nonsense
+> and weak ... not taking full use of what is certain to work ... go and prove it yourself").** Proved by reading
+> the on-screen hook of the 16 most-watched videos of the two biggest Kevin TikTok accounts (median 32,500 and
+> 26,550 views a video; ours ~300). Every winner = ONE FIXED PLAIN OPENER + ONE CONCRETE THING, 5-10 words, no
+> wordplay, no riddle, no story teaser, no names:
+> | Opener | Their proof | Our WB version |
+> |---|---|---|
+> | The secret to ... | "The secret to increasing your credit score" 2.9M | "The secret to sleeping through the night" |
+> | This is why you should ... | "This is why you should write in cursive" 1.6M | "This is why you should never drink diet soda" |
+> | All wealthy/healthy people ... | "All wealthy people have this in their homes" 1.3M | "All healthy people do this every morning" |
+> | Be careful / Never / Stop ... | "Be careful with who you associate with" 772K | "Never eat this before bed" |
+> | Billionaire reveals the ONLY N ... | "...the ONLY 3 books you need to get rich" 655K | "The only 3 foods your body really needs" |
+> | Do these things if you want ... | "Do these things if you want to be wealthy" 589K | "Do these 3 things if you want more energy" |
+> | How to ... (+ a number) | "How to manifest $50k/week" 494K | "How to lower your blood pressure naturally" |
+> | The rich / Rich people ... | "The rich see what you don't" 370K | "What is the best vitamin D?" (280K, @healthylivingclips) |
+> | Did we / Do you ...? | "Did we ACTUALLY land on the moon in 1969?" 537K | "Do you know what is in your tap water?" |
+> check_plan.py REFUSES a hook that does not start with one of these openers. Write the hook FIRST from the
+> moment Kevin gives - if no opener fits his words honestly, that moment is not a clip. The clip must pay the hook.
+
+
 > **WHAT HITS ON TIKTOK - MEASURED 2 DEC 2026, PICK AND HOOK BY THIS FIRST** (Kamay: "more health oriented,
 > exposing the truth about natural ways ... figure the equation to go viral").
 > - **Our own winners:** WB's two best TikToks (2,706 and 1,287 views; median 224) both BUST A COMMON BELIEF
