@@ -1,0 +1,24 @@
+{
+ "source": "v4wsipz.mp4",
+ "brand": "KT_LUNGCODEH",
+ "test": false,
+ "note": "3 Dec 2026 - HOOK REBUILD: same cut, same caption; the hook rewritten in the winners' opener formula (PLANNING.md 'THE HOOK FORMULA'; Kamay: 'the hooks ... are nonsense and weak'). Replaces the queued file in its slot.",
+ "replaces": {
+  "THIS-BREATH-STOPS-A-CRAVING": "KT_LUNGCODE/02_THIS-BREATH-STOPS-A-CRAVING_54s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "THIS-BREATH-STOPS-A-CRAVING",
+   "in": 1584.9,
+   "out": 1639.2,
+   "start_words": "Don't force it. Let",
+   "end_words": "the cortisol will start going down",
+   "hook": [
+    "Do this 5 times",
+    "to stop food cravings"
+   ],
+   "send": "Someone fighting a 3pm craving sends this to a friend on the same diet - hope that the fix costs nothing and takes five breaths.",
+   "caption": "Kevin Trudeau says this one breathing move - attention two inches below the belly button, breathing in and out through the nose, five slow rounds - does more than calm you down.\n\nHis list: it can reduce appetite and food cravings, ease alcohol and tobacco cravings, relax tense muscles, and even ease lower back pain.\n\nHis reasoning: it lowers cortisol, the stress hormone that holds onto fat, so the body stops piling more on.\n\nTry it the next time a craving hits, before you reach for anything.\n\nWhat would you use it for first?\n\n#kevintrudeau #breathing #cortisol #cravings #healthtruth #wbo"
+  }
+ ]
+}

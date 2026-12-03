@@ -1,0 +1,24 @@
+{
+ "source": "v5kg9ip.mp4",
+ "brand": "KT_JUICERULEH",
+ "test": false,
+ "note": "3 Dec 2026 - HOOK REBUILD: same cut, same caption; the hook rewritten in the winners' opener formula (PLANNING.md 'THE HOOK FORMULA'; Kamay: 'the hooks ... are nonsense and weak'). Replaces the queued file in its slot.",
+ "replaces": {
+  "THE-SHAKE-RAISING-YOUR-BLOOD-PRESSURE": "KT_JUICERULE/01_THE-SHAKE-RAISING-YOUR-BLOOD-PRESSURE_97s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "THE-SHAKE-RAISING-YOUR-BLOOD-PRESSURE",
+   "in": 1654.6,
+   "out": 1751.52,
+   "start_words": "If you get organic beets",
+   "end_words": "increasing your blood pressure",
+   "hook": [
+    "How to lower",
+    "your blood pressure"
+   ],
+   "send": "A home cook who feels proud of their 'healthy' morning shake sends this to a friend doing the same routine - the anger of finding out the shake was quietly working against them.",
+   "caption": "Kevin Trudeau's picks for blood pressure start in the produce aisle: organic beets, celery and carrots, juiced fresh (or a 100% organic beet crystal powder if you skip the juicer).\n\nBut he says the bigger problem hides in the \"healthy\" protein shake. Check the label: sucralose and aspartame are excitotoxins, and he ties them to brain fog, weight gain and rising blood pressure.\n\nMost people never read that far down the ingredient list.\n\nHave you checked what's really in your shake?\n\n#kevintrudeau #bloodpressure #labelreading #healthtruth #excitotoxins #wbdaily"
+  }
+ ]
+}

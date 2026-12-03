@@ -1,0 +1,24 @@
+{
+ "source": "v4wdtni.mp4",
+ "brand": "KT_WILDDIETH",
+ "test": false,
+ "note": "3 Dec 2026 - HOOK REBUILD: same cut, same caption; the hook rewritten in the winners' opener formula (PLANNING.md 'THE HOOK FORMULA'; Kamay: 'the hooks ... are nonsense and weak'). Replaces the queued file in its slot.",
+ "replaces": {
+  "WHAT-GORILLAS-EAT-THAT-YOU-DONT": "KT_WILDDIET/01_WHAT-GORILLAS-EAT-THAT-YOU-DONT_57s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "WHAT-GORILLAS-EAT-THAT-YOU-DONT",
+   "in": 1960.0,
+   "out": 2017.0,
+   "start_words": "How come animals live",
+   "end_words": "This is how the body works best",
+   "hook": [
+    "Healthy people eat only",
+    "what grows in season"
+   ],
+   "send": "Sent to the friend who just bought an exotic superfood powder online, the surprise of hearing it compared to how wild animals actually eat.",
+   "caption": "On The Kevin Trudeau Show, Kevin Trudeau points to something simple: animals in the wild, including the primates closest to us, only eat what's actually growing around them, locally and in season.\n\nHis point: you don't need a supplement shipped from across the planet to be healthy. You need variety from what's nearby.\n\nHis rule for supplements follows the same logic: whole food, mixed up in a different combination every day, never the same one twice in a row.\n\nWhat's actually local and in season where you live?\n\n#kevintrudeau #wholefood #supplements #eatlocal #nutrition #wbdaily"
+  }
+ ]
+}
