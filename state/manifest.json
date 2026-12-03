@@ -2686,7 +2686,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "not for TikTok - the free-ebook end card (state/tiktok_avoid.json)"
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
    },
    "media_tag": "media",
    "endcard": "ebook",
@@ -2699,8 +2699,9 @@
    },
    "caption_at_post": "Kevin Trudeau's guest, health educator Cindy Sellers, pointed to a study most soda drinkers have never heard of: eight ounces of anything carbonated - even plain sparkling water - can suppress the immune system for up to twelve hours.\n\nNo sugar needed, no extra additives. The bubbles alone are enough to leave your body more open to whatever is going around that day.\n\nReach for something carbonated every day, and that's twelve hours, every single day.\n\nWhat's actually in your glass right now?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #immunesystem #healthfacts #wellness #nutritiontips #realfoodfacts",
    "posted_at": "2026-11-22T08:47",
-   "tiktok_retry": true,
-   "tiktok_backfill": "2026-12-03T13:33"
+   "tiktok_backfill": "2026-12-03T13:33",
+   "tiktok_at": "2026-12-03T13:54",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_PILLFACTSO/01_WHY-YOUR-DIET-SHOULD-CHANGE-DAILY_56s.mp4",
@@ -4243,13 +4244,28 @@
    "caption": "Kevin Trudeau makes a simple point: eating the same meal for breakfast, lunch and dinner every day shortchanges your body.\n\nHis reasoning - different foods carry different nutrients in different proportions, and because they arrive through real food, the body takes them in properly.\n\nThen the number that stopped us: Kevin says up to 30% of food defies chemical analysis, meaning there are nutrients in whole food that science has not even catalogued yet. You still need them, lab test or not.\n\nA pill can only give you what scientists have already identified. Varied, real food gives you the rest.\n\nWhat did you eat differently today than yesterday?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #nutrition #wholefood #vitamins #healthtruth #wbo",
    "hook": "What your food hides from science",
    "bytes": 43908382,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media",
    "scheduled_at": "2026-12-03T08:40",
    "cta_keyword": "HEALTH",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1817264316220760/",
+    "instagram": "https://www.instagram.com/reel/DgfSN-EqijK/",
+    "youtube": "https://youtube.com/shorts/diCibbV5e7w"
+   },
+   "caption_at_post": "Kevin Trudeau makes a simple point: eating the same meal for breakfast, lunch and dinner every day shortchanges your body.\n\nHis reasoning - different foods carry different nutrients in different proportions, and because they arrive through real food, the body takes them in properly.\n\nThen the number that stopped us: Kevin says up to 30% of food defies chemical analysis, meaning there are nutrients in whole food that science has not even catalogued yet. You still need them, lab test or not.\n\nA pill can only give you what scientists have already identified. Varied, real food gives you the rest.\n\nWhat did you eat differently today than yesterday?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #nutrition #wholefood #vitamins #healthtruth #wbo",
+   "posted_at": "2026-12-03T08:58",
+   "tiktok_at": "2026-12-03T13:58"
   },
   {
    "file": "KT_REALFAST/01_WHY-YOUR-JUICE-ISNT-REALLY-FASTING_82s.mp4",
