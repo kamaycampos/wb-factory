@@ -1,16 +1,26 @@
 {
- "at": "2026-12-03T13:13",
+ "at": "2026-12-03T18:53",
  "account": "wb_organics",
  "profile": {
   "follower_count": 99,
   "following_count": 4,
-  "likes_count": 1078,
-  "video_count": 109
+  "likes_count": 1079,
+  "video_count": 110
  },
  "videos": {
+  "KT_CORNTRUTH/01_THE-CORN-THAT-FATTENS-YOU_43s.mp4": {
+   "id": "7715122716113669390",
+   "view_count": 7,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7715122716113669390?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 41,
+   "posted": "2026-12-03T16:56"
+  },
   "KT_TABLETGLUE/01_WHY-YOUR-VITAMIN-TABLET-HAS-GLUE_57s.mp4": {
    "id": "7714916523030220046",
-   "view_count": 24,
+   "view_count": 57,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -20,7 +30,7 @@
   },
   "KT_HYDRATEFIXR6/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_94s.mp4": {
    "id": "7714771380956400926",
-   "view_count": 30,
+   "view_count": 31,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +40,7 @@
   },
   "KT_GUTHACKS/01_WHY-YOUR-FRUIT-IS-ACTUALLY-A-CARB_43s.mp4": {
    "id": "7714711587088518431",
-   "view_count": 81,
+   "view_count": 89,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -40,8 +50,8 @@
   },
   "KT_HYDRATEFIXR6/02_WHAT-WATER-DID-FOR-30000-PATIENTS_49s.mp4": {
    "id": "7714537961391492365",
-   "view_count": 332,
-   "like_count": 28,
+   "view_count": 340,
+   "like_count": 29,
    "comment_count": 2,
    "share_count": 7,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7714537961391492365?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +60,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 124,
+   "view_count": 125,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -90,7 +100,7 @@
   },
   "KT_REALFAST/01_WHY-YOUR-JUICE-ISNT-REALLY-FASTING_82s.mp4": {
    "id": "7713988880734735647",
-   "view_count": 286,
+   "view_count": 287,
    "like_count": 20,
    "comment_count": 2,
    "share_count": 4,
@@ -310,7 +320,7 @@
   },
   "KT_WHOLEFOODR5/01_YOUR-STOMACH-HAS-NO-TEETH_69s.mp4": {
    "id": "7710459896222780686",
-   "view_count": 197,
+   "view_count": 198,
    "like_count": 5,
    "comment_count": 2,
    "share_count": 0,
@@ -620,7 +630,7 @@
   },
   "KT_SCIENCESAYS/02_THE-DYE-BANNED-EVERYWHERE-BUT-HERE_31s.mp4": {
    "id": "7706144930657324318",
-   "view_count": 301,
+   "view_count": 302,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
@@ -720,7 +730,7 @@
   },
   "KT_BODYLOAD/02_WHY-YOUR-CHOLESTEROL-NUMBER-LIES_61s.mp4": {
    "id": "7704662294655012127",
-   "view_count": 242,
+   "view_count": 243,
    "like_count": 2,
    "comment_count": 3,
    "share_count": 0,
@@ -730,7 +740,7 @@
   },
   "KT_BODYLOAD/01_LEAD-PASSES-FROM-MOM-TO-BABY_58s.mp4": {
    "id": "7704482703030160671",
-   "view_count": 153,
+   "view_count": 154,
    "like_count": 6,
    "comment_count": 0,
    "share_count": 0,
