@@ -3671,6 +3671,60 @@
     "Why cheap supplements",
     "lie to you"
    ]
+  },
+  "ep_v5i1vo4_p3/HOW-TO-BUY-HORMONE-FREE-BEEF": {
+   "plan": "ep_v5i1vo4_p3",
+   "source": "v5i1vo4.mp4",
+   "brand": "KT_BEEFWATCH",
+   "tries": 1,
+   "why": [
+    "FAIL 02_HOW-TO-BUY-HORMONE-FREE-BEEF_35s.mp4: [FAIL] 02_HOW-TO-BUY-HORMONE-FREE-BEEF_35s.mp4                12 captions vs the sound  median +0.00s  worst-10% 0.55s  | words captioned 100%"
+   ],
+   "slug": "HOW-TO-BUY-HORMONE-FREE-BEEF",
+   "in": 5771.94,
+   "out": 5816.14,
+   "start_words": "You're eating protein and",
+   "end_words": "You're in good shape",
+   "hook": [
+    "Check your beef",
+    "label first"
+   ]
+  },
+  "ep_v5i1vo4_p3/WHY-YOUR-FOOD-COUNTS-AS-PROCESSED": {
+   "plan": "ep_v5i1vo4_p3",
+   "source": "v5i1vo4.mp4",
+   "brand": "KT_BEEFWATCH",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WHY-YOUR-FOOD-COUNTS-AS-PROCESSED_46s.mp4: [FAIL] 01_WHY-YOUR-FOOD-COUNTS-AS-PROCESSED_46s.mp4           13 captions vs the sound  median +0.00s  worst-10% 0.80s  | words captioned 100%"
+   ],
+   "slug": "WHY-YOUR-FOOD-COUNTS-AS-PROCESSED",
+   "in": 3449.98,
+   "out": 3503.62,
+   "start_words": "The evidence is now",
+   "end_words": "It's the food additives",
+   "hook": [
+    "Why your food",
+    "counts as processed"
+   ]
+  },
+  "ep_v5ixx3h_p6/WHAT-YOUR-VITAMINS-ARE-MISSING": {
+   "plan": "ep_v5ixx3h_p6",
+   "source": "v5ixx3h.mp4",
+   "brand": "KT_VITAMINGAP",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WHAT-YOUR-VITAMINS-ARE-MISSING_78s.mp4: [FAIL] 01_WHAT-YOUR-VITAMINS-ARE-MISSING_78s.mp4              15 captions vs the sound  median +0.02s  worst-10% 0.32s  | words captioned 97%  UNCAPTIONED SPEECH [(30.9, 32.2)]"
+   ],
+   "slug": "WHAT-YOUR-VITAMINS-ARE-MISSING",
+   "in": 2684.0,
+   "out": 2761.0,
+   "start_words": "The second cause which",
+   "end_words": "will give you the minerals you need",
+   "hook": [
+    "What your vitamins",
+    "are missing"
+   ]
   }
  },
  "attempts": {
@@ -3715,7 +3769,8 @@
   "ep_v5i1vo4_p2_r2": 3,
   "ep_v71ktjy_r2": 2,
   "ep_v71ktjy_r3": 2,
-  "ep_v5i1vo4_p3": 1,
-  "ep_v5ixx3h_p6": 1
+  "ep_v5i1vo4_p3": 2,
+  "ep_v5ixx3h_p6": 2,
+  "ep_v5ao7jx_r7": 1
  }
 }
