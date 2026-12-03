@@ -1,10 +1,10 @@
 {
- "at": "2026-12-02T20:11",
+ "at": "2026-12-03T01:52",
  "account": "wb_organics",
  "profile": {
   "follower_count": 99,
   "following_count": 4,
-  "likes_count": 1073,
+  "likes_count": 1076,
   "video_count": 108
  },
  "videos": {
@@ -18,25 +18,35 @@
    "duration": 93,
    "posted": "2026-12-02T18:13"
   },
+  "KT_GUTHACKS/01_WHY-YOUR-FRUIT-IS-ACTUALLY-A-CARB_43s.mp4": {
+   "id": "7714711587088518431",
+   "view_count": 44,
+   "like_count": 1,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7714711587088518431?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 42,
+   "posted": "2026-12-02T14:21"
+  },
+  "KT_HYDRATEFIXR6/02_WHAT-WATER-DID-FOR-30000-PATIENTS_49s.mp4": {
+   "id": "7714537961391492365",
+   "view_count": 321,
+   "like_count": 26,
+   "comment_count": 2,
+   "share_count": 7,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7714537961391492365?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 49,
+   "posted": "2026-12-02T03:07"
+  },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 122,
+   "view_count": 124,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7714447727609777439?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 44,
    "posted": "2026-12-01T21:17"
-  },
-  "KT_HYDRATEFIXR6/02_WHAT-WATER-DID-FOR-30000-PATIENTS_49s.mp4": {
-   "id": "7714537961391492365",
-   "view_count": 306,
-   "like_count": 23,
-   "comment_count": 1,
-   "share_count": 7,
-   "share_url": "https://www.tiktok.com/@wb_organics/video/7714537961391492365?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
-   "duration": 49,
-   "posted": "2026-12-02T03:07"
   },
   "KT_CLEANROUTINE/01_THE-WATER-TRICK-FOR-YOUR-POTASSIUM_45s.mp4": {
    "id": "7714336162332167454",
@@ -60,7 +70,7 @@
   },
   "KT_AIRFIXR2/01_THE-FRIDGE-CARD-BREATHING-TRICK_109s.mp4": {
    "id": "7714085304608623902",
-   "view_count": 62,
+   "view_count": 63,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -110,7 +120,7 @@
   },
   "KT_STINKFACTS/01_IF-YOU-STINK-YOURE-TOXIC_107s.mp4": {
    "id": "7713631009320832286",
-   "view_count": 325,
+   "view_count": 326,
    "like_count": 9,
    "comment_count": 2,
    "share_count": 1,
@@ -140,7 +150,7 @@
   },
   "KT_FOODRULESR2/01_WHAT-PORK-DOES-INSIDE-YOUR-BODY_45s.mp4": {
    "id": "7713355259933920542",
-   "view_count": 349,
+   "view_count": 350,
    "like_count": 24,
    "comment_count": 0,
    "share_count": 2,
@@ -560,7 +570,7 @@
   },
   "KT_FASTTRUTH/02_HE-SURVIVED-12-DAYS-NO-WATER_128s.mp4": {
    "id": "7706587048601308447",
-   "view_count": 290,
+   "view_count": 291,
    "like_count": 7,
    "comment_count": 2,
    "share_count": 1,
