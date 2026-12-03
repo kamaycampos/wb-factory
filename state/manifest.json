@@ -2426,7 +2426,7 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "scheduled_at": "2026-12-04T17:51"
+   "scheduled_at": "2026-12-05T15:03"
   },
   {
    "file": "KT_IMMUNEFACTSW/01_THE-325-ENZYMES-YOUR-BODY-MAKES_51s.mp4",
@@ -4459,13 +4459,28 @@
    "caption": "Kevin Trudeau once asked a vitamin manufacturer a simple question: why use a tablet, when everyone knows tablets are held together with glue and binders?\n\nHis answer: it's cheaper. A better product costs more to make but doesn't sell any more units - so improving it only cuts into his own profit.\n\nThat's the whole incentive problem in one sentence: the company makes the same money either way, so quality is the first thing to go.\n\nNext time you pick up a bottle, look past the label's promises.\n\nWhat's actually holding your vitamin together?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #vitamins #supplements #labelreading #healthtruth #wbdaily",
    "hook": "Why your vitamin tablet has glue",
    "bytes": 51000672,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media",
    "scheduled_at": "2026-12-02T20:11",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1631315452076642/",
+    "instagram": "https://www.instagram.com/reel/Dgd7PTBBWNU/",
+    "youtube": "https://youtube.com/shorts/Vdz0_NoTQy0"
+   },
+   "caption_at_post": "Kevin Trudeau once asked a vitamin manufacturer a simple question: why use a tablet, when everyone knows tablets are held together with glue and binders?\n\nHis answer: it's cheaper. A better product costs more to make but doesn't sell any more units - so improving it only cuts into his own profit.\n\nThat's the whole incentive problem in one sentence: the company makes the same money either way, so quality is the first thing to go.\n\nNext time you pick up a bottle, look past the label's promises.\n\nWhat's actually holding your vitamin together?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #vitamins #supplements #labelreading #healthtruth #wbdaily",
+   "posted_at": "2026-12-02T20:18",
+   "tiktok_at": "2026-12-03T01:18"
   },
   {
    "file": "KT_WALKFACTSR2/01_WHAT-WALKING-DOES-TO-YOUR-BODY_81s.mp4",
@@ -4488,7 +4503,7 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "scheduled_at": "2026-12-05T15:03",
+   "scheduled_at": "2026-12-04T17:51",
    "cta_keyword": "HEALTH",
    "cta_variant": 1,
    "cta_kind": "offer"
