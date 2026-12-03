@@ -4300,13 +4300,27 @@
    "caption": "Kevin Trudeau says the corn fed to cattle to fatten them up faster is the same corn behind high fructose corn syrup in your food.\n\nHe points to salad dressings, sodas and processed snacks: anything listing corn syrup solids or high fructose corn syrup traces back to the same genetically modified corn, made by companies like Monsanto, bred for one purpose - weight gain in cattle.\n\nHis view: that same sugar does the same thing to your metabolism. It raises insulin, your body holds onto fat, and your appetite keeps climbing instead of settling down.\n\nNext time you flip a bottle over, what's the first ingredient you check?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #foodlabels #cornsyrup #realfood #healthtruth #wbo",
    "hook": "The corn that fattens you too",
    "bytes": 38766992,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "not for TikTok - GMO (state/tiktok_avoid.json)"
+   },
    "media_tag": "media",
    "scheduled_at": "2026-12-03T10:51",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1122998610548456/",
+    "instagram": "https://www.instagram.com/reel/Dgffxvbz0KO/",
+    "youtube": "https://youtube.com/shorts/3ESvBpCt_5Y"
+   },
+   "caption_at_post": "Kevin Trudeau says the corn fed to cattle to fatten them up faster is the same corn behind high fructose corn syrup in your food.\n\nHe points to salad dressings, sodas and processed snacks: anything listing corn syrup solids or high fructose corn syrup traces back to the same genetically modified corn, made by companies like Monsanto, bred for one purpose - weight gain in cattle.\n\nHis view: that same sugar does the same thing to your metabolism. It raises insulin, your body holds onto fat, and your appetite keeps climbing instead of settling down.\n\nNext time you flip a bottle over, what's the first ingredient you check?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #foodlabels #cornsyrup #realfood #healthtruth #wbo",
+   "posted_at": "2026-12-03T10:55"
   },
   {
    "file": "KT_JUICERULE/01_THE-SHAKE-RAISING-YOUR-BLOOD-PRESSURE_97s.mp4",
