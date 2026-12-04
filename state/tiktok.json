@@ -1,16 +1,36 @@
 {
- "at": "2026-12-04T00:35",
+ "at": "2026-12-04T06:16",
  "account": "wb_organics",
  "profile": {
-  "video_count": 111,
   "follower_count": 99,
   "following_count": 4,
-  "likes_count": 1088
+  "likes_count": 1088,
+  "video_count": 113
  },
  "videos": {
+  "KT_LUNGCODEH/01_THIS-BREATH-STOPS-A-CRAVING_54s.mp4": {
+   "id": "7715283365510794509",
+   "view_count": 32,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7715283365510794509?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 53,
+   "posted": "2026-12-04T03:20"
+  },
+  "KT_JUICERULE/02_2-HABITS-FOR-YOUR-BLOOD-PRESSURE_66s.mp4": {
+   "id": "7715242557734669598",
+   "view_count": 22,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7715242557734669598?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 65,
+   "posted": "2026-12-04T00:41"
+  },
   "KT_NUTRIENTWATCH/01_WHAT-SCIENCE-MISSES-IN-YOUR-FOOD_47s.mp4": {
    "id": "7715178313781660959",
-   "view_count": 283,
+   "view_count": 291,
    "like_count": 9,
    "comment_count": 0,
    "share_count": 1,
@@ -20,7 +40,7 @@
   },
   "KT_CORNTRUTH/01_THE-CORN-THAT-FATTENS-YOU_43s.mp4": {
    "id": "7715122716113669390",
-   "view_count": 11,
+   "view_count": 17,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +50,7 @@
   },
   "KT_TABLETGLUE/01_WHY-YOUR-VITAMIN-TABLET-HAS-GLUE_57s.mp4": {
    "id": "7714916523030220046",
-   "view_count": 82,
+   "view_count": 101,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -60,17 +80,17 @@
   },
   "KT_HYDRATEFIXR6/02_WHAT-WATER-DID-FOR-30000-PATIENTS_49s.mp4": {
    "id": "7714537961391492365",
-   "view_count": 348,
+   "view_count": 358,
    "like_count": 29,
-   "comment_count": 2,
-   "share_count": 7,
+   "comment_count": 4,
+   "share_count": 8,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7714537961391492365?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 49,
    "posted": "2026-12-02T03:07"
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 125,
+   "view_count": 126,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -400,7 +420,7 @@
   },
   "KT_SLEEPFILEWO/02_THE-CHEMICALS-IN-YOUR-LAUNDRY-SOAP_56s.mp4": {
    "id": "7709335804014775566",
-   "view_count": 329,
+   "view_count": 330,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 1,
@@ -570,7 +590,7 @@
   },
   "KT_BRAINHACKS/01_WHAT-MUSIC-DOES-TO-YOUR-BRAIN_98s.mp4": {
    "id": "7706945250840841503",
-   "view_count": 332,
+   "view_count": 333,
    "like_count": 28,
    "comment_count": 0,
    "share_count": 9,
@@ -730,7 +750,7 @@
   },
   "KT_LIPIDTRUTH/01_THE-DRUG-THAT-LOWERS-YOUR-NUMBER_79s.mp4": {
    "id": "7704713812561235214",
-   "view_count": 247,
+   "view_count": 249,
    "like_count": 8,
    "comment_count": 1,
    "share_count": 1,
