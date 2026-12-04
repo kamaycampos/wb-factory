@@ -1,16 +1,16 @@
 {
- "at": "2026-12-04T06:16",
+ "at": "2026-12-04T08:08",
  "account": "wb_organics",
  "profile": {
   "follower_count": 99,
   "following_count": 4,
-  "likes_count": 1088,
+  "likes_count": 1089,
   "video_count": 113
  },
  "videos": {
   "KT_LUNGCODEH/01_THIS-BREATH-STOPS-A-CRAVING_54s.mp4": {
    "id": "7715283365510794509",
-   "view_count": 32,
+   "view_count": 33,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -40,8 +40,8 @@
   },
   "KT_CORNTRUTH/01_THE-CORN-THAT-FATTENS-YOU_43s.mp4": {
    "id": "7715122716113669390",
-   "view_count": 17,
-   "like_count": 0,
+   "view_count": 19,
+   "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7715122716113669390?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -120,7 +120,7 @@
   },
   "KT_AIRFIXR2/01_THE-FRIDGE-CARD-BREATHING-TRICK_109s.mp4": {
    "id": "7714085304608623902",
-   "view_count": 63,
+   "view_count": 64,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
