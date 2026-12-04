@@ -1,0 +1,28 @@
+{
+  "source": "v5ao7jx.mp4",
+  "brand": "KT_GUTFACTS",
+  "test": false,
+  "note": "2026-12-04 - SECOND PASS (PLANNING.md step 2d) of 'Government Censorship & Health Hacks That Will Change Your Life! | The Kevin Trudeau Show | Ep. 38' (Rumble v5ao7jx). Weekly agent. The episode is 66 minutes; the only health stretch runs roughly 2700-3690s (everything before it is the Bilderberg/legal-defense monologue, off-lane) and prior plans (ep_v5ao7jx.json through _r7) already cut the coffee/muscle clip (2748.5-2912.6), the sweetener-rule clip (~3233-3330, several retries) and the water clip (~3590-3655, several retries), all still second-chances this run. This pass found two clean, never-touched arcs in the gaps between those: (1) the probiotic hack right after the coffee/muscle teaching ends (3006-3118s) - coffee wipes out gut flora either way, so take a probiotic before bed; (2) the carbonation/immune-system hack (3409-3455s), in the gap between the sweetener material and the water material. A third candidate, the aspartame warning plus Kevin's own debunking of a scary 'sweetener causes blood clots' headline (3125.54-3233s), was dropped: the actual reveal ('it wasn't pure stevia') is spoken in the same sentence as 'all this other crap' (3211-3217s, a harsh word), and every sentence boundary that clears that word either cuts off before the setup is paid or loses the reveal entirely - no edge gave a clean cut with a real payoff, so it was left unplanned rather than posted weak or broken. None of the two kept clips touch the still-open second chances' exact minutes.",
+  "clips": [
+    {
+      "slug": "WHY-YOUR-COFFEE-HURTS-GOOD-BACTERIA",
+      "in": 3006.0,
+      "out": 3118.0,
+      "start_words": "Coffee, whether you have",
+      "end_words": "good hack for coffee",
+      "hook": ["Why your coffee hurts", "good gut bacteria"],
+      "send": "A friend sends this to whoever drinks coffee black on an empty stomach every morning: a little guilt mixed with relief that there's a one-step fix instead of giving up coffee.",
+      "caption": "Kevin Trudeau's coffee fix most people never hear: drink it on an empty stomach and the acid can line your stomach, blocking the protein you eat later from absorbing at all.\n\nHis hack: eat a little protein first - a hard-boiled egg, a bite of roast beef - before the coffee, so your body can actually use what you eat the rest of the day.\n\nHis second point: coffee also wipes out friendly bacteria in your gut either way, so he takes a probiotic before bed to help it bounce back.\n\nSame cup of coffee, a gut that isn't paying the price for it.\n\nWhat's in your coffee routine that you've never questioned?\n\n#kevintrudeau #guthealth #probiotics #naturalhealth #wellness #wbdaily"
+    },
+    {
+      "slug": "WHY-SODA-WEAKENS-YOUR-IMMUNE-SYSTEM",
+      "in": 3409.0,
+      "out": 3455.0,
+      "start_words": "Carbonation, drinking carbonated anything",
+      "end_words": "away from anything carbonated",
+      "hook": ["This is why soda", "weakens your immune system"],
+      "send": "A friend sends this to whoever just swapped soda for 'healthier' sparkling water: surprise that the fix wasn't really a fix, mixed with curiosity about what to drink instead.",
+      "caption": "Kevin Trudeau's warning on anything with bubbles: he says it's the carbonation itself, not just the sugar or sweetener, that can weaken your immune system.\n\nHis claim: that includes sparkling water. Drink it often, he says, and your body's ability to fight off an ordinary germ takes a hit, label aside.\n\nHis fix: skip anything carbonated and reach for still water instead, especially when you're already feeling run down.\n\nOne small swap that costs nothing and asks nothing extra of you.\n\nWhat's your go-to drink when you're trying to feel better, not worse?\n\n#kevintrudeau #immunehealth #naturalhealth #wellness #hydration #wbdaily"
+    }
+  ]
+}

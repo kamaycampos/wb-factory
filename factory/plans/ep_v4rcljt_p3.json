@@ -1,0 +1,18 @@
+{
+  "source": "v4rcljt.mp4",
+  "brand": "KT_ALLNATURAL",
+  "test": false,
+  "note": "2026-12-04 - SECOND PASS (PLANNING.md step 2d) of 'The Devious Tactics of Misleading Advertising | The Kevin Trudeau Show' (Rumble v4rcljt). Weekly agent. ep_v4rcljt.json and ep_v4rcljt_p2.json already checked this episode hard and skipped the organic-label-levels bit (duplicate of ep_v4ki1z0_r2/WHAT-YOUR-FOOD-LABEL-IS-HIDING), the cinnamon/talcum-powder 'I was right' list (claim words + Kevin's own vindication, not viewer-usable), the psychiatric-medication/mass-shooting stretch (off-lane, 'suicidal'), the self-image/Psycho-Cybernetics book segment (WB LAW #1: self-image belongs to KT, not WB) and two off-lane vintage-ad reels. This pass found one clean, never-touched arc just before the organic-label bit: the 'all natural' label meeting Kevin describes from inside marketing boardrooms (390-456s), where he says the phrase is defined so loosely that 15,000 chemicals can still carry it. The sentence right before it (360-390s) has 'stupid'/'suckers' (harsh words), so the clip opens right after that line ends, clean of it.",
+  "clips": [
+    {
+      "slug": "WHY-YOUR-FOOD-LABEL-MEANS-NOTHING",
+      "in": 400.0,
+      "out": 456.0,
+      "start_words": "I have an idea",
+      "end_words": "It means nothing",
+      "hook": ["Why your food label", "means nothing"],
+      "send": "A parent sends this to whoever just bragged about buying the 'all natural' version: mild anger at being sold a meaningless word, and the satisfaction of finally knowing why.",
+      "caption": "Kevin Trudeau's read on the words \"all natural\" on a package: inside marketing meetings, he says, that phrase was chosen on purpose because it means almost nothing.\n\nHis claim: government rules let a company put \"all natural\" on a product even with thousands of allowed additives still inside - so the label tells you almost nothing about what's in the box.\n\nHis point: a word that passed through lobbyists isn't the same as a word that passed through a kitchen.\n\nWhat's the last \"all natural\" product you actually checked the ingredients on?\n\n#kevintrudeau #foodlabels #naturalhealth #wellness #readthelabel #wbdaily"
+    }
+  ]
+}

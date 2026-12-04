@@ -1,0 +1,18 @@
+{
+  "source": "v4ka7rn.mp4",
+  "brand": "KT_PAINTRUTH",
+  "test": false,
+  "note": "2026-12-04 - SECOND PASS (PLANNING.md step 2d) of 'Kevin Trudeau discusses buying organic creates a healthy you' (Rumble v4ka7rn). Weekly agent. The episode is 60 minutes; the only prior plan (ep_v4ka7rn.json, _r2) cut 2 clips from 1619-1909s (both are second chances this run, 'no clip came out of the render', not retried - cause not locatable from the transcript). This pass found a clean, never-touched arc at 1431-1477s: Kevin's natural-remedies answer to 'what do I do about my blood pressure/pain/arthritis', right after a stretch about erectile-dysfunction drug side effects that was skipped entirely (off the calm-teacher brand voice, and not needed - the natural-remedies answer stands on its own). The clip opens after that stretch ends, clean of it.",
+  "clips": [
+    {
+      "slug": "WHY-YOUR-PAIN-IS-A-TOXIN-PROBLEM",
+      "in": 1431.0,
+      "out": 1477.0,
+      "start_words": "The answer is real simple",
+      "end_words": "Only health benefits",
+      "hook": ["Why your pain is", "a toxin problem"],
+      "send": "A friend sends this to whoever just took their third aspirin this week: relief at hearing the ache might be a deficiency, not a mystery, mixed with mild anger at being handed a bottle instead of an answer.",
+      "caption": "Kevin Trudeau's blunt read on the medicine cabinet: a headache, joint pain, even high blood pressure aren't a sign your body is short on aspirin.\n\nHis claim: those everyday aches often trace back to nutritional deficiencies and toxins built up in the body - not a shortage of aspirin or ibuprofen.\n\nHis point: masking the ache was never the same as fixing the cause. Address the real deficiency, and the ache has less reason to keep coming back.\n\nHis approach: look at diet and nutrient intake first, before reaching for the bottle out of habit.\n\nWhat's one ache you've never actually asked \"why\" about?\n\n#kevintrudeau #naturalhealth #nutrition #wellness #guthealth #wbdaily"
+    }
+  ]
+}
