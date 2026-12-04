@@ -4635,7 +4635,11 @@
    "bytes": 53222368,
    "done": false,
    "status": {},
-   "media_tag": "media"
+   "media_tag": "media",
+   "scheduled_at": "2026-12-06T17:32",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_GUTFACTS/01_WHY-YOUR-COFFEE-HURTS-GOOD-BACTERIA_111s.mp4",
@@ -4644,7 +4648,11 @@
    "bytes": 142377299,
    "done": false,
    "status": {},
-   "media_tag": "media"
+   "media_tag": "media",
+   "scheduled_at": "2026-12-06T20:08",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
