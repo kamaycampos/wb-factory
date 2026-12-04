@@ -3743,6 +3743,24 @@
     "What water did",
     "for your pain"
    ]
+  },
+  "ep_v5ao7jx_p2/WHY-SODA-WEAKENS-YOUR-IMMUNE-SYSTEM": {
+   "plan": "ep_v5ao7jx_p2",
+   "source": "v5ao7jx.mp4",
+   "brand": "KT_GUTFACTS",
+   "tries": 1,
+   "why": [
+    "drop KT_GUTFACTS/WHY-SODA-WEAKENS-YOUR-IMMUNE-SYSTEM: hook - 806px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "WHY-SODA-WEAKENS-YOUR-IMMUNE-SYSTEM",
+   "in": 3409.0,
+   "out": 3455.0,
+   "start_words": "Carbonation, drinking carbonated anything",
+   "end_words": "away from anything carbonated",
+   "hook": [
+    "This is why soda",
+    "weakens your immune system"
+   ]
   }
  },
  "attempts": {
@@ -3789,6 +3807,7 @@
   "ep_v71ktjy_r3": 2,
   "ep_v5i1vo4_p3": 2,
   "ep_v5ixx3h_p6": 2,
-  "ep_v5ao7jx_r7": 2
+  "ep_v5ao7jx_r7": 2,
+  "ep_v4ka7rn_p2": 1
  }
 }
