@@ -1,18 +1,28 @@
 {
- "at": "2026-12-04T17:36",
+ "at": "2026-12-04T21:10",
  "account": "wb_organics",
  "profile": {
+  "follower_count": 100,
   "following_count": 4,
-  "likes_count": 1093,
-  "video_count": 114,
-  "follower_count": 99
+  "likes_count": 1098,
+  "video_count": 115
  },
  "videos": {
+  "KT_GUTFACTS/01_WHY-YOUR-COFFEE-HURTS-GOOD-BACTERIA_111s.mp4": {
+   "id": "7715517648343239949",
+   "view_count": 68,
+   "like_count": 1,
+   "comment_count": 0,
+   "share_count": 1,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7715517648343239949?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 110,
+   "posted": "2026-12-04T18:29"
+  },
   "KT_TENFOODSR3H/02_HOW-TO-BUY-HORMONE-FREE-BEEF_34s.mp4": {
    "id": "7715441823061167373",
-   "view_count": 137,
-   "like_count": 4,
-   "comment_count": 0,
+   "view_count": 176,
+   "like_count": 6,
+   "comment_count": 2,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7715441823061167373?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 34,
@@ -40,8 +50,8 @@
   },
   "KT_NUTRIENTWATCH/01_WHAT-SCIENCE-MISSES-IN-YOUR-FOOD_47s.mp4": {
    "id": "7715178313781660959",
-   "view_count": 295,
-   "like_count": 9,
+   "view_count": 298,
+   "like_count": 10,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7715178313781660959?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,9 +60,9 @@
   },
   "KT_CORNTRUTH/01_THE-CORN-THAT-FATTENS-YOU_43s.mp4": {
    "id": "7715122716113669390",
-   "view_count": 28,
+   "view_count": 30,
    "like_count": 1,
-   "comment_count": 0,
+   "comment_count": 2,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7715122716113669390?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 41,
@@ -60,8 +70,8 @@
   },
   "KT_TABLETGLUE/01_WHY-YOUR-VITAMIN-TABLET-HAS-GLUE_57s.mp4": {
    "id": "7714916523030220046",
-   "view_count": 102,
-   "like_count": 0,
+   "view_count": 105,
+   "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7714916523030220046?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -70,7 +80,7 @@
   },
   "KT_HYDRATEFIXR6/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_94s.mp4": {
    "id": "7714771380956400926",
-   "view_count": 32,
+   "view_count": 33,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -80,7 +90,7 @@
   },
   "KT_GUTHACKS/01_WHY-YOUR-FRUIT-IS-ACTUALLY-A-CARB_43s.mp4": {
    "id": "7714711587088518431",
-   "view_count": 90,
+   "view_count": 91,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -90,10 +100,10 @@
   },
   "KT_HYDRATEFIXR6/02_WHAT-WATER-DID-FOR-30000-PATIENTS_49s.mp4": {
    "id": "7714537961391492365",
-   "view_count": 361,
+   "view_count": 367,
    "like_count": 29,
    "comment_count": 4,
-   "share_count": 8,
+   "share_count": 12,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7714537961391492365?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 49,
    "posted": "2026-12-02T03:07"
@@ -200,7 +210,7 @@
   },
   "KT_LABELWATCHR2/01_WHAT-MSG-DOES-TO-YOUR-APPETITE_41s.mp4": {
    "id": "7713419118036143390",
-   "view_count": 65,
+   "view_count": 67,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -210,7 +220,7 @@
   },
   "KT_FOODRULESR2/01_WHAT-PORK-DOES-INSIDE-YOUR-BODY_45s.mp4": {
    "id": "7713355259933920542",
-   "view_count": 351,
+   "view_count": 352,
    "like_count": 24,
    "comment_count": 0,
    "share_count": 2,
@@ -760,7 +770,7 @@
   },
   "KT_LIPIDTRUTH/01_THE-DRUG-THAT-LOWERS-YOUR-NUMBER_79s.mp4": {
    "id": "7704713812561235214",
-   "view_count": 249,
+   "view_count": 250,
    "like_count": 8,
    "comment_count": 1,
    "share_count": 1,
@@ -770,7 +780,7 @@
   },
   "KT_BODYLOAD/02_WHY-YOUR-CHOLESTEROL-NUMBER-LIES_61s.mp4": {
    "id": "7704662294655012127",
-   "view_count": 244,
+   "view_count": 245,
    "like_count": 2,
    "comment_count": 3,
    "share_count": 0,
@@ -970,7 +980,7 @@
   },
   "KT_PRESSURE/01_WHY-YOUR-BLOOD-PRESSURE-READING-LIES_47s.mp4": {
    "id": "7698940955998555405",
-   "view_count": 141,
+   "view_count": 142,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 3,
