@@ -1,0 +1,22 @@
+{
+ "source": "v5ao7jx.mp4",
+ "brand": "KT_GUTFACTSR2",
+ "test": false,
+ "note": "2026-12-04 - second chance (PLANNING.md step 2c) of ep_v5ao7jx_p2/WHY-SODA-WEAKENS-YOUR-IMMUNE-SYSTEM. Weekly agent. WHY it failed: hook - 806px wide at 44px, over the 780px safe zone (cosmetic render overflow, not a content problem). Fix: shortened line 2 from 'weakens your immune system' (4 words, two long words) to 'hurts your immunity' (3 shorter words) so it clears the phone safe zone. Same cut, same words, same caption.",
+ "clips": [
+  {
+   "slug": "WHY-SODA-WEAKENS-YOUR-IMMUNE-SYSTEM",
+   "retry_of": "ep_v5ao7jx_p2/WHY-SODA-WEAKENS-YOUR-IMMUNE-SYSTEM",
+   "in": 3409.0,
+   "out": 3455.0,
+   "start_words": "Carbonation, drinking carbonated anything",
+   "end_words": "away from anything carbonated",
+   "hook": [
+    "This is why soda",
+    "hurts your immunity"
+   ],
+   "send": "A friend sends this to whoever just swapped soda for 'healthier' sparkling water: surprise that the fix wasn't really a fix, mixed with curiosity about what to drink instead.",
+   "caption": "Kevin Trudeau's warning on anything with bubbles: he says it's the carbonation itself, not just the sugar or sweetener, that can weaken your immune system.\n\nHis claim: that includes sparkling water. Drink it often, he says, and your body's ability to fight off an ordinary germ takes a hit, label aside.\n\nHis fix: skip anything carbonated and reach for still water instead, especially when you're already feeling run down.\n\nOne small swap that costs nothing and asks nothing extra of you.\n\nWhat's your go-to drink when you're trying to feel better, not worse?\n\n#kevintrudeau #immunehealth #naturalhealth #wellness #hydration #wbdaily"
+  }
+ ]
+}
