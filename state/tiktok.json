@@ -1,16 +1,26 @@
 {
- "at": "2026-12-04T11:56",
+ "at": "2026-12-04T17:36",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 99,
   "following_count": 4,
-  "likes_count": 1089,
-  "video_count": 113
+  "likes_count": 1093,
+  "video_count": 114,
+  "follower_count": 99
  },
  "videos": {
+  "KT_TENFOODSR3H/02_HOW-TO-BUY-HORMONE-FREE-BEEF_34s.mp4": {
+   "id": "7715441823061167373",
+   "view_count": 137,
+   "like_count": 4,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7715441823061167373?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 34,
+   "posted": "2026-12-04T13:34"
+  },
   "KT_LUNGCODEH/01_THIS-BREATH-STOPS-A-CRAVING_54s.mp4": {
    "id": "7715283365510794509",
-   "view_count": 33,
+   "view_count": 34,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -20,7 +30,7 @@
   },
   "KT_JUICERULE/02_2-HABITS-FOR-YOUR-BLOOD-PRESSURE_66s.mp4": {
    "id": "7715242557734669598",
-   "view_count": 23,
+   "view_count": 25,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +40,7 @@
   },
   "KT_NUTRIENTWATCH/01_WHAT-SCIENCE-MISSES-IN-YOUR-FOOD_47s.mp4": {
    "id": "7715178313781660959",
-   "view_count": 291,
+   "view_count": 295,
    "like_count": 9,
    "comment_count": 0,
    "share_count": 1,
@@ -40,7 +50,7 @@
   },
   "KT_CORNTRUTH/01_THE-CORN-THAT-FATTENS-YOU_43s.mp4": {
    "id": "7715122716113669390",
-   "view_count": 19,
+   "view_count": 28,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -50,7 +60,7 @@
   },
   "KT_TABLETGLUE/01_WHY-YOUR-VITAMIN-TABLET-HAS-GLUE_57s.mp4": {
    "id": "7714916523030220046",
-   "view_count": 101,
+   "view_count": 102,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -80,7 +90,7 @@
   },
   "KT_HYDRATEFIXR6/02_WHAT-WATER-DID-FOR-30000-PATIENTS_49s.mp4": {
    "id": "7714537961391492365",
-   "view_count": 358,
+   "view_count": 361,
    "like_count": 29,
    "comment_count": 4,
    "share_count": 8,
@@ -630,7 +640,7 @@
   },
   "KT_FASTTRUTH/01_WHAT-REAL-FASTING-MEANS_72s.mp4": {
    "id": "7706366689004277006",
-   "view_count": 289,
+   "view_count": 290,
    "like_count": 8,
    "comment_count": 1,
    "share_count": 0,
@@ -650,7 +660,7 @@
   },
   "KT_SCIENCESAYS/01_WHOSE-SCIENCE-ON-YOUR-TAP-WATER_55s.mp4": {
    "id": "7706220050268704030",
-   "view_count": 270,
+   "view_count": 271,
    "like_count": 10,
    "comment_count": 2,
    "share_count": 0,
@@ -840,7 +850,7 @@
   },
   "KT_NATURALFIXR2/01_WHY-SCIENCE-CANT-FIX-YOUR-FOOD_100s.mp4": {
    "id": "7703310559554325791",
-   "view_count": 313,
+   "view_count": 314,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 5,
