@@ -413,6 +413,23 @@ def brand_offers(brand=""):
         return None
 
 
+def ig_link_ban(offers):
+    """INSTAGRAM LINK BAN (3 Dec 2026, read in the app's Account Status): wb_organics
+    "can't share links" until 2 Jan 2027 ("prohibited commercial practices"). While it
+    lasts a keyword ask promises a DM link that cannot go out, so Instagram asks nothing.
+    The date lives in my_brand/offers.json "instagram_link_ban_until"; empty = no ban."""
+    until = (offers or {}).get("instagram_link_ban_until") or ""
+    if not until:
+        return False
+    import datetime
+    try:
+        from zoneinfo import ZoneInfo
+        today = datetime.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+    except Exception:
+        today = datetime.date.today().isoformat()
+    return today < until
+
+
 def ebook_offer(offers, text):
     """The brand's SECOND comment offer when this clip is the right one for it (12 Nov 2026,
     Kamay: "some of them has to have the supplements and some the herpes [ebook], both for
@@ -617,6 +634,8 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
     _eb = ebook_offer(offers, caption)
     if _eb and platform in ("instagram", "facebook"):
         cta = _eb["cta_lines"][(variant if isinstance(variant, int) else 0) % len(_eb["cta_lines"])]
+    if platform == "instagram" and ig_link_ban(offers):
+        cta = ""
     last = next((l for l in reversed(body) if l.strip()), "")
     mine_only = cred_prefix(brand) != "AR"          # Yaren's captions are hers to change
     if mine_only and last.rstrip().endswith("?") and cta:

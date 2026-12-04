@@ -216,6 +216,16 @@ def facebook_comments(page, tok):
     return out
 
 
+def _ig_link_ban():
+    """The date Instagram's link ban ends (my_brand/offers.json), while it lasts; else ''."""
+    try:
+        until = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..",
+                                             "my_brand", "offers.json"))).get("instagram_link_ban_until") or ""
+    except (OSError, ValueError):
+        return ""
+    return until if datetime.now(timezone.utc).date().isoformat() < until else ""
+
+
 def _safe(e):
     """An error text with every access token blanked: requests puts the full URL,
     token included, in its errors, and state/ + the Actions log are public (3 Dec 2026)."""
@@ -266,6 +276,10 @@ def run(dry=False):
                 name = ""
         me.add(name or "")
     sources = []
+    if ig and _ig_link_ban():
+        print("comment -> DM: Instagram skipped - the account can't share links until",
+              _ig_link_ban())
+        ig = ""
     if ig and itok and page:
         # Read with the Page token when there is one: it carries instagram_manage_comments.
         # 14 Oct 2026: the Instagram token saw 5 comments in a week and missed a real
