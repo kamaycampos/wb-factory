@@ -3761,6 +3761,24 @@
     "This is why soda",
     "weakens your immune system"
    ]
+  },
+  "ep_v4ka7rn_p2/WHY-YOUR-PAIN-IS-A-TOXIN-PROBLEM": {
+   "plan": "ep_v4ka7rn_p2",
+   "source": "v4ka7rn.mp4",
+   "brand": "KT_PAINTRUTH",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "WHY-YOUR-PAIN-IS-A-TOXIN-PROBLEM",
+   "in": 1431.0,
+   "out": 1477.0,
+   "start_words": "The answer is real simple",
+   "end_words": "Only health benefits",
+   "hook": [
+    "Why your pain is",
+    "a toxin problem"
+   ]
   }
  },
  "attempts": {
@@ -3808,6 +3826,6 @@
   "ep_v5i1vo4_p3": 2,
   "ep_v5ixx3h_p6": 2,
   "ep_v5ao7jx_r7": 2,
-  "ep_v4ka7rn_p2": 1
+  "ep_v4ka7rn_p2": 2
  }
 }
