@@ -1,17 +1,17 @@
 {
- "at": "2026-12-05T08:24",
+ "at": "2026-12-05T10:37",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 100,
   "following_count": 4,
-  "likes_count": 1109,
-  "video_count": 118
+  "likes_count": 1110,
+  "video_count": 118,
+  "follower_count": 100
  },
  "videos": {
   "KT_ALLNATURAL/01_WHY-YOUR-FOOD-LABEL-MEANS-NOTHING_59s.mp4": {
    "id": "7715623727643282702",
-   "view_count": 96,
-   "like_count": 2,
+   "view_count": 99,
+   "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7715623727643282702?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,7 +30,7 @@
   },
   "KT_CLEANROUTINE/01_5-MINUTES-MOVES-YOUR-TOXINS-OUT_45s.mp4": {
    "id": "7715603524477881613",
-   "view_count": 45,
+   "view_count": 60,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -50,7 +50,7 @@
   },
   "KT_TENFOODSR3H/02_HOW-TO-BUY-HORMONE-FREE-BEEF_34s.mp4": {
    "id": "7715441823061167373",
-   "view_count": 245,
+   "view_count": 252,
    "like_count": 10,
    "comment_count": 2,
    "share_count": 0,
@@ -80,7 +80,7 @@
   },
   "KT_NUTRIENTWATCH/01_WHAT-SCIENCE-MISSES-IN-YOUR-FOOD_47s.mp4": {
    "id": "7715178313781660959",
-   "view_count": 299,
+   "view_count": 300,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 1,
