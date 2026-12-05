@@ -1,26 +1,26 @@
 {
- "at": "2026-12-05T16:18",
+ "at": "2026-12-05T20:52",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 101,
+  "follower_count": 105,
   "following_count": 4,
-  "likes_count": 1126,
+  "likes_count": 1144,
   "video_count": 119
  },
  "videos": {
   "KT_CLEANROUTINEHHL/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4": {
    "id": "7715809343370808590",
-   "view_count": 206,
-   "like_count": 12,
+   "view_count": 367,
+   "like_count": 29,
    "comment_count": 0,
-   "share_count": 1,
+   "share_count": 3,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7715809343370808590?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 73,
    "posted": "2026-12-05T13:21"
   },
   "KT_ALLNATURAL/01_WHY-YOUR-FOOD-LABEL-MEANS-NOTHING_59s.mp4": {
    "id": "7715623727643282702",
-   "view_count": 109,
+   "view_count": 111,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -28,20 +28,20 @@
    "duration": 58,
    "posted": "2026-12-05T01:20"
   },
-  "KT_REALFAST/01_WHY-YOUR-JUICE-ISNT-REALLY-FASTING_82s.mp4": {
-   "id": "7713988880734735647",
-   "view_count": 287,
-   "like_count": 20,
-   "comment_count": 2,
-   "share_count": 4,
-   "share_url": "https://www.tiktok.com/@wb_organics/video/7713988880734735647?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
-   "duration": 81,
-   "posted": "2026-11-30T15:36"
+  "KT_WALKFACTSR2HHL/01_WHAT-WALKING-DOES-TO-YOUR-BODY_81s.mp4": {
+   "id": "7715616670273817869",
+   "view_count": 41,
+   "like_count": 4,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7715616670273817869?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 80,
+   "posted": "2026-12-05T00:53"
   },
   "KT_CLEANROUTINE/01_5-MINUTES-MOVES-YOUR-TOXINS-OUT_45s.mp4": {
    "id": "7715603524477881613",
-   "view_count": 116,
-   "like_count": 2,
+   "view_count": 122,
+   "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7715603524477881613?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +50,7 @@
   },
   "KT_GUTFACTS/01_WHY-YOUR-COFFEE-HURTS-GOOD-BACTERIA_111s.mp4": {
    "id": "7715517648343239949",
-   "view_count": 76,
+   "view_count": 77,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 1,
@@ -60,7 +60,7 @@
   },
   "KT_TENFOODSR3H/02_HOW-TO-BUY-HORMONE-FREE-BEEF_34s.mp4": {
    "id": "7715441823061167373",
-   "view_count": 264,
+   "view_count": 265,
    "like_count": 11,
    "comment_count": 2,
    "share_count": 0,
@@ -100,7 +100,7 @@
   },
   "KT_CORNTRUTH/01_THE-CORN-THAT-FATTENS-YOU_43s.mp4": {
    "id": "7715122716113669390",
-   "view_count": 33,
+   "view_count": 34,
    "like_count": 1,
    "comment_count": 2,
    "share_count": 0,
@@ -188,6 +188,16 @@
    "duration": 109,
    "posted": "2026-11-30T21:50"
   },
+  "KT_REALFAST/01_WHY-YOUR-JUICE-ISNT-REALLY-FASTING_82s.mp4": {
+   "id": "7713988880734735647",
+   "view_count": 287,
+   "like_count": 20,
+   "comment_count": 2,
+   "share_count": 4,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7713988880734735647?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 81,
+   "posted": "2026-11-30T15:36"
+  },
   "KT_FOODRULES/02_WHY-SOY-LOWERS-YOUR-TESTOSTERONE_65s.mp4": {
    "id": "7713937262500662559",
    "view_count": 33,
@@ -230,7 +240,7 @@
   },
   "KT_HORMONEFACTS/02_WHY-GRASS-FED-BEEF-RAISES-TESTOSTERONE_100s.mp4": {
    "id": "7713560270236372255",
-   "view_count": 270,
+   "view_count": 271,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 1,
@@ -690,7 +700,7 @@
   },
   "KT_FASTTRUTH/01_THE-NUMBER-ONE-KILLER-IN-AMERICA_65s.mp4": {
    "id": "7706310300496104734",
-   "view_count": 306,
+   "view_count": 307,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 10,
@@ -1000,7 +1010,7 @@
   },
   "KT_CHOLESTEROLR2/01_WHAT-YOUR-CHOLESTEROL-IS-REALLY-DOING_113s.mp4": {
    "id": "7699286475640179982",
-   "view_count": 2708,
+   "view_count": 2710,
    "like_count": 83,
    "comment_count": 14,
    "share_count": 33,
