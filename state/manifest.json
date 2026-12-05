@@ -4756,14 +4756,29 @@
    "caption": "Kevin Trudeau asked a question with a surprising answer: what actually gives you a flat stomach - sprints, HIIT, a 30-minute jog?\n\nNone of them, he says. Research from a program called the Neuropsychology of Weight Control found plain walking, done for a full hour, outperforms high-intensity workouts for burning fat and leaning out.\n\nThe hard workouts build your cardio. Walking is what reshapes the body.\n\nCould you fit an hour of walking into tomorrow?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #walking #wellness #fatloss #healthhabits #nutritiontips",
    "hook": "The secret to burning body fat is walking",
    "bytes": 78660717,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-05T11:56",
    "cta_keyword": "HEALTH",
    "cta_kind": "offer",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1852274352475895/",
+    "instagram": "https://www.instagram.com/reel/Dgkw2QLznq-/",
+    "youtube": "https://youtube.com/shorts/_WuNXmM9GjQ",
+    "tiktok": "https://www.tiktok.com/@wb_organics/video/7715616670273817869?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "caption_at_post": "Kevin Trudeau asked a question with a surprising answer: what actually gives you a flat stomach - sprints, HIIT, a 30-minute jog?\n\nNone of them, he says. Research from a program called the Neuropsychology of Weight Control found plain walking, done for a full hour, outperforms high-intensity workouts for burning fat and leaning out.\n\nThe hard workouts build your cardio. Walking is what reshapes the body.\n\nCould you fit an hour of walking into tomorrow?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #walking #wellness #fatloss #healthhabits #nutritiontips",
+   "posted_at": "2026-12-05T12:02"
   },
   {
    "file": "KT_LABELTIERS/01_THE-THREE-LEVELS-OF-ORGANIC_62s.mp4",
