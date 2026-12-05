@@ -1,0 +1,39 @@
+{
+  "source": "v5ao7jx.mp4",
+  "brand": "KT_HYDRATEFIXR8",
+  "test": false,
+  "note": "2026-12-05 - SECOND CHANCE re-cut (PLANNING.md step 2c) of 'Government Censorship & Health Hacks That Will Change Your Life! | The Kevin Trudeau Show | Ep. 38' (Rumble v5ao7jx). Weekly agent, scheduled run. Two clips failed a gate after planning: THE-SWEETENER-RULE-YOURE-GETTING-WRONG ended off its planned words because the end point sat mid-cue on an ambiguous phrase ('three best sweeteners', which recurs earlier in the same answer) - moved the end to the next, unambiguous repeat of the payoff line ('Those are your best sweeteners', the very end of its cue). WHAT-WATER-DID-FOR-30000-PATIENTS opened mid-sentence on 'problems.' because its start time sat 3s into the cue instead of at the cue's own start - moved 'in' to the exact cue start, and moved the end back from the repetitive 'pain went away / Joint pain went away / Back pain went away' run (likely cause of the prior 'stray full stop' fail) to the clean, complete reveal just before it: 'most of them were dehydrated'.",
+  "clips": [
+    {
+      "slug": "THE-SWEETENER-RULE-YOURE-GETTING-WRONG",
+      "retry_of": "ep_v5ao7jx_r2/THE-SWEETENER-RULE-YOURE-GETTING-WRONG",
+      "in": 3233.4,
+      "out": 3347.78,
+      "start_words": "What sweetener should you eat",
+      "end_words": "Those are your best sweeteners",
+      "hook": ["The only 3 sweeteners", "your body actually needs"],
+      "send": "A mom sends this to her sister who sweetens everything with the pink packets, half worried, half relieved there is a simple real-food swap.",
+      "caption": "Kevin Trudeau's answer when someone asks which sweetener is actually safe: skip the lab-made stuff and stick to three. Organic raw cane sugar. Raw honey, locally produced if you can find it - just never boil or cook with it, heat breaks it down. And organic beet sugar, used by people around the world for centuries.\n\nKevin's view: stevia and monk fruit are still unproven, so he keeps them to in moderation at best.\n\nNext time you reach for a packet, check which of the three is actually in it.\n\n#kevintrudeau #naturalhealth #nutrition #wellness #realfood #wbdaily"
+    },
+    {
+      "slug": "WHAT-WATER-DID-FOR-30000-PATIENTS",
+      "retry_of": "ep_v5ao7jx_r5/WHAT-WATER-DID-FOR-30000-PATIENTS",
+      "in": 3590.5,
+      "out": 3643.42,
+      "start_words": "Your body is 70% water",
+      "end_words": "most of them were dehydrated",
+      "hook": ["This is why you should", "drink water first"],
+      "send": "A daughter sends this to her dad who lives on coffee all morning, a little alarmed, a little hopeful it could be this simple.",
+      "trial_hooks": [
+        ["30,000 patients", "all had one problem"],
+        ["The real reason", "for your chronic pain"],
+        ["Most chronic pain patients", "are simply dehydrated"],
+        ["You're probably missing", "the one mineral that matters"],
+        ["Dr. Darrell Stoddard studied", "30,000 patients in pain"],
+        ["Kevin Trudeau's water fix", "ended their chronic pain"],
+        ["One cause behind", "30,000 patients' pain"]
+      ],
+      "caption": "Kevin Trudeau points to Dr. Darrell Stoddard, who worked with 30,000 chronic pain patients. His finding: most of them were simply dehydrated.\n\nKevin's own habit: the first 8 to 16 ounces of water go down before the coffee does, every morning. His reasoning - coffee dehydrates you, so water has to come first or the day starts already behind.\n\nHis rule of thumb for heavy coffee drinkers: closer to a gallon of water a day.\n\nWhat's the first thing you drink after you wake up?\n\n#kevintrudeau #naturalhealth #hydration #wellness #nutrition #wbdaily"
+    }
+  ]
+}
