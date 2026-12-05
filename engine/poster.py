@@ -1188,6 +1188,25 @@ def _ffmpeg():
 ENDCARD_SECS = 3.5   # factory/endcard.py SECS: the free-ebook card closing a carded WB clip
 
 
+def _tt_hq():
+    """5 Dec 2026, Kamay (watching WB TikTok on Yaren's phone): "the quality of the clips itself is bad ...
+    KT videos have HIGH quality". Measured on TikTok's own served files [Certain]: 8 of 8 recent WB videos
+    top out at 720x1280; 5 of 7 KT videos have a 1080x1920 copy. Our WB clip itself is 1080x1920, 7 Mb/s.
+    The 3 Mb/s cap below was made 25 Nov for DRAFTS his phone must pull over slow internet; a clip that
+    Buffer publishes never touches his phone, so it goes at the factory's own quality (crf 17, 12 Mb/s
+    ceiling, 192k sound - the shared engine's export standard, 16 Nov)."""
+    return os.environ.get("TIKTOK_VIA", "").lower() == "buffer"
+
+
+def _tt_rate():
+    return (["-crf", "17", "-maxrate", "12M", "-bufsize", "24M"] if _tt_hq()
+            else ["-crf", "23", "-maxrate", "3M", "-bufsize", "6M"])
+
+
+def _tt_audio():
+    return "192k" if _tt_hq() else "128k"
+
+
 def tiktok_cover_first(path, public_url, clip):
     """THE TIKTOK COPY: COVER FIRST, AND BUILT TO SURVIVE TIKTOK (15 Nov / 24 Nov 2026).
 
@@ -1260,11 +1279,11 @@ def tiktok_cover_first(path, public_url, clip):
         r = subprocess.run([ff, "-y", "-loglevel", "error", *ins,
                             "-filter_complex", graph, "-map", "[v]", "-map", "[a]", "-r", "30", "-fps_mode", "cfr",
                             "-c:v", "libx264", "-profile:v", "high", "-level:v", "4.1", "-preset", "medium",
-                            "-crf", "23", "-maxrate", "3M", "-bufsize", "6M",
+                            *_tt_rate(),
                             "-g", "30", "-keyint_min", "30", "-sc_threshold", "0", "-flags", "+cgop",
                             "-pix_fmt", "yuv420p",
                             "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
-                            "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2",
+                            "-c:a", "aac", "-b:a", _tt_audio(), "-ar", "44100", "-ac", "2",
                             "-movflags", "+faststart", "-shortest", *cut, out],
                            capture_output=True, text=True, timeout=1500)
         if r.returncode or not os.path.exists(out) or os.path.getsize(out) < 0.15 * os.path.getsize(path):
