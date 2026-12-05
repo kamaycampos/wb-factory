@@ -345,6 +345,13 @@ def health_label_y(src, t_in, label_h):
 def health_ass(words, path, dur=None):
     """2-3 words at a time, white capitals, the word he is saying in yellow (the winners' captions,
     kt-machine proven_ass), centred at HEALTH_CAP_Y. Returns (subtitles filter, [(a, b, text)])."""
+    # The same clean-up the sentence captions get: no speaker dashes, no [music], numbers as digits.
+    words = [(a_, b_, w_.strip().lstrip("-\u2013\u2014").strip()) for a_, b_, w_ in words if w_ and w_.strip()]
+    words = numbers_to_digits(drop_sound_tags([x for x in words if x[2]]))
+    # The screen shows capitals, so the RECORD (kt_qc reads it) takes a capital after a sentence end:
+    # whisper's "insurance. they" across a pause is not a stray full stop anyone can see (5 Dec test).
+    words = [(a_, b_, (w_[:1].upper() + w_[1:]) if i and words[i - 1][2].endswith((".", "!", "?")) else w_)
+             for i, (a_, b_, w_) in enumerate(words)]
     groups = word_groups(words)
     end_all = dur if dur is not None else (words[-1][1] + 0.6 if words else 0.0)
     clean = lambda w_: re.sub(r"[{}\\]", "", w_)
