@@ -1,0 +1,24 @@
+{
+ "source": "v5f5bbd.mp4",
+ "brand": "KT_BREADFILEHL",
+ "test": false,
+ "note": "5 Dec 2026 - re-build of a queued, never-posted clip in the measured health look (factory/HEALTH_LOOK.md). Same words, same edges, same hook. If it fails a gate the queued clip stays.",
+ "replaces": {
+  "WHY-YOUR-BREAD-MIGHT-BE-POISON": "KT_BREADFILE/02_WHY-YOUR-BREAD-MIGHT-BE-POISON_53s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "WHY-YOUR-BREAD-MIGHT-BE-POISON",
+   "in": 463.24,
+   "out": 515.74,
+   "start_words": "Bread in America is poison",
+   "end_words": "I guarantee it's in McDonald's",
+   "hook": [
+    "Why your bread",
+    "might be poison"
+   ],
+   "send": "Someone who just noticed their bread never goes stale sends this to whoever buys the groceries: the two-day test that tells you something's off - the unease of realizing your fresh bread might not be food at all.",
+   "caption": "Kevin Trudeau's simple test for the bread in your kitchen.\n\nHis claim: real bread, the kind made in Italy or France and bought fresh each morning, gets hard within a day. No conditioners, nothing to stop it. If a loaf in your pantry sits soft for days without turning hard as a rock or moldy, he says that's the tell - something in there is keeping it soft that isn't on the label.\n\nHis point isn't about one brand. It's about the whole shelf.\n\nGo press on your bread today. Hard yet, or still soft?\n\n#kevintrudeau #foodtruth #breadtest #wbdaily #labelreading #realfood"
+  }
+ ]
+}

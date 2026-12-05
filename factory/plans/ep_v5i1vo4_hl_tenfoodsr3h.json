@@ -1,0 +1,25 @@
+{
+ "source": "v5i1vo4.mp4",
+ "brand": "KT_TENFOODSR3HHL",
+ "test": false,
+ "note": "5 Dec 2026 - re-build of a queued, never-posted clip in the measured health look (factory/HEALTH_LOOK.md). Same words, same edges, same hook. If it fails a gate the queued clip stays.",
+ "replaces": {
+  "WHY-CORN-IS-MAKING-YOU-FAT": "KT_TENFOODSR3H/01_WHY-CORN-IS-MAKING-YOU-FAT_49s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "WHY-CORN-IS-MAKING-YOU-FAT",
+   "in": 4040.5,
+   "out": 4095.54,
+   "start_words": "Monsanto corn, which is",
+   "end_words": "like being a fat pig",
+   "retry_of": "ep_v5i1vo4_p2/WHY-CORN-IS-MAKING-YOU-FAT",
+   "hook": [
+    "This is why corn",
+    "is making you fat"
+   ],
+   "send": "A parent sends this to another parent filling the pantry - anger at being fed cattle feed labeled as food.",
+   "caption": "Kevin Trudeau says almost all corn today comes from Monsanto's seed - the same corn bred to fatten cattle fast, he says it does the same job in your body.\n\nHe also points to allergic reactions tied to this corn, in varying degrees.\n\nHis practical test: corn syrup solids, high fructose corn syrup, corn starch, corn meal, corn flour - they're all still just corn, wearing a different name on the label.\n\nHis advice: read the ingredient list and watch for any word that still says \"corn.\"\n\nHow many of those words are in your pantry right now?\n\n#kevintrudeau #corn #cornsyrup #labelreading #healthtruth #wbo"
+  }
+ ]
+}

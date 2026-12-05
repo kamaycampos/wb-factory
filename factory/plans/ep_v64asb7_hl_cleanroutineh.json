@@ -1,0 +1,24 @@
+{
+ "source": "v64asb7.mp4",
+ "brand": "KT_CLEANROUTINEHHL",
+ "test": false,
+ "note": "5 Dec 2026 - re-build of a queued, never-posted clip in the measured health look (factory/HEALTH_LOOK.md). Same words, same edges, same hook. If it fails a gate the queued clip stays.",
+ "replaces": {
+  "A-HOT-TUB-BOOSTS-YOUR-ENERGY": "KT_CLEANROUTINEH/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "A-HOT-TUB-BOOSTS-YOUR-ENERGY",
+   "in": 1500.6,
+   "out": 1580.52,
+   "start_words": "They had a hot",
+   "end_words": "going to feel better",
+   "hook": [
+    "The secret to more",
+    "energy is a hot tub"
+   ],
+   "send": "Someone trying to lose weight sends this to a friend who thinks fasting slows your metabolism - the anxiety that it won't work, answered.",
+   "caption": "At the retreat, the hot tub wasn't for relaxing - it ran about 98 to 100 degrees, every day, for close to an hour.\n\nKevin Trudeau's view: the heat tricks the body into keeping its metabolic rate up instead of letting it fall while you aren't eating, and the extra sweating moves more toxins out through the skin.\n\nPair it with an infrared sauna and Kevin Trudeau says the two together get toxins out faster, and you feel better for it.\n\nWould your metabolism hold up if you stopped eating for a week?\n\n#kevintrudeau #hottub #metabolism #wellnesstips #naturalhealth #selfcare"
+  }
+ ]
+}

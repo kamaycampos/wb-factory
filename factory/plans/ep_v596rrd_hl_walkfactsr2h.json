@@ -1,0 +1,25 @@
+{
+ "source": "v596rrd.mp4",
+ "brand": "KT_WALKFACTSR2HHL",
+ "test": false,
+ "note": "5 Dec 2026 - re-build of a queued, never-posted clip in the measured health look (factory/HEALTH_LOOK.md). Same words, same edges, same hook. If it fails a gate the queued clip stays.",
+ "replaces": {
+  "WHAT-WALKING-DOES-TO-YOUR-BODY": "KT_WALKFACTSR2H/01_WHAT-WALKING-DOES-TO-YOUR-BODY_81s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "WHAT-WALKING-DOES-TO-YOUR-BODY",
+   "in": 2326.18,
+   "out": 2407.2,
+   "start_words": "Back in the 70s",
+   "end_words": "and you walk for one hour",
+   "retry_of": "ep_v596rrd/WHAT-WALKING-DOES-TO-YOUR-BODY",
+   "hook": [
+    "The secret to burning",
+    "body fat is walking"
+   ],
+   "send": "Someone who hates the gym sends this to a friend doing daily HIIT for nothing, awe at the simpler answer.",
+   "caption": "Kevin Trudeau asked a question with a surprising answer: what actually gives you a flat stomach - sprints, HIIT, a 30-minute jog?\n\nNone of them, he says. Research from a program called the Neuropsychology of Weight Control found plain walking, done for a full hour, outperforms high-intensity workouts for burning fat and leaning out.\n\nThe hard workouts build your cardio. Walking is what reshapes the body.\n\nCould you fit an hour of walking into tomorrow?\n\n#kevintrudeau #walking #wellness #fatloss #healthhabits #nutritiontips"
+  }
+ ]
+}

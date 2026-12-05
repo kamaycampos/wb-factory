@@ -1,0 +1,25 @@
+{
+ "source": "v5i1vo4.mp4",
+ "brand": "KT_TENFOODSR3HL",
+ "test": false,
+ "note": "5 Dec 2026 - re-build of a queued, never-posted clip in the measured health look (factory/HEALTH_LOOK.md). Same words, same edges, same hook. If it fails a gate the queued clip stays.",
+ "replaces": {
+  "WHY-SOME-SEAFOOD-ISNT-SAFE": "KT_TENFOODSR3/02_WHY-SOME-SEAFOOD-ISNT-SAFE_42s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "WHY-SOME-SEAFOOD-ISNT-SAFE",
+   "in": 4933.8,
+   "out": 4981.38,
+   "start_words": "The red tide would",
+   "end_words": "the flesh was pure",
+   "retry_of": "ep_v5i1vo4_p2/WHY-SOME-SEAFOOD-ISNT-SAFE",
+   "hook": [
+    "Why your shellfish",
+    "could be deadly"
+   ],
+   "send": "A home cook sends this to the family grocery shopper before the next seafood order - anxiety about picking the wrong catch.",
+   "caption": "Kevin Trudeau tells of growing up in Boston, where a red tide would sometimes roll in - an algae bloom that turned the water poisonous.\n\nHis point: shellfish caught then absorbed the toxin and could make you sick, even kill you, while fish with scales and fins stayed safe - haddock, mackerel, cod, flounder.\n\nHis reasoning: scaled, finned fish filter the toxins back out of their flesh. Shellfish, squid, octopus and catfish don't - they're nature's filters, and they keep what they absorb.\n\nIt's the same test behind the old kosher seafood rule.\n\nWould you know which seafood passes it?\n\n#kevintrudeau #shellfish #seafood #foodsafety #healthtruth #wbo"
+  }
+ ]
+}

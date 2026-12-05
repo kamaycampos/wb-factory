@@ -1,0 +1,24 @@
+{
+ "source": "v4n9vuz.mp4",
+ "brand": "KT_FOODRULESHL",
+ "test": false,
+ "note": "5 Dec 2026 - re-build of a queued, never-posted clip in the measured health look (factory/HEALTH_LOOK.md). Same words, same edges, same hook. If it fails a gate the queued clip stays.",
+ "replaces": {
+  "WHY-YOUR-SHELLFISH-MAKES-YOU-SICK": "KT_FOODRULES/02_WHY-YOUR-SHELLFISH-MAKES-YOU-SICK_130s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "WHY-YOUR-SHELLFISH-MAKES-YOU-SICK",
+   "in": 4364.48,
+   "out": 4494.48,
+   "start_words": "More people get sick from eating",
+   "end_words": "and the flesh was pure",
+   "hook": [
+    "Why your shellfish",
+    "makes you sick"
+   ],
+   "send": "A mom sends this to her sister who orders the seafood platter every Friday - anxiety at learning shellfish filter whatever is in the water, toxins included.",
+   "caption": "Kevin Trudeau grew up in Boston eating the Friday fisherman's platter: fried clams, scallops, shrimp, the works.\n\nHis warning years later: shellfish like clams, mussels and lobster are filters. Whatever is in the water, they keep in their flesh, including a toxic algae bloom called red tide. That's one reason, he says, more people get sick from bad shellfish than from any other food group.\n\nHis rule of thumb: stick to fish with scales and fins, like cod, haddock or mackerel. He says they filter the toxins out before the fish ever reaches the plate.\n\nDoes your go-to seafood order pass that test?\n\n#kevintrudeau #shellfish #redtide #seafoodsafety #readthelabel #healthtruth"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "source": "v4wsipz.mp4",
+ "brand": "KT_LUNGCODEHL",
+ "test": false,
+ "note": "5 Dec 2026 - re-build of a queued, never-posted clip in the measured health look (factory/HEALTH_LOOK.md). Same words, same edges, same hook. If it fails a gate the queued clip stays.",
+ "replaces": {
+  "WHY-MOST-PEOPLE-BREATHE-WRONG": "KT_LUNGCODE/01_WHY-MOST-PEOPLE-BREATHE-WRONG_118s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "WHY-MOST-PEOPLE-BREATHE-WRONG",
+   "in": 1185.48,
+   "out": 1309.08,
+   "start_words": "Most people, if they",
+   "end_words": "be breathing all the time",
+   "hook": [
+    "Why your breathing",
+    "starts wrong"
+   ],
+   "send": "Someone who just took a 'deep breath' and felt their chest rise sends this to a friend who breathes the same way - the surprise of learning it's backwards.",
+   "caption": "Kevin Trudeau says most people get it backwards: told to take a deep breath, they lift the chest instead of moving the belly.\n\nHis fix: put your attention two inches below your belly button. On the inhale, let the stomach move out just a little - even an eighth of an inch is enough. Then let the breath continue up into the mid and upper lungs.\n\nHe says this is how a baby breathes naturally, before anyone ever taught it wrong.\n\nWhere did your last breath move first - your chest or your belly?\n\n#kevintrudeau #breathing #diaphragm #breathwork #healthtruth #wbo"
+  }
+ ]
+}

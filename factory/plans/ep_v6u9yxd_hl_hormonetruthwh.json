@@ -1,0 +1,24 @@
+{
+ "source": "v6u9yxd.mp4",
+ "brand": "KT_HORMONETRUTHWHHL",
+ "test": false,
+ "note": "5 Dec 2026 - re-build of a queued, never-posted clip in the measured health look (factory/HEALTH_LOOK.md). Same words, same edges, same hook. If it fails a gate the queued clip stays.",
+ "replaces": {
+  "WHAT-WOMEN-MISTAKE-FOR-ALZHEIMERS": "KT_HORMONETRUTHWH/01_WHAT-WOMEN-MISTAKE-FOR-ALZHEIMERS_41s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "WHAT-WOMEN-MISTAKE-FOR-ALZHEIMERS",
+   "in": 1424.0,
+   "out": 1467.0,
+   "start_words": "Women absolutely need to look",
+   "end_words": "run the proper blood panels",
+   "hook": [
+    "This is why your brain",
+    "keeps forgetting things"
+   ],
+   "send": "A daughter sends this to her mom who's convinced she's getting Alzheimer's - relief and anxiety at once.",
+   "caption": "On The Kevin Trudeau Show, a hormone specialist says women with low testosterone can lose their libido and start forgetting things so badly they wonder if it's early Alzheimer's - when it's actually a hormone problem a basic checkup never catches.\n\nThe reason: a general practitioner visit is often three minutes long, with a basic blood panel that skips testosterone and progesterone entirely.\n\nHis advice for any woman over 30: ask for the full hormone panel, not just the standard bloodwork.\n\nWould you know the difference between a hormone crash and something more serious?\n\n#kevintrudeau #womenshealth #hormonehealth #menopause #testosterone #wbdaily"
+  }
+ ]
+}
