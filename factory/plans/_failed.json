@@ -3802,7 +3802,7 @@
    "plan": "ep_v5ao7jx_p2_r3",
    "source": "v5ao7jx.mp4",
    "brand": "KT_GUTFACTSR3",
-   "tries": 3,
+   "tries": 4,
    "why": [
     "FAIL 01_WHY-SODA-WEAKENS-YOUR-IMMUNE-SYSTEM_58s.mp4: [FAIL] 01_WHY-SODA-WEAKENS-YOUR-IMMUNE-SYSTEM_58s.mp4         20 captions vs the sound  median +0.01s  worst-10% 0.81s  | words captioned 100%"
    ],
@@ -3814,6 +3814,24 @@
    "hook": [
     "This is why you should",
     "avoid soda"
+   ]
+  },
+  "ep_v5ao7jx_r8/WHAT-WATER-DID-FOR-30000-PATIENTS": {
+   "plan": "ep_v5ao7jx_r8",
+   "source": "v5ao7jx.mp4",
+   "brand": "KT_HYDRATEFIXR8",
+   "tries": 3,
+   "why": [
+    "FAIL 02_WHAT-WATER-DID-FOR-30000-PATIENTS_52s.mp4: [FAIL] 02_WHAT-WATER-DID-FOR-30000-PATIENTS_52s.mp4           9 captions vs the sound  median +0.00s  worst-10% 0.55s  | words captioned 101%"
+   ],
+   "slug": "WHAT-WATER-DID-FOR-30000-PATIENTS",
+   "in": 3590.5,
+   "out": 3643.42,
+   "start_words": "Your body is 70% water",
+   "end_words": "most of them were dehydrated",
+   "hook": [
+    "This is why you should",
+    "drink water first"
    ]
   }
  },
@@ -3864,6 +3882,6 @@
   "ep_v5ao7jx_r7": 2,
   "ep_v4ka7rn_p2": 2,
   "ep_v5ao7jx_p2_r2": 2,
-  "ep_v5ao7jx_p2_r3": 2
+  "ep_v5ao7jx_p2_r3": 3
  }
 }
