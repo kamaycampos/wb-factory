@@ -1,0 +1,19 @@
+{"source": "v4rcljt.mp4", "brand": "KT_LABELTIERS", "test": false,
+ "note": "5 Dec 2026 - 'The Devious Tactics of Misleading Advertising | The Kevin Trudeau Show | Ep. 10' (Rumble v4rcljt). Weekly agent, SECOND PASS: new arc from the episode's unused minutes, right after the already-cut WHY-YOUR-FOOD-LABEL-MEANS-NOTHING clip ends at 456s.",
+ "clips": [
+   {"slug": "THE-THREE-LEVELS-OF-ORGANIC", "in": 456.0, "out": 522.0,
+    "start_words": "Did you know that there",
+    "end_words": "call it 100% organic",
+    "hook": ["The secret to reading", "your organic label"],
+    "send": "A shopper sends it to her sister before their next grocery run: the organic label trick that fooled them both.",
+    "caption": "Not all \"organic\" labels mean the same thing. Kevin Trudeau says there are three real levels: \"made with organic ingredients\" can be as little as 1% organic, plain \"organic\" only needs about 30 percent organic - the rest can be synthetic chemicals - and even \"100% organic\" still allows some chemicals.\n\nThe label alone doesn't tell you what's inside. Flip the package and read the ingredient list yourself, every time.\n\nNext time you're at the store, which label are you going to check twice?\n\n#organic #foodlabels #readthelabel #wholefood #cleaneating #kevintrudeau",
+    "trial_hooks": [
+      ["Three organic labels,", "one real meaning"],
+      ["The 'organic' label", "loophole"],
+      ["Organic can still be", "30% chemicals"],
+      ["You're missing the", "second organic tier"],
+      ["The tier most", "shoppers never check"],
+      ["Kevin Trudeau exposes", "the organic trick"],
+      ["100% organic isn't", "100% organic"]
+    ]}
+ ]}

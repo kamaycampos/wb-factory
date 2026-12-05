@@ -1,0 +1,20 @@
+{"source": "v5ao7jx.mp4", "brand": "KT_GUTFACTSR3", "test": false,
+ "note": "5 Dec 2026 - 'Government Censorship & Health Hacks That Will Change Your Life!' (Rumble v5ao7jx). Weekly agent, second chance: new edges, aligned to real caption cue boundaries (median +0.02s drift before).",
+ "clips": [
+   {"slug": "WHY-SODA-WEAKENS-YOUR-IMMUNE-SYSTEM", "in": 3399.90, "out": 3460.58,
+    "start_words": "Carbonation, drinking carbonated anything",
+    "end_words": "away from anything carbonated",
+    "retry_of": "ep_v5ao7jx_p2_r2/WHY-SODA-WEAKENS-YOUR-IMMUNE-SYSTEM",
+    "hook": ["This is why you should", "avoid soda"],
+    "send": "A mom sends it to her soda-drinking husband: the one swap that stops him getting sick every winter.",
+    "caption": "Kevin Trudeau says something as simple as carbonation can work against you. His claim: anything carbonated, even sparkling water, suppresses your immune system and makes it harder for your body to fight off infection - the opposite of what most people assume about a \"bubbly\" drink.\n\nHis fix is just as simple: skip anything carbonated, soda included, and reach for still water instead. No pills, no plan, just one swap at the fridge.\n\nHave you ever noticed feeling run-down after a soda-heavy week?\n\n#immunesystem #soda #cleaneating #waterfirst #healthyhabits #kevintrudeau",
+    "trial_hooks": [
+      ["One habit that", "weakens your immune system"],
+      ["Carbonation: the", "hidden immune drain"],
+      ["Even sparkling water", "suppresses immunity"],
+      ["The fizzy drink", "your body fights off"],
+      ["Kevin Trudeau's own", "no-soda rule"],
+      ["Kevin Trudeau says", "skip anything carbonated"],
+      ["The oddest immune leak:", "bubbles"]
+    ]}
+ ]}
