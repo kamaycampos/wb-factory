@@ -42,6 +42,7 @@
  "ep_v596rrd_wide",
  "ep_v5ao7jx",
  "ep_v5ao7jx_p2",
+ "ep_v5ao7jx_p2_r2",
  "ep_v5ao7jx_r2",
  "ep_v5ao7jx_r3",
  "ep_v5ao7jx_r4",
@@ -226,6 +227,8 @@
  "ep_v71ktjy_p4",
  "ep_v71ktjy_r2",
  "ep_v71ktjy_r3",
+ "ep_wbhealthtest1",
+ "ep_wbhealthtest2",
  "ep_wbwidetest",
  "ep_wbwidetest2",
  "ep_wbwidetest3"
