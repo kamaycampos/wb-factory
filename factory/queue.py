@@ -34,6 +34,8 @@ brands, kinds, report = set(), {}, []
 # If it does not pass, nothing changes. A posted clip is never touched.
 replaces = {}
 carded = set()                                    # clips that got the free-ebook end card (endcard.py)
+built_look = {}                                   # file -> the look that built it (5 Dec 2026)
+LOOK_NOW = ((os.environ.get("KT_LOOK") or "classic") + ("+" + os.environ["KT_HEAD"] if os.environ.get("KT_HEAD") else ""))
 # SECOND CHANCES. 6 Oct 2026: 205 clips planned, 103 queued - and every clip that
 # failed a gate was simply gone, because a plan that yields one clip is "built".
 # Both accounts ran dry. A failed clip is now written here with why it failed,
@@ -144,6 +146,8 @@ for plan, rs in sorted(by_plan.items()):
             if any(f.startswith(b[:-4]) for b in blocked):
                 continue                       # the clip and its sidecar both stay behind
             shutil.copy(os.path.join(root, f"shard-{plan}-{r['shard']}", f), bdir)
+            if f.endswith(".mp4") and "__" not in f and not p.get("test"):
+                built_look[f"{p['brand']}/{f}"] = LOOK_NOW
             if f.endswith(".mp4") and "__" not in f and "cta_kind" in str(passed):
                 slug = next((c for c in passed if f"_{c['slug']}_" in f), {})
                 if slug.get("cta_kind"):
@@ -178,6 +182,8 @@ if brands:
     for c in man["clips"]:
         if kinds.get(c["file"]) and not c.get("posted_at") and not c.get("cta_kind"):
             c["cta_kind"] = kinds[c["file"]]
+        if built_look.get(c["file"]) and not c.get("posted_at"):
+            c["look"] = built_look[c["file"]]      # which look built it (factory/look_check.py compares them)
         if c["file"] in carded and not c.get("posted_at"):
             c["endcard"] = "ebook"                # the poster keeps such a clip out of the TikTok inbox
     for (brand, slug), old_file in replaces.items():
