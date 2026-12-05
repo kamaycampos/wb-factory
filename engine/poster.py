@@ -1278,11 +1278,121 @@ def tiktok_cover_first(path, public_url, clip):
         return path
 
 
+# TIKTOK THROUGH BUFFER (4 Dec 2026). TikTok's own API only drops clips in his drafts (5 a day, he taps
+# each one). Buffer's free plan publishes to TikTok by itself: tested 4 Dec 7:55 pm DC, WB clip "What
+# walking does to your body" went live with no tap (tiktok.com/@wb_organics/video/7715616670273817869).
+# On when TIKTOK_VIA=buffer and the key + channel are set. Any Buffer failure falls back to the drafts,
+# so a clip is never lost. Docs: developers.buffer.com (uploads.buffer.com = tus; createPost shareNow).
+BUFFER_API = "https://api.buffer.com"
+BUFFER_UP = "https://uploads.buffer.com/uploads"
+
+
+def _buffer_gql(key, q, v=None):
+    r = requests.post(BUFFER_API, json={"query": q, "variables": v or {}}, timeout=T,
+                      headers={"Authorization": "Bearer " + key})
+    return _j(r)
+
+
+def _buffer_upload(key, org, path):
+    """Upload a file to Buffer (tus) and return the asset id, or raise."""
+    import base64
+    size = os.path.getsize(path)
+    meta = ",".join(f"{k} {base64.b64encode(v.encode()).decode()}"
+                    for k, v in (("filename", os.path.basename(path)), ("organizationId", org)))
+    head = {"Authorization": "Bearer " + key, "Tus-Resumable": "1.0.0", "Upload-Metadata": meta,
+            "Upload-Length": str(size)}
+    part = 48 * 1024 * 1024
+    if size <= part:                     # one request carries the whole file (Buffer: up to 100 MB)
+        with open(path, "rb") as fh:
+            r = requests.post(BUFFER_UP, data=fh.read(), timeout=T * 8,
+                              headers={**head, "Content-Type": "application/offset+octet-stream"})
+        if r.status_code != 201:
+            raise RuntimeError(f"upload {r.status_code}: {r.text[:160]}")
+        return r.json()["id"]
+    r = requests.post(BUFFER_UP, headers=head, timeout=T)           # bigger: create, then send in parts
+    loc = r.headers.get("Location", "")
+    if r.status_code != 201 or not loc:
+        raise RuntimeError(f"upload create {r.status_code}: {r.text[:160]}")
+    if loc.startswith("/"):
+        loc = "https://uploads.buffer.com" + loc
+    off, last = 0, None
+    with open(path, "rb") as fh:
+        while off < size:
+            blob = fh.read(part)
+            last = requests.patch(loc, data=blob, timeout=T * 8, headers={
+                "Authorization": "Bearer " + key, "Tus-Resumable": "1.0.0", "Upload-Offset": str(off),
+                "Content-Type": "application/offset+octet-stream"})
+            if last.status_code not in (200, 201, 204):
+                raise RuntimeError(f"upload part at {off} {last.status_code}: {last.text[:160]}")
+            off += len(blob)
+    return last.json()["id"]
+
+
+def tiktok_via_buffer(path, caption):
+    """Publish on TikTok through Buffer. Returns ("posted", link), a "processing via Buffer" status, or
+    None when Buffer is off or failed (the caller then sends the clip to the drafts as before)."""
+    if os.environ.get("TIKTOK_VIA", "").lower() != "buffer":
+        return None
+    key, chan, org = (os.environ.get(k, "").strip() for k in ("BUFFER_API_KEY", "BUFFER_TIKTOK_CHANNEL", "BUFFER_ORG_ID"))
+    if not (key and chan and org):
+        print("  buffer: TIKTOK_VIA=buffer but key/channel/org missing - drafts as before", flush=True)
+        return None
+    try:
+        lim = _buffer_gql(key, "query($c:[ChannelId!]!){ dailyPostingLimits(input:{channelIds:$c}){ isAtLimit limit } }",
+                          {"c": [chan]})
+        if any(x.get("isAtLimit") for x in (lim.get("data") or {}).get("dailyPostingLimits") or []):
+            print("  buffer: TikTok daily limit reached on Buffer - drafts as before", flush=True)
+            return None
+        # NEVER TWICE: a clip whose caption opens like one Buffer already sent is that clip (the 4 Dec test
+        # clip was still queued for 5 Dec). Same rule as already_on_instagram.
+        need = (body_lines(caption) or [""])[0][:45].lower()
+        if len(need) >= 12:
+            seen = _buffer_gql(key, """query($o:OrganizationId!,$c:ChannelId!){ posts(first:30, input:{ organizationId:$o
+                   filter:{ channelIds:[$c] } }) { edges { node { status text externalLink } } } }""", {"o": org, "c": chan})
+            for e in ((seen.get("data") or {}).get("posts") or {}).get("edges", []):
+                n = e["node"]
+                if n.get("status") == "sent" and need in (n.get("text") or "").lower():
+                    print("  buffer: already on TikTok - not posting it twice", flush=True)
+                    return "posted", n.get("externalLink") or ""
+        asset = _buffer_upload(key, org, path)
+        r = _buffer_gql(key, """mutation($t:String!,$c:ChannelId!,$a:AssetId!){ createPost(input:{ text:$t channelId:$c
+              schedulingType:automatic mode:shareNow assets:[{ video:{ id:$a metadata:{ thumbnailOffset:1000 } } }] }) {
+              ... on PostActionSuccess { post { id status } } ... on MutationError { message } } }""",
+                        {"t": caption[:2200], "c": chan, "a": asset})
+        post = ((r.get("data") or {}).get("createPost") or {}).get("post")
+        if not post:
+            print(f"  buffer: createPost refused - {str(r)[:200]} - drafts as before", flush=True)
+            return None
+        import time as _t
+        q = """query($o:OrganizationId!,$c:ChannelId!){ posts(first:10, input:{ organizationId:$o
+               filter:{ channelIds:[$c] } }) { edges { node { id status externalLink error { message } } } } }"""
+        deadline = _t.time() + 240
+        while _t.time() < deadline:
+            _t.sleep(15)
+            for e in ((_buffer_gql(key, q, {"o": org, "c": chan}).get("data") or {}).get("posts") or {}).get("edges", []):
+                n = e["node"]
+                if n["id"] != post["id"]:
+                    continue
+                if n["status"] == "sent" and n.get("externalLink"):
+                    return "posted", n["externalLink"]
+                if n["status"] == "error":
+                    msg = ((n.get("error") or {}).get("message") or "")[:140]
+                    print(f"  buffer: TikTok refused it - {msg} - drafts as before", flush=True)
+                    return None
+        return f"processing via Buffer - not confirmed live after 4 min (Buffer post {post['id']})"
+    except Exception as e:
+        print(f"  buffer: {type(e).__name__}: {str(e)[:160]} - drafts as before", flush=True)
+        return None
+
+
 def tiktok(path, caption, public_url, clip=None):
     path = tiktok_cover_first(path, public_url, clip)   # 24 Nov 2026: the TikTok-safe copy (see above)
     if (clip or {}).get("endcard") and not os.path.basename(str(path)).startswith("tt_"):
         # the cut copy failed: the original still ends on the ebook card - never send that to TikTok
         return "not for TikTok - the end card could not be cut off (copy failed)"
+    _bf = tiktok_via_buffer(path, caption)
+    if _bf:
+        return _bf
     (key, secret, refresh), missing = _cfg(
         "TT_CLIENT_KEY", "TT_CLIENT_SECRET", "TT_REFRESH_TOKEN",
         brand=brand_of(clip))

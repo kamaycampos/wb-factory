@@ -67,6 +67,8 @@ def tiktok_failed(status):
         return False
     if s.startswith("not for tiktok"):      # a topic TikTok takes down - see tiktok_avoid.json
         return False
+    if s == "posted":                       # published by itself through Buffer (4 Dec 2026)
+        return False
     return not ("inbox" in s or "processing" in s)
 
 
