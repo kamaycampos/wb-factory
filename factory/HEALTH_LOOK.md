@@ -50,7 +50,16 @@ clips, so they are not health evidence - that is why WB was not switched on 27 N
   look). A look cannot fix those; TikTok is where this is measured.
 - WB's own full-screen sample is 3 posts. The outside evidence is strong; ours is a hint.
 
+## Switched on, verified
+- 4 Dec 10:33 pm DC: repo vars KT_LOOK=cinema + KT_HEAD=health. 9 of the 10 queued never-posted clips re-built
+  in it and took their slots; WHY-MOST-PEOPLE-BREATHE-WRONG failed the caption-sync gate and keeps its wide file.
+- First post: A-HOT-TUB-BOOSTS-YOUR-ENERGY, 5 Dec 8:23 am DC, all 4 platforms. Read back: TikTok 7715809343370808590
+  (served 720x1280 max - TikTok/Buffer's cap, the same as before) and YouTube lz8bJISeV3o (1080x1920), both
+  showing the title boxes and yellow-word captions.
+
 ## The check - 19 Dec 2026
 WB TikTok typical (median) views of health-look clips vs the 14 days before the switch (median ~92-114).
-Also Instagram skip rate (46-47% now) and YouTube views. Better or equal: stays. Worse: delete the
+Also Instagram skip rate (46-47% now), YouTube views, and TikTok AVERAGE WATCH TIME in Buffer Insights
+(publish.buffer.com/insights/6b135d068541f09ecb4da08e; 5 Nov-4 Dec: 15.46 s over 24 posts, 3,866 views; per-post
+watch time is there too). Baseline from look_check.py on 4 Dec: TikTok 222.5, IG 118.5, skip 47.2%, YT 0. Better or equal: stays. Worse: delete the
 repo variable KT_HEAD and set KT_LOOK back to archive (two commands), and the wide look returns.
