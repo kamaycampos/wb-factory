@@ -1,0 +1,53 @@
+{
+ "source": "v71ktjy.mp4",
+ "brand": "KT_HEALTHLOOKA",
+ "test": true,
+ "look": "cinema",
+ "head": "health",
+ "note": "5 Dec 2026 - TEST ONLY: the measured health look (factory/HEALTH_LOOK.md), solo Kevin shot. Never queued.",
+ "clips": [
+  {
+   "slug": "HL-TEST-WHY-YOUR-VITAMIN-STAYS-THE-SAME",
+   "in": 4066.5,
+   "out": 4111.4,
+   "start_words": "Why don't you make",
+   "end_words": "on the planet does this",
+   "hook": [
+    "How to know if",
+    "your vitamin works"
+   ],
+   "send": "A mom sends this to her sister who takes the same vitamin bottle every day, anger at being sold the same pill for years straight.",
+   "caption": "Kevin Trudeau says most supplement companies sell you the exact same pill, every single day, for the rest of your life.\n\nBut you don't eat the same meal for breakfast, lunch and dinner every day. Your body uses different nutrients in different amounts, day to day.\n\nThat's why his own supplement line is built differently: thirty days, thirty different capsule formulas, never repeating the same mix twice.\n\nNext time you pick up a bottle, check it. Does the formula ever change, or is every single pill exactly the same?\n\n#kevintrudeau #supplements #vitaminlabel #healthfacts #wholefoodnutrition #labelreading",
+   "trial_hooks": [
+    [
+     "Thirty days,",
+     "thirty different formulas"
+    ],
+    [
+     "Your vitamin bottle",
+     "never actually changes"
+    ],
+    [
+     "Most pills never",
+     "change at all"
+    ],
+    [
+     "What your vitamins",
+     "are missing"
+    ],
+    [
+     "Kevin Trudeau's pills",
+     "change every day"
+    ],
+    [
+     "Kevin Trudeau built",
+     "a rotating formula"
+    ],
+    [
+     "One bottle,",
+     "thirty formulas inside"
+    ]
+   ]
+  }
+ ]
+}

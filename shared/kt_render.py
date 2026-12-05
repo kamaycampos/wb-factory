@@ -273,6 +273,113 @@ def cinema_label_draw(hook, y=CINEMA_LABEL_Y, upper=True, size=60):
 
 
 
+# --- THE HEALTH LOOK, 5 Dec 2026 (KT_LOOK=cinema + KT_HEAD=health) ----------------------------
+# Kamay, 5 Dec: "the style of WB is not good, it is driving people away ... WE NEED THE BEST STYLE,
+# find it and apply it." MEASURED on TikTok, last 60 posts of the health clip pages that win
+# (factory/HEALTH_LOOK.md): @realbarbaraoneill median 36,150, @healthylivingclips 15,150,
+# @barbaraoneillclip 10,350, @barbaraoneill70 7,156 (best 1.2M), @garybreckashorts 5,750 - and
+# WB 114. Their covers: 53/60, 58/59, 55/60 and 56/59 FULL-SCREEN close-ups of the speaker; ours
+# 57/60 a small wide picture on black with a thin gold serif line nobody can read in the grid.
+# What they share, and what this draws:
+#   - the speaker fills the phone (the tracked 9:16 crop), clean picture: no grade, grain, vignette;
+#   - the health TOPIC as a plain title on his chest, from frame 1 to the end (the cover always
+#     carries it): white rounded boxes, heavy black sans (Brecka, healthylivingclips);
+#   - captions 2-3 words in white capitals with the word he is saying in yellow, under the title.
+HEALTH = CINEMA and os.environ.get("KT_HEAD", "") == "health"
+HEALTH_FONT = os.path.join(_ASSETS, "mont_black.ttf")          # Montserrat Black (OFL)
+HEALTH_CAP_Y = 1400           # caption centre: under his chest, clear of the platforms' bottom text
+HEALTH_TITLE_W = W - 220      # a tall phone and Instagram's grid crop the sides
+
+
+def health_label(lines, path):
+    """The health title: white rounded boxes, Montserrat Black in near-black, as written."""
+    from PIL import Image, ImageDraw, ImageFont
+    font = HEALTH_FONT if os.path.exists(HEALTH_FONT) else FONT
+    text = [l.strip() for l in lines if l.strip()][:3]
+    if len(text) == 1 and len(text[0]) > 20 and " " in text[0]:
+        ws_ = text[0].split()
+        k_ = min(range(1, len(ws_)), key=lambda i: abs(len(" ".join(ws_[:i])) - len(" ".join(ws_[i:]))))
+        text = [" ".join(ws_[:k_]), " ".join(ws_[k_:])]
+    size = 64
+    f = ImageFont.truetype(font, size)
+    while size > 40 and max(f.getlength(t) for t in text) > HEALTH_TITLE_W:
+        size -= 2
+        f = ImageFont.truetype(font, size)
+    padx, pady = 26, 16
+    asc, desc = f.getmetrics()
+    box_h = asc + desc + 2 * pady
+    step = box_h - 10                       # the boxes touch, as TikTok's own text boxes do
+    hgt = step * (len(text) - 1) + box_h + 4
+    img = Image.new("RGBA", (W, hgt), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    for i, t in enumerate(text):
+        wt = f.getlength(t); x = (W - wt) / 2
+        d.rounded_rectangle((x - padx, i * step, x + wt + padx, i * step + box_h), radius=16, fill=(255, 255, 255, 255))
+    for i, t in enumerate(text):
+        d.text(((W - f.getlength(t)) / 2, i * step + pady), t, font=f, fill=(14, 14, 14, 255))
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    img.save(path)
+    return path, W, hgt
+
+
+def health_label_y(src, t_in, label_h):
+    """On his chest, just under the chin, as the winners place it; never over eyes-to-mouth."""
+    hi = HEALTH_CAP_Y - 70 - label_h          # the title ends above the caption line
+    band = face_band(src, t_in)
+    if not band:
+        return max(700, min(900, hi))
+    top, bot = band
+    if bot + 24 <= hi:
+        return int(max(700, bot + 24))
+    core_t, core_b = top + (bot - top) * 0.22, top + (bot - top) * 0.78
+    best, worst = hi, None                    # a tight close-up: the spot that hides the least face
+    for y in range(500, max(501, hi + 1), 10):
+        y2 = y + label_h
+        core = max(0, min(y2, core_b) - max(y, core_t))
+        cost = core * 3 + max(0, min(y2, bot) - max(y, top)) - core - y * 0.01
+        if worst is None or cost < worst:
+            best, worst = y, cost
+    return int(best)
+
+
+def health_ass(words, path, dur=None):
+    """2-3 words at a time, white capitals, the word he is saying in yellow (the winners' captions,
+    kt-machine proven_ass), centred at HEALTH_CAP_Y. Returns (subtitles filter, [(a, b, text)])."""
+    groups = word_groups(words)
+    end_all = dur if dur is not None else (words[-1][1] + 0.6 if words else 0.0)
+    clean = lambda w_: re.sub(r"[{}\\]", "", w_)
+    ev, shown = [], []
+    for gi, g in enumerate(groups):
+        a = max(0.0, words[g[0]][0] - 0.06)
+        nxt = max(0.0, words[groups[gi + 1][0]][0] - 0.06) if gi + 1 < len(groups) else end_all
+        g_end = min(max(words[g[-1]][1] + 0.25, a + 0.3), nxt)
+        if g_end - a < 0.05:
+            continue
+        text = [clean(words[i][2]) for i in g]
+        shown.append((a, g_end, " ".join(text)))
+        for k in range(len(g)):
+            st = a if k == 0 else min(g_end, max(a, words[g[k]][0] - 0.04))
+            en = min(g_end, max(a, words[g[k + 1]][0] - 0.04)) if k + 1 < len(g) else g_end
+            if en - st < 0.03:
+                continue
+            line = " ".join(("{\\c&H00E6FF&}" + t.upper() + "{\\c&HFFFFFF&}") if j == k else t.upper()
+                            for j, t in enumerate(text))
+            _n = len(" ".join(text))
+            _fs = max(44, min(66, int(940 / (0.68 * max(_n, 1)))))
+            ev.append(f"Dialogue: 0,{_ts(st)},{_ts(en)},Hl,,0,0,0,,{{\\an5\\pos({W // 2},{HEALTH_CAP_Y})\\fs{_fs}}}{line}")
+    head = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 2\n\n"
+            "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, "
+            "BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, "
+            "Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
+            "Style: Hl,Montserrat Black,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,"
+            "1,5,2,5,40,40,0,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, "
+            "Effect, Text\n")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    open(path, "w").write(head + "\n".join(ev) + "\n")
+    print(f"      health captions: {len(shown)} captions, the spoken word in yellow")
+    return f"subtitles=filename={path}:fontsdir={_ASSETS}", shown
+
+
 # --- LOOK "archive", 11 Nov 2026 -----------------------------------------------------------
 # Kamay, showing instagram.com/trudeau_files: "the way his clips are placed in the space of the
 # phone ... comfortable to watch and very calling." Measured there and prototyped twice
@@ -2095,6 +2202,9 @@ def render(src, dest, t_in, t_out, hook, cues, cx, apply, zoom=1.0,
     if WORD and words:            # look E: what is burned is the 2-3 word captions, so that is the record
         word_caps, ps = word_ass(words, os.path.join(CARDS, (slug or "clip").replace("/", "_") + ".ass"),
                                  src, t_in, t_out, t_out - t_in)
+    elif HEALTH and words:        # the health look: 2-3 words, spoken word yellow - the record is what is burned
+        word_caps, ps = health_ass(words, os.path.join(CARDS, (slug or "clip").replace("/", "_") + "_health.ass"),
+                                   t_out - t_in)
     # KEEP A RECORD OF WHAT WAS BURNED. 16 Sept 2026: captions drifted up to
     # 9.5s ahead of the speech on seven clips, and nothing could see it - the
     # audio checks listen to the edges and a still frame cannot show timing.
@@ -2198,7 +2308,11 @@ def render(src, dest, t_in, t_out, hook, cues, cx, apply, zoom=1.0,
     # cant see it." The transparency was there to spare his face, and the
     # placement above already does that job. A hook that cannot be read at
     # thumbnail size is not a hook.
-    if CINEMA or WORD:             # the quiet serif label, high, no box (1 Nov 2026); bigger, as written, for E
+    if HEALTH:                     # the health title on his chest, the whole clip (5 Dec 2026)
+        card, _cw, _ch = health_label(hlines, cpath)
+        cy_px = health_label_y(src, t_in, _ch)
+        print(f"      health title at y={cy_px} ({_ch}px high), captions at y={HEALTH_CAP_Y}")
+    elif CINEMA or WORD:           # the quiet serif label, high, no box (1 Nov 2026); bigger, as written, for E
         if CINEMA and os.environ.get("CINEMA_BOX", "on") != "off":
             card, _cw, _ch = box_label(hlines, cpath)
         else:
@@ -2222,7 +2336,7 @@ def render(src, dest, t_in, t_out, hook, cues, cx, apply, zoom=1.0,
     dur = t_out - t_in
     fs = min(FADE_OUT, max(0.35, dur * 0.12))
     room = room_filter(src, t_in, t_out) if apply else ""
-    pre = ",".join([geo] + ([CINEMA_GRADE] if CINEMA else [WORD_GRADE] if WORD else []) + caps)
+    pre = ",".join([geo] + ([] if HEALTH else [CINEMA_GRADE] if CINEMA else [WORD_GRADE] if WORD else []) + caps)
     # THE CINEMATIC OPENER (kt_opener.py, 17 Oct 2026): a 4K shot of the hook's
     # subject for the first seconds, Kevin's voice under it, a low hit, then a
     # crossfade into Kevin. Captions and the hook card ride on top. Off unless the
@@ -2242,10 +2356,11 @@ def render(src, dest, t_in, t_out, hook, cues, cx, apply, zoom=1.0,
           # VERY FIRST PART OF THE CLIP IT CATCHES THE HOOK." TikTok and
           # Instagram both grab a cover from the opening instant, and a card
           # easing in over a quarter of a second is half-there when they do.
-          f"[1:v]format=rgba,"
-          f"fade=out:st={HOOK_SECS - 0.3:.2f}:d=0.3:alpha=1[hk];"
-          f"[bg][hk]overlay=x=(W-w)/2:y={cy_px}:"
-          f"enable='lt(t,{HOOK_SECS})'[vv];" +
+          (f"[1:v]format=rgba[hk];[bg][hk]overlay=x=(W-w)/2:y={cy_px}[vv];" if HEALTH else
+           f"[1:v]format=rgba,"
+           f"fade=out:st={HOOK_SECS - 0.3:.2f}:d=0.3:alpha=1[hk];"
+           f"[bg][hk]overlay=x=(W-w)/2:y={cy_px}:"
+           f"enable='lt(t,{HOOK_SECS})'[vv];") +
           (f"[{4 if opener else 2}:v]setpts=PTS-STARTPTS+{lab['t'][0]:.3f}/TB[lb];"
            f"[vv][lb]overlay=x=(W-w)/2:y={lab['y']}:eof_action=pass[vl];[vl]" if lab else "[vv]") +
           f"fade=t=out:st={dur - fs:.2f}:d={fs:.2f}[v];"
@@ -2259,7 +2374,7 @@ def render(src, dest, t_in, t_out, hook, cues, cx, apply, zoom=1.0,
     vf = ["-filter_complex", fc, "-map", "[v]", "-map", "[a]"]
     cmd = [FFMPEG, "-y", "-loglevel", "error", "-ss", f"{t_in:.2f}",
            "-t", f"{t_out - t_in:.2f}", "-i", src,
-           "-loop", "1", "-framerate", "30", "-t", f"{(dur if arch else HOOK_SECS):.2f}",
+           "-loop", "1", "-framerate", "30", "-t", f"{(dur if (arch or HEALTH) else HOOK_SECS):.2f}",
            "-i", card, *extra,
            *(["-framerate", "30", "-i", lab["pattern"]] if lab else []),
            *vf, "-c:v", "libx264", "-preset", "medium", "-crf", "17",
@@ -2291,7 +2406,7 @@ def render(src, dest, t_in, t_out, hook, cues, cx, apply, zoom=1.0,
     # so any clip already under 60 seconds got no cover at all and YouTube picked
     # its own frame - which is the exact problem covers exist to solve. Yaren's
     # 50-second clip was the one that exposed it.
-    thumb(dest, prefer=main_person(shots), card=None if arch else (card, cy_px))
+    thumb(dest, prefer=main_person(shots), card=None if (arch or HEALTH) else (card, cy_px))
     # THE DESIGNED COVER (13 Nov 2026, Kamay: "the thumbnails going out posting are with the
     # background black ... make a profesional thumbnails" from Kevin as he looks in the clip).
     # Built from the clean SOURCE frame by kt_cover; it replaces __thumb.jpg (YouTube) and adds
@@ -2400,6 +2515,24 @@ def render(src, dest, t_in, t_out, hook, cues, cx, apply, zoom=1.0,
                 yfc = (f"[0:v]{ygeo}[yb];[1:v]format=rgba[hk];[yb][hk]overlay=0:0,"
                        + ",".join(ycaps
                                   + [f"fade=t=out:st={yd - yfs:.2f}:d={yfs:.2f}"]) + "[v]")
+                ycmd = [FFMPEG, "-y", "-loglevel", "error", "-ss", f"{ys:.2f}",
+                        "-t", f"{yd:.2f}", "-i", src,
+                        "-loop", "1", "-framerate", "30", "-t", f"{yd:.2f}", "-i", ycard,
+                        "-filter_complex", yfc, "-map", "[v]", "-map", "0:a",
+                        "-af", f"{room}afade=t=out:st={yd - yfs:.2f}:d={yfs:.2f}",
+                        "-c:v", "libx264", "-preset", "medium", "-crf", "17",
+                        "-maxrate", "12000k", "-bufsize", "24000k",
+                        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+                        "-movflags", "+faststart", yt_path(dest)]
+            if HEALTH and not opener:
+                # THE SAME HEALTH LOOK on this window's own clock: title the whole cut, its own captions.
+                yd = ye - ys
+                yhc = [health_ass(ywords, os.path.join(CARDS, (slug or "clip").replace("/", "_") + "_yt_health.ass"),
+                                  yd)[0]] if ywords else cinema_caption_chain(yps, HEALTH_CAP_Y)
+                ycard, _ycw, _ych = health_label(_yl, cpath[:-4] + "_yt.png")
+                ycy = health_label_y(src, ys, _ych)
+                yfc = (f"[0:v]{ygeo}," + ",".join(yhc) + f"[yb];[1:v]format=rgba[hk];"
+                       f"[yb][hk]overlay=x=(W-w)/2:y={ycy},fade=t=out:st={yd - yfs:.2f}:d={yfs:.2f}[v]")
                 ycmd = [FFMPEG, "-y", "-loglevel", "error", "-ss", f"{ys:.2f}",
                         "-t", f"{yd:.2f}", "-i", src,
                         "-loop", "1", "-framerate", "30", "-t", f"{yd:.2f}", "-i", ycard,

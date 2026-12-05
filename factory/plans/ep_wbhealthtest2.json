@@ -1,0 +1,37 @@
+{
+ "source": "v6u9yxd.mp4",
+ "brand": "KT_HEALTHLOOKB",
+ "test": true,
+ "look": "cinema",
+ "head": "health",
+ "note": "5 Dec 2026 - TEST ONLY: the measured health look, second source. Never queued.",
+ "clips": [
+  {
+   "slug": "HL-TEST-WHAT-WOMEN-MISTAKE-FOR-ALZHEIMERS",
+   "in": 1424.0,
+   "out": 1467.0,
+   "start_words": "Women absolutely need to look",
+   "end_words": "run the proper blood panels",
+   "hook": [
+    "This is why your brain",
+    "keeps forgetting things"
+   ],
+   "send": "A daughter sends this to her mom who's convinced she's getting Alzheimer's - relief and anxiety at once.",
+   "caption": "On The Kevin Trudeau Show, a hormone specialist says women with low testosterone can lose their libido and start forgetting things so badly they wonder if it's early Alzheimer's - when it's actually a hormone problem a basic checkup never catches.\n\nThe reason: a general practitioner visit is often three minutes long, with a basic blood panel that skips testosterone and progesterone entirely.\n\nHis advice for any woman over 30: ask for the full hormone panel, not just the standard bloodwork.\n\nWould you know the difference between a hormone crash and something more serious?\n\n#kevintrudeau #womenshealth #hormonehealth #menopause #testosterone #wbdaily"
+  },
+  {
+   "slug": "HL-TEST-WHY-YOUR-DOCTOR-SKIPS-TESTS",
+   "in": 490.88,
+   "out": 566.08,
+   "start_words": "What I do a lot",
+   "end_words": "however they want it",
+   "hook": [
+    "Why your doctor",
+    "skips tests"
+   ],
+   "caption": "Kevin Trudeau's guest, health coach Dylan Giamelli, says most doctors run the basics and stop there - because a deeper panel can get flagged by your insurance company if it's ordered too often.\n\nHis point: you don't have to wait on a standard checkup to find out what's really going on. An independent panel can look at things a basic visit skips, like heavy metal and micronutrient levels.\n\nHis warning: labs change where the \"normal\" range sits, so a result that reads as fine on paper can still mean something is off underneath.\n\nComment HEALTH and we'll send you what a real health panel checks that a standard one skips.\n\n#kevintrudeau #bloodwork #healthtruth #wbdaily #readthelabel #naturalhealth",
+   "cta_kind": "offer",
+   "send": "A friend who keeps being told 'your labs are normal' gets this from someone who worries for them - anxiety that the test that would find it was never ordered."
+  }
+ ]
+}

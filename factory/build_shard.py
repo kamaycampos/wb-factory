@@ -20,6 +20,8 @@ p = json.load(open(os.path.join(R.PLANS, f"{plan}.json")))
 # A TEST PLAN MAY PREVIEW A LOOK before the repo switches to it ("look": "word", 3 Nov 2026).
 if p.get("look") and p.get("test"):
     os.environ["KT_LOOK"] = p["look"]
+if p.get("head") and p.get("test"):                # the same for the headline dress (KT_HEAD=health, 5 Dec 2026)
+    os.environ["KT_HEAD"] = p["head"]
 key = f"{plan}__s{shard}"
 # "v<clip>_<first>" = a TRIAL VARIANT shard (shard.py): VSIZE hook variants of one clip, nothing else.
 vshard = shard.startswith("v")
