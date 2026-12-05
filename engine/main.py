@@ -272,6 +272,23 @@ def plan(man):
         if c.get("done") or c.get("scheduled_at") or c.get("posted_at"):
             continue
         pool.setdefault(poster.account_key(brand_of(c)), []).append(i)
+    # A SCHEDULED CLIP WITH NO ASK (4 Dec 2026, same fix as kt 2c67380d). A clip that got its slot from a
+    # rebuild (factory/queue.py) never passed the keyword step below. Give it its word before it posts.
+    for c in man["clips"]:
+        if c.get("scheduled_at") and not c.get("posted_at") and not c.get("posting") \
+                and not any((c.get("status") or {}).values()) and not c.get("cta_keyword"):
+            kws = poster.keywords_for(brand_of(c))
+            if not kws:
+                continue
+            c["cta_keyword"] = (poster.keyword_for_clip(c, kws, None)
+                                if poster.cred_prefix(brand_of(c)) in poster.FALLBACK_BRANDS else kws[0])
+            _eb = poster.ebook_offer(poster.brand_offers(brand_of(c)), c.get("caption") or "")
+            if _eb and _eb.get("keyword"):
+                c["cta_keyword"] = _eb["keyword"]
+            if not c.get("cta_kind"):
+                c["cta_kind"] = "offer"
+            if c.get("cta_variant") is None:
+                c["cta_variant"] = 0
     if not pool:
         return 0
 
