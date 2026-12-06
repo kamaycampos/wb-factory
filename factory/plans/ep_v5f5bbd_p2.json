@@ -1,0 +1,47 @@
+{
+ "source": "v5f5bbd.mp4",
+ "brand": "KT_WOUNDFIX",
+ "test": false,
+ "note": "6 Dec 2026 - 'How You're Being Systematically Poisoned & How To Stop It!' (Rumble v5f5bbd). Weekly agent, second pass: new arcs from the unused minutes.",
+ "clips": [
+  {
+   "slug": "THE-5X-FASTER-WOUND-FIX",
+   "in": 1233.0,
+   "out": 1384.0,
+   "start_words": "I was at a cigar lounge",
+   "end_words": "if you use Bassetracin or Neosporin",
+   "hook": ["Never ignore a doctor's", "unofficial fix"],
+   "trial_hooks": [
+    ["5 times faster", "than store-bought ointment"],
+    ["Neosporin's label", "hides a slower fix"],
+    ["A surgeon secretly", "used honey instead"],
+    ["Your cabinet", "is missing this jar"],
+    ["Kevin cut his thumb", "then skipped Neosporin"],
+    ["Kevin Trudeau's doctor", "broke the rule"],
+    ["A doctor risked", "her license here"]
+   ],
+   "send": "A parent sends this to their partner - awe that a surgeon privately admitted the cabinet staple might not be the fastest fix.",
+   "caption": "Kevin Trudeau cut his thumb open at a cigar lounge and rushed to the ER. The surgeon numbed it, cleaned it up, and sent him home with Neosporin. Kevin asked about Manuka honey instead - and she quietly admitted she'd use it herself, she just can't say so as a doctor. He switched to Manuka honey that night. A week later the cut was gone. Keep a jar of real Manuka honey in the cabinet next to the first-aid kit - it may work faster than what's already in there.\n\n#kevintrudeau #manukahoney #naturalremedy #firstaid #healthfacts #kevintrudeaushow"
+  },
+  {
+   "slug": "THE-RED-DYE-KID-TEST",
+   "in": 1699.0,
+   "out": 1774.0,
+   "start_words": "California could ban additives",
+   "end_words": "become possessed by the devil",
+   "hook": ["Never feed kids", "red food dye"],
+   "send": "A mom sends this to the dad doing the grocery run - anger that something this common is still on the shelf.",
+   "caption": "Kevin Trudeau points to an old clip: calm, happy kids get one drop of food dye on the tongue. Within minutes the room changes - fidgeting, shouting, kids who were fine a moment before. California lawmakers have now voted to ban some of these same additives in kids' snacks, pointing to the link with behavior. Read the ingredient panel before the kid does - artificial dyes are often the first thing listed after sugar.\n\n#kevintrudeau #fooddye #readthelabel #kidshealth #foodadditives #cleaneating"
+  },
+  {
+   "slug": "THE-PROCESSED-FOOD-FLIP-FLOP",
+   "in": 1626.0,
+   "out": 1667.0,
+   "start_words": "ultra-processed foods causes cancer",
+   "end_words": "Eat the Fruit Loops",
+   "hook": ["This is why you", "doubt processed food"],
+   "send": "A friend sends this to the group chat after seeing 'healthy' snacks in the pantry - anger that the industry calls this food good for you.",
+   "caption": "A pile of new research ties ultra-processed food to depression, weight gain, high blood pressure, poor sleep, dementia, hair loss, eczema and psoriasis. Kevin Trudeau says the food industry panicked - then found a dietitian willing to go on record calling ultra-processed food 'good for you.' One article admitted the truth before the damage-control machine kicked in. Read the ingredient list before you believe the headline, not after.\n\n#kevintrudeau #ultraprocessedfood #readthelabel #foodindustry #realfood #healthfacts"
+  }
+ ]
+}
