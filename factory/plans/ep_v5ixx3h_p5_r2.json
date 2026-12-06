@@ -1,0 +1,16 @@
+{"source": "v5ixx3h.mp4", "brand": "KT_FOODPROOFR2", "test": false,
+ "note": "6 Dec 2026 - second chance (PLANNING.md step 2c) of 'How Your Nutritional Supplements Are Harming You' (Rumble v5ixx3h). WHAT-YOUR-FOOD-SCIENCE-CANT-EXPLAIN failed: plan ended 'it's a whole food concentrate', the build's own word-level check heard 'it a whole food concentration' - an ASR mismatch on that exact phrase. Moved the end one sentence earlier, to the clean payoff already complete on its own (science hasn't discovered the nutrients food has), clear of the unstable tail.",
+ "clips": [{"slug": "WHAT-YOUR-FOOD-SCIENCE-CANT-EXPLAIN", "in": 2982.0, "out": 3058.0,
+            "start_words": "When you take food", "end_words": "food that you absolutely need",
+            "retry_of": "ep_v5ixx3h_p5/WHAT-YOUR-FOOD-SCIENCE-CANT-EXPLAIN",
+            "hook": ["Why your vitamin", "can't replace food"],
+            "trial_hooks": [["Science can't explain", "30% of food"],
+                             ["The lab test", "misses real food"],
+                             ["Vitamins can't replace", "whole food"],
+                             ["What your vitamin", "never replaces"],
+                             ["Kevin Trudeau's test", "beat the lab"],
+                             ["Kevin Trudeau says", "science missed this"],
+                             ["Your body needs", "nutrients unnamed"]],
+            "send": "Someone sends this to a friend who swears by their synthetic multivitamin - doubt, and curiosity about what a lab-made pill can't actually replace.",
+            "caption": "On The Kevin Trudeau Show, Kevin Trudeau explains why he trusts whole-food supplements over synthetic ones.\n\nHis claim: when scientists analyze a vegetable like broccoli or a carrot, about 30% of what's in it still doesn't match anything in their database. They know it's there. They just haven't identified it yet.\n\nKevin Trudeau's view: a synthetic vitamin can only replace what's already been identified, never the 30% that hasn't been.\n\nNext time you read a supplement label, ask whether it came from real food or a lab.\n\n#kevintrudeau #wholefood #nutrition #supplements #labelreading #wbdaily"}
+ ]}

@@ -1,0 +1,16 @@
+{"source": "v5ixx3h.mp4", "brand": "KT_VITAMINGAPR2", "test": false,
+ "note": "6 Dec 2026 - second chance (PLANNING.md step 2c) of 'How Your Nutritional Supplements Are Harming You' (Rumble v5ixx3h). WHAT-YOUR-VITAMINS-ARE-MISSING failed with 'captions vs the sound ... UNCAPTIONED SPEECH' around a short line 31s into the old clip. Moved the start forward to the next clean sentence boundary ('You're just deficient in calcium...'), which re-times every caption after it; the end (a working payoff already) is unchanged.",
+ "clips": [{"slug": "WHAT-YOUR-VITAMINS-ARE-MISSING", "in": 2689.0, "out": 2761.0,
+            "start_words": "You're just deficient in calcium", "end_words": "will give you the minerals you need",
+            "retry_of": "ep_v5ixx3h_p6/WHAT-YOUR-VITAMINS-ARE-MISSING",
+            "hook": ["Why your vitamin alone", "isn't enough"],
+            "trial_hooks": [["3 minerals you're", "probably missing"],
+                             ["Your daily vitamin", "is the problem"],
+                             ["One vitamin can't", "cover your gaps"],
+                             ["What your vitamin", "routine never changes"],
+                             ["Kevin Trudeau's fix", "for real deficiency"],
+                             ["Kevin Trudeau says", "vary your vitamins"],
+                             ["Your body craves", "variety, not repeats"]],
+            "send": "A friend who takes a daily multivitamin and still feels off gets sent this, the relief of an explanation that isn't 'take more pills.'",
+            "caption": "On The Kevin Trudeau Show, Kevin Trudeau reframes what a supplement is actually for: the word itself means \"in addition to,\" not instead of.\n\nHis view: most people take the same vitamin, every single day, for years, and the body isn't built to pull the exact same nutrients from the exact same source nonstop.\n\nHis fix: whole-food supplements, mixed up and varied day to day, in different combinations and proportions, the same way a real diet naturally varies.\n\nDoes your supplement routine ever actually change?\n\n#kevintrudeau #supplements #wholefood #vitamins #nutrition #wbdaily"}
+ ]}

@@ -1,0 +1,16 @@
+{"source": "v4ka7rn.mp4", "brand": "KT_PAINTRUTHR2", "test": false,
+ "note": "6 Dec 2026 - second chance (PLANNING.md step 2c) of 'Kevin Trudeau discusses buying organic creates a healthy you' (Rumble v4ka7rn). WHY-YOUR-PAIN-IS-A-TOXIN-PROBLEM failed with 'no clip came out of the render' - a pipeline failure, not a content or edge problem (tries 1). Re-queued unchanged.",
+ "clips": [{"slug": "WHY-YOUR-PAIN-IS-A-TOXIN-PROBLEM", "in": 1431.0, "out": 1477.0,
+            "start_words": "The answer is real simple", "end_words": "Only health benefits",
+            "retry_of": "ep_v4ka7rn_p2/WHY-YOUR-PAIN-IS-A-TOXIN-PROBLEM",
+            "hook": ["Why your ache is", "a toxin"],
+            "trial_hooks": [["One cause behind", "every daily ache"],
+                             ["Your medicine cabinet", "isn't the answer"],
+                             ["Your ache isn't", "an aspirin shortage"],
+                             ["What your pain", "is really asking"],
+                             ["Kevin Trudeau's answer", "diet, not pills"],
+                             ["Kevin Trudeau says", "toxins cause aches"],
+                             ["Your body isn't", "short on aspirin"]],
+            "send": "A friend sends this to whoever just took their third aspirin this week: relief at hearing the ache might be a deficiency, not a mystery, mixed with mild anger at being handed a bottle instead of an answer.",
+            "caption": "Kevin Trudeau's blunt read on the medicine cabinet: a headache, joint pain, even high blood pressure aren't a sign your body is short on aspirin.\n\nHis claim: those everyday aches often trace back to nutritional deficiencies and toxins built up in the body - not a shortage of aspirin or ibuprofen.\n\nHis point: masking the ache was never the same as fixing the cause. Address the real deficiency, and the ache has less reason to keep coming back.\n\nHis approach: look at diet and nutrient intake first, before reaching for the bottle out of habit.\n\nWhat's one ache you've never actually asked \"why\" about?\n\n#kevintrudeau #naturalhealth #nutrition #wellness #guthealth #wbdaily"}
+ ]}
