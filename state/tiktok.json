@@ -1,17 +1,17 @@
 {
- "at": "2026-12-06T02:56",
+ "at": "2026-12-06T08:07",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 105,
+  "follower_count": 110,
   "following_count": 4,
-  "likes_count": 1150,
+  "likes_count": 1153,
   "video_count": 120
  },
  "videos": {
   "KT_JUICERULEHHL/01_THE-SHAKE-RAISING-YOUR-BLOOD-PRESSURE_97s.mp4": {
    "id": "7716010615629827342",
-   "view_count": 12,
-   "like_count": 2,
+   "view_count": 37,
+   "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7716010615629827342?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,17 +20,17 @@
   },
   "KT_CLEANROUTINEHHL/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4": {
    "id": "7715809343370808590",
-   "view_count": 413,
-   "like_count": 32,
+   "view_count": 457,
+   "like_count": 34,
    "comment_count": 0,
-   "share_count": 4,
+   "share_count": 7,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7715809343370808590?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 73,
    "posted": "2026-12-05T13:21"
   },
   "KT_ALLNATURAL/01_WHY-YOUR-FOOD-LABEL-MEANS-NOTHING_59s.mp4": {
    "id": "7715623727643282702",
-   "view_count": 117,
+   "view_count": 119,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -40,7 +40,7 @@
   },
   "KT_WALKFACTSR2HHL/01_WHAT-WALKING-DOES-TO-YOUR-BODY_81s.mp4": {
    "id": "7715616670273817869",
-   "view_count": 41,
+   "view_count": 42,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -60,7 +60,7 @@
   },
   "KT_GUTFACTS/01_WHY-YOUR-COFFEE-HURTS-GOOD-BACTERIA_111s.mp4": {
    "id": "7715517648343239949",
-   "view_count": 77,
+   "view_count": 78,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 1,
@@ -80,7 +80,7 @@
   },
   "KT_LUNGCODEH/01_THIS-BREATH-STOPS-A-CRAVING_54s.mp4": {
    "id": "7715283365510794509",
-   "view_count": 34,
+   "view_count": 35,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -150,7 +150,7 @@
   },
   "KT_HYDRATEFIXR6/02_WHAT-WATER-DID-FOR-30000-PATIENTS_49s.mp4": {
    "id": "7714537961391492365",
-   "view_count": 376,
+   "view_count": 377,
    "like_count": 29,
    "comment_count": 4,
    "share_count": 12,
@@ -200,7 +200,7 @@
   },
   "KT_REALFAST/01_WHY-YOUR-JUICE-ISNT-REALLY-FASTING_82s.mp4": {
    "id": "7713988880734735647",
-   "view_count": 287,
+   "view_count": 288,
    "like_count": 20,
    "comment_count": 2,
    "share_count": 4,
@@ -250,7 +250,7 @@
   },
   "KT_HORMONEFACTS/02_WHY-GRASS-FED-BEEF-RAISES-TESTOSTERONE_100s.mp4": {
    "id": "7713560270236372255",
-   "view_count": 271,
+   "view_count": 272,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 1,
@@ -680,7 +680,7 @@
   },
   "KT_RIGHTFILE/02_THE-FAKE-ORGANIC-OIL-TRICK_38s.mp4": {
    "id": "7706651903396023582",
-   "view_count": 154,
+   "view_count": 155,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -840,7 +840,7 @@
   },
   "KT_BODYLOAD/01_LEAD-PASSES-FROM-MOM-TO-BABY_58s.mp4": {
    "id": "7704482703030160671",
-   "view_count": 154,
+   "view_count": 155,
    "like_count": 6,
    "comment_count": 0,
    "share_count": 0,
@@ -860,7 +860,7 @@
   },
   "KT_BODYLOAD/02_WHY-DETOX-TAKES-YEARS-NOT-DAYS_44s.mp4": {
    "id": "7704285340235812110",
-   "view_count": 321,
+   "view_count": 323,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
@@ -1000,7 +1000,7 @@
   },
   "KT_NUTRIENTFIX/02_WHATS-STEALING-YOUR-SLEEP_66s.mp4": {
    "id": "7700398011343555853",
-   "view_count": 442,
+   "view_count": 443,
    "like_count": 29,
    "comment_count": 1,
    "share_count": 5,
