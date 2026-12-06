@@ -1189,6 +1189,9 @@ ENDCARD_SECS = 3.5   # factory/endcard.py SECS: the free-ebook card closing a ca
 # THE COVER IS ON FRAMES 0-1 (5 Dec 2026): Buffer posted with thumbnailOffset 1000 ms, a frame one second
 # in, so the designed cover never became the TikTok thumbnail. A copy with the cover painted on frames 0-1 is
 # listed here and posts with the thumbnail at 40 ms (frame 1 of 30 fps); any other clip keeps 1000 ms.
+# MEASURED 6 Dec 2026: Buffer's thumbnailOffset is in SECONDS, not ms. The first post at 40 got a frame
+# ~40 s in (TikTok 7715996075978411295), while frame 0 of that video is the cover. So painted copies post
+# with offset 0 (the cover).
 COVER_PAINTED = set()
 
 
@@ -1382,7 +1385,7 @@ def tiktok_via_buffer(path, caption):
         r = _buffer_gql(key, """mutation($t:String!,$c:ChannelId!,$a:AssetId!){ createPost(input:{ text:$t channelId:$c
               schedulingType:automatic mode:shareNow assets:[{ video:{ id:$a metadata:{ thumbnailOffset:__OFF__ } } }] }) {
               ... on PostActionSuccess { post { id status } } ... on MutationError { message } } }""".replace(
-                            "__OFF__", "40" if path in COVER_PAINTED else "1000"),
+                            "__OFF__", "0" if path in COVER_PAINTED else "1000"),
                         {"t": caption[:2200], "c": chan, "a": asset})
         post = ((r.get("data") or {}).get("createPost") or {}).get("post")
         if not post:
