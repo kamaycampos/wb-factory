@@ -105,3 +105,29 @@ for m in ("blue_reels_play_count", "post_impressions_unique"):
     v = [x[m] for x in rows if isinstance(x.get(m), (int, float))]
     if v:
         print(f"  {m}: n={len(v)} median={statistics.median(v)} max={max(v)} zeros={v.count(0)}")
+
+# POST TEST (6 Dec 2026, after the app went Live): proves the Reels upload route still works
+# WITHOUT publishing anything - a 3-second black clip is uploaded as a DRAFT, then deleted.
+if os.environ.get("FB_POST_TEST") == "1":
+    import subprocess
+    import time
+    print("\n== POST TEST (draft, deleted after) ==")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "color=c=black:s=1080x1920:d=3",
+                    "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-shortest",
+                    "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "t.mp4"], check=True)
+    s = requests.post(f"{G}/{page}/video_reels", data={"upload_phase": "start", "access_token": tok}, timeout=T).json()
+    vid, up = s.get("video_id"), s.get("upload_url")
+    print("  start:", "ok" if vid else err(s))
+    if vid:
+        with open("t.mp4", "rb") as fh:
+            u = requests.post(up, data=fh, timeout=120, headers={
+                "Authorization": f"OAuth {tok}", "offset": "0",
+                "file_size": str(os.path.getsize("t.mp4")), "Content-Type": "application/octet-stream"})
+        print("  upload:", u.status_code, "ok" if u.ok else str(u.text)[:150])
+        f = requests.post(f"{G}/{page}/video_reels", timeout=T, data={
+            "access_token": tok, "video_id": vid, "upload_phase": "finish",
+            "video_state": "DRAFT", "description": "test"}).json()
+        print("  finish (DRAFT):", "ok" if f.get("success") else err(f) or str(f)[:150])
+        time.sleep(10)
+        d = requests.delete(f"{G}/{vid}", params={"access_token": tok}, timeout=T).json()
+        print("  deleted:", "ok" if d.get("success") else err(d) or str(d)[:150])

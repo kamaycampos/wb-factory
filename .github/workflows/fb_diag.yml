@@ -7,6 +7,9 @@ on:
       n:
         description: how many recent reels
         default: "40"
+      post_test:
+        description: "1 = upload a 3 s DRAFT reel and delete it (proves posting works)"
+        default: "0"
 permissions:
   contents: read
 jobs:
@@ -16,6 +19,7 @@ jobs:
       FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
       FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
       FB_DIAG_N: ${{ inputs.n }}
+      FB_POST_TEST: ${{ inputs.post_test }}
     steps:
       - uses: actions/checkout@v4
       - run: pip install requests -q
