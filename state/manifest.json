@@ -4785,14 +4785,28 @@
    "caption": "Kevin Trudeau tells of growing up in Boston, where a red tide would sometimes roll in - an algae bloom that turned the water poisonous.\n\nHis point: shellfish caught then absorbed the toxin and could make you sick, even kill you, while fish with scales and fins stayed safe - haddock, mackerel, cod, flounder.\n\nHis reasoning: scaled, finned fish filter the toxins back out of their flesh. Shellfish, squid, octopus and catfish don't - they're nature's filters, and they keep what they absorb.\n\nIt's the same test behind the old kosher seafood rule.\n\nWould you know which seafood passes it?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #shellfish #seafood #foodsafety #healthtruth #wbo",
    "hook": "Why your shellfish could be deadly",
    "bytes": 31054216,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "not for TikTok - pork / kosher (state/tiktok_avoid.json)"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-06T08:15",
    "cta_keyword": "HEALTH",
    "cta_kind": "question",
-   "cta_variant": 2
+   "cta_variant": 2,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1841203180491723/",
+    "instagram": "https://www.instagram.com/reel/Dgm8NzWTM5N/",
+    "youtube": "https://youtube.com/shorts/SXS4SeI_DvU"
+   },
+   "caption_at_post": "Kevin Trudeau tells of growing up in Boston, where a red tide would sometimes roll in - an algae bloom that turned the water poisonous.\n\nHis point: shellfish caught then absorbed the toxin and could make you sick, even kill you, while fish with scales and fins stayed safe - haddock, mackerel, cod, flounder.\n\nHis reasoning: scaled, finned fish filter the toxins back out of their flesh. Shellfish, squid, octopus and catfish don't - they're nature's filters, and they keep what they absorb.\n\nIt's the same test behind the old kosher seafood rule.\n\nWould you know which seafood passes it?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #shellfish #seafood #foodsafety #healthtruth #wbo",
+   "posted_at": "2026-12-06T08:18"
   },
   {
    "file": "KT_WALKFACTSR2HHL/01_WHAT-WALKING-DOES-TO-YOUR-BODY_81s.mp4",
