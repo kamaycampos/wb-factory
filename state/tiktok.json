@@ -1,26 +1,36 @@
 {
- "at": "2026-12-05T21:58",
+ "at": "2026-12-06T02:56",
  "account": "wb_organics",
  "profile": {
   "follower_count": 105,
   "following_count": 4,
-  "likes_count": 1145,
-  "video_count": 119
+  "likes_count": 1150,
+  "video_count": 120
  },
  "videos": {
+  "KT_JUICERULEHHL/01_THE-SHAKE-RAISING-YOUR-BLOOD-PRESSURE_97s.mp4": {
+   "id": "7716010615629827342",
+   "view_count": 12,
+   "like_count": 2,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7716010615629827342?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 96,
+   "posted": "2026-12-06T02:22"
+  },
   "KT_CLEANROUTINEHHL/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4": {
    "id": "7715809343370808590",
-   "view_count": 370,
-   "like_count": 29,
+   "view_count": 413,
+   "like_count": 32,
    "comment_count": 0,
-   "share_count": 3,
+   "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7715809343370808590?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 73,
    "posted": "2026-12-05T13:21"
   },
   "KT_ALLNATURAL/01_WHY-YOUR-FOOD-LABEL-MEANS-NOTHING_59s.mp4": {
    "id": "7715623727643282702",
-   "view_count": 111,
+   "view_count": 117,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -40,7 +50,7 @@
   },
   "KT_CLEANROUTINE/01_5-MINUTES-MOVES-YOUR-TOXINS-OUT_45s.mp4": {
    "id": "7715603524477881613",
-   "view_count": 123,
+   "view_count": 126,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -150,7 +160,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 127,
+   "view_count": 129,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -480,7 +490,7 @@
   },
   "KT_SLEEPFILEWO/02_THE-CHEMICALS-IN-YOUR-LAUNDRY-SOAP_56s.mp4": {
    "id": "7709335804014775566",
-   "view_count": 331,
+   "view_count": 332,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 1,
@@ -720,7 +730,7 @@
   },
   "KT_SCIENCESAYS/02_THE-DYE-BANNED-EVERYWHERE-BUT-HERE_31s.mp4": {
    "id": "7706144930657324318",
-   "view_count": 302,
+   "view_count": 303,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
