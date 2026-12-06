@@ -215,7 +215,12 @@ def facebook_comments(page, tok):
     out, errs = [], []
     for v in reels:
         got = {}
-        for fields in ("id,message,created_time,from", "id,message,created_time"):
+        # WHO ALREADY ANSWERED (6 Dec 2026, ported from kt 68b98af5): each Facebook comment brings its replies,
+        # so a comment the Page already answered (Meta's own rule, or a person) is never DMed again - same
+        # rule as Instagram here (any reply by the account).
+        for fields in ("id,message,created_time,from,comments.limit(25){from}",
+                       "id,message,created_time,comments.limit(25){from}",
+                       "id,message,created_time"):
             try:
                 cs = _get(f"{G}/{v['id']}/comments", {"fields": fields, "limit": 50, "filter": "stream",
                                                       "access_token": tok}).get("data", [])
@@ -226,6 +231,8 @@ def facebook_comments(page, tok):
                 if c["id"] not in got:
                     got[c["id"]] = (c["id"], c.get("message", ""), c["created_time"], v["id"],
                                     (c.get("from") or {}).get("id", ""), set())
+                got[c["id"]][5].update({(r.get("from") or {}).get("id", "")
+                                        for r in (c.get("comments") or {}).get("data", [])} - {""})
         out += list(got.values())
     if errs and not out and len(errs) >= 2 * len(reels):
         raise errs[0]                    # nothing readable at all: the key, not one reel
@@ -385,6 +392,12 @@ def run(dry=False):
                 # pass stops, every waiting comment stays unanswered-and-unseen, and the next pass
                 # (15 s later) carries on. Nobody is dropped for asking at a busy moment.
                 _es = str(e).lower()
+                # META'S RULE GOT THERE FIRST (6 Dec 2026, kt 68b98af5): one private reply per comment - a refusal
+                # because it was already answered means handled, no retry, no public reply on top.
+                if "already" in _es and ("repl" in _es or "sent" in _es):
+                    d["seen"][cid] = now.isoformat()
+                    tally["already answered"] += 1
+                    continue
                 if any(k in _es for k in ("rate limit", "too many", "limit reached", "(#4)", "(#17)", "(#32)", "(#613)",
                                           "80002", "80006", "reduce the amount")):
                     d["seen"].pop(cid, None)
