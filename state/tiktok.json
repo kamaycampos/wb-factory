@@ -1,16 +1,36 @@
 {
- "at": "2026-12-06T14:16",
+ "at": "2026-12-06T19:56",
  "account": "wb_organics",
  "profile": {
+  "likes_count": 1160,
+  "video_count": 122,
   "follower_count": 110,
-  "following_count": 4,
-  "likes_count": 1153,
-  "video_count": 120
+  "following_count": 4
  },
  "videos": {
+  "KT_TENFOODSR3HHL/01_WHY-CORN-IS-MAKING-YOU-FAT_49s.mp4": {
+   "id": "7716272742009490701",
+   "view_count": 116,
+   "like_count": 3,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7716272742009490701?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 49,
+   "posted": "2026-12-06T19:19"
+  },
+  "KT_LUNGCODE/01_WHY-MOST-PEOPLE-BREATHE-WRONG_118s.mp4": {
+   "id": "7716242722188692749",
+   "view_count": 49,
+   "like_count": 4,
+   "comment_count": 0,
+   "share_count": 1,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7716242722188692749?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 118,
+   "posted": "2026-12-06T17:22"
+  },
   "KT_JUICERULEHHL/01_THE-SHAKE-RAISING-YOUR-BLOOD-PRESSURE_97s.mp4": {
    "id": "7716010615629827342",
-   "view_count": 42,
+   "view_count": 43,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -20,7 +40,7 @@
   },
   "KT_CLEANROUTINEHHL/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4": {
    "id": "7715809343370808590",
-   "view_count": 481,
+   "view_count": 512,
    "like_count": 34,
    "comment_count": 0,
    "share_count": 7,
@@ -60,7 +80,7 @@
   },
   "KT_GUTFACTS/01_WHY-YOUR-COFFEE-HURTS-GOOD-BACTERIA_111s.mp4": {
    "id": "7715517648343239949",
-   "view_count": 79,
+   "view_count": 80,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 1,
@@ -90,7 +110,7 @@
   },
   "KT_JUICERULE/02_2-HABITS-FOR-YOUR-BLOOD-PRESSURE_66s.mp4": {
    "id": "7715242557734669598",
-   "view_count": 25,
+   "view_count": 28,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -150,7 +170,7 @@
   },
   "KT_HYDRATEFIXR6/02_WHAT-WATER-DID-FOR-30000-PATIENTS_49s.mp4": {
    "id": "7714537961391492365",
-   "view_count": 378,
+   "view_count": 379,
    "like_count": 29,
    "comment_count": 4,
    "share_count": 12,
@@ -690,7 +710,7 @@
   },
   "KT_FASTTRUTH/02_HE-SURVIVED-12-DAYS-NO-WATER_128s.mp4": {
    "id": "7706587048601308447",
-   "view_count": 292,
+   "view_count": 293,
    "like_count": 7,
    "comment_count": 2,
    "share_count": 1,
