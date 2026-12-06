@@ -3,11 +3,6 @@
  "seen": {},
  "errors": [
   {
-   "at": "2026-12-06T01:31:17.425052+00:00",
-   "platform": "facebook",
-   "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-  },
-  {
    "at": "2026-12-06T01:33:28.059617+00:00",
    "platform": "facebook",
    "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
@@ -149,6 +144,11 @@
   },
   {
    "at": "2026-12-06T02:35:39.425649+00:00",
+   "platform": "facebook",
+   "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+  },
+  {
+   "at": "2026-12-06T02:38:13.119969+00:00",
    "platform": "facebook",
    "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
   }
