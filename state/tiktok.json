@@ -1,11 +1,11 @@
 {
- "at": "2026-12-06T08:07",
+ "at": "2026-12-06T08:36",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 110,
-  "following_count": 4,
   "likes_count": 1153,
-  "video_count": 120
+  "video_count": 120,
+  "follower_count": 110,
+  "following_count": 4
  },
  "videos": {
   "KT_JUICERULEHHL/01_THE-SHAKE-RAISING-YOUR-BLOOD-PRESSURE_97s.mp4": {
@@ -20,7 +20,7 @@
   },
   "KT_CLEANROUTINEHHL/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4": {
    "id": "7715809343370808590",
-   "view_count": 457,
+   "view_count": 458,
    "like_count": 34,
    "comment_count": 0,
    "share_count": 7,
