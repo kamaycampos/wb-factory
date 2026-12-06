@@ -131,6 +131,11 @@
    "at": "2026-12-06T01:06:56.266360+00:00",
    "platform": "facebook",
    "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+  },
+  {
+   "at": "2026-12-06T01:09:07.157216+00:00",
+   "platform": "facebook",
+   "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
   }
  ],
  "withheld": {}
