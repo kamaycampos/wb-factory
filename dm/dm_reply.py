@@ -343,10 +343,15 @@ def run(dry=False):
                 # replied to the comment"). It tells the viewer to check their messages -
                 # a DM from a page they don't follow lands in Requests - and other viewers
                 # see that commenting works. Never fatal: the DM is what matters.
-                if platform == "instagram" and os.environ.get("DM_PUBLIC_REPLY", "on") != "off":
+                # FACEBOOK TOO (6 Dec 2026, Kamay: "should it comment back to who ever comments a key
+                # word?"). On Facebook the answer is a comment under theirs (/{id}/comments), and the DM
+                # lands in Messenger's Message requests, so the reply says where to look.
+                if os.environ.get("DM_PUBLIC_REPLY", "on") != "off":
+                    fb = platform == "facebook"
                     try:
-                        r = requests.post(f"{G}/{cid}/replies", timeout=T, params={
-                            "message": os.environ.get("DM_PUBLIC_TEXT") or "Just sent it to you - check your messages \U0001F4E9",
+                        r = requests.post(f"{G}/{cid}/{'comments' if fb else 'replies'}", timeout=T, params={
+                            "message": (os.environ.get("DM_PUBLIC_TEXT_FB") or "Just sent it to you - check your Messenger (Message requests) \U0001F4E9")
+                            if fb else (os.environ.get("DM_PUBLIC_TEXT") or "Just sent it to you - check your messages \U0001F4E9"),
                             "access_token": tok})
                         rec["public_reply"] = "ok" if r.ok and "id" in (r.json() or {}) else (r.json() or {}).get("error", {}).get("message", "")[:120]
                     except Exception as e:
@@ -371,7 +376,19 @@ def run(dry=False):
                     blocked = True
                     print(f"{platform}: Meta's sending limit reached - waiting ({e})")
                     continue
-                if "permission" in str(e).lower() or "(#230)" in str(e) or "(#10)" in str(e):
+                # ONE COMMENTER MUST NOT BLOCK FACEBOOK FOR EVERYONE (6 Dec 2026). When <BRAND>_FB_DM=on
+                # (set only once the Page key is proven to carry pages_messaging), a permission error on
+                # Facebook is about THIS commenter (a Page commenting as itself, a profile that refuses
+                # messages) and would stop every pass at the same comment forever. Three strikes, then it
+                # is dropped like any failed send. Without the 'on', a missing key still waits for everyone.
+                _perm = "permission" in str(e).lower() or "(#230)" in str(e) or "(#10)" in str(e)
+                if (_perm and platform == "facebook"
+                        and os.environ.get((BRAND.rstrip('_') or 'KT') + '_FB_DM', '').lower() == 'on'):
+                    pt = d.setdefault("perm_tries", {})
+                    pt[cid] = pt.get(cid, 0) + 1
+                    if pt[cid] >= 3:
+                        _perm = False
+                if _perm:
                     d["seen"].pop(cid, None)
                     tally["waiting for permission"] += 1
                     blocked = True
