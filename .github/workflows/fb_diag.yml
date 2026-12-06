@@ -22,5 +22,5 @@ jobs:
       FB_POST_TEST: ${{ inputs.post_test }}
     steps:
       - uses: actions/checkout@v4
-      - run: pip install requests -q
+      - run: pip install requests -q && (test "$FB_POST_TEST" != 1 || sudo apt-get install -y -qq ffmpeg >/dev/null)
       - run: python fb_diag.py
