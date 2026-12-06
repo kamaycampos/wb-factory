@@ -3869,6 +3869,24 @@
     "Why your vitamin alone",
     "isn't enough"
    ]
+  },
+  "ep_v4ka7rn_p2_r2/WHY-YOUR-PAIN-IS-A-TOXIN-PROBLEM": {
+   "plan": "ep_v4ka7rn_p2_r2",
+   "source": "v4ka7rn.mp4",
+   "brand": "KT_PAINTRUTHR2",
+   "tries": 2,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "WHY-YOUR-PAIN-IS-A-TOXIN-PROBLEM",
+   "in": 1431.0,
+   "out": 1477.0,
+   "start_words": "The answer is real simple",
+   "end_words": "Only health benefits",
+   "hook": [
+    "Why your ache is",
+    "a toxin"
+   ]
   }
  },
  "attempts": {
@@ -3919,6 +3937,6 @@
   "ep_v4ka7rn_p2": 2,
   "ep_v5ao7jx_p2_r2": 2,
   "ep_v5ao7jx_p2_r3": 3,
-  "ep_v4ka7rn_p2_r2": 1
+  "ep_v4ka7rn_p2_r2": 2
  }
 }
