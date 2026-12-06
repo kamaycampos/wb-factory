@@ -1,16 +1,16 @@
 {
- "at": "2026-12-06T08:36",
+ "at": "2026-12-06T14:16",
  "account": "wb_organics",
  "profile": {
-  "likes_count": 1153,
-  "video_count": 120,
   "follower_count": 110,
-  "following_count": 4
+  "following_count": 4,
+  "likes_count": 1153,
+  "video_count": 120
  },
  "videos": {
   "KT_JUICERULEHHL/01_THE-SHAKE-RAISING-YOUR-BLOOD-PRESSURE_97s.mp4": {
    "id": "7716010615629827342",
-   "view_count": 37,
+   "view_count": 42,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -20,7 +20,7 @@
   },
   "KT_CLEANROUTINEHHL/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4": {
    "id": "7715809343370808590",
-   "view_count": 458,
+   "view_count": 481,
    "like_count": 34,
    "comment_count": 0,
    "share_count": 7,
@@ -60,7 +60,7 @@
   },
   "KT_GUTFACTS/01_WHY-YOUR-COFFEE-HURTS-GOOD-BACTERIA_111s.mp4": {
    "id": "7715517648343239949",
-   "view_count": 78,
+   "view_count": 79,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 1,
@@ -110,7 +110,7 @@
   },
   "KT_CORNTRUTH/01_THE-CORN-THAT-FATTENS-YOU_43s.mp4": {
    "id": "7715122716113669390",
-   "view_count": 34,
+   "view_count": 35,
    "like_count": 1,
    "comment_count": 2,
    "share_count": 0,
@@ -150,7 +150,7 @@
   },
   "KT_HYDRATEFIXR6/02_WHAT-WATER-DID-FOR-30000-PATIENTS_49s.mp4": {
    "id": "7714537961391492365",
-   "view_count": 377,
+   "view_count": 378,
    "like_count": 29,
    "comment_count": 4,
    "share_count": 12,
@@ -1010,7 +1010,7 @@
   },
   "KT_PRESSURER2/01_WHY-YOUR-VEGAN-FOOD-ISNT-HEALTHY_42s.mp4": {
    "id": "7699647861083966734",
-   "view_count": 467,
+   "view_count": 468,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
