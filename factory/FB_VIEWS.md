@@ -82,3 +82,14 @@ None of this matters until the reels are visible; measure first, then change cap
 ## Check after the switch
 Re-read the WB reels tab: plays on the 159 old reels and on each new reel at +24 h. Plays > 0 from strangers on new
 reels = cause confirmed [Certain]. Baseline to beat: KT hand-posted median 216, WB hand-posted Oct 2-261.
+
+## DONE 6 Dec ~03:20 UTC (Kamay: "Yes, switch to Live")
+- App KT_Student settings: privacy-policy + data-deletion URL `https://kamaycampos.github.io/kt-machine/privacy.html`
+  (new page, kt `d33d0c2d`), category "Negocios y paginas". Then Publicar -> **"Tu app se publico correctamente"**;
+  dashboard now says **"Modo: Publicada"** [Certain, read in Chrome].
+- Right after: `check_keys` WB (run 47603040634) + KT (47603043235) reach all their accounts as before [Certain].
+  **WB Reels upload proven in Live**: fb_diag post test (run 47603300990) = start ok, upload 200, finish as DRAFT ok,
+  draft deleted [Certain] - nothing visible was posted. The "Guessing" risk (WB key breaking in Live) did not happen.
+- Undo if ever needed: developers.facebook.com -> KT_Student -> Publicar -> "Anular publicacion".
+- **Check:** scheduled task `wb-fb-live-check` (Mon 7 Dec 8 pm DC) re-reads WB + KT reel plays; new machine reels
+  with plays well above 1 = cause CONFIRMED.
