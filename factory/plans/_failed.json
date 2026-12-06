@@ -3833,6 +3833,42 @@
     "This is why you should",
     "drink water first"
    ]
+  },
+  "ep_v5ixx3h_p5_r2/WHAT-YOUR-FOOD-SCIENCE-CANT-EXPLAIN": {
+   "plan": "ep_v5ixx3h_p5_r2",
+   "source": "v5ixx3h.mp4",
+   "brand": "KT_FOODPROOFR2",
+   "tries": 3,
+   "why": [
+    "NOT QUEUED** `01_WHAT-YOUR-FOOD-SCIENCE-CANT-EXPLAIN_75s.mp4` - word repeated after one: \"any herb any\""
+   ],
+   "slug": "WHAT-YOUR-FOOD-SCIENCE-CANT-EXPLAIN",
+   "in": 2982.0,
+   "out": 3058.0,
+   "start_words": "When you take food",
+   "end_words": "food that you absolutely need",
+   "hook": [
+    "Why your vitamin",
+    "can't replace food"
+   ]
+  },
+  "ep_v5ixx3h_p6_r2/WHAT-YOUR-VITAMINS-ARE-MISSING": {
+   "plan": "ep_v5ixx3h_p6_r2",
+   "source": "v5ixx3h.mp4",
+   "brand": "KT_VITAMINGAPR2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_WHAT-YOUR-VITAMINS-ARE-MISSING_72s.mp4` - sentence starts with no stop: \"some The\""
+   ],
+   "slug": "WHAT-YOUR-VITAMINS-ARE-MISSING",
+   "in": 2689.0,
+   "out": 2761.0,
+   "start_words": "You're just deficient in calcium",
+   "end_words": "will give you the minerals you need",
+   "hook": [
+    "Why your vitamin alone",
+    "isn't enough"
+   ]
   }
  },
  "attempts": {
@@ -3882,6 +3918,7 @@
   "ep_v5ao7jx_r7": 2,
   "ep_v4ka7rn_p2": 2,
   "ep_v5ao7jx_p2_r2": 2,
-  "ep_v5ao7jx_p2_r3": 3
+  "ep_v5ao7jx_p2_r3": 3,
+  "ep_v4ka7rn_p2_r2": 1
  }
 }

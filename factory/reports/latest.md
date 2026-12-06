@@ -1,40 +1,36 @@
-## ep_v5ao7jx_p2_r3: 0 of 1 clip(s) passed every gate
+## ep_v4ka7rn_p2_r2: 0 of 1 clip(s) passed every gate
+
+## ep_v5ixx3h_p5_r2: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-05 17:04
-ep_v5ao7jx_p2_r3__s0 (KT_GUTFACTSR3): 1 of 1 passed pre-render gates
+## 2026-12-06 15:56
+  note KT_FOODPROOFR2/WHAT-YOUR-FOOD-SCIENCE-CANT-EXPLAIN: end snapped 3058.59 -> 3057.81s (after 'food that you absolutely need')
+  note KT_FOODPROOFR2/WHAT-YOUR-FOOD-SCIENCE-CANT-EXPLAIN: ending kept on the planner's words 'food that you absolutely need' (cuts mid-sentence)
+ep_v5ixx3h_p5_r2__s0 (KT_FOODPROOFR2): 1 of 1 passed pre-render gates
 
-RENDER ep_v5ao7jx_p2_r3__s0
-  WARP 01_WHY-SODA-WEAKENS-YOUR-IMMUNE-SYSTEM_58s.mp4: KENS-YOUR-IMMUNE-SYSTEM_58s.mp4         19 captions vs the sound  median +0.06s  worst-10% 1.35s  | words captioned 100% - re-timing each caption once
-  FAIL 01_WHY-SODA-WEAKENS-YOUR-IMMUNE-SYSTEM_58s.mp4: [FAIL] 01_WHY-SODA-WEAKENS-YOUR-IMMUNE-SYSTEM_58s.mp4         20 captions vs the sound  median +0.01s  worst-10% 0.81s  | words captioned 100%
+RENDER ep_v5ixx3h_p5_r2__s0
+  PASS 01_WHAT-YOUR-FOOD-SCIENCE-CANT-EXPLAIN_75s.mp4  01_WHAT-YOUR-FOOD-SCIENCE-CANT-EXPLAIN_75s.mp4         17 captions vs the sound  median +0
+       FIRST 5s : When you take food, let's take broccoli or carrots or any type of vegetables, | LAST  8s : It hasn't discovered the nutrients that are in food that you absolutely need.
+TEST MODE - passing clips NOT uploaded or queued: KT_FOODPROOFR2
+  test clip kept in previews: TEST_KT_FOODPROOFR2--01_WHAT-YOUR-FOOD-SCIENCE-CANT-EXPLAIN_75s.mp4
 
 
-- **RETIRED** after 3 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+- **NOT QUEUED** `01_WHAT-YOUR-FOOD-SCIENCE-CANT-EXPLAIN_75s.mp4` - word repeated after one: "any herb any"
 
-## ep_v5ao7jx_r8: 1 of 2 clip(s) passed every gate
+## ep_v5ixx3h_p6_r2: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-05 17:44
-  note KT_HYDRATEFIXR8/THE-SWEETENER-RULE-YOURE-GETTING-WRONG: end snapped 3348.99 -> 3348.62s (after 'Those are your best sweeteners')
-  note KT_HYDRATEFIXR8/WHAT-WATER-DID-FOR-30000-PATIENTS: end snapped 3644.12 -> 3644.00s (after 'most of them were dehydrated')
-ep_v5ao7jx_r8__s0 (KT_HYDRATEFIXR8): 2 of 2 passed pre-render gates
+## 2026-12-06 15:57
+ep_v5ixx3h_p6_r2__s0 (KT_VITAMINGAPR2): 1 of 1 passed pre-render gates
 
-RENDER ep_v5ao7jx_r8__s0
-  WARP 01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4: R-RULE-YOURE-GETTING-WRONG_113s.mp4     35 captions vs the sound  median +0.14s  worst-10% 0.64s  | words captioned 100% - re-timing each caption once
-  PASS 01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4  01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4     35 captions vs the sound  median +0
-       FIRST 5s : Look, ten people. | LAST  8s : Is it sugar, ideally? Honey and organic beet sugar. Those are your best sweeteners.
-  WARP 02_WHAT-WATER-DID-FOR-30000-PATIENTS_52s.mp4: DID-FOR-30000-PATIENTS_52s.mp4           8 captions vs the sound  median +0.19s  worst-10% 0.54s  | words captioned 101% - re-timing each caption once
-  FAIL 02_WHAT-WATER-DID-FOR-30000-PATIENTS_52s.mp4: [FAIL] 02_WHAT-WATER-DID-FOR-30000-PATIENTS_52s.mp4           9 captions vs the sound  median +0.00s  worst-10% 0.55s  | words captioned 101%
-TEST MODE - passing clips NOT uploaded or queued: KT_HYDRATEFIXR8
-  test clip kept in previews: TEST_KT_HYDRATEFIXR8--01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4
+RENDER ep_v5ixx3h_p6_r2__s0
+  PASS 01_WHAT-YOUR-VITAMINS-ARE-MISSING_72s.mp4  01_WHAT-YOUR-VITAMINS-ARE-MISSING_72s.mp4              16 captions vs the sound  median +0
+       FIRST 5s : You are just deficient in calcium, magnesium, minerals, | LAST  8s : It makes different amounts, and it makes an enormous, enormous difference. Whole Foods will give you the minerals you need.
+TEST MODE - passing clips NOT uploaded or queued: KT_VITAMINGAPR2
+  test clip kept in previews: TEST_KT_VITAMINGAPR2--01_WHAT-YOUR-VITAMINS-ARE-MISSING_72s.mp4
 
+
+- **NOT QUEUED** `01_WHAT-YOUR-VITAMINS-ARE-MISSING_72s.mp4` - sentence starts with no stop: "some The"
 
 ## UPLOAD
-1 clip(s) to add:
-   KT_HYDRATEFIXR8/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4  (92 MB)
-      + 01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s__story.mp4
-      + 01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s__yt59.mp4
-   added KT_HYDRATEFIXR8/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4  (release media)
-
-manifest now holds 187 clips
-commit and push state/manifest.json to let the machine see them
+nothing new to add
