@@ -3887,6 +3887,60 @@
     "Why your ache is",
     "a toxin"
    ]
+  },
+  "ep_v5f5bbd_p2/THE-5X-FASTER-WOUND-FIX": {
+   "plan": "ep_v5f5bbd_p2",
+   "source": "v5f5bbd.mp4",
+   "brand": "KT_WOUNDFIX",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-5X-FASTER-WOUND-FIX_152s.mp4: ends off the planned words: plan ends 'if you use Bassetracin or Neosporin', clip ends 'if you used bassetre sinard neosporin'"
+   ],
+   "slug": "THE-5X-FASTER-WOUND-FIX",
+   "in": 1233.0,
+   "out": 1384.0,
+   "start_words": "I was at a cigar lounge",
+   "end_words": "if you use Bassetracin or Neosporin",
+   "hook": [
+    "Never ignore a doctor's",
+    "unofficial fix"
+   ]
+  },
+  "ep_v5f5bbd_p2/THE-RED-DYE-KID-TEST": {
+   "plan": "ep_v5f5bbd_p2",
+   "source": "v5f5bbd.mp4",
+   "brand": "KT_WOUNDFIX",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_THE-RED-DYE-KID-TEST_75s.mp4` - stray full stop: \"cool. we're\""
+   ],
+   "slug": "THE-RED-DYE-KID-TEST",
+   "in": 1699.0,
+   "out": 1774.0,
+   "start_words": "California could ban additives",
+   "end_words": "become possessed by the devil",
+   "hook": [
+    "Never feed kids",
+    "red food dye"
+   ]
+  },
+  "ep_v5jqctd_p2/THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER": {
+   "plan": "ep_v5jqctd_p2",
+   "source": "v5jqctd.mp4",
+   "brand": "KT_MILKSECRET",
+   "tries": 1,
+   "why": [
+    "drop KT_MILKSECRET/THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER: hook - 816px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER",
+   "in": 3189.0,
+   "out": 3251.0,
+   "start_words": "Arm positions commonly used",
+   "end_words": "need high blood pressure medication",
+   "hook": [
+    "Never trust",
+    "your blood pressure reading"
+   ]
   }
  },
  "attempts": {

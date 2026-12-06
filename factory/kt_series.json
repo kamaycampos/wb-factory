@@ -3285,7 +3285,8 @@
      "Why your breathing",
      "starts wrong"
     ],
-    "caption": "Kevin Trudeau says most people get it backwards: told to take a deep breath, they lift the chest instead of moving the belly.\n\nHis fix: put your attention two inches below your belly button. On the inhale, let the stomach move out just a little - even an eighth of an inch is enough. Then let the breath continue up into the mid and upper lungs.\n\nHe says this is how a baby breathes naturally, before anyone ever taught it wrong.\n\nWhere did your last breath move first - your chest or your belly?\n\n#kevintrudeau #breathing #diaphragm #breathwork #healthtruth #wbo"
+    "caption": "Kevin Trudeau says most people get it backwards: told to take a deep breath, they lift the chest instead of moving the belly.\n\nHis fix: put your attention two inches below your belly button. On the inhale, let the stomach move out just a little - even an eighth of an inch is enough. Then let the breath continue up into the mid and upper lungs.\n\nHe says this is how a baby breathes naturally, before anyone ever taught it wrong.\n\nWhere did your last breath move first - your chest or your belly?\n\n#kevintrudeau #breathing #diaphragm #breathwork #healthtruth #wbo",
+    "locked": true
    },
    {
     "slug": "THIS-BREATH-STOPS-A-CRAVING",
@@ -3708,5 +3709,66 @@
   "brand": "KT_VITAMINGAPR2",
   "note": "6 Dec 2026 - second chance (PLANNING.md step 2c) of 'How Your Nutritional Supplements Are Harming You' (Rumble v5ixx3h). WHAT-YOUR-VITAMINS-ARE-MISSING failed with 'captions vs the sound ... UNCAPTIONED SPEECH' around a short line 31s into the old clip. Moved the start forward to the next clean sentence boundary ('You're just deficient in calcium...'), which re-times every caption after it; the end (a working payoff already) is unchanged.",
   "clips": []
+ },
+ "ep_v58xdrp_p4": {
+  "source": "v58xdrp.mp4",
+  "brand": "KT_PROCESSEDLIST",
+  "note": "6 Dec 2026 - 'How Governments & Regulatory Agencies Conspire to Harm Your Health' (Rumble v58xdrp). Weekly agent, second pass: one new arc from the unused minutes.",
+  "clips": [
+   {
+    "slug": "THE-LONG-LIST-ULTRA-PROCESSED-FOOD-CAUSES",
+    "in": 3188.32,
+    "out": 3229.0,
+    "hook": [
+     "Never ignore",
+     "this food's long list"
+    ],
+    "caption": "A 30-year Harvard study links ultra-processed food to a long list most people never connect to what's on their plate: weight gain, high blood pressure, sleep apnea, eczema and acne. Kevin Trudeau says most of what fills an American cart now falls into that category. The fix isn't perfection - it's reading past the front of the package before it goes in the cart, one swap at a time.\n\n#kevintrudeau #ultraprocessedfood #readthelabel #healthfacts #foodfacts #kevintrudeaushow"
+   }
+  ]
+ },
+ "ep_v5f5bbd_p2": {
+  "source": "v5f5bbd.mp4",
+  "brand": "KT_WOUNDFIX",
+  "note": "6 Dec 2026 - 'How You're Being Systematically Poisoned & How To Stop It!' (Rumble v5f5bbd). Weekly agent, second pass: new arcs from the unused minutes.",
+  "clips": [
+   {
+    "slug": "THE-PROCESSED-FOOD-FLIP-FLOP",
+    "in": 1626.3,
+    "out": 1669.53,
+    "hook": [
+     "This is why you",
+     "doubt processed food"
+    ],
+    "caption": "A pile of new research ties ultra-processed food to depression, weight gain, high blood pressure, poor sleep, dementia, hair loss, eczema and psoriasis. Kevin Trudeau says the food industry panicked - then found a dietitian willing to go on record calling ultra-processed food 'good for you.' One article admitted the truth before the damage-control machine kicked in. Read the ingredient list before you believe the headline, not after.\n\n#kevintrudeau #ultraprocessedfood #readthelabel #foodindustry #realfood #healthfacts"
+   }
+  ]
+ },
+ "ep_v5jqctd_p2": {
+  "source": "v5jqctd.mp4",
+  "brand": "KT_MILKSECRET",
+  "note": "6 Dec 2026 - 'The Shocking Truth About Cholesterol' (Rumble v5jqctd). Weekly agent, second pass: new arcs from the unused minutes.",
+  "clips": [
+   {
+    "slug": "WHY-MILK-GOT-A-SHELF-LIFE",
+    "in": 1338.46,
+    "out": 1476.15,
+    "hook": [
+     "Never buy",
+     "homogenized milk again"
+    ],
+    "caption": "Milk used to come from a milkman because raw milk only lasted about 48 hours before it soured. One company figured out a fix: break every fat molecule down to the same tiny size so nothing can separate or spoil. They called it homogenization - 'homo' for same. It gave milk a three-week shelf life. Kevin Trudeau says that same broken-down fat is what nature never intended you to drink, and he names it as one of three things behind artery damage. Check the label for 'cream top' or 'non-homogenized' next time you're at the store.\n\n#kevintrudeau #rawmilk #readthelabel #hearthealth #dairyfacts #kevintrudeaushow"
+   },
+   {
+    "slug": "DOES-THE-PILL-STOP-THE-ATTACK",
+    "in": 504.7,
+    "out": 592.15,
+    "hook": [
+     "Never trust",
+     "a cholesterol drug blindly"
+    ],
+    "caption": "Kevin Trudeau says the real question about cholesterol drugs isn't whether they lower your numbers - it's whether they lower your risk of a heart attack. He points to data showing the drugs reduce cholesterol but not the odds of a heart attack or stroke, while loading the liver with extra work: weight gain, hormone swings, and a hit to one of the body's hardest-working organs. Ask about the second question, not just the first, before you start anything long-term.\n\n#kevintrudeau #cholesterol #hearthealth #liverhealth #askquestions #kevintrudeaushow"
+   }
+  ]
  }
 }
