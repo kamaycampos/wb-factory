@@ -41,6 +41,10 @@ for f in ("fan_count", "followers_count", "category", "is_published", "verificat
     d = get(page, fields=f)
     print(f"  {f:42} {err(d) or json.dumps(d.get(f))}")
 
+dt = get("debug_token", input_token=tok).get("data", {})
+print(f"  {'key app_id / app / type':42} {dt.get('app_id')} / {dt.get('application')} / {dt.get('type')}")
+print("  (an app in Development mode shows its posts ONLY to people with a role on the app - see FB_VIEWS.md)")
+
 print("\n== PAGE INSIGHTS (28 days unless said) ==")
 for m, period in (("page_impressions_unique", "days_28"), ("page_impressions", "days_28"),
                   ("page_impressions_organic_unique_v2", "days_28"),
