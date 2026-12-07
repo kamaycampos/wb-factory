@@ -1,19 +1,19 @@
 {
- "at": "2026-12-07T07:17",
+ "at": "2026-12-07T08:54",
  "account": "wb_organics",
  "profile": {
-  "likes_count": 1183,
-  "video_count": 124,
   "follower_count": 114,
-  "following_count": 4
+  "following_count": 4,
+  "likes_count": 1184,
+  "video_count": 124
  },
  "videos": {
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 217,
-   "like_count": 12,
+   "view_count": 239,
+   "like_count": 13,
    "comment_count": 0,
-   "share_count": 2,
+   "share_count": 3,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7716366290532732173?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 138,
    "posted": "2026-12-07T01:22"
@@ -60,7 +60,7 @@
   },
   "KT_CLEANROUTINEHHL/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4": {
    "id": "7715809343370808590",
-   "view_count": 557,
+   "view_count": 558,
    "like_count": 37,
    "comment_count": 0,
    "share_count": 7,
@@ -770,7 +770,7 @@
   },
   "KT_SCIENCESAYS/02_THE-DYE-BANNED-EVERYWHERE-BUT-HERE_31s.mp4": {
    "id": "7706144930657324318",
-   "view_count": 303,
+   "view_count": 304,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
