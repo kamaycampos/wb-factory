@@ -1,16 +1,36 @@
 {
- "at": "2026-12-07T12:57",
+ "at": "2026-12-07T18:38",
  "account": "wb_organics",
  "profile": {
   "follower_count": 114,
   "following_count": 4,
-  "likes_count": 1187,
-  "video_count": 124
+  "likes_count": 1193,
+  "video_count": 126
  },
  "videos": {
+  "KT_HYDRATEFIXR8/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4": {
+   "id": "7716613733149166862",
+   "view_count": 92,
+   "like_count": 2,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7716613733149166862?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 113,
+   "posted": "2026-12-07T17:23"
+  },
+  "KT_LABELTIERS/01_THE-THREE-LEVELS-OF-ORGANIC_62s.mp4": {
+   "id": "7716551219338169630",
+   "view_count": 29,
+   "like_count": 3,
+   "comment_count": 0,
+   "share_count": 1,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7716551219338169630?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 61,
+   "posted": "2026-12-07T13:20"
+  },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 252,
+   "view_count": 260,
    "like_count": 14,
    "comment_count": 0,
    "share_count": 3,
@@ -30,7 +50,7 @@
   },
   "KT_TENFOODSR3HHL/01_WHY-CORN-IS-MAKING-YOU-FAT_49s.mp4": {
    "id": "7716272742009490701",
-   "view_count": 136,
+   "view_count": 138,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -40,7 +60,7 @@
   },
   "KT_LUNGCODE/01_WHY-MOST-PEOPLE-BREATHE-WRONG_118s.mp4": {
    "id": "7716242722188692749",
-   "view_count": 56,
+   "view_count": 58,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 1,
@@ -60,8 +80,8 @@
   },
   "KT_CLEANROUTINEHHL/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4": {
    "id": "7715809343370808590",
-   "view_count": 564,
-   "like_count": 37,
+   "view_count": 571,
+   "like_count": 38,
    "comment_count": 0,
    "share_count": 7,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7715809343370808590?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -300,7 +320,7 @@
   },
   "KT_LABELWATCHR2/01_WHAT-MSG-DOES-TO-YOUR-APPETITE_41s.mp4": {
    "id": "7713419118036143390",
-   "view_count": 68,
+   "view_count": 70,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -810,7 +830,7 @@
   },
   "KT_BPJUICEFIX/01_WHAT-LOWERS-YOUR-PRESSURE-NATURALLY_61s.mp4": {
    "id": "7705490258732879135",
-   "view_count": 383,
+   "view_count": 386,
    "like_count": 19,
    "comment_count": 0,
    "share_count": 0,
@@ -1040,7 +1060,7 @@
   },
   "KT_NUTRIENTFIX/02_WHATS-STEALING-YOUR-SLEEP_66s.mp4": {
    "id": "7700398011343555853",
-   "view_count": 445,
+   "view_count": 446,
    "like_count": 30,
    "comment_count": 1,
    "share_count": 5,
