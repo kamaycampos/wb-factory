@@ -1,0 +1,28 @@
+{
+  "source": "v5y9n6n.mp4",
+  "brand": "KT_QUIETRULESR3",
+  "test": false,
+  "note": "7 Dec 2026 - second chance (PLANNING.md step 2c, tries 2, last chance): WHAT-YOUR-SKIN-ABSORBS. Try 1 (KT_QUIETRULES) cut off the word 'skin' at out=3875.0. Try 2 (KT_QUIETRULESR2) pushed out to 3878.0 to give it room, but that crossed into the NEXT sentence - cue 1472 'We're just getting started, but we're out of time' starts at 3876.5, so 3878.0 sat 1.5s inside it, which is why the build's confirm read back something other than the planned ending. The real gap is narrow: cue 1471 ('...don't put it on your skin.') ends at 3875.46 and the next cue starts at 3876.5 - under a 1.1s window. out moved to 3876.3, inside that silence and short of the next sentence. start/end words unchanged; they were never the problem.",
+  "clips": [
+    {
+      "slug": "WHAT-YOUR-SKIN-ABSORBS",
+      "in": 3808.0,
+      "out": 3876.3,
+      "retry_of": "ep_v5y9n6n_r2/WHAT-YOUR-SKIN-ABSORBS",
+      "start_words": "Whatever you put on",
+      "end_words": "don't put it on your skin",
+      "hook": ["Never put lotion", "on your skin"],
+      "trial_hooks": [
+        ["Half your skincare", "enters your blood"],
+        ["Your lotion bottle", "has a warning"],
+        ["Skin absorbs faster", "than your mouth"],
+        ["Most people never", "flip the bottle"],
+        ["Kevin Trudeau's test", "for your skin"],
+        ["Kevin Trudeau reads", "every label first"],
+        ["Can't eat it?", "Don't wear it"]
+      ],
+      "send": "A mom who just bought body lotion sends this to her sister who swears by a \"natural\" deodorant - the anxious realization that her skin has been absorbing it for years.",
+      "caption": "Kevin Trudeau's test for anything you put on your body: if you wouldn't eat it, don't put it on your skin either.\n\nHe points out that whatever touches your skin gets absorbed straight into your bloodstream - the same reason a full-body deodorant's own label warns against swallowing it, even though most people rub it on their skin every single day without a second thought.\n\nSo before you reach for a lotion, spray or deodorant, flip the bottle over and read what's actually inside it.\n\nWould you eat what you're about to put on your skin?\n\n#kevintrudeau #cleanbeauty #skincare #labels #wbdaily #healthtruth"
+    }
+  ]
+}
