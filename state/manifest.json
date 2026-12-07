@@ -4930,14 +4930,28 @@
    "caption": "Kevin Trudeau says the real question about cholesterol drugs isn't whether they lower your numbers - it's whether they lower your risk of a heart attack. He points to data showing the drugs reduce cholesterol but not the odds of a heart attack or stroke, while loading the liver with extra work: weight gain, hormone swings, and a hit to one of the body's hardest-working organs. Ask about the second question, not just the first, before you start anything long-term.\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #cholesterol #hearthealth #liverhealth #askquestions #kevintrudeaushow",
    "hook": "Never trust a cholesterol drug blindly",
    "bytes": 70275368,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "not for TikTok - drugs / FDA / pharma (state/tiktok_avoid.json)"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-07T14:10",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2210091292950689/",
+    "instagram": "https://www.instagram.com/reel/DgqMv3QBqlc/",
+    "youtube": "https://youtube.com/shorts/FIVprRv5BYo"
+   },
+   "caption_at_post": "Kevin Trudeau says the real question about cholesterol drugs isn't whether they lower your numbers - it's whether they lower your risk of a heart attack. He points to data showing the drugs reduce cholesterol but not the odds of a heart attack or stroke, while loading the liver with extra work: weight gain, hormone swings, and a hit to one of the body's hardest-working organs. Ask about the second question, not just the first, before you start anything long-term.\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #cholesterol #hearthealth #liverhealth #askquestions #kevintrudeaushow",
+   "posted_at": "2026-12-07T14:41"
   },
   {
    "file": "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4",
