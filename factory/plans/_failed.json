@@ -3959,6 +3959,24 @@
     "Never trust",
     "your cholesterol number"
    ]
+  },
+  "ep_v5y9n6n_r3/WHAT-YOUR-SKIN-ABSORBS": {
+   "plan": "ep_v5y9n6n_r3",
+   "source": "v5y9n6n.mp4",
+   "brand": "KT_QUIETRULESR3",
+   "tries": 3,
+   "why": [
+    "FAIL 01_WHAT-YOUR-SKIN-ABSORBS_67s.mp4: ends off the planned words: plan ends 'don't put it on your skin', clip ends 'it do put it on your'"
+   ],
+   "slug": "WHAT-YOUR-SKIN-ABSORBS",
+   "in": 3808.0,
+   "out": 3876.3,
+   "start_words": "Whatever you put on",
+   "end_words": "don't put it on your skin",
+   "hook": [
+    "Never put lotion",
+    "on your skin"
+   ]
   }
  },
  "attempts": {
@@ -4010,6 +4028,6 @@
   "ep_v5ao7jx_p2_r2": 2,
   "ep_v5ao7jx_p2_r3": 3,
   "ep_v4ka7rn_p2_r2": 2,
-  "ep_v5y9n6n_r3": 1
+  "ep_v5y9n6n_r3": 2
  }
 }
