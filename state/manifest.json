@@ -4914,14 +4914,29 @@
    "caption": "Milk used to come from a milkman because raw milk only lasted about 48 hours before it soured. One company figured out a fix: break every fat molecule down to the same tiny size so nothing can separate or spoil. They called it homogenization - 'homo' for same. It gave milk a three-week shelf life. Kevin Trudeau says that same broken-down fat is what nature never intended you to drink, and he names it as one of three things behind artery damage. Check the label for 'cream top' or 'non-homogenized' next time you're at the store.\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #rawmilk #readthelabel #hearthealth #dairyfacts #kevintrudeaushow",
    "hook": "Never buy homogenized milk again",
    "bytes": 108809340,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-06T20:08",
    "cta_keyword": "HEALTH",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1153444554076309/",
+    "instagram": "https://www.instagram.com/reel/DgoOsj1BND1/",
+    "youtube": "https://youtube.com/shorts/ChCXy1G-sCc",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7716366290532732173"
+   },
+   "caption_at_post": "Milk used to come from a milkman because raw milk only lasted about 48 hours before it soured. One company figured out a fix: break every fat molecule down to the same tiny size so nothing can separate or spoil. They called it homogenization - 'homo' for same. It gave milk a three-week shelf life. Kevin Trudeau says that same broken-down fat is what nature never intended you to drink, and he names it as one of three things behind artery damage. Check the label for 'cream top' or 'non-homogenized' next time you're at the store.\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\nFollow for the health truths nobody tells you about your food and your body.\n\n#kevintrudeau #rawmilk #readthelabel #hearthealth #dairyfacts #kevintrudeaushow",
+   "posted_at": "2026-12-06T20:24"
   },
   {
    "file": "KT_PROCESSEDLIST/01_THE-LONG-LIST-ULTRA-PROCESSED-FOOD-CAUSES_41s.mp4",
