@@ -1,16 +1,36 @@
 {
- "at": "2026-12-06T20:54",
+ "at": "2026-12-07T01:36",
  "account": "wb_organics",
  "profile": {
-  "likes_count": 1160,
-  "video_count": 122,
-  "follower_count": 110,
-  "following_count": 4
+  "follower_count": 111,
+  "following_count": 4,
+  "likes_count": 1163,
+  "video_count": 124
  },
  "videos": {
+  "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
+   "id": "7716366290532732173",
+   "view_count": 3,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7716366290532732173?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 138,
+   "posted": "2026-12-07T01:22"
+  },
+  "KT_PROCESSEDLIST/01_THE-LONG-LIST-ULTRA-PROCESSED-FOOD-CAUSES_41s.mp4": {
+   "id": "7716324247227895054",
+   "view_count": 24,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7716324247227895054?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 40,
+   "posted": "2026-12-06T22:39"
+  },
   "KT_TENFOODSR3HHL/01_WHY-CORN-IS-MAKING-YOU-FAT_49s.mp4": {
    "id": "7716272742009490701",
-   "view_count": 128,
+   "view_count": 133,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -20,7 +40,7 @@
   },
   "KT_LUNGCODE/01_WHY-MOST-PEOPLE-BREATHE-WRONG_118s.mp4": {
    "id": "7716242722188692749",
-   "view_count": 51,
+   "view_count": 54,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 1,
@@ -30,7 +50,7 @@
   },
   "KT_JUICERULEHHL/01_THE-SHAKE-RAISING-YOUR-BLOOD-PRESSURE_97s.mp4": {
    "id": "7716010615629827342",
-   "view_count": 43,
+   "view_count": 44,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -40,8 +60,8 @@
   },
   "KT_CLEANROUTINEHHL/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4": {
    "id": "7715809343370808590",
-   "view_count": 516,
-   "like_count": 34,
+   "view_count": 536,
+   "like_count": 35,
    "comment_count": 0,
    "share_count": 7,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7715809343370808590?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -60,7 +80,7 @@
   },
   "KT_WALKFACTSR2HHL/01_WHAT-WALKING-DOES-TO-YOUR-BODY_81s.mp4": {
    "id": "7715616670273817869",
-   "view_count": 42,
+   "view_count": 43,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -80,7 +100,7 @@
   },
   "KT_GUTFACTS/01_WHY-YOUR-COFFEE-HURTS-GOOD-BACTERIA_111s.mp4": {
    "id": "7715517648343239949",
-   "view_count": 80,
+   "view_count": 81,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 1,
@@ -90,7 +110,7 @@
   },
   "KT_TENFOODSR3H/02_HOW-TO-BUY-HORMONE-FREE-BEEF_34s.mp4": {
    "id": "7715441823061167373",
-   "view_count": 265,
+   "view_count": 266,
    "like_count": 11,
    "comment_count": 2,
    "share_count": 0,
@@ -170,7 +190,7 @@
   },
   "KT_HYDRATEFIXR6/02_WHAT-WATER-DID-FOR-30000-PATIENTS_49s.mp4": {
    "id": "7714537961391492365",
-   "view_count": 379,
+   "view_count": 380,
    "like_count": 29,
    "comment_count": 4,
    "share_count": 12,
@@ -200,7 +220,7 @@
   },
   "KT_CLEANROUTINE/02_WHAT-SQUEEZING-DOES-TO-YOUR-LIVER_51s.mp4": {
    "id": "7714168473076763918",
-   "view_count": 223,
+   "view_count": 224,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
@@ -410,8 +430,8 @@
   },
   "KT_IMMUNEFACTSWO/01_8-OUNCES-OF-SODA-WEAKENS-YOU_42s.mp4": {
    "id": "7711004630833990942",
-   "view_count": 281,
-   "like_count": 9,
+   "view_count": 284,
+   "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7711004630833990942?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -510,7 +530,7 @@
   },
   "KT_SLEEPFILEWO/02_THE-CHEMICALS-IN-YOUR-LAUNDRY-SOAP_56s.mp4": {
    "id": "7709335804014775566",
-   "view_count": 332,
+   "view_count": 333,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 1,
@@ -670,7 +690,7 @@
   },
   "KT_RIGHTFILE/01_THE-KEVIN-WAS-RIGHT-FILE_39s.mp4": {
    "id": "7706883488481283342",
-   "view_count": 153,
+   "view_count": 154,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 1,
@@ -680,7 +700,7 @@
   },
   "KT_BRAINHACKS/01_WHAT-MUSIC-DOES-TO-YOUR-BRAIN_98s.mp4": {
    "id": "7706945250840841503",
-   "view_count": 333,
+   "view_count": 334,
    "like_count": 28,
    "comment_count": 0,
    "share_count": 9,
@@ -710,8 +730,8 @@
   },
   "KT_FASTTRUTH/02_HE-SURVIVED-12-DAYS-NO-WATER_128s.mp4": {
    "id": "7706587048601308447",
-   "view_count": 293,
-   "like_count": 7,
+   "view_count": 294,
+   "like_count": 8,
    "comment_count": 2,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7706587048601308447?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -780,7 +800,7 @@
   },
   "KT_BLOODFLOWR4/01_WHY-YOUR-DOCTOR-PRESCRIBES-IT-ANYWAY_42s.mp4": {
    "id": "7705610229148290335",
-   "view_count": 341,
+   "view_count": 342,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
@@ -1000,7 +1020,7 @@
   },
   "KT_TOXINWATCH/02_WHY-YOUR-COOKING-OIL-BACKFIRES_121s.mp4": {
    "id": "7701527479600581901",
-   "view_count": 208,
+   "view_count": 209,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 5,
