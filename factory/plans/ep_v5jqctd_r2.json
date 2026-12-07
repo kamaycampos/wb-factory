@@ -1,0 +1,39 @@
+{
+  "source": "v5jqctd.mp4",
+  "brand": "KT_HEARTFACTSR2",
+  "test": false,
+  "note": "7 Dec 2026 - SECOND CHANCE (weekly agent, tries 1) of 2 clips from ep_v5jqctd ('The Shocking Truth About Cholesterol', Rumble v5jqctd). THE-800-CHOLESTEROL-COUNT: dropped for 'phrase scrambled around \"there anybody out there\"' (the duplicate 'there' confused the start-word search) - moved the start back to the clean standalone line 'I have a question', so the scrambled phrase now sits mid-clip as free audio instead of being the search anchor; same payoff, same end. WHY-CHOLESTEROL-SECRETLY-SAVES-YOU: dropped for a 788px hook overflow (780px safe zone) - shortened the hook to fit. Both hooks also rewritten to open with one of THE HOOK FORMULA's winners' openers (added 3 Dec, after the original was planned) - same facts, same captions, only the two hook lines changed.",
+  "clips": [
+    {
+      "slug": "THE-800-CHOLESTEROL-COUNT",
+      "retry_of": "ep_v5jqctd/THE-800-CHOLESTEROL-COUNT",
+      "in": 366.26,
+      "out": 420.14,
+      "start_words": "I have a question",
+      "end_words": "has a 240 cholesterol count",
+      "hook": ["Never trust", "your cholesterol number"],
+      "send": "A son sends this to his dad who just got put on a statin for a 240 number - awe at the people who carry 800 and never have a blocked artery.",
+      "trial_hooks": [
+        ["800 cholesterol count", "zero heart disease"],
+        ["A test built to", "scare you"],
+        ["90 year olds with", "800 cholesterol"],
+        ["What your number hides", "from you"],
+        ["A Harvard doctor proved", "him right"],
+        ["Kevin Trudeau's question for", "Harvard doctors"],
+        ["The wildest fact doctors", "won't admit"]
+      ],
+      "caption": "Kevin Trudeau says doctors chase one number: your cholesterol count. But he points out there are people walking around with a count of 600, 700, even 800 who never get a blocked artery and live to 90 with no heart disease.\n\nMeanwhile someone with a 'normal' 240 can be handed a pill on the spot - by protocol, before any real test is run.\n\nHis view: the number on the blood test isn't the full story. What matters is whether your arteries are actually damaged, not what's floating in your blood. Next time a number scares you, ask what test would actually show the truth.\n\n#kevintrudeau #cholesterol #hearthealth #healthfacts #labelreading #naturalhealth"
+    },
+    {
+      "slug": "WHY-CHOLESTEROL-SECRETLY-SAVES-YOU",
+      "retry_of": "ep_v5jqctd/WHY-CHOLESTEROL-SECRETLY-SAVES-YOU",
+      "in": 1025.0,
+      "out": 1139.0,
+      "start_words": "The LDL cholesterol is so",
+      "end_words": "I'm doing a good job",
+      "hook": ["Why your cholesterol", "secretly saves you"],
+      "send": "A daughter sends this to her mom who's scared of her own cholesterol test - awe at finding out the thing she fears is actually patrolling her arteries.",
+      "caption": "Kevin Trudeau tells it almost like a character study: your LDL cholesterol isn't the villain doctors make it out to be.\n\nHis view - it's patrolling your arteries, and the moment it finds a scar or a weak spot, it sacrifices itself and patches the damage so the wall doesn't rupture.\n\nThe catch, in his words: if the damage keeps happening, the patch keeps happening too - over and over, until the artery is clogged. So the real question isn't how much cholesterol you have. It's what's damaging your arteries in the first place.\n\n#kevintrudeau #cholesterol #hearthealth #healthfacts #ldl #naturalhealth"
+    }
+  ]
+}

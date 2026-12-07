@@ -1,0 +1,19 @@
+{
+  "source": "v5jqctd.mp4",
+  "brand": "KT_MILKSECRETR2",
+  "test": false,
+  "note": "7 Dec 2026 - SECOND CHANCE (weekly agent, tries 1) of 1 clip from ep_v5jqctd_p2 ('The Shocking Truth About Cholesterol', Rumble v5jqctd, second pass). THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER: dropped for a 816px hook overflow (780px safe zone) - shortened line 2 from 'your blood pressure reading' to 'one blood pressure check' so it fits. Same cut, same edges, same facts, same caption.",
+  "clips": [
+    {
+      "slug": "THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER",
+      "retry_of": "ep_v5jqctd_p2/THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER",
+      "in": 3189.0,
+      "out": 3251.0,
+      "start_words": "Arm positions commonly used",
+      "end_words": "need high blood pressure medication",
+      "hook": ["Never trust", "one blood pressure check"],
+      "send": "A daughter sends this to a parent before their next checkup - anger that something this easy to fix gets skipped at the clinic.",
+      "caption": "An article Kevin Trudeau cites says something simple: the arm position used during a standard blood pressure check can push the number up. Test it wrong, and a normal reading comes back high - then the visit ends with a pill for a problem you may not have. It's the same move as a mechanic pulling a spark plug to invent a two-grand repair. Before you accept the number, ask them to re-check it with your arm properly supported at heart level.\n\n#kevintrudeau #bloodpressure #healthfacts #askquestions #hearthealth #kevintrudeaushow"
+    }
+  ]
+}
