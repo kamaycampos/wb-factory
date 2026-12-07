@@ -3941,6 +3941,24 @@
     "Never trust",
     "your blood pressure reading"
    ]
+  },
+  "ep_v5jqctd_r2/THE-800-CHOLESTEROL-COUNT": {
+   "plan": "ep_v5jqctd_r2",
+   "source": "v5jqctd.mp4",
+   "brand": "KT_HEARTFACTSR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_THE-800-CHOLESTEROL-COUNT_53s.mp4: [FAIL] 01_THE-800-CHOLESTEROL-COUNT_53s.mp4                   12 captions vs the sound  median -0.00s  worst-10% 0.53s  | words captioned 100%"
+   ],
+   "slug": "THE-800-CHOLESTEROL-COUNT",
+   "in": 366.26,
+   "out": 420.14,
+   "start_words": "I have a question",
+   "end_words": "has a 240 cholesterol count",
+   "hook": [
+    "Never trust",
+    "your cholesterol number"
+   ]
   }
  },
  "attempts": {

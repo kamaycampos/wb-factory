@@ -1,88 +1,47 @@
-## ep_v58xdrp_p4: 1 of 1 clip(s) passed every gate
+## ep_v5jqctd_p2_r2: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-06 17:01
-ep_v58xdrp_p4__s0 (KT_PROCESSEDLIST): 1 of 1 passed pre-render gates
+## 2026-12-07 04:55
+  note KT_MILKSECRETR2/THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER: end snapped 3253.67 -> 3253.84s (after 'need high blood pressure medication')
+  note KT_MILKSECRETR2/THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER: ending kept on the planner's words 'need high blood pressure medication' (next line completes it)
+ep_v5jqctd_p2_r2__s0 (KT_MILKSECRETR2): 1 of 1 passed pre-render gates
 
-RENDER ep_v58xdrp_p4__s0
-  PASS 01_THE-LONG-LIST-ULTRA-PROCESSED-FOOD-CAUSES_41s.mp4  01_THE-LONG-LIST-ULTRA-PROCESSED-FOOD-CAUSES_41s.mp4   18 captions vs the sound  median +0
-       FIRST 5s : Next article. Just how bad are ultra-processed foods? | LAST  8s : And the list goes on. Eczema, skin problems, acne, ultra-processed foods.
-TEST MODE - passing clips NOT uploaded or queued: KT_PROCESSEDLIST
-  test clip kept in previews: TEST_KT_PROCESSEDLIST--01_THE-LONG-LIST-ULTRA-PROCESSED-FOOD-CAUSES_41s.mp4
-
-
-## ep_v5f5bbd_p2: 2 of 3 clip(s) passed every gate
-
-
-## 2026-12-06 17:06
-  note KT_WOUNDFIX/THE-PROCESSED-FOOD-FLIP-FLOP: end snapped 1669.53 -> 1666.96s (after 'Eat the Fruit Loops')
-ep_v5f5bbd_p2__s1 (KT_WOUNDFIX): 1 of 1 passed pre-render gates
-
-RENDER ep_v5f5bbd_p2__s1
-  WARP 01_THE-PROCESSED-FOOD-FLIP-FLOP_41s.mp4: ED-FOOD-FLIP-FLOP_41s.mp4                6 captions vs the sound  median +0.19s  worst-10% 1.01s  | words captioned 103% - re-timing each caption once
-  PASS 01_THE-PROCESSED-FOOD-FLIP-FLOP_41s.mp4  01_THE-PROCESSED-FOOD-FLIP-FLOP_41s.mp4                6 captions vs the sound  median +0.
-       FIRST 5s : Ultra-processed foods causes cancer, and depression, and weight loss, | LAST  8s : This is great. Eat the fruit loops.
-TEST MODE - passing clips NOT uploaded or queued: KT_WOUNDFIX
-  test clip kept in previews: TEST_KT_WOUNDFIX--01_THE-PROCESSED-FOOD-FLIP-FLOP_41s.mp4
+RENDER ep_v5jqctd_p2_r2__s0
+  PASS 01_THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER_63s.mp4  01_THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER_63s.mp4       22 captions vs the sound  median +0
+       FIRST 5s : Arm positions commonly used for bleeding. | LAST  8s : You know, you're a sucker, right? Same thing here. Oh, look at the test. You definitely need high blood pressure medication.
+TEST MODE - passing clips NOT uploaded or queued: KT_MILKSECRETR2
+  test clip kept in previews: TEST_KT_MILKSECRETR2--01_THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER_63s.mp4
 
 
-
-## 2026-12-06 17:30
-  note KT_WOUNDFIX/THE-5X-FASTER-WOUND-FIX: end snapped 1384.63 -> 1385.77s (after 'if you use Bassetracin or Neosporin')
-  note KT_WOUNDFIX/THE-5X-FASTER-WOUND-FIX: ending kept on the planner's words 'if you use Bassetracin or Neosporin' (cuts mid-sentence)
-  note KT_WOUNDFIX/THE-RED-DYE-KID-TEST: end snapped 1775.03 -> 1774.77s (after 'become possessed by the devil')
-ep_v5f5bbd_p2__s0 (KT_WOUNDFIX): 2 of 2 passed pre-render gates
-
-RENDER ep_v5f5bbd_p2__s0
-  FAIL 01_THE-5X-FASTER-WOUND-FIX_152s.mp4: ends off the planned words: plan ends 'if you use Bassetracin or Neosporin', clip ends 'if you used bassetre sinard neosporin'
-  PASS 02_THE-RED-DYE-KID-TEST_75s.mp4  02_THE-RED-DYE-KID-TEST_75s.mp4                        16 captions vs the sound  median +0
-       FIRST 5s : Now, California could ban additives found in flaming hunt Cheetos. | LAST  8s : American wheat, corn, some of the food dies, and you see these kids become possessed by the devil.
-TEST MODE - passing clips NOT uploaded or queued: KT_WOUNDFIX
-  test clip kept in previews: TEST_KT_WOUNDFIX--02_THE-RED-DYE-KID-TEST_75s.mp4
+## ep_v5jqctd_r2: 1 of 2 clip(s) passed every gate
 
 
-- **NOT QUEUED** `02_THE-RED-DYE-KID-TEST_75s.mp4` - stray full stop: "cool. we're"
+## 2026-12-07 05:25
+  note KT_HEARTFACTSR2/THE-800-CHOLESTEROL-COUNT: ending kept on the planner's words 'has a 240 cholesterol count' (cuts mid-sentence)
+  note KT_HEARTFACTSR2/WHY-CHOLESTEROL-SECRETLY-SAVES-YOU: end snapped 1140.39 -> 1138.16s (after 'I'm doing a good job')
+  note KT_HEARTFACTSR2/WHY-CHOLESTEROL-SECRETLY-SAVES-YOU: ending kept on the planner's words 'I'm doing a good job' (cuts mid-sentence)
+ep_v5jqctd_r2__s0 (KT_HEARTFACTSR2): 2 of 2 passed pre-render gates
 
-## ep_v5jqctd_p2: 2 of 3 clip(s) passed every gate
-
-
-## 2026-12-06 17:40
-  note KT_MILKSECRET/WHY-MILK-GOT-A-SHELF-LIFE: end snapped 1476.15 -> 1477.20s (after 'nature intended you to consume')
-  note KT_MILKSECRET/WHY-MILK-GOT-A-SHELF-LIFE: ending kept on the planner's words 'nature intended you to consume' (cuts mid-sentence)
-ep_v5jqctd_p2__s0 (KT_MILKSECRET): 2 of 2 passed pre-render gates
-
-RENDER ep_v5jqctd_p2__s0
-  WARP 01_DOES-THE-PILL-STOP-THE-ATTACK_87s.mp4: L-STOP-THE-ATTACK_87s.mp4               24 captions vs the sound  median +0.09s  worst-10% 0.61s  | words captioned 100% - re-timing each caption once
-  PASS 01_DOES-THE-PILL-STOP-THE-ATTACK_87s.mp4  01_DOES-THE-PILL-STOP-THE-ATTACK_87s.mp4               24 captions vs the sound  median +0
-       FIRST 5s : Mr. Statistician expert on the data. | LAST  8s : It is going to cause cholesterol-reducing drugs, and it is damaging the liver clearly. It is having an adverse effect on every other health issue in that patien
-  PASS 02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4  02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4                  44 captions vs the sound  median +0
-       FIRST 5s : The milk producer said, "What can we do to make money?" | LAST  8s : The problem with homogenization is when you break down those molecules, that is not what nature intended you to consume.
-TEST MODE - passing clips NOT uploaded or queued: KT_MILKSECRET
-  test clip kept in previews: TEST_KT_MILKSECRET--01_DOES-THE-PILL-STOP-THE-ATTACK_87s.mp4
-  test clip kept in previews: TEST_KT_MILKSECRET--02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4
-
-
-
-## 2026-12-06 16:55
-  drop KT_MILKSECRET/THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER: hook - 816px wide at 44px - over the 780px safe zone, will be cut off on a phone
-ep_v5jqctd_p2__s1 (KT_MILKSECRET): 0 of 1 passed pre-render gates
-nothing to build
+RENDER ep_v5jqctd_r2__s0
+  WARP 01_THE-800-CHOLESTEROL-COUNT_53s.mp4: ESTEROL-COUNT_53s.mp4                   12 captions vs the sound  median +0.13s  worst-10% 0.67s  | words captioned 100% - re-timing each caption once
+  FAIL 01_THE-800-CHOLESTEROL-COUNT_53s.mp4: [FAIL] 01_THE-800-CHOLESTEROL-COUNT_53s.mp4                   12 captions vs the sound  median -0.00s  worst-10% 0.53s  | words captioned 100%
+  WARP 02_WHY-CHOLESTEROL-SECRETLY-SAVES-YOU_112s.mp4: ROL-SECRETLY-SAVES-YOU_112s.mp4         35 captions vs the sound  median +0.12s  worst-10% 0.74s  | words captioned 100% - re-timing each caption once
+  PASS 02_WHY-CHOLESTEROL-SECRETLY-SAVES-YOU_112s.mp4  02_WHY-CHOLESTEROL-SECRETLY-SAVES-YOU_112s.mp4         35 captions vs the sound  median +0
+       FIRST 5s : The LDL cholesterol is so good for you. | LAST  8s : Amazing, amazing lifesaver. Well, thank you very much. Yes, I am. And I get a bad rap, but I'm doing a good job.
+TEST MODE - passing clips NOT uploaded or queued: KT_HEARTFACTSR2
+  test clip kept in previews: TEST_KT_HEARTFACTSR2--02_WHY-CHOLESTEROL-SECRETLY-SAVES-YOU_112s.mp4
 
 
 ## UPLOAD
-4 clip(s) to add:
-   KT_MILKSECRET/01_DOES-THE-PILL-STOP-THE-ATTACK_87s.mp4  (70 MB)
-   KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4  (109 MB)
-   KT_PROCESSEDLIST/01_THE-LONG-LIST-ULTRA-PROCESSED-FOOD-CAUSES_41s.mp4  (32 MB)
-   KT_WOUNDFIX/01_THE-PROCESSED-FOOD-FLIP-FLOP_41s.mp4  (32 MB)
-      + 01_DOES-THE-PILL-STOP-THE-ATTACK_87s__story.mp4
-      + 01_DOES-THE-PILL-STOP-THE-ATTACK_87s__yt59.mp4
-   added KT_MILKSECRET/01_DOES-THE-PILL-STOP-THE-ATTACK_87s.mp4  (release media)
-      + 02_WHY-MILK-GOT-A-SHELF-LIFE_139s__story.mp4
-      + 02_WHY-MILK-GOT-A-SHELF-LIFE_139s__yt59.mp4
-   added KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4  (release media)
-   added KT_PROCESSEDLIST/01_THE-LONG-LIST-ULTRA-PROCESSED-FOOD-CAUSES_41s.mp4  (release media)
-   added KT_WOUNDFIX/01_THE-PROCESSED-FOOD-FLIP-FLOP_41s.mp4  (release media)
+2 clip(s) to add:
+   KT_HEARTFACTSR2/02_WHY-CHOLESTEROL-SECRETLY-SAVES-YOU_112s.mp4  (87 MB)
+   KT_MILKSECRETR2/01_THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER_63s.mp4  (44 MB)
+      + 02_WHY-CHOLESTEROL-SECRETLY-SAVES-YOU_112s__story.mp4
+      + 02_WHY-CHOLESTEROL-SECRETLY-SAVES-YOU_112s__yt59.mp4
+   added KT_HEARTFACTSR2/02_WHY-CHOLESTEROL-SECRETLY-SAVES-YOU_112s.mp4  (release media)
+      + 01_THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER_63s__story.mp4
+      + 01_THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER_63s__yt59.mp4
+   added KT_MILKSECRETR2/01_THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER_63s.mp4  (release media)
 
-manifest now holds 191 clips
+manifest now holds 193 clips
 commit and push state/manifest.json to let the machine see them

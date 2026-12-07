@@ -3606,7 +3606,8 @@
      "This is why corn",
      "is making you fat"
     ],
-    "caption": "Kevin Trudeau says almost all corn today comes from Monsanto's seed - the same corn bred to fatten cattle fast, he says it does the same job in your body.\n\nHe also points to allergic reactions tied to this corn, in varying degrees.\n\nHis practical test: corn syrup solids, high fructose corn syrup, corn starch, corn meal, corn flour - they're all still just corn, wearing a different name on the label.\n\nHis advice: read the ingredient list and watch for any word that still says \"corn.\"\n\nHow many of those words are in your pantry right now?\n\n#kevintrudeau #corn #cornsyrup #labelreading #healthtruth #wbo"
+    "caption": "Kevin Trudeau says almost all corn today comes from Monsanto's seed - the same corn bred to fatten cattle fast, he says it does the same job in your body.\n\nHe also points to allergic reactions tied to this corn, in varying degrees.\n\nHis practical test: corn syrup solids, high fructose corn syrup, corn starch, corn meal, corn flour - they're all still just corn, wearing a different name on the label.\n\nHis advice: read the ingredient list and watch for any word that still says \"corn.\"\n\nHow many of those words are in your pantry right now?\n\n#kevintrudeau #corn #cornsyrup #labelreading #healthtruth #wbo",
+    "locked": true
    }
   ]
  },
@@ -3723,7 +3724,8 @@
      "Never ignore",
      "this food's long list"
     ],
-    "caption": "A 30-year Harvard study links ultra-processed food to a long list most people never connect to what's on their plate: weight gain, high blood pressure, sleep apnea, eczema and acne. Kevin Trudeau says most of what fills an American cart now falls into that category. The fix isn't perfection - it's reading past the front of the package before it goes in the cart, one swap at a time.\n\n#kevintrudeau #ultraprocessedfood #readthelabel #healthfacts #foodfacts #kevintrudeaushow"
+    "caption": "A 30-year Harvard study links ultra-processed food to a long list most people never connect to what's on their plate: weight gain, high blood pressure, sleep apnea, eczema and acne. Kevin Trudeau says most of what fills an American cart now falls into that category. The fix isn't perfection - it's reading past the front of the package before it goes in the cart, one swap at a time.\n\n#kevintrudeau #ultraprocessedfood #readthelabel #healthfacts #foodfacts #kevintrudeaushow",
+    "locked": true
    }
   ]
  },
@@ -3757,7 +3759,8 @@
      "Never buy",
      "homogenized milk again"
     ],
-    "caption": "Milk used to come from a milkman because raw milk only lasted about 48 hours before it soured. One company figured out a fix: break every fat molecule down to the same tiny size so nothing can separate or spoil. They called it homogenization - 'homo' for same. It gave milk a three-week shelf life. Kevin Trudeau says that same broken-down fat is what nature never intended you to drink, and he names it as one of three things behind artery damage. Check the label for 'cream top' or 'non-homogenized' next time you're at the store.\n\n#kevintrudeau #rawmilk #readthelabel #hearthealth #dairyfacts #kevintrudeaushow"
+    "caption": "Milk used to come from a milkman because raw milk only lasted about 48 hours before it soured. One company figured out a fix: break every fat molecule down to the same tiny size so nothing can separate or spoil. They called it homogenization - 'homo' for same. It gave milk a three-week shelf life. Kevin Trudeau says that same broken-down fat is what nature never intended you to drink, and he names it as one of three things behind artery damage. Check the label for 'cream top' or 'non-homogenized' next time you're at the store.\n\n#kevintrudeau #rawmilk #readthelabel #hearthealth #dairyfacts #kevintrudeaushow",
+    "locked": true
    },
    {
     "slug": "DOES-THE-PILL-STOP-THE-ATTACK",
@@ -3768,6 +3771,40 @@
      "a cholesterol drug blindly"
     ],
     "caption": "Kevin Trudeau says the real question about cholesterol drugs isn't whether they lower your numbers - it's whether they lower your risk of a heart attack. He points to data showing the drugs reduce cholesterol but not the odds of a heart attack or stroke, while loading the liver with extra work: weight gain, hormone swings, and a hit to one of the body's hardest-working organs. Ask about the second question, not just the first, before you start anything long-term.\n\n#kevintrudeau #cholesterol #hearthealth #liverhealth #askquestions #kevintrudeaushow"
+   }
+  ]
+ },
+ "ep_v5jqctd_p2_r2": {
+  "source": "v5jqctd.mp4",
+  "brand": "KT_MILKSECRETR2",
+  "note": "7 Dec 2026 - SECOND CHANCE (weekly agent, tries 1) of 1 clip from ep_v5jqctd_p2 ('The Shocking Truth About Cholesterol', Rumble v5jqctd, second pass). THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER: dropped for a 816px hook overflow (780px safe zone) - shortened line 2 from 'your blood pressure reading' to 'one blood pressure check' so it fits. Same cut, same edges, same facts, same caption.",
+  "clips": [
+   {
+    "slug": "THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER",
+    "in": 3190.8,
+    "out": 3253.67,
+    "hook": [
+     "Never trust",
+     "one blood pressure check"
+    ],
+    "caption": "An article Kevin Trudeau cites says something simple: the arm position used during a standard blood pressure check can push the number up. Test it wrong, and a normal reading comes back high - then the visit ends with a pill for a problem you may not have. It's the same move as a mechanic pulling a spark plug to invent a two-grand repair. Before you accept the number, ask them to re-check it with your arm properly supported at heart level.\n\n#kevintrudeau #bloodpressure #healthfacts #askquestions #hearthealth #kevintrudeaushow"
+   }
+  ]
+ },
+ "ep_v5jqctd_r2": {
+  "source": "v5jqctd.mp4",
+  "brand": "KT_HEARTFACTSR2",
+  "note": "7 Dec 2026 - SECOND CHANCE (weekly agent, tries 1) of 2 clips from ep_v5jqctd ('The Shocking Truth About Cholesterol', Rumble v5jqctd). THE-800-CHOLESTEROL-COUNT: dropped for 'phrase scrambled around \"there anybody out there\"' (the duplicate 'there' confused the start-word search) - moved the start back to the clean standalone line 'I have a question', so the scrambled phrase now sits mid-clip as free audio instead of being the search anchor; same payoff, same end. WHY-CHOLESTEROL-SECRETLY-SAVES-YOU: dropped for a 788px hook overflow (780px safe zone) - shortened the hook to fit. Both hooks also rewritten to open with one of THE HOOK FORMULA's winners' openers (added 3 Dec, after the original was planned) - same facts, same captions, only the two hook lines changed.",
+  "clips": [
+   {
+    "slug": "WHY-CHOLESTEROL-SECRETLY-SAVES-YOU",
+    "in": 1025.66,
+    "out": 1140.39,
+    "hook": [
+     "Why your cholesterol",
+     "secretly saves you"
+    ],
+    "caption": "Kevin Trudeau tells it almost like a character study: your LDL cholesterol isn't the villain doctors make it out to be.\n\nHis view - it's patrolling your arteries, and the moment it finds a scar or a weak spot, it sacrifices itself and patches the damage so the wall doesn't rupture.\n\nThe catch, in his words: if the damage keeps happening, the patch keeps happening too - over and over, until the artery is clogged. So the real question isn't how much cholesterol you have. It's what's damaging your arteries in the first place.\n\n#kevintrudeau #cholesterol #hearthealth #healthfacts #ldl #naturalhealth"
    }
   ]
  }
