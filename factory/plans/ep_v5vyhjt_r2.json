@@ -1,0 +1,25 @@
+{"source": "v5vyhjt.mp4", "brand": "KT_FOODFILER2", "test": false,
+ "note": "2026-12-08 - second chances re-cut of 'The 10 Foods That Will Supercharge Your Sex Life' (Rumble v5vyhjt). Weekly agent, WB health lane.",
+ "clips": [
+   {"slug": "WHY-YOUR-BREAD-NEVER-GOES-STALE", "in": 1311.0, "out": 1361.0,
+    "start_words": "You can't really find", "end_words": "It won't get moldy",
+    "retry_of": "ep_v5vyhjt/WHY-YOUR-BREAD-NEVER-GOES-STALE",
+    "hook": ["Why your bread", "never goes stale"],
+    "send": "A mum sends it to her sister before buying bread this week - the dough conditioner trick nobody checks.",
+    "caption": "Kevin Trudeau says real bread should go stale in a day. Fresh bread from a bakery in France or Italy turns hard as a rock by the next morning - that's real bread.\n\nMost bread you buy in America stays soft for a week and never molds. Kevin's point: that's not magic, it's dough conditioners and other additives that don't even have to be listed on the label.\n\nNext time you're at the store, check how long your loaf is supposed to stay soft. If it's longer than a day or two, ask why.\n\n#kevintrudeau #readthelabel #realfood #wbdaily #foodtruth #breadfacts"},
+   {"slug": "WHY-YOUR-FRIES-USE-BAD-OIL", "in": 1148.3, "out": 1198.0,
+    "start_words": "If you're going to", "end_words": "really really bad for you",
+    "retry_of": "ep_v5vyhjt/WHY-YOUR-FRIES-USE-BAD-OIL",
+    "hook": ["Never fry food", "in vegetable oil"],
+    "trial_hooks": [
+      ["McDonald's fries once", "used beef fat"],
+      ["Vegetable oil is", "wrecking your fries"],
+      ["Beef fat tastes", "better than oil"],
+      ["Your fries use", "the wrong fat"],
+      ["McDonald's fries got", "worse after this"],
+      ["Kevin Trudeau's fix", "for better fries"],
+      ["Duck fat beats", "vegetable oil always"]
+    ],
+    "send": "A dad sends it to his wife before fry night - the one fat swap McDonald's made that changed everything.",
+    "caption": "Kevin Trudeau says the oil is the problem with fried food, not the frying itself. His fix: use beef lard or duck fat from grass-fed cows instead of vegetable oil.\n\nHis point: decades ago, fast food chains cooked fries in real beef fat, and people noticed - they tasted better. Once chains switched to vegetable fat, the taste changed and extra ingredients got added back in to compensate.\n\nNext time you fry at home, skip the vegetable oil. Try real animal fat instead and taste the difference yourself.\n\n#kevintrudeau #realfood #frenchfries #readthelabel #wbdaily #healthtruth"}
+ ]}
