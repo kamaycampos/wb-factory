@@ -1,11 +1,11 @@
 {
- "at": "2026-12-08T00:18",
+ "at": "2026-12-08T02:32",
  "account": "wb_organics",
  "profile": {
-  "likes_count": 1199,
-  "video_count": 127,
   "follower_count": 114,
-  "following_count": 4
+  "following_count": 4,
+  "likes_count": 1201,
+  "video_count": 127
  },
  "videos": {
   "KT_MILKSECRETR2/01_THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER_63s.mp4": {
@@ -30,8 +30,8 @@
   },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 262,
-   "like_count": 14,
+   "view_count": 266,
+   "like_count": 15,
    "comment_count": 0,
    "share_count": 3,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7716366290532732173?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -80,8 +80,8 @@
   },
   "KT_CLEANROUTINEHHL/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4": {
    "id": "7715809343370808590",
-   "view_count": 580,
-   "like_count": 38,
+   "view_count": 583,
+   "like_count": 39,
    "comment_count": 0,
    "share_count": 7,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7715809343370808590?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -110,7 +110,7 @@
   },
   "KT_CLEANROUTINE/01_5-MINUTES-MOVES-YOUR-TOXINS-OUT_45s.mp4": {
    "id": "7715603524477881613",
-   "view_count": 130,
+   "view_count": 132,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
@@ -330,7 +330,7 @@
   },
   "KT_FOODRULESR2/01_WHAT-PORK-DOES-INSIDE-YOUR-BODY_45s.mp4": {
    "id": "7713355259933920542",
-   "view_count": 352,
+   "view_count": 353,
    "like_count": 24,
    "comment_count": 0,
    "share_count": 2,
