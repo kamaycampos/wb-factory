@@ -93,3 +93,18 @@ reels = cause confirmed [Certain]. Baseline to beat: KT hand-posted median 216, 
 - Undo if ever needed: developers.facebook.com -> KT_Student -> Publicar -> "Anular publicacion".
 - **Check:** scheduled task `wb-fb-live-check` (Mon 7 Dec 8 pm DC) re-reads WB + KT reel plays; new machine reels
   with plays well above 1 = cause CONFIRMED.
+
+## CHECK 7 Dec 2026 ~8 pm DC (~41 h after Live) - read in Chrome, reels tabs, post times from each manifest
+**KT "What do you want?"** (28 followers) - 10 machine reels since 6 Dec 01:00 UTC:
+261, 312, 287, 181, 42, 1, 13, 174, 2, 2 plays (oldest first). Reel 1481023790624722 went **1 -> 261**.
+The 5 reels older than 24 h: median **261** vs hand-posted median 216. The rest are under 24 h and still growing.
+**WB.organicsno1** (1 follower) - 9 machine reels since 6 Dec 03:20 UTC: 5, 25, 0, 0, 10, 5, 2, 5, 4 (median 5).
+Older machine reels (29 Oct - 5 Dec): still dead. Only 4 show plays > 1 (2-3 each, all from 1-5 Dec); the rest 0-1.
+Hand posts from Oct unchanged (1-261).
+
+**Verdict:**
+- Development mode was the cause: **CONFIRMED [Certain]**. KT went from 1 play to the hundreds, at or above its hand-posted level.
+- The old hidden reels did **not** come back after the switch [Certain]. Meta's docs said they would; they did not. They stay buried.
+- WB new reels are visible (25 max), but reach is about 50x below KT [Certain]. Likely reasons: the page has 1 follower,
+  and 159 zero-play reels in a row taught Facebook the page is dead [Guessing]. The app is not the problem any more,
+  so the next lever is WB's content and captions (Proposed 3), not Meta settings. Re-read WB at +7 days.
