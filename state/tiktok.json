@@ -1,13 +1,23 @@
 {
- "at": "2026-12-08T11:39",
+ "at": "2026-12-08T17:20",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 113,
-  "following_count": 4,
   "likes_count": 1203,
-  "video_count": 127
+  "video_count": 128,
+  "follower_count": 114,
+  "following_count": 4
  },
  "videos": {
+  "KT_HEARTFACTSR2/02_WHY-CHOLESTEROL-SECRETLY-SAVES-YOU_112s.mp4": {
+   "id": "7716969902657096973",
+   "view_count": 94,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7716969902657096973?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 112,
+   "posted": "2026-12-08T16:25"
+  },
   "KT_MILKSECRETR2/01_THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER_63s.mp4": {
    "id": "7716551219338169630",
    "view_count": 32,
@@ -20,7 +30,7 @@
   },
   "KT_HYDRATEFIXR8/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4": {
    "id": "7716613733149166862",
-   "view_count": 186,
+   "view_count": 189,
    "like_count": 6,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +40,7 @@
   },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 272,
+   "view_count": 278,
    "like_count": 15,
    "comment_count": 0,
    "share_count": 3,
@@ -60,7 +70,7 @@
   },
   "KT_LUNGCODE/01_WHY-MOST-PEOPLE-BREATHE-WRONG_118s.mp4": {
    "id": "7716242722188692749",
-   "view_count": 60,
+   "view_count": 62,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 1,
@@ -80,7 +90,7 @@
   },
   "KT_CLEANROUTINEHHL/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4": {
    "id": "7715809343370808590",
-   "view_count": 596,
+   "view_count": 600,
    "like_count": 40,
    "comment_count": 0,
    "share_count": 7,
@@ -220,7 +230,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 133,
+   "view_count": 135,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -900,7 +910,7 @@
   },
   "KT_BODYLOAD/01_LEAD-PASSES-FROM-MOM-TO-BABY_58s.mp4": {
    "id": "7704482703030160671",
-   "view_count": 155,
+   "view_count": 156,
    "like_count": 6,
    "comment_count": 0,
    "share_count": 0,
