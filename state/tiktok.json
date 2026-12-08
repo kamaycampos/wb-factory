@@ -1,16 +1,16 @@
 {
- "at": "2026-12-08T17:20",
+ "at": "2026-12-08T19:01",
  "account": "wb_organics",
  "profile": {
-  "likes_count": 1203,
-  "video_count": 128,
   "follower_count": 114,
-  "following_count": 4
+  "following_count": 4,
+  "likes_count": 1204,
+  "video_count": 128
  },
  "videos": {
   "KT_HEARTFACTSR2/02_WHY-CHOLESTEROL-SECRETLY-SAVES-YOU_112s.mp4": {
    "id": "7716969902657096973",
-   "view_count": 94,
+   "view_count": 100,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +30,7 @@
   },
   "KT_HYDRATEFIXR8/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4": {
    "id": "7716613733149166862",
-   "view_count": 189,
+   "view_count": 190,
    "like_count": 6,
    "comment_count": 0,
    "share_count": 0,
@@ -110,7 +110,7 @@
   },
   "KT_WALKFACTSR2HHL/01_WHAT-WALKING-DOES-TO-YOUR-BODY_81s.mp4": {
    "id": "7715616670273817869",
-   "view_count": 45,
+   "view_count": 46,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
@@ -720,7 +720,7 @@
   },
   "KT_RIGHTFILE/01_THE-KEVIN-WAS-RIGHT-FILE_39s.mp4": {
    "id": "7706883488481283342",
-   "view_count": 154,
+   "view_count": 155,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 1,
@@ -890,7 +890,7 @@
   },
   "KT_LIPIDTRUTH/01_THE-DRUG-THAT-LOWERS-YOUR-NUMBER_79s.mp4": {
    "id": "7704713812561235214",
-   "view_count": 250,
+   "view_count": 251,
    "like_count": 8,
    "comment_count": 1,
    "share_count": 1,
