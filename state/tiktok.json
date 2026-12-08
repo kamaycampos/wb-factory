@@ -1,17 +1,27 @@
 {
- "at": "2026-12-08T19:01",
+ "at": "2026-12-08T23:00",
  "account": "wb_organics",
  "profile": {
+  "likes_count": 1207,
+  "video_count": 129,
   "follower_count": 114,
-  "following_count": 4,
-  "likes_count": 1204,
-  "video_count": 128
+  "following_count": 4
  },
  "videos": {
+  "KT_OXYGENFIX/01_WHY-YOUR-BREATHING-WRECKS-DIGESTION_93s.mp4": {
+   "id": "7717067584130059533",
+   "view_count": 28,
+   "like_count": 2,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7717067584130059533?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 92,
+   "posted": "2026-12-08T22:43"
+  },
   "KT_HEARTFACTSR2/02_WHY-CHOLESTEROL-SECRETLY-SAVES-YOU_112s.mp4": {
    "id": "7716969902657096973",
-   "view_count": 100,
-   "like_count": 0,
+   "view_count": 107,
+   "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7716969902657096973?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,10 +50,10 @@
   },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 278,
+   "view_count": 280,
    "like_count": 15,
    "comment_count": 0,
-   "share_count": 3,
+   "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7716366290532732173?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 138,
    "posted": "2026-12-07T01:22"
@@ -220,7 +230,7 @@
   },
   "KT_HYDRATEFIXR6/02_WHAT-WATER-DID-FOR-30000-PATIENTS_49s.mp4": {
    "id": "7714537961391492365",
-   "view_count": 383,
+   "view_count": 384,
    "like_count": 30,
    "comment_count": 4,
    "share_count": 12,
@@ -930,7 +940,7 @@
   },
   "KT_BODYLOAD/02_WHY-DETOX-TAKES-YEARS-NOT-DAYS_44s.mp4": {
    "id": "7704285340235812110",
-   "view_count": 323,
+   "view_count": 325,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
