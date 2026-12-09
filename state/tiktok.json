@@ -1,11 +1,11 @@
 {
- "at": "2026-12-09T10:21",
+ "at": "2026-12-09T11:57",
  "account": "wb_organics",
  "profile": {
+  "video_count": 129,
   "follower_count": 114,
   "following_count": 4,
-  "likes_count": 1212,
-  "video_count": 129
+  "likes_count": 1212
  },
  "videos": {
   "KT_OXYGENFIX/01_WHY-YOUR-BREATHING-WRECKS-DIGESTION_93s.mp4": {
@@ -50,7 +50,7 @@
   },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 287,
+   "view_count": 288,
    "like_count": 16,
    "comment_count": 0,
    "share_count": 6,
