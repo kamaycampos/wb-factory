@@ -1,17 +1,17 @@
 {
- "at": "2026-12-08T23:00",
+ "at": "2026-12-09T04:40",
  "account": "wb_organics",
  "profile": {
-  "likes_count": 1207,
-  "video_count": 129,
   "follower_count": 114,
-  "following_count": 4
+  "following_count": 4,
+  "likes_count": 1209,
+  "video_count": 129
  },
  "videos": {
   "KT_OXYGENFIX/01_WHY-YOUR-BREATHING-WRECKS-DIGESTION_93s.mp4": {
    "id": "7717067584130059533",
-   "view_count": 28,
-   "like_count": 2,
+   "view_count": 38,
+   "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7717067584130059533?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,7 +20,7 @@
   },
   "KT_HEARTFACTSR2/02_WHY-CHOLESTEROL-SECRETLY-SAVES-YOU_112s.mp4": {
    "id": "7716969902657096973",
-   "view_count": 107,
+   "view_count": 126,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -40,7 +40,7 @@
   },
   "KT_HYDRATEFIXR8/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4": {
    "id": "7716613733149166862",
-   "view_count": 190,
+   "view_count": 191,
    "like_count": 6,
    "comment_count": 0,
    "share_count": 0,
@@ -80,7 +80,7 @@
   },
   "KT_LUNGCODE/01_WHY-MOST-PEOPLE-BREATHE-WRONG_118s.mp4": {
    "id": "7716242722188692749",
-   "view_count": 62,
+   "view_count": 64,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 1,
@@ -100,8 +100,8 @@
   },
   "KT_CLEANROUTINEHHL/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4": {
    "id": "7715809343370808590",
-   "view_count": 600,
-   "like_count": 40,
+   "view_count": 601,
+   "like_count": 41,
    "comment_count": 0,
    "share_count": 7,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7715809343370808590?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -240,7 +240,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 135,
+   "view_count": 136,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -350,7 +350,7 @@
   },
   "KT_FOODRULESR2/01_WHAT-PORK-DOES-INSIDE-YOUR-BODY_45s.mp4": {
    "id": "7713355259933920542",
-   "view_count": 353,
+   "view_count": 354,
    "like_count": 24,
    "comment_count": 0,
    "share_count": 2,
@@ -750,7 +750,7 @@
   },
   "KT_BRAINHACKS/01_THE-BREATHING-RULE-HE-NEVER-BREAKS_76s.mp4": {
    "id": "7706745870506659085",
-   "view_count": 457,
+   "view_count": 458,
    "like_count": 31,
    "comment_count": 0,
    "share_count": 5,
