@@ -1,16 +1,16 @@
 {
- "at": "2026-12-10T20:23",
+ "at": "2026-12-10T23:30",
  "account": "wb_organics",
  "profile": {
   "follower_count": 115,
   "following_count": 4,
-  "likes_count": 1215,
+  "likes_count": 1214,
   "video_count": 130
  },
  "videos": {
   "KT_WILDDIETH/01_WHAT-GORILLAS-EAT-THAT-YOU-DONT_57s.mp4": {
    "id": "7717497159624674591",
-   "view_count": 39,
+   "view_count": 42,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -20,8 +20,8 @@
   },
   "KT_OXYGENFIX/01_WHY-YOUR-BREATHING-WRECKS-DIGESTION_93s.mp4": {
    "id": "7717067584130059533",
-   "view_count": 47,
-   "like_count": 5,
+   "view_count": 50,
+   "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7717067584130059533?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -90,7 +90,7 @@
   },
   "KT_LUNGCODE/01_WHY-MOST-PEOPLE-BREATHE-WRONG_118s.mp4": {
    "id": "7716242722188692749",
-   "view_count": 68,
+   "view_count": 69,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 1,
@@ -250,7 +250,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 139,
+   "view_count": 141,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -290,7 +290,7 @@
   },
   "KT_REALFAST/01_WHY-YOUR-JUICE-ISNT-REALLY-FASTING_82s.mp4": {
    "id": "7713988880734735647",
-   "view_count": 294,
+   "view_count": 296,
    "like_count": 20,
    "comment_count": 2,
    "share_count": 4,
@@ -800,7 +800,7 @@
   },
   "KT_FASTTRUTH/01_THE-NUMBER-ONE-KILLER-IN-AMERICA_65s.mp4": {
    "id": "7706310300496104734",
-   "view_count": 308,
+   "view_count": 309,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 10,
