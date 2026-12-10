@@ -1,17 +1,17 @@
 {
- "at": "2026-12-10T03:36",
+ "at": "2026-12-10T09:02",
  "account": "wb_organics",
  "profile": {
+  "likes_count": 1215,
   "video_count": 130,
-  "follower_count": 114,
-  "following_count": 4,
-  "likes_count": 1213
+  "follower_count": 115,
+  "following_count": 4
  },
  "videos": {
   "KT_WILDDIETH/01_WHAT-GORILLAS-EAT-THAT-YOU-DONT_57s.mp4": {
    "id": "7717497159624674591",
-   "view_count": 37,
-   "like_count": 0,
+   "view_count": 38,
+   "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7717497159624674591?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,8 +20,8 @@
   },
   "KT_OXYGENFIX/01_WHY-YOUR-BREATHING-WRECKS-DIGESTION_93s.mp4": {
    "id": "7717067584130059533",
-   "view_count": 46,
-   "like_count": 4,
+   "view_count": 47,
+   "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7717067584130059533?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,7 +30,7 @@
   },
   "KT_HEARTFACTSR2/02_WHY-CHOLESTEROL-SECRETLY-SAVES-YOU_112s.mp4": {
    "id": "7716969902657096973",
-   "view_count": 153,
+   "view_count": 161,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -60,7 +60,7 @@
   },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 289,
+   "view_count": 291,
    "like_count": 16,
    "comment_count": 0,
    "share_count": 6,
@@ -70,7 +70,7 @@
   },
   "KT_PROCESSEDLIST/01_THE-LONG-LIST-ULTRA-PROCESSED-FOOD-CAUSES_41s.mp4": {
    "id": "7716324247227895054",
-   "view_count": 28,
+   "view_count": 29,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -110,7 +110,7 @@
   },
   "KT_CLEANROUTINEHHL/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4": {
    "id": "7715809343370808590",
-   "view_count": 604,
+   "view_count": 605,
    "like_count": 41,
    "comment_count": 0,
    "share_count": 7,
@@ -140,7 +140,7 @@
   },
   "KT_CLEANROUTINE/01_5-MINUTES-MOVES-YOUR-TOXINS-OUT_45s.mp4": {
    "id": "7715603524477881613",
-   "view_count": 132,
+   "view_count": 133,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
@@ -770,7 +770,7 @@
   },
   "KT_RIGHTFILE/02_THE-FAKE-ORGANIC-OIL-TRICK_38s.mp4": {
    "id": "7706651903396023582",
-   "view_count": 157,
+   "view_count": 158,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -810,7 +810,7 @@
   },
   "KT_SCIENCESAYS/01_WHOSE-SCIENCE-ON-YOUR-TAP-WATER_55s.mp4": {
    "id": "7706220050268704030",
-   "view_count": 272,
+   "view_count": 273,
    "like_count": 10,
    "comment_count": 2,
    "share_count": 0,
@@ -910,7 +910,7 @@
   },
   "KT_LIPIDTRUTH/01_THE-DRUG-THAT-LOWERS-YOUR-NUMBER_79s.mp4": {
    "id": "7704713812561235214",
-   "view_count": 251,
+   "view_count": 252,
    "like_count": 8,
    "comment_count": 1,
    "share_count": 1,
