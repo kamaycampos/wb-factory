@@ -1,11 +1,11 @@
 {
- "at": "2026-12-10T09:02",
+ "at": "2026-12-10T14:42",
  "account": "wb_organics",
  "profile": {
-  "likes_count": 1215,
-  "video_count": 130,
   "follower_count": 115,
-  "following_count": 4
+  "following_count": 4,
+  "likes_count": 1215,
+  "video_count": 130
  },
  "videos": {
   "KT_WILDDIETH/01_WHAT-GORILLAS-EAT-THAT-YOU-DONT_57s.mp4": {
@@ -30,7 +30,7 @@
   },
   "KT_HEARTFACTSR2/02_WHY-CHOLESTEROL-SECRETLY-SAVES-YOU_112s.mp4": {
    "id": "7716969902657096973",
-   "view_count": 161,
+   "view_count": 163,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -140,7 +140,7 @@
   },
   "KT_CLEANROUTINE/01_5-MINUTES-MOVES-YOUR-TOXINS-OUT_45s.mp4": {
    "id": "7715603524477881613",
-   "view_count": 133,
+   "view_count": 134,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
@@ -600,7 +600,7 @@
   },
   "KT_HYDRATEFIX/01_WHY-YOUR-COFFEE-BLOCKS-YOUR-MUSCLE_163s.mp4": {
    "id": "7708897334675000590",
-   "view_count": 373,
+   "view_count": 374,
    "like_count": 21,
    "comment_count": 0,
    "share_count": 7,
