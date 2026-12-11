@@ -17,6 +17,11 @@ Three seconds decide the clip. They must hit **more than one sense at once**: so
 something to hear, something that moves. A clip that opens with a static line of white text on a
 frame of a man talking is asking the viewer to volunteer attention. Nobody volunteers.
 
+## Rule 2 - THE HOOK IS WHAT THE SPEAKER SAYS (10 Dec 2026, enforced in code)
+The clip starts on the sentence where the speaker says the claim, number or question, and the on-screen hook
+names what is said in those first ~3 s (~12 words). `check_plan.py` refuses a hook that shares no subject word
+or number with them (`factory/hook_spoken.py`). Evidence from 87 KT clips: kt-machine `shared/FIRST_3_SECONDS.md`.
+
 ## What the first 3 seconds must carry
 1. **A sentence that cannot be scrolled past.** The most arresting line in the whole clip belongs at
    second zero - not the start of the story, the sharpest moment of it. If the best line is at 0:40,
