@@ -4031,6 +4031,42 @@
     "Why your tap water",
     "needs a filter"
    ]
+  },
+  "ep_v4n9vuz_r3/WHY-MONSANTO-CORN-MAKES-YOU-FAT": {
+   "plan": "ep_v4n9vuz_r3",
+   "source": "v4n9vuz.mp4",
+   "brand": "KT_FOODRULESR3",
+   "tries": 3,
+   "why": [
+    "FAIL 01_WHY-MONSANTO-CORN-MAKES-YOU-FAT_85s.mp4: ends off the planned words: plan ends 'is making you fat', clip ends 'all the corn you can find'"
+   ],
+   "slug": "WHY-MONSANTO-CORN-MAKES-YOU-FAT",
+   "in": 3480.88,
+   "out": 3566.88,
+   "start_words": "Stay away from corn",
+   "end_words": "is making you fat",
+   "hook": [
+    "Never eat corn",
+    "bred to fatten you"
+   ]
+  },
+  "ep_v4n9vuz_r3/WHAT-YOUR-DORITOS-LABEL-IS-HIDING": {
+   "plan": "ep_v4n9vuz_r3",
+   "source": "v4n9vuz.mp4",
+   "brand": "KT_FOODRULESR3",
+   "tries": 3,
+   "why": [
+    "FAIL 02_WHAT-YOUR-DORITOS-LABEL-IS-HIDING_55s.mp4: ends off the planned words: plan ends 'to get you physically addicted', clip ends 'in because they trying to get'"
+   ],
+   "slug": "WHAT-YOUR-DORITOS-LABEL-IS-HIDING",
+   "in": 4801.68,
+   "out": 4867.92,
+   "start_words": "monosodium glutamate, also known as MSG",
+   "end_words": "to get you physically addicted",
+   "hook": [
+    "This is why you should",
+    "avoid chips with MSG"
+   ]
   }
  },
  "attempts": {
@@ -4083,6 +4119,6 @@
   "ep_v5ao7jx_p2_r3": 3,
   "ep_v4ka7rn_p2_r2": 2,
   "ep_v5y9n6n_r3": 2,
-  "ep_v4n9vuz_r3": 1
+  "ep_v4n9vuz_r3": 2
  }
 }
