@@ -4013,6 +4013,24 @@
     "Never fry food",
     "in vegetable oil"
    ]
+  },
+  "ep_v56da5e_r2/WHY-YOUR-WATER-HOLDS-DRUG-TRACES": {
+   "plan": "ep_v56da5e_r2",
+   "source": "v56da5e.mp4",
+   "brand": "KT_HORMONEFACTSR2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_WHY-YOUR-WATER-HOLDS-DRUG-TRACES_86s.mp4` - stray full stop: \"supply. just\""
+   ],
+   "slug": "WHY-YOUR-WATER-HOLDS-DRUG-TRACES",
+   "in": 1218.2,
+   "out": 1301.22,
+   "start_words": "There are drugs that",
+   "end_words": "you're showering in this water",
+   "hook": [
+    "Why your tap water",
+    "needs a filter"
+   ]
   }
  },
  "attempts": {
