@@ -1,0 +1,27 @@
+# ONE-TIME 19 Dec 2026 (moved off the Mac 11 Dec: Kamay travels without it). Did the WB "health look"
+# (5 Dec) beat the 14 days before? Runs factory/look_check.py on the repo's own state files and opens an
+# issue that @-mentions Kamay with the numbers + verdict. Rolling back is a visible change = his yes.
+# 0 Claude tokens. Harmless if it fires again next year: delete this file after 19 Dec.
+name: look_check
+on:
+  schedule:
+    - cron: "0 15 19 12 *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    if: github.repository == 'kamaycampos/wb-factory'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: compare and report
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          out=$(python3 factory/look_check.py 2026-12-05 2>&1 | tail -40)
+          echo "$out"
+          printf '@kamaycampos WB health look, 19 Dec check (clips 3+ days old):\n\n```\n%s\n```\n\nSTAYS = nothing to do. WORSE on TikTok with 5+ clips = your call to roll back (the two commands are at the top of factory/look_check.py).\n' "$out" > body.md
+          gh issue create -R "$GITHUB_REPOSITORY" --title "WB health look: 19 Dec verdict" --body-file body.md
