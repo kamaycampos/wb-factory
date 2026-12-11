@@ -1,0 +1,39 @@
+{
+  "source": "v56da5e.mp4",
+  "brand": "KT_HORMONEFACTSR2",
+  "test": false,
+  "note": "2026-12-11 - re-cut by weekly agent (SECOND CHANCES, PLANNING.md step 2c), tries 1. WHY-YOUR-WATER-HOLDS-DRUG-TRACES: failed 'opens mid-sentence on \"water supplies around\"' - the real sentence starts one word earlier on a subordinate 'That', and the moment before it (a Pfizer/testosterone conspiracy riff) is not a clean subject either. Moved the whole arc back to the nearest clean, self-contained sentence that still carries the same payoff: starts on 'There are drugs that will not break down' (skips 'Yes. President of Pfizer. Drugs. Real simple.'), keeps the pharmaceutical-traces-in-water fact, and ends on the actionable line 'because you're showering in this water' instead of the flatter 'these reduce testosterone' - a stronger, more useful payoff (get a filter) and a clean full stop. Hook/caption worded around 'residue' and 'medicine' rather than 'drugs'/'pharmaceutical' so the clip is not needlessly held from TikTok (state/tiktok_avoid.json 'drugs / FDA / pharma'): nothing in our own words claims more than Kevin's. 9-LABEL-WORDS-THAT-MEAN-THROW-IT-AWAY: failed 'sentence starts with no stop: \"it And\"' - the exact join could not be located in work/v56da5e.srt (same issue noted on other episodes' second chances), so instead of guessing at the damaged join, ended the clip earlier at the last confirmed clean full stop before that area ('...sucralose, throw it away.'), which also makes a tighter, equally complete list of label words and avoids the GMO-seal line entirely (that line was also dropped from hook/caption so the clip is not held from TikTok for 'genetically'/'GMO'). Both clips keep their original slugs and carry retry_of.",
+  "clips": [
+    {
+      "slug": "WHY-YOUR-WATER-HOLDS-DRUG-TRACES",
+      "in": 1218.2,
+      "out": 1301.22,
+      "retry_of": "ep_v56da5e/WHY-YOUR-WATER-HOLDS-DRUG-TRACES",
+      "start_words": "There are drugs that",
+      "end_words": "you're showering in this water",
+      "hook": ["Why your tap water", "needs a filter"],
+      "send": "A new parent who just installed a filter sends it to a friend who hasn't - anxiety about what's really coming out of the tap.",
+      "trial_hooks": [
+        ["Pharmaceutical drugs found", "in your tap water"],
+        ["The drugs flushed", "end up in water"],
+        ["Showering exposes you", "to drug residue"],
+        ["Most homes are missing", "a real water filter"],
+        ["Researchers were shocked", "by your tap water"],
+        ["Kevin Trudeau on", "your tap water"],
+        ["You're showering in", "pharmaceutical drug traces"]
+      ],
+      "caption": "Kevin Trudeau says something most people never think about: when people flush old medicine down the toilet, the plants that clean our water cannot filter out every trace of it. That residue ends up back in the water supply - the same water running through your shower and your tap.\n\nHe says it is part of why he always tells people to filter the water in their home, not just what they drink, but what they shower in too. Your skin absorbs what it touches.\n\nHave you ever checked what your water filter actually removes?\n\n#kevintrudeau #waterfilter #tapwater #cleanwater #healthtips #readthelabel"
+    },
+    {
+      "slug": "9-LABEL-WORDS-THAT-MEAN-THROW-IT-AWAY",
+      "in": 1749.92,
+      "out": 1800.84,
+      "retry_of": "ep_v56da5e/9-LABEL-WORDS-THAT-MEAN-THROW-IT-AWAY",
+      "start_words": "Soy if it has",
+      "end_words": "sucralose throw it away",
+      "hook": ["9 words that ruin", "your food labels"],
+      "send": "Someone who just started reading labels sends this to a parent still buying the 'natural' version - anger at being fooled by the packaging.",
+      "caption": "Kevin Trudeau says most food labels are built to confuse you - over 15,000 chemicals can legally hide inside a product that still says natural or organic. He breaks it down simply: soy anywhere on the label, any form of corn syrup, hydrogenated oil, canola oil, monosodium glutamate, or aspartame and sucralose - every one means the same thing. Throw it away.\n\nIt sounds strict, but once you know the words, reading a label takes ten seconds instead of ten minutes of guessing.\n\nWhich one of these is sitting in your pantry right now?\n\n#kevintrudeau #readthelabel #cleaneating #foodlabels #pantrycheck #healthtips"
+    }
+  ]
+}
