@@ -497,6 +497,15 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
     while body and not body[-1].strip():
         body.pop()
 
+    # TIKTOK GETS THE STORY AND THE HASHTAGS, NOTHING ELSE (12 Dec 2026, ported from kt-machine f14fbd75;
+    # evidence ~/Kamay/VIRALITY.md section 6). KT TikToks without "Comment X" got 4-5x more views in the
+    # same weeks; nothing answers a TikTok comment; 32 Buffer posts drew 1 comment. WB TikTok carried the
+    # ask on 100% of posts while its median fell 226 -> 61. TIKTOK_ASK=on brings the ask back.
+    if platform == "tiktok" and os.environ.get("TIKTOK_ASK", "off").lower() != "on":
+        words = [w for l in tags for w in l.split() if w.startswith("#")][:5]
+        out = [soften(l) for l in body] + ([""] + [" ".join(words)] if words else [])
+        return with_disclosure("\n".join(out).strip())
+
     (url,), missing = _cfg("OFFER_URL", brand=brand)
     if missing:
         # An unfenced brand falls back to the default; a fenced one gets none.
