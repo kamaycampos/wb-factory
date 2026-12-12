@@ -1,0 +1,18 @@
+{"source": "v55bpjb.mp4", "brand": "KT_SWEETLIER3", "test": false,
+ "note": "12 Dec 2026 - 'Tips & Tricks To Living A Better Life! | The Kevin Trudeau Show | Ep. 27' (Rumble v55bpjb). Weekly agent: second chance (PLANNING.md step 2c), tries 2 (last). Prior attempt failed 'ends off the planned words' - the contraction-heavy ending ('It's not agave that's horrible. It's a poison.') was heard differently by the build's own word-level confirm than the transcript. Moved the end edge back one sentence to a clean, contraction-free payoff ('Raw organic sugar cane is the best sweetener out there.') that is also a stronger, actionable close than the cut line. Same start, same cue. Hook/caption/trial_hooks rewritten to the THE HOOK FORMULA openers and reworded off 'heart attack'/'stroke'/'poison' so the clip is TikTok-safe on its own (this plan has only this one clip).",
+ "clips": [
+  {"slug": "THE-HEALTHY-SWEETENER-THATS-A-SCAM", "in": 1614.2, "out": 1662.2,
+   "start_words": "Common low-calorie sweetener linked to",
+   "end_words": "is the best sweetener out there",
+   "retry_of": "ep_v55bpjb_p2_r2/THE-HEALTHY-SWEETENER-THATS-A-SCAM",
+   "hook": ["Healthy people skip", "this sweetener scam"],
+   "trial_hooks": [["How to avoid", "this sweetener scam"],
+                    ["This is why you", "should read sweetener labels"],
+                    ["Do you know", "what's in your sweetener"],
+                    ["The secret to", "choosing a real sweetener"],
+                    ["How to pick", "a sweetener like Kevin Trudeau"],
+                    ["Never trust a", "sweetener Kevin Trudeau skips"],
+                    ["Stop buying sweetener", "without reading this"]],
+   "send": "Someone who just swapped sugar for a 'healthier' sweetener sends this to the friend who talked them into it - the anger of being sold a scam dressed up as health food.",
+   "caption": "Kevin Trudeau points to research linking a common low-calorie sweetener, Xylitol, to serious heart and circulation risks - and it's often sitting inside foods marketed as \"healthy\" or organic.\n\nHis read: a lot of what passes for a healthy sweetener swap is really just marketing. Companies avoid the word \"sugar\" on the label, so they reach for something else instead.\n\nHis own rule: raw organic sugar cane is the sweetener he actually trusts over the \"natural\" alternatives lining health-food shelves.\n\nNext time you reach for a \"natural\" sweetener, do you actually know what's in it?\n\n#kevintrudeau #xylitol #sweeteners #labelreading #healthtruth #wbdaily"}
+ ]}
