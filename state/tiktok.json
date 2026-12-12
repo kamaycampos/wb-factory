@@ -1,11 +1,11 @@
 {
- "at": "2026-12-12T12:05",
+ "at": "2026-12-12T17:45",
  "account": "wb_organics",
  "profile": {
+  "follower_count": 116,
   "following_count": 4,
   "likes_count": 1221,
-  "video_count": 132,
-  "follower_count": 116
+  "video_count": 132
  },
  "videos": {
   "KT_NOSEFIX/01_MOUTH-BREATHING-WRECKS-YOUR-METABOLISM_46s.mp4": {
@@ -60,7 +60,7 @@
   },
   "KT_HYDRATEFIXR8/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4": {
    "id": "7716613733149166862",
-   "view_count": 198,
+   "view_count": 199,
    "like_count": 6,
    "comment_count": 0,
    "share_count": 1,
