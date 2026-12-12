@@ -1,11 +1,11 @@
 {
- "at": "2026-12-12T00:44",
+ "at": "2026-12-12T06:24",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 116,
   "following_count": 4,
   "likes_count": 1221,
-  "video_count": 132
+  "video_count": 132,
+  "follower_count": 116
  },
  "videos": {
   "KT_NOSEFIX/01_MOUTH-BREATHING-WRECKS-YOUR-METABOLISM_46s.mp4": {
@@ -70,7 +70,7 @@
   },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 294,
+   "view_count": 295,
    "like_count": 16,
    "comment_count": 0,
    "share_count": 6,
@@ -110,7 +110,7 @@
   },
   "KT_JUICERULEHHL/01_THE-SHAKE-RAISING-YOUR-BLOOD-PRESSURE_97s.mp4": {
    "id": "7716010615629827342",
-   "view_count": 51,
+   "view_count": 52,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -690,7 +690,7 @@
   },
   "KT_BREATHFIXR2/01_GRANDMASTER-TAIS-BREATHING-FIX_92s.mp4": {
    "id": "7707787554484997389",
-   "view_count": 224,
+   "view_count": 225,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 2,
