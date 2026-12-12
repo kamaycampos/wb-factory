@@ -1,11 +1,11 @@
 {
- "at": "2026-12-12T06:24",
+ "at": "2026-12-12T09:54",
  "account": "wb_organics",
  "profile": {
-  "following_count": 4,
-  "likes_count": 1221,
   "video_count": 132,
-  "follower_count": 116
+  "follower_count": 116,
+  "following_count": 4,
+  "likes_count": 1221
  },
  "videos": {
   "KT_NOSEFIX/01_MOUTH-BREATHING-WRECKS-YOUR-METABOLISM_46s.mp4": {
@@ -780,7 +780,7 @@
   },
   "KT_RIGHTFILE/02_THE-FAKE-ORGANIC-OIL-TRICK_38s.mp4": {
    "id": "7706651903396023582",
-   "view_count": 158,
+   "view_count": 159,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -810,7 +810,7 @@
   },
   "KT_FASTTRUTH/01_THE-NUMBER-ONE-KILLER-IN-AMERICA_65s.mp4": {
    "id": "7706310300496104734",
-   "view_count": 309,
+   "view_count": 310,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 10,
@@ -870,7 +870,7 @@
   },
   "KT_BPJUICEFIX/01_WHAT-LOWERS-YOUR-PRESSURE-NATURALLY_61s.mp4": {
    "id": "7705490258732879135",
-   "view_count": 389,
+   "view_count": 390,
    "like_count": 19,
    "comment_count": 0,
    "share_count": 0,
