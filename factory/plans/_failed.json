@@ -4067,6 +4067,24 @@
     "This is why you should",
     "avoid chips with MSG"
    ]
+  },
+  "ep_v55bpjb_p2_r3/THE-HEALTHY-SWEETENER-THATS-A-SCAM": {
+   "plan": "ep_v55bpjb_p2_r3",
+   "source": "v55bpjb.mp4",
+   "brand": "KT_SWEETLIER3",
+   "tries": 3,
+   "why": [
+    "NOT QUEUED** `01_THE-HEALTHY-SWEETENER-THATS-A-SCAM_48s.mp4` - sentence starts with no stop: \"vitamin And\""
+   ],
+   "slug": "THE-HEALTHY-SWEETENER-THATS-A-SCAM",
+   "in": 1614.2,
+   "out": 1662.2,
+   "start_words": "Common low-calorie sweetener linked to",
+   "end_words": "is the best sweetener out there",
+   "hook": [
+    "Healthy people skip",
+    "this sweetener scam"
+   ]
   }
  },
  "attempts": {
