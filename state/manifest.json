@@ -5216,14 +5216,29 @@
    "caption": "Kevin Trudeau points to one ingredient added to some store bread that is also used to make yoga mats and shoe soles, and it does not always show up on the label by that name. His simple test: a real loaf goes hard or moldy inside two days. If yours stays soft on the counter for a week, something besides flour and water is holding it that way. Flip the bag over before you buy it and read every line of the ingredient list, not just the front panel. Would you still want a slice if you knew what kept it so soft?\n\n#kevintrudeau #breadingredients #foodlabels #cleaneating #foodtruth",
    "hook": "Why your bread never goes bad",
    "bytes": 38757044,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-13T14:37",
    "cta_keyword": "HEALTH",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/4697732573844586/",
+    "instagram": "https://www.instagram.com/reel/Dg5qhXOgt1L/",
+    "youtube": "https://youtube.com/shorts/2vMty9XiIE0",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7718878257986161933"
+   },
+   "caption_at_post": "Kevin Trudeau points to one ingredient added to some store bread that is also used to make yoga mats and shoe soles, and it does not always show up on the label by that name. His simple test: a real loaf goes hard or moldy inside two days. If yours stays soft on the counter for a week, something besides flour and water is holding it that way. Flip the bag over before you buy it and read every line of the ingredient list, not just the front panel. Would you still want a slice if you knew what kept it so soft?\n\n#kevintrudeau #breadingredients #foodlabels #cleaneating #foodtruth",
+   "posted_at": "2026-12-13T14:52"
   },
   {
    "file": "KT_FASTCODE/01_WHAT-COUNTS-AS-A-REAL-FAST_82s.mp4",
