@@ -1,0 +1,57 @@
+{
+  "source": "vy73c3197e.mp4",
+  "brand": "KT_HYDRATEWATCH",
+  "test": false,
+  "note": "13 Dec 2026 - 'How Does Drinking Different Types of Water Affect Your Mind' (Rumble vy73c3197e). Weekly agent.",
+  "clips": [
+    {
+      "slug": "TWO-SIGNS-YOURE-DEHYDRATED",
+      "in": 177.56,
+      "out": 225.6,
+      "start_words": "I tell people two symptoms",
+      "end_words": "anything for your brain",
+      "hook": ["Two signs your body", "is dehydrated"],
+      "send": "A daughter sends it to her dad who never drinks water: the 10-second test for dehydration - worry, not nagging.",
+      "trial_hooks": [
+        ["Two signs you're already", "dehydrated"],
+        ["The drink that never", "hydrates"],
+        ["Why clear urine means", "you're fine"],
+        ["What your urine color", "really reveals"],
+        ["Why one glass a", "day fails"],
+        ["Kevin Trudeau's two dehydration", "signs"],
+        ["The headache that isn't", "a headache"]
+      ],
+      "caption": "Kevin Trudeau says most people miss the easiest warning signs of dehydration because they are looking for a headache. Clear urine means you are fine; yellow means you are behind, unless you are on heavy B vitamins. A heaviness around the eyes that feels almost like a headache, but is not quite one, is another sign. And a glass of juice does not fix any of it, he says, because your brain cannot use what is in the juice the way it uses plain water. Have you checked yours today?\n\n#kevintrudeau #dehydration #hydration #healthtips #brainhealth #foodtruth"
+    },
+    {
+      "slug": "NEVER-LET-YOUR-BRAIN-GET-DEHYDRATED",
+      "in": 225.6,
+      "out": 290.64,
+      "start_words": "I tell people if you",
+      "end_words": "too late to regenerate",
+      "hook": ["Never let Alzheimer's hit", "your brain"],
+      "send": "A son sends it to his mom who skips water till lunch: Kevin Trudeau's one habit for brain fog - fear of forgetting, not guilt.",
+      "caption": "Never let your brain get dehydrated, Kevin Trudeau says, if you want to avoid memory problems later on. His habit: a glass of water by the bed, drunk first thing before anything else, so it reaches the brain instead of the stomach first. He calls it brain food, like flushing old pond water out before the day starts. He tells of a 97-year-old whose memory, and even her hair, came back once she started hydrating properly. It is never too late to regenerate, he says. When did you last drink water before coffee?\n\n#kevintrudeau #brainhealth #memory #hydration #healthyhabits #foodtruth"
+    },
+    {
+      "slug": "33000-PAIN-CASES-ONE-FIX",
+      "in": 300.88,
+      "out": 362.92,
+      "start_words": "I heard one guy Darrell",
+      "end_words": "You have pain",
+      "hook": ["Never ignore your body's", "pain signal"],
+      "send": "A friend forwards it to someone living on painkillers: the 33,000-case study behind 'just drink more water' - hope, not a lecture.",
+      "caption": "Kevin Trudeau tells of a man named Darrell Stoddard who worked with 33,000 chronic pain cases that nothing else could fix, and found that half of them improved just from drinking water. Stoddard figured it out on a farm: touch an electric fence with dry grass and nothing happens, touch it with green, wet grass and you get shocked, because water carries electricity. Your body runs the same way, Kevin says - when the cells cannot carry that charge, you feel pain. Before anything else, have you actually ruled out dehydration?\n\n#kevintrudeau #chronicpain #hydration #healthtips #painrelief #foodtruth"
+    },
+    {
+      "slug": "WHATS-THE-BEST-WATER-TO-DRINK",
+      "in": 19.52,
+      "out": 64.96,
+      "start_words": "Let's talk about water",
+      "end_words": "humans have drank",
+      "hook": ["Never drink your water", "wrong"],
+      "send": "A roommate sends it to the one who only drinks bottled distilled water: what Kevin Trudeau says it's missing - mild alarm, not shame.",
+      "caption": "What is the best water to drink? Kevin Trudeau ranks spring water first, filtered water second, and says distilled water is not meant for daily drinking - it pulls minerals out of the body, so he only recommends it short term for specific cases. Rainwater, he says, is the one other water humans have safely consumed throughout history. Everything else you sip all day - soda, coffee, tea, juice - is not water, no matter how much liquid it is. Which one have you been drinking?\n\n#kevintrudeau #waterquality #hydration #healthtips #cleanwater #foodtruth"
+    }
+  ]
+}

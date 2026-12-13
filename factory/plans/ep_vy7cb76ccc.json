@@ -1,0 +1,37 @@
+{
+  "source": "vy7cb76ccc.mp4",
+  "brand": "KT_FASTCODE",
+  "test": false,
+  "note": "13 Dec 2026 - 'I Researched Ancient Methods and Modern Science... Here's What's Best for Health' (Rumble vy7cb76ccc). Weekly agent.",
+  "clips": [
+    {
+      "slug": "WHAT-COUNTS-AS-A-REAL-FAST",
+      "in": 100,
+      "out": 182,
+      "start_words": "What's the definition of fasting",
+      "end_words": "water fast or a pure fast",
+      "hook": ["Never call your smoothie", "fasting"],
+      "send": "A friend sends it to someone bragging about their juice 'fast': the real definition Kevin Trudeau uses - a little friendly correction, not an attack.",
+      "trial_hooks": [
+        ["One gallon a day,", "nothing else"],
+        ["The blender trick that", "isn't fasting"],
+        ["Why lotion breaks a", "real fast"],
+        ["What your 'fast' is", "still missing"],
+        ["Why Jesus's 30 days", "still counts"],
+        ["Kevin Trudeau's one rule", "for fasting"],
+        ["Why real fasting skips", "your lotion"]
+      ],
+      "caption": "What actually counts as a fast? Kevin Trudeau says most people get it wrong: blending vegetables and drinking them is still eating, just without chewing. A real fast, by his definition, is water only - a gallon a day, nothing else in the body, not even coffee, tea, lemon in your water, lotion on your skin or makeup, because whatever touches the skin gets absorbed too. Dr. Paul Bragg wrote about it decades ago, and Kevin tested it himself. Before you call your next smoothie cleanse a fast, is it actually one?\n\n#kevintrudeau #fasting #waterfast #nutrition #healthtips #foodtruth"
+    },
+    {
+      "slug": "HOW-LONG-YOU-SHOULD-FAST",
+      "in": 414,
+      "out": 469,
+      "start_words": "Some people went there for",
+      "end_words": "figuring out what's happening",
+      "hook": ["Never stop your fasting", "at three"],
+      "send": "A coworker sends it to their gym group chat before a weekend fast challenge: the real numbers on how many days actually matter - excitement, not pressure.",
+      "caption": "How long should you actually fast? Kevin Trudeau breaks down the real numbers from a Key West facility he visited: a three-day fast is fine for a first try, but most people come for five to seven days because that is when they start losing 10 to 15 pounds. The real shift, he says, happens on day three or four, once the body stops adjusting and starts working. Some people stay three days, some stay thirty. Which length would you actually be willing to try?\n\n#kevintrudeau #fasting #weightloss #healthtips #nutrition #foodtruth"
+    }
+  ]
+}
