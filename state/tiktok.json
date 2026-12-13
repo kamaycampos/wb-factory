@@ -1,13 +1,23 @@
 {
- "at": "2026-12-12T23:26",
+ "at": "2026-12-13T04:52",
  "account": "wb_organics",
  "profile": {
   "follower_count": 115,
   "following_count": 4,
-  "likes_count": 1221,
-  "video_count": 132
+  "likes_count": 1222,
+  "video_count": 133
  },
  "videos": {
+  "KT_HYDRATEWATCH/01_TWO-SIGNS-YOURE-DEHYDRATED_48s.mp4": {
+   "id": "7718636117691469069",
+   "view_count": 105,
+   "like_count": 1,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7718636117691469069?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 48,
+   "posted": "2026-12-13T04:10"
+  },
   "KT_NOSEFIX/01_MOUTH-BREATHING-WRECKS-YOUR-METABOLISM_46s.mp4": {
    "id": "7718037245600484621",
    "view_count": 61,
@@ -70,7 +80,7 @@
   },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 295,
+   "view_count": 296,
    "like_count": 16,
    "comment_count": 0,
    "share_count": 6,
@@ -90,7 +100,7 @@
   },
   "KT_TENFOODSR3HHL/01_WHY-CORN-IS-MAKING-YOU-FAT_49s.mp4": {
    "id": "7716272742009490701",
-   "view_count": 142,
+   "view_count": 143,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -260,7 +270,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 145,
+   "view_count": 148,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -780,7 +790,7 @@
   },
   "KT_RIGHTFILE/02_THE-FAKE-ORGANIC-OIL-TRICK_38s.mp4": {
    "id": "7706651903396023582",
-   "view_count": 159,
+   "view_count": 160,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -790,7 +800,7 @@
   },
   "KT_FASTTRUTH/02_HE-SURVIVED-12-DAYS-NO-WATER_128s.mp4": {
    "id": "7706587048601308447",
-   "view_count": 295,
+   "view_count": 296,
    "like_count": 8,
    "comment_count": 2,
    "share_count": 1,
