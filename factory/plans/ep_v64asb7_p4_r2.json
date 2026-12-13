@@ -1,0 +1,28 @@
+{
+  "source": "v64asb7.mp4",
+  "brand": "KT_CLEANROUTINER2",
+  "test": false,
+  "note": "2026-12-13 - second chance re-cut of ep_v64asb7_p4/WHY-COLD-SHOWERS-WAKE-YOUR-THYROID (The Miracle Of Juice Fasting | Ep. 78, Rumble v64asb7): the render ended off the planned words ('elated and full of energy' was planned, the build landed on unrelated later audio). The payoff word 'energy' sits in the first ~1s of its cue (00:29:16,600-00:29:22,920), not at the cue's own end, so out is moved to that word's actual position instead of the full cue end. Same in/start_words/hook/caption as before. Daily planner agent.",
+  "clips": [
+    {
+      "slug": "WHY-COLD-SHOWERS-WAKE-YOUR-THYROID",
+      "retry_of": "ep_v64asb7_p4/WHY-COLD-SHOWERS-WAKE-YOUR-THYROID",
+      "in": 1704.5,
+      "out": 1757.3,
+      "start_words": "They had a shower",
+      "end_words": "elated and full of energy",
+      "hook": ["Do these 2 shower", "pulls to wake your thyroid"],
+      "trial_hooks": [
+        ["Ten minutes wakes", "your tired thyroid"],
+        ["Your sluggish thyroid", "hates warm showers"],
+        ["Cold water spikes", "thyroid hormone release"],
+        ["Missing this shower", "wakes your thyroid"],
+        ["Kevin's retreat shower", "left him elated"],
+        ["Kevin Trudeau's shower", "wakes your thyroid"],
+        ["Hot then ice", "wakes your thyroid"]
+      ],
+      "send": "A friend who's always tired sends this to someone who showers only warm - anxiety that the easy habit they're missing could fix it.",
+      "caption": "At the retreat, the shower had two pulls - one for hot water, one for ice cold - and you switched between them for five to ten minutes.\n\nKevin Trudeau's view: the shock of hot and cold stimulates the thyroid to release its hormones, the same ones that drive your energy.\n\nHe says it also raises endorphins, so you walk out feeling elated instead of drained.\n\nCould your tiredness be a thyroid that's never been woken up?\n\n#kevintrudeau #coldshower #thyroid #wellnesstips #naturalhealth #selfcare"
+    }
+  ]
+}
