@@ -1,0 +1,16 @@
+{"source": "v5bjssb.mp4", "brand": "KT_GUTHACKSR2", "test": false,
+ "note": "13 Dec 2026 - 'Learn How To Boost Your Immune System with Cindy Sellers | The Kevin Trudeau Show | Ep. 40' (Rumble v5bjssb). Weekly agent, second chances: fixed end_words to the exact spoken phrase so the cut lands on the teaching, not a later filler word.",
+ "clips": [
+   {"slug": "THE-BUBBLES-THAT-WEAKEN-YOUR-IMMUNITY", "in": 923.1, "out": 1019.04,
+    "start_words": "Kombucha is normally just", "end_words": "artificial or man-made added carbonation does",
+    "hook": ["This is why you should", "never drink added carbonation"],
+    "send": "A friend sends this to someone who just ordered a soda - curiosity about why her own kombucha habit might be fine.",
+    "retry_of": "ep_v5bjssb_p2/THE-BUBBLES-THAT-WEAKEN-YOUR-IMMUNITY",
+    "caption": "Kevin Trudeau and health expert Cindy Sellers point to something most people never check: not all bubbles are the same.\n\nAdded carbonation, the kind pumped into soda, some kombucha and most champagne, weakens the immune system every time you drink it. But bubbles from real fermentation, Cindy says, are a different molecule entirely and do not have the same effect.\n\nThe tell: ask if your kombucha bar adds carbonation for consistency, or check if a champagne's bubbles are naturally fermented versus forced in.\n\nSame bubbles to the eye, very different job inside your body.\n\nDo you know if your favorite drink's bubbles are real or added?\n\n#kevintrudeau #immunesystem #kombucha #labelreading #healthtruth #wbo"},
+   {"slug": "WHY-YOUR-DIGESTION-NEEDS-LESS-NOT-MORE", "in": 1990.64, "out": 2141.2,
+    "start_words": "If you put your", "end_words": "work properly as opposed to being overtaxed",
+    "hook": ["Never eat more food", "than fits both hands"],
+    "send": "A friend sends this to someone who just bought digestive enzyme pills - relief at finding a free fix instead.",
+    "retry_of": "ep_v5bjssb_p2/WHY-YOUR-DIGESTION-NEEDS-LESS-NOT-MORE",
+    "caption": "Health expert Cindy Sellers gives Kevin Trudeau a simple test: cup both hands together. That is roughly all your stomach can properly break down in one sitting.\n\nHer point - most people do not need digestive enzyme supplements. They need smaller portions. Kevin backs it up with a story about a European friend stunned by an American restaurant plate built for a family of four, served to one person.\n\nEat that much in one sitting and of course digestion struggles. Split the same food into smaller meals, and Cindy says the enzymes are rarely needed at all.\n\nIs your portion the problem, or is it really your digestion?\n\n#kevintrudeau #digestion #portioncontrol #healthtruth #wholefood #wbo"}
+ ]}
