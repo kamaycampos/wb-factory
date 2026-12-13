@@ -4085,6 +4085,24 @@
     "Healthy people skip",
     "this sweetener scam"
    ]
+  },
+  "ep_v58xdrp_p2_r2/YOUR-FOOD-IS-RISKIER-THAN-CIGARETTES": {
+   "plan": "ep_v58xdrp_p2_r2",
+   "source": "v58xdrp.mp4",
+   "brand": "KT_PESTICIDEFACTSR2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_YOUR-FOOD-IS-RISKIER-THAN-CIGARETTES_57s.mp4` - the spoken word was on screen in only 2 of 4 moments"
+   ],
+   "slug": "YOUR-FOOD-IS-RISKIER-THAN-CIGARETTES",
+   "in": 2868.0,
+   "out": 2919.0,
+   "start_words": "You cause it with",
+   "end_words": "cancer risk than smoking",
+   "hook": [
+    "This is why you should",
+    "question your food"
+   ]
   }
  },
  "attempts": {
