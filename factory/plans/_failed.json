@@ -4090,7 +4090,7 @@
    "plan": "ep_v58xdrp_p2_r2",
    "source": "v58xdrp.mp4",
    "brand": "KT_PESTICIDEFACTSR2",
-   "tries": 2,
+   "tries": 3,
    "why": [
     "NOT QUEUED** `01_YOUR-FOOD-IS-RISKIER-THAN-CIGARETTES_57s.mp4` - the spoken word was on screen in only 2 of 4 moments"
    ],
@@ -4102,6 +4102,24 @@
    "hook": [
     "This is why you should",
     "question your food"
+   ]
+  },
+  "ep_vy73c3197e/WHATS-THE-BEST-WATER-TO-DRINK": {
+   "plan": "ep_vy73c3197e",
+   "source": "vy73c3197e.mp4",
+   "brand": "KT_HYDRATEWATCH",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WHATS-THE-BEST-WATER-TO-DRINK_45s.mp4: ends off the planned words: plan ends 'humans have drank', clip ends '1 thing that humans object to'"
+   ],
+   "slug": "WHATS-THE-BEST-WATER-TO-DRINK",
+   "in": 19.52,
+   "out": 64.96,
+   "start_words": "Let's talk about water",
+   "end_words": "humans have drank",
+   "hook": [
+    "Never drink your water",
+    "wrong"
    ]
   }
  },
