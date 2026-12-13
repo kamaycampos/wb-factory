@@ -4126,7 +4126,7 @@
    "plan": "ep_v5bjssb_p2_r2",
    "source": "v5bjssb.mp4",
    "brand": "KT_GUTHACKSR2",
-   "tries": 2,
+   "tries": 3,
    "why": [
     "drop KT_GUTHACKSR2/THE-BUBBLES-THAT-WEAKEN-YOUR-IMMUNITY: hook - 886px wide at 44px - over the 780px safe zone, will be cut off on a phone"
    ],
@@ -4144,7 +4144,7 @@
    "plan": "ep_v5bjssb_p2_r2",
    "source": "v5bjssb.mp4",
    "brand": "KT_GUTHACKSR2",
-   "tries": 2,
+   "tries": 3,
    "why": [
     "FAIL 01_WHY-YOUR-DIGESTION-NEEDS-LESS-NOT-MORE_148s.mp4: ends off the planned words: plan ends 'work properly as opposed to being overtaxed', clip ends 'correct'"
    ],
@@ -4210,6 +4210,6 @@
   "ep_v4ka7rn_p2_r2": 2,
   "ep_v5y9n6n_r3": 2,
   "ep_v4n9vuz_r3": 2,
-  "ep_v5bjssb_p2_r2": 2
+  "ep_v5bjssb_p2_r2": 3
  }
 }
