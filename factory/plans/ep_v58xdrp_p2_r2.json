@@ -1,0 +1,28 @@
+{
+ "source": "v58xdrp.mp4",
+ "brand": "KT_PESTICIDEFACTSR2",
+ "test": false,
+ "note": "13 Dec 2026 - 'How Governments & Regulatory Agencies Conspire to Harm Your Health | The Kevin Trudeau Show | Ep. 34' (Rumble v58xdrp). Weekly agent, second chance: WHY was 'the spoken word was on screen in only 4 of 7 moments' - moved both edges to different sentence boundaries, kept the same words and hook claim, and rewrote the hook to the new fixed-opener formula.",
+ "clips": [
+  {
+   "slug": "YOUR-FOOD-IS-RISKIER-THAN-CIGARETTES",
+   "retry_of": "ep_v58xdrp_p2/YOUR-FOOD-IS-RISKIER-THAN-CIGARETTES",
+   "in": 2868.0,
+   "out": 2919.0,
+   "start_words": "You cause it with",
+   "end_words": "cancer risk than smoking",
+   "hook": ["This is why you should", "question your food"],
+   "trial_hooks": [
+    ["Do you know what", "causes half of cancers?"],
+    ["Never ignore chemicals", "in your food"],
+    ["Do you know pesticides", "beat smoking's risk?"],
+    ["The secret to what's", "on your food"],
+    ["Do you know what", "CNN reported?"],
+    ["This is why you", "should hear Kevin Trudeau"],
+    ["Do you know why", "ABC silenced this?"]
+   ],
+   "send": "A parent who just started buying organic produce sends this to a sibling who thinks it's a waste of money - anxiety about what's actually on the food, not a lecture.",
+   "caption": "On The Kevin Trudeau Show, Kevin Trudeau cites a comparison most people have never heard: some studies link pesticide exposure to a bigger health risk than smoking cigarettes.\n\nHis read: those chemicals aren't just on exotic foods - they're on everyday produce, in the water, and in the air most people breathe.\n\nHis point isn't to scare you off vegetables. It's to ask where they came from - washing, peeling, and buying organic when you can.\n\nKevin Trudeau's rule: know where your food comes from before you worry about anything else on your plate.\n\nDo you check where your produce is grown, or just grab what's on sale?\n\n#kevintrudeau #pesticides #organicfood #foodsafety #cleaneating #wbdaily"
+  }
+ ]
+}
