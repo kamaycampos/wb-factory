@@ -5272,14 +5272,29 @@
    "caption": "Kevin Trudeau says most people miss the easiest warning signs of dehydration because they are looking for a headache. Clear urine means you are fine; yellow means you are behind, unless you are on heavy B vitamins. A heaviness around the eyes that feels almost like a headache, but is not quite one, is another sign. And a glass of juice does not fix any of it, he says, because your brain cannot use what is in the juice the way it uses plain water. Have you checked yours today?\n\n#kevintrudeau #dehydration #hydration #healthtips #brainhealth",
    "hook": "Two signs your body is dehydrated",
    "bytes": 25998482,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-12T22:47",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1138641952330154/",
+    "instagram": "https://www.instagram.com/reel/Dg3-5GHBRzG/",
+    "youtube": "https://youtube.com/shorts/PyOQuvw2x9k",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7718636117691469069"
+   },
+   "caption_at_post": "Kevin Trudeau says most people miss the easiest warning signs of dehydration because they are looking for a headache. Clear urine means you are fine; yellow means you are behind, unless you are on heavy B vitamins. A heaviness around the eyes that feels almost like a headache, but is not quite one, is another sign. And a glass of juice does not fix any of it, he says, because your brain cannot use what is in the juice the way it uses plain water. Have you checked yours today?\n\n#kevintrudeau #dehydration #hydration #healthtips #brainhealth",
+   "posted_at": "2026-12-12T23:12"
   },
   {
    "file": "KT_HYDRATEWATCH/02_33000-PAIN-CASES-ONE-FIX_59s.mp4",
