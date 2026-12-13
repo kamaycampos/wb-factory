@@ -1,26 +1,36 @@
 {
- "at": "2026-12-13T10:46",
+ "at": "2026-12-13T16:27",
  "account": "wb_organics",
  "profile": {
   "following_count": 4,
-  "likes_count": 1231,
-  "video_count": 133,
-  "follower_count": 115
+  "likes_count": 1236,
+  "video_count": 135,
+  "follower_count": 116
  },
  "videos": {
-  "KT_HYDRATEWATCH/01_TWO-SIGNS-YOURE-DEHYDRATED_48s.mp4": {
-   "id": "7718636117691469069",
-   "view_count": 279,
-   "like_count": 10,
+  "KT_HYDRATEWATCH/02_33000-PAIN-CASES-ONE-FIX_59s.mp4": {
+   "id": "7718821437196324110",
+   "view_count": 12,
+   "like_count": 0,
    "comment_count": 0,
-   "share_count": 3,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7718821437196324110?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 58,
+   "posted": "2026-12-13T16:09"
+  },
+  "KT_FASTCODE/02_HOW-LONG-YOU-SHOULD-FAST_49s.mp4": {
+   "id": "7718636117691469069",
+   "view_count": 317,
+   "like_count": 12,
+   "comment_count": 0,
+   "share_count": 5,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7718636117691469069?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 48,
    "posted": "2026-12-13T04:10"
   },
   "KT_NOSEFIX/01_MOUTH-BREATHING-WRECKS-YOUR-METABOLISM_46s.mp4": {
    "id": "7718037245600484621",
-   "view_count": 62,
+   "view_count": 63,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +40,7 @@
   },
   "KT_WILDDIETH/01_WHAT-GORILLAS-EAT-THAT-YOU-DONT_57s.mp4": {
    "id": "7717497159624674591",
-   "view_count": 43,
+   "view_count": 44,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -40,7 +50,7 @@
   },
   "KT_OXYGENFIX/01_WHY-YOUR-BREATHING-WRECKS-DIGESTION_93s.mp4": {
    "id": "7717067584130059533",
-   "view_count": 51,
+   "view_count": 52,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -50,7 +60,7 @@
   },
   "KT_HEARTFACTSR2/02_WHY-CHOLESTEROL-SECRETLY-SAVES-YOU_112s.mp4": {
    "id": "7716969902657096973",
-   "view_count": 168,
+   "view_count": 169,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -70,7 +80,7 @@
   },
   "KT_HYDRATEFIXR8/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4": {
    "id": "7716613733149166862",
-   "view_count": 200,
+   "view_count": 201,
    "like_count": 6,
    "comment_count": 0,
    "share_count": 1,
@@ -130,7 +140,7 @@
   },
   "KT_CLEANROUTINEHHL/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4": {
    "id": "7715809343370808590",
-   "view_count": 606,
+   "view_count": 607,
    "like_count": 41,
    "comment_count": 0,
    "share_count": 7,
@@ -860,7 +870,7 @@
   },
   "KT_NATURALFIXR3/02_WHATS-ABSORBED-THROUGH-YOUR-SKIN_47s.mp4": {
    "id": "7705781305706810637",
-   "view_count": 292,
+   "view_count": 293,
    "like_count": 5,
    "comment_count": 1,
    "share_count": 1,
