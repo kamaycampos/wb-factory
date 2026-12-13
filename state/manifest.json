@@ -5316,14 +5316,29 @@
    "caption": "Kevin Trudeau tells of a man named Darrell Stoddard who worked with 33,000 chronic pain cases that nothing else could fix, and found that half of them improved just from drinking water. Stoddard figured it out on a farm: touch an electric fence with dry grass and nothing happens, touch it with green, wet grass and you get shocked, because water carries electricity. Your body runs the same way, Kevin says - when the cells cannot carry that charge, you feel pain. Before anything else, have you actually ruled out dehydration?\n\n#kevintrudeau #chronicpain #hydration #healthtips #painrelief",
    "hook": "Never ignore your body's pain signal",
    "bytes": 34841085,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-13T10:56",
    "cta_keyword": "HEALTH",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2625919994502511/",
+    "instagram": "https://www.instagram.com/reel/Dg5RT-1TsDA/",
+    "youtube": "https://youtube.com/shorts/a9BA3iYJA54",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7718821437196324110"
+   },
+   "caption_at_post": "Kevin Trudeau tells of a man named Darrell Stoddard who worked with 33,000 chronic pain cases that nothing else could fix, and found that half of them improved just from drinking water. Stoddard figured it out on a farm: touch an electric fence with dry grass and nothing happens, touch it with green, wet grass and you get shocked, because water carries electricity. Your body runs the same way, Kevin says - when the cells cannot carry that charge, you feel pain. Before anything else, have you actually ruled out dehydration?\n\n#kevintrudeau #chronicpain #hydration #healthtips #painrelief",
+   "posted_at": "2026-12-13T11:12"
   },
   {
    "file": "KT_HYDRATEWATCH/02_NEVER-LET-YOUR-BRAIN-GET-DEHYDRATED_63s.mp4",
