@@ -32,6 +32,10 @@ jobs:
       - uses: actions/checkout@v4
         if: env.YT_ON != ''
         with: { repository: kamaycampos/kt-machine, path: ktm }
+      - uses: denoland/setup-deno@v2
+        if: env.YT_ON != ''
+        with:
+          deno-version: v2.x
       - name: Tools
         if: env.YT_ON != ''
         run: |
