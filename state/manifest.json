@@ -5219,7 +5219,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-13T14:37",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_FASTCODE/01_WHAT-COUNTS-AS-A-REAL-FAST_82s.mp4",
@@ -5229,7 +5233,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-14T07:29",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 6,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_FASTCODE/02_HOW-LONG-YOU-SHOULD-FAST_49s.mp4",
@@ -5239,7 +5247,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-13T07:56",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4",
@@ -5249,7 +5261,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-13T17:06",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_HYDRATEWATCH/01_TWO-SIGNS-YOURE-DEHYDRATED_48s.mp4",
@@ -5259,7 +5275,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-12T22:47",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_HYDRATEWATCH/02_33000-PAIN-CASES-ONE-FIX_59s.mp4",
@@ -5269,7 +5289,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-13T10:56",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_HYDRATEWATCH/02_NEVER-LET-YOUR-BRAIN-GET-DEHYDRATED_63s.mp4",
@@ -5279,7 +5303,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-13T21:00",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 5,
+   "cta_kind": "question"
   }
  ]
 }
