@@ -4121,6 +4121,42 @@
     "Never drink your water",
     "wrong"
    ]
+  },
+  "ep_v5bjssb_p2_r2/THE-BUBBLES-THAT-WEAKEN-YOUR-IMMUNITY": {
+   "plan": "ep_v5bjssb_p2_r2",
+   "source": "v5bjssb.mp4",
+   "brand": "KT_GUTHACKSR2",
+   "tries": 2,
+   "why": [
+    "drop KT_GUTHACKSR2/THE-BUBBLES-THAT-WEAKEN-YOUR-IMMUNITY: hook - 886px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-BUBBLES-THAT-WEAKEN-YOUR-IMMUNITY",
+   "in": 923.1,
+   "out": 1019.04,
+   "start_words": "Kombucha is normally just",
+   "end_words": "artificial or man-made added carbonation does",
+   "hook": [
+    "This is why you should",
+    "never drink added carbonation"
+   ]
+  },
+  "ep_v5bjssb_p2_r2/WHY-YOUR-DIGESTION-NEEDS-LESS-NOT-MORE": {
+   "plan": "ep_v5bjssb_p2_r2",
+   "source": "v5bjssb.mp4",
+   "brand": "KT_GUTHACKSR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_WHY-YOUR-DIGESTION-NEEDS-LESS-NOT-MORE_148s.mp4: ends off the planned words: plan ends 'work properly as opposed to being overtaxed', clip ends 'correct'"
+   ],
+   "slug": "WHY-YOUR-DIGESTION-NEEDS-LESS-NOT-MORE",
+   "in": 1990.64,
+   "out": 2141.2,
+   "start_words": "If you put your",
+   "end_words": "work properly as opposed to being overtaxed",
+   "hook": [
+    "Never eat more food",
+    "than fits both hands"
+   ]
   }
  },
  "attempts": {
@@ -4174,6 +4210,6 @@
   "ep_v4ka7rn_p2_r2": 2,
   "ep_v5y9n6n_r3": 2,
   "ep_v4n9vuz_r3": 2,
-  "ep_v5bjssb_p2_r2": 1
+  "ep_v5bjssb_p2_r2": 2
  }
 }
