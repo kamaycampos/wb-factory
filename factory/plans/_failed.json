@@ -4157,6 +4157,24 @@
     "Never eat more food",
     "than fits both hands"
    ]
+  },
+  "ep_v64asb7_p4_r2/WHY-COLD-SHOWERS-WAKE-YOUR-THYROID": {
+   "plan": "ep_v64asb7_p4_r2",
+   "source": "v64asb7.mp4",
+   "brand": "KT_CLEANROUTINER2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_WHY-COLD-SHOWERS-WAKE-YOUR-THYROID_54s.mp4: ends off the planned words: plan ends 'elated and full of energy', clip ends 'we going to talk about money'"
+   ],
+   "slug": "WHY-COLD-SHOWERS-WAKE-YOUR-THYROID",
+   "in": 1704.5,
+   "out": 1757.3,
+   "start_words": "They had a shower",
+   "end_words": "elated and full of energy",
+   "hook": [
+    "Do these 2 shower",
+    "pulls to wake your thyroid"
+   ]
   }
  },
  "attempts": {
@@ -4211,6 +4229,6 @@
   "ep_v5y9n6n_r3": 2,
   "ep_v4n9vuz_r3": 2,
   "ep_v5bjssb_p2_r2": 3,
-  "ep_v64asb7_p4_r2": 1
+  "ep_v64asb7_p4_r2": 2
  }
 }
