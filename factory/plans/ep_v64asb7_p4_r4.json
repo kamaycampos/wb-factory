@@ -1,0 +1,22 @@
+{
+  "source": "v64asb7.mp4",
+  "brand": "KT_CLEANROUTINER4",
+  "test": false,
+  "note": "2026-12-14 - 'The Miracle Of Juice Fasting | Ep. 78' (Rumble v64asb7). Weekly agent. Fix: out was landing two cues past the payoff, pulling in an unfinished trailing sentence.",
+  "clips": [
+    {
+      "slug": "WHAT-TO-DRINK-WHILE-YOURE-FASTING",
+      "in": 1779.7,
+      "out": 1879.8,
+      "start_words": "What kind of water",
+      "end_words": "flushing out toxins properly",
+      "hook": [
+        "The secret to drinking",
+        "water while fasting"
+      ],
+      "send": "Someone about to try their first fast sends this to a friend doing the same, so neither of them drinks the wrong water by mistake.",
+      "caption": "Kevin Trudeau asked a simple question before his first fast: what kind of water should you even drink?\n\nThe answer: steam-distilled water for the first week only, because it pulls minerals out of you as much as it does toxins. After that, plain spring water or RO-filtered water.\n\nHerbal teas were allowed - chamomile, mint, ginger - but never counted toward your water. Corn silk tea was the exception: two cups a day as a gentle way of flushing toxins out properly.\n\nIf you fasted tomorrow, would you know which water to reach for?\n\n#kevintrudeau #fasting #hydration #wellnesstips #naturalhealth #selfcare",
+      "retry_of": "ep_v64asb7_p4/WHAT-TO-DRINK-WHILE-YOURE-FASTING"
+    }
+  ]
+}
