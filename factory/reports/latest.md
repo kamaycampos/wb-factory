@@ -1,35 +1,27 @@
-## ep_v5f5bbd_p2_r3: 1 of 1 clip(s) passed every gate
+## ep_v5vyhjt_r3: 2 of 2 clip(s) passed every gate
 
 
-## 2026-12-14 14:56
-  note KT_WOUNDFIXR3/THE-RED-DYE-KID-TEST: end snapped 1775.03 -> 1774.77s (after 'become possessed by the devil')
-ep_v5f5bbd_p2_r3__s0 (KT_WOUNDFIXR3): 1 of 1 passed pre-render gates
+## 2026-12-14 16:50
+  note KT_FOODFILER3/WHY-YOUR-BREAD-NEVER-GOES-STALE: end snapped 1360.59 -> 1360.71s (after 'It won't get moldy')
+  note KT_FOODFILER3/WHY-YOUR-BREAD-NEVER-GOES-STALE: ending kept on the planner's words 'It won't get moldy' (cuts mid-sentence)
+  note KT_FOODFILER3/WHY-YOUR-FRIES-USE-BAD-OIL: end snapped 1200.00 -> 1198.80s (after 'really really bad for you')
+  note KT_FOODFILER3/WHY-YOUR-FRIES-USE-BAD-OIL: ending kept on the planner's words 'really really bad for you' (cuts mid-sentence)
+ep_v5vyhjt_r3__s0 (KT_FOODFILER3): 2 of 2 passed pre-render gates
 
-RENDER ep_v5f5bbd_p2_r3__s0
-  PASS 01_THE-RED-DYE-KID-TEST_75s.mp4  01_THE-RED-DYE-KID-TEST_75s.mp4                        16 captions vs the sound  median +0
-       FIRST 5s : Now, California could ban additives found in flaming hunt Cheetos. | LAST  8s : American wheat, corn, some of the food dies, and you see these kids become possessed by the devil.
-TEST MODE - passing clips NOT uploaded or queued: KT_WOUNDFIXR3
-  test clip kept in previews: TEST_KT_WOUNDFIXR3--01_THE-RED-DYE-KID-TEST_75s.mp4
-
-
-- **NOT QUEUED** `01_THE-RED-DYE-KID-TEST_75s.mp4` - stray full stop: "cool. we're"
-
-## ep_v5f5bbd_p2_r4: 1 of 1 clip(s) passed every gate
-
-
-## 2026-12-14 14:55
-  note KT_WOUNDFIXR4/THE-5X-FASTER-WOUND-FIX: end snapped 1365.33 -> 1364.94s (after 'will heal it five times faster')
-ep_v5f5bbd_p2_r4__s0 (KT_WOUNDFIXR4): 1 of 1 passed pre-render gates
-
-RENDER ep_v5f5bbd_p2_r4__s0
-  WARP 01_THE-5X-FASTER-WOUND-FIX_42s.mp4: ER-WOUND-FIX_42s.mp4                     15 captions vs the sound  median +0.07s  worst-10% 0.51s  | words captioned 98% - re-timing each caption once
-  PASS 01_THE-5X-FASTER-WOUND-FIX_42s.mp4  01_THE-5X-FASTER-WOUND-FIX_42s.mp4                     15 captions vs the sound  median +0
-       FIRST 5s : I've read some research that Manuka honey actually will heal a woman | LAST  8s : This is how to use Bassetracin or Neosporin. But what you just said is correct. The Manuka honey will heal it five times faster.
-TEST MODE - passing clips NOT uploaded or queued: KT_WOUNDFIXR4
-  test clip kept in previews: TEST_KT_WOUNDFIXR4--01_THE-5X-FASTER-WOUND-FIX_42s.mp4
+RENDER ep_v5vyhjt_r3__s0
+  PASS 01_WHY-YOUR-FRIES-USE-BAD-OIL_50s.mp4  01_WHY-YOUR-FRIES-USE-BAD-OIL_50s.mp4                  16 captions vs the sound  median +0
+       FIRST 5s : It is the same process. If you are going to fry food at home, use beef lard. | LAST  8s : Use those crappy oils. The oils become trans fats, which they'll talk about in a minute, and screw up circulation, and they're just really, really bad for you.
+  WARP 02_WHY-YOUR-BREAD-NEVER-GOES-STALE_49s.mp4: EAD-NEVER-GOES-STALE_49s.mp4             20 captions vs the sound  median +0.10s  worst-10% 0.61s  | words captioned 99% - re-timing each caption once
+  PASS 02_WHY-YOUR-BREAD-NEVER-GOES-STALE_49s.mp4  02_WHY-YOUR-BREAD-NEVER-GOES-STALE_49s.mp4             20 captions vs the sound  median -0
+       FIRST 5s : Like pasta, you can't really find any bread anywhere in the United States. | LAST  8s : You can buy a loaf of bread in America, even from the bakeries. You can buy a loaf of bread, and it will be soft for a week. It won't get moldy.
+TEST MODE - passing clips NOT uploaded or queued: KT_FOODFILER3
+  test clip kept in previews: TEST_KT_FOODFILER3--01_WHY-YOUR-FRIES-USE-BAD-OIL_50s.mp4
+  test clip kept in previews: TEST_KT_FOODFILER3--02_WHY-YOUR-BREAD-NEVER-GOES-STALE_49s.mp4
 
 
-- **NOT QUEUED** `01_THE-5X-FASTER-WOUND-FIX_42s.mp4` - stray full stop: "honey. wait"
+- **NOT QUEUED** `02_WHY-YOUR-BREAD-NEVER-GOES-STALE_49s.mp4` - opens mid-sentence on "like pasta,"
+
+- **NOT QUEUED** `01_WHY-YOUR-FRIES-USE-BAD-OIL_50s.mp4` - opens mid-sentence on "process."
 
 ## UPLOAD
 nothing new to add
