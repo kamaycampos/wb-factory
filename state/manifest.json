@@ -5375,14 +5375,28 @@
    "caption": "Never let your brain get dehydrated, Kevin Trudeau says, if you want to avoid memory problems later on. His habit: a glass of water by the bed, drunk first thing before anything else, so it reaches the brain instead of the stomach first. He calls it brain food, like flushing old pond water out before the day starts. He tells of a 97-year-old whose memory, and even her hair, came back once she started hydrating properly. It is never too late to regenerate, he says. When did you last drink water before coffee?\n\n#kevintrudeau #brainhealth #memory #hydration #healthyhabits",
    "hook": "Never let Alzheimer's hit your brain",
    "bytes": 35209922,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "not for TikTok - death / disease claims (state/tiktok_avoid.json)"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-13T21:00",
    "cta_keyword": "HEALTH",
    "cta_variant": 5,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2226487587942883/",
+    "instagram": "https://www.instagram.com/reel/Dg6WBxPhGVz/",
+    "youtube": "https://youtube.com/shorts/omsyunU4L7M"
+   },
+   "caption_at_post": "Never let your brain get dehydrated, Kevin Trudeau says, if you want to avoid memory problems later on. His habit: a glass of water by the bed, drunk first thing before anything else, so it reaches the brain instead of the stomach first. He calls it brain food, like flushing old pond water out before the day starts. He tells of a 97-year-old whose memory, and even her hair, came back once she started hydrating properly. It is never too late to regenerate, he says. When did you last drink water before coffee?\n\n#kevintrudeau #brainhealth #memory #hydration #healthyhabits",
+   "posted_at": "2026-12-13T21:09"
   }
  ]
 }
