@@ -1,26 +1,26 @@
 {
- "at": "2026-12-13T22:13",
+ "at": "2026-12-14T03:47",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 116,
   "following_count": 4,
-  "likes_count": 1255,
-  "video_count": 137
+  "likes_count": 1266,
+  "video_count": 137,
+  "follower_count": 120
  },
  "videos": {
-  "KT_HYDRATEWATCH/02_33000-PAIN-CASES-ONE-FIX_59s.mp4": {
+  "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 142,
-   "like_count": 6,
+   "view_count": 248,
+   "like_count": 11,
    "comment_count": 0,
-   "share_count": 0,
+   "share_count": 2,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7718821437196324110?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 58,
    "posted": "2026-12-13T16:09"
   },
   "KT_BREADCODE/01_THE-CHEMICAL-IN-YOUR-BREAD_48s.mp4": {
    "id": "7718774965759216910",
-   "view_count": 274,
+   "view_count": 287,
    "like_count": 9,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +30,7 @@
   },
   "KT_FASTCODE/02_HOW-LONG-YOU-SHOULD-FAST_49s.mp4": {
    "id": "7718636117691469069",
-   "view_count": 356,
+   "view_count": 374,
    "like_count": 14,
    "comment_count": 0,
    "share_count": 5,
@@ -40,7 +40,7 @@
   },
   "KT_NOSEFIX/01_MOUTH-BREATHING-WRECKS-YOUR-METABOLISM_46s.mp4": {
    "id": "7718037245600484621",
-   "view_count": 63,
+   "view_count": 68,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -50,7 +50,7 @@
   },
   "KT_WILDDIETH/01_WHAT-GORILLAS-EAT-THAT-YOU-DONT_57s.mp4": {
    "id": "7717497159624674591",
-   "view_count": 44,
+   "view_count": 46,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -60,7 +60,7 @@
   },
   "KT_OXYGENFIX/01_WHY-YOUR-BREATHING-WRECKS-DIGESTION_93s.mp4": {
    "id": "7717067584130059533",
-   "view_count": 52,
+   "view_count": 53,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -70,7 +70,7 @@
   },
   "KT_HEARTFACTSR2/02_WHY-CHOLESTEROL-SECRETLY-SAVES-YOU_112s.mp4": {
    "id": "7716969902657096973",
-   "view_count": 169,
+   "view_count": 170,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -80,7 +80,7 @@
   },
   "KT_MILKSECRETR2/01_THE-ARM-TRICK-THAT-RAISES-YOUR-NUMBER_63s.mp4": {
    "id": "7716551219338169630",
-   "view_count": 43,
+   "view_count": 44,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 1,
@@ -90,7 +90,7 @@
   },
   "KT_HYDRATEFIXR8/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4": {
    "id": "7716613733149166862",
-   "view_count": 201,
+   "view_count": 203,
    "like_count": 6,
    "comment_count": 0,
    "share_count": 1,
@@ -100,7 +100,7 @@
   },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 298,
+   "view_count": 299,
    "like_count": 16,
    "comment_count": 0,
    "share_count": 6,
@@ -110,7 +110,7 @@
   },
   "KT_PROCESSEDLIST/01_THE-LONG-LIST-ULTRA-PROCESSED-FOOD-CAUSES_41s.mp4": {
    "id": "7716324247227895054",
-   "view_count": 32,
+   "view_count": 33,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -120,7 +120,7 @@
   },
   "KT_TENFOODSR3HHL/01_WHY-CORN-IS-MAKING-YOU-FAT_49s.mp4": {
    "id": "7716272742009490701",
-   "view_count": 144,
+   "view_count": 145,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -130,7 +130,7 @@
   },
   "KT_LUNGCODE/01_WHY-MOST-PEOPLE-BREATHE-WRONG_118s.mp4": {
    "id": "7716242722188692749",
-   "view_count": 72,
+   "view_count": 73,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 1,
@@ -140,7 +140,7 @@
   },
   "KT_JUICERULEHHL/01_THE-SHAKE-RAISING-YOUR-BLOOD-PRESSURE_97s.mp4": {
    "id": "7716010615629827342",
-   "view_count": 53,
+   "view_count": 54,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -150,7 +150,7 @@
   },
   "KT_CLEANROUTINEHHL/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4": {
    "id": "7715809343370808590",
-   "view_count": 607,
+   "view_count": 608,
    "like_count": 41,
    "comment_count": 0,
    "share_count": 7,
@@ -160,7 +160,7 @@
   },
   "KT_ALLNATURAL/01_WHY-YOUR-FOOD-LABEL-MEANS-NOTHING_59s.mp4": {
    "id": "7715623727643282702",
-   "view_count": 126,
+   "view_count": 127,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -170,7 +170,7 @@
   },
   "KT_WALKFACTSR2HHL/01_WHAT-WALKING-DOES-TO-YOUR-BODY_81s.mp4": {
    "id": "7715616670273817869",
-   "view_count": 52,
+   "view_count": 53,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
@@ -290,7 +290,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 150,
+   "view_count": 153,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
