@@ -1,0 +1,19 @@
+{"source": "v5f5bbd.mp4", "brand": "KT_WOUNDFIXR2", "test": false,
+ "note": "14 Dec 2026 - re-cut by weekly agent (SECOND CHANCE, tries 1): ep_v5f5bbd_p2/THE-5X-FASTER-WOUND-FIX failed 'ends off the planned words' (end_words 'if you use Bassetracin or Neosporin' - the word-level pass hears that brand name differently each time it is spoken, work/v5f5bbd.srt around 22:35 and 23:00). Fix: dropped the cigar-accident setup and started the clip where Kevin states the claim he puts to the doctor - 'I've read some research that Manuka honey actually will heal a wound faster...' - through her private confirmation, ending on her own clean payoff line 'The Manuka honey will heal it five times faster' (out 1364.44), before either mismatched mention of the brand name. Hook, trial hooks and caption rewritten to match the new opening words (FIRST_3_SECONDS.md rule 2), open with an approved formula opener, name a lane topic word ('doctor'), and drop every word that reads as a cure claim ('heal') or a TikTok-held pharma word ('prescribed').",
+ "clips": [
+  {"slug": "THE-5X-FASTER-WOUND-FIX", "in": 1320.74, "out": 1364.44,
+   "start_words": "I've read some research", "end_words": "will heal it five times faster",
+   "hook": ["The secret to a doctor's", "honey fix, 5x faster"],
+   "trial_hooks": [
+    ["This is why you should", "pick honey over Neosporin"],
+    ["Never grab Neosporin", "before this honey trick"],
+    ["How to fix a cut", "with honey, doctor says"],
+    ["The secret to a doctor's", "honey remedy, not Neosporin"],
+    ["Do this if you want", "a doctor's honey fix"],
+    ["Do you", "trust honey over Neosporin?"],
+    ["All healthy people", "keep this doctor's honey trick"]
+   ],
+   "send": "A parent sends this to their partner - awe that a doctor privately admitted the cabinet staple might not be the fastest fix.",
+   "retry_of": "ep_v5f5bbd_p2/THE-5X-FASTER-WOUND-FIX",
+   "caption": "Kevin Trudeau asked his doctor a direct question after a bad cut: wouldn't Manuka honey work faster than the Neosporin she'd just recommended - three, four, maybe five times faster? She looked around first, then said quietly: 'I can't tell you that, but you're right.' She told him she'd use the Manuka honey herself. As a doctor she has to recommend the store-bought ointment - but off the record, she said the honey works five times faster. Keep a jar of real Manuka honey in the first-aid kit, next to whatever the label tells you to buy.\n\n#kevintrudeau #manukahoney #naturalremedy #firstaid #healthfacts #kevintrudeaushow"}
+ ]}
