@@ -4247,6 +4247,42 @@
     "Do these 2 shower",
     "pulls to wake your thyroid"
    ]
+  },
+  "ep_v4ka7rn_p3/THE-ORGANIC-GROCERY-EXPERIMENT": {
+   "plan": "ep_v4ka7rn_p3",
+   "source": "v4ka7rn.mp4",
+   "brand": "KT_GROCERYMATH",
+   "tries": 1,
+   "why": [
+    "FAIL THE-ORGANIC-GROCERY-EXPERIMENT: refused - source is 480p, the gate is 720p (pick another episode)"
+   ],
+   "slug": "THE-ORGANIC-GROCERY-EXPERIMENT",
+   "in": 1665.0,
+   "out": 1786.0,
+   "start_words": "I personally have done the analysis",
+   "end_words": "it tastes better anyway",
+   "hook": [
+    "How to analyze",
+    "your own food spending"
+   ]
+  },
+  "ep_v4ka7rn_p3/THE-SUNDAY-BREAD-BATCH": {
+   "plan": "ep_v4ka7rn_p3",
+   "source": "v4ka7rn.mp4",
+   "brand": "KT_GROCERYMATH",
+   "tries": 1,
+   "why": [
+    "FAIL THE-SUNDAY-BREAD-BATCH: refused - source is 480p, the gate is 720p (pick another episode)"
+   ],
+   "slug": "THE-SUNDAY-BREAD-BATCH",
+   "in": 1951.0,
+   "out": 2001.0,
+   "start_words": "You can get a little",
+   "end_words": "fun, and it's delicious",
+   "hook": [
+    "This is why you should",
+    "bake your own bread"
+   ]
   }
  },
  "attempts": {
@@ -4303,6 +4339,6 @@
   "ep_v5bjssb_p2_r2": 3,
   "ep_v64asb7_p4_r2": 2,
   "ep_v64asb7_p4_r3": 2,
-  "ep_v4ka7rn_p3": 1
+  "ep_v4ka7rn_p3": 2
  }
 }
