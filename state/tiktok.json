@@ -1,16 +1,26 @@
 {
- "at": "2026-12-14T15:08",
+ "at": "2026-12-14T20:48",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 121,
+  "follower_count": 122,
   "following_count": 4,
-  "likes_count": 1290,
-  "video_count": 138
+  "likes_count": 1317,
+  "video_count": 139
  },
  "videos": {
+  "KT_SALTCHECK/02_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_100s.mp4": {
+   "id": "7719193498364169486",
+   "view_count": 269,
+   "like_count": 17,
+   "comment_count": 0,
+   "share_count": 5,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7719193498364169486?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 99,
+   "posted": "2026-12-14T16:13"
+  },
   "KT_FASTCODE/01_WHAT-COUNTS-AS-A-REAL-FAST_82s.mp4": {
    "id": "7719141457990274317",
-   "view_count": 34,
+   "view_count": 35,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -20,8 +30,8 @@
   },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 366,
-   "like_count": 18,
+   "view_count": 398,
+   "like_count": 20,
    "comment_count": 0,
    "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7718821437196324110?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,8 +40,8 @@
   },
   "KT_BREADCODE/01_THE-CHEMICAL-IN-YOUR-BREAD_48s.mp4": {
    "id": "7718774965759216910",
-   "view_count": 301,
-   "like_count": 10,
+   "view_count": 319,
+   "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7718774965759216910?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,7 +50,7 @@
   },
   "KT_FASTCODE/02_HOW-LONG-YOU-SHOULD-FAST_49s.mp4": {
    "id": "7718636117691469069",
-   "view_count": 389,
+   "view_count": 398,
    "like_count": 14,
    "comment_count": 0,
    "share_count": 5,
@@ -110,7 +120,7 @@
   },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 301,
+   "view_count": 303,
    "like_count": 16,
    "comment_count": 0,
    "share_count": 6,
@@ -1000,7 +1010,7 @@
   },
   "KT_BODYLOAD/02_WHY-DETOX-TAKES-YEARS-NOT-DAYS_44s.mp4": {
    "id": "7704285340235812110",
-   "view_count": 325,
+   "view_count": 326,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
