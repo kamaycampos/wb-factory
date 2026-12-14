@@ -1,0 +1,19 @@
+{"source": "v5f5bbd.mp4", "brand": "KT_WOUNDFIXR3", "test": false,
+ "note": "14 Dec 2026 - re-cut by weekly agent (SECOND CHANCE, tries 1): ep_v5f5bbd_p2/THE-RED-DYE-KID-TEST was NOT QUEUED for a stray full stop ('cool. we're') in work/v5f5bbd.srt around 00:28:47-00:28:50 (cue 529 'everything's cool.' running into cue 530 'So listen, we're going to give you one little drop...' - the ASR punctuated a comma as a period). Same in/out and words as the original plan: the before/after demonstration (calm kids, then the dye drop) needs both halves, so the join cannot be cut around without losing the payoff. check_plan.py will confirm whether this blocks the clip or only the caption stage.",
+ "clips": [
+  {"slug": "THE-RED-DYE-KID-TEST", "in": 1699.0, "out": 1774.0,
+   "start_words": "California could ban additives", "end_words": "become possessed by the devil",
+   "hook": ["This is why you should", "fear these food additives"],
+   "trial_hooks": [
+    ["The secret to a kid's", "mood swing: food additives"],
+    ["This is why you should", "read snack additive labels"],
+    ["All healthy kids change", "after one food additive"],
+    ["Stop feeding kids", "these banned food additives"],
+    ["Kevin Trudeau watched", "a kid change in minutes"],
+    ["Do this before you", "hand a kid a snack"],
+    ["Did you know one drop", "flips a calm kid"]
+   ],
+   "send": "A mom sends this to the dad doing the grocery run - anger that something this common is still on the shelf.",
+   "retry_of": "ep_v5f5bbd_p2/THE-RED-DYE-KID-TEST",
+   "caption": "Kevin Trudeau points to an old test: calm, happy kids get one drop of red dye number five under the tongue. Within minutes the room changes - kids who were fine a moment before start fidgeting and shouting. California lawmakers have now voted to ban some of these same additives in kids' snacks, pointing to the same link with behavior. Read the ingredient panel before the kid does - artificial dyes are often the first thing listed after sugar.\n\n#kevintrudeau #fooddye #readthelabel #kidshealth #foodadditives #cleaneating"}
+ ]}
