@@ -1,0 +1,37 @@
+{
+ "source": "v4ka7rn.mp4",
+ "brand": "KT_GROCERYMATH",
+ "test": false,
+ "note": "14 Dec 2026 - 'Kevin Trudeau discusses buying organic creates a healthy you' (Rumble v4ka7rn). SECOND PASS by weekly agent (write ep_v4ka7rn_p3.json since _p2 is taken): two fresh arcs clear of the stretches ep_v4ka7rn/ and _r2/ already used (1619-1663 organic food cost %, 1806-1909 home burger math) and _p2/_p2_r2 (1431-1477 pain-as-toxin). New teachings only: the food-journal savings experiment and the Sunday batch-cooking habit - neither repeats an already-cut lesson.",
+ "clips": [
+  {
+   "slug": "THE-ORGANIC-GROCERY-EXPERIMENT",
+   "in": 1665.0,
+   "out": 1786.0,
+   "start_words": "I personally have done the analysis",
+   "end_words": "it tastes better anyway",
+   "hook": ["How to analyze", "your own food spending"],
+   "send": "A parent tired of hearing \"organic is too expensive\" sends this to the friend who said it last week: proof the math says otherwise - the relief of finding out healthy eating isn't the budget-breaker they feared.",
+   "caption": "Kevin Trudeau ran an experiment with dozens of families: track everything you eat for a week, then add up the receipts.\n\nMost people are shocked by how much eating out actually costs.\n\nHis families then switched to 100% organic food, cooked at home and prepped on a Sunday. Same meals, better ingredients.\n\nThe result, every time: over 50% less on the food bill - and it tasted better.\n\nHe says the extra pennies organic costs at the store disappear the moment you stop eating out.\n\nWould a week of your own receipts surprise you?\n\n#kevintrudeau #foodtruth #organicfood #grocerybudget #realfood #wbdaily",
+   "trial_hooks": [
+    ["How to save 50%", "on groceries"],
+    ["This is why your", "grocery bill lies"],
+    ["The secret to", "cheaper organic food"],
+    ["Never ignore your", "weekly receipts"],
+    ["How Kevin Trudeau", "cut his food bill"],
+    ["Did we misjudge", "Kevin Trudeau on groceries"],
+    ["Do these things if", "you want cheaper groceries"]
+   ]
+  },
+  {
+   "slug": "THE-SUNDAY-BREAD-BATCH",
+   "in": 1951.0,
+   "out": 2001.0,
+   "start_words": "You can get a little",
+   "end_words": "fun, and it's delicious",
+   "hook": ["This is why you should", "bake your own bread"],
+   "send": "Someone sick of expensive takeout sends this to a friend starting meal prep: the Sunday ritual that makes the whole week easier - relief that eating well doesn't have to mean more work.",
+   "caption": "Kevin Trudeau's Sunday habit: a bread machine and a couple of hours in the kitchen.\n\nHe makes his own bread. He says it tastes better, stays fresher, and costs less once you count what a loaf from the store really costs - and he knows every ingredient in it.\n\nHe slow-roasts grass-fed beef the same afternoon, then slices it all week for sandwiches instead of buying lunch out.\n\nOne afternoon of prep, a week of meals already made.\n\nWhat would you make first with a bread machine?\n\n#kevintrudeau #mealprep #homecooking #realfood #sundayprep #wbdaily"
+  }
+ ]
+}
