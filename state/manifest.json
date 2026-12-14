@@ -5418,14 +5418,29 @@
    "caption": "Kevin Trudeau's rule for the salt aisle: if the word \"sodium\" is anywhere on the label, skip it. If it says \"sea salt,\" you're in good shape.\n\nHis example: Himalayan pink salt. Millions of years old, mined from ancient sea beds, never bleached - just ground up, minerals and all.\n\nHis view: you don't have to be perfect about it. Eating out, you eat what they serve.\n\nNext grocery run, would the salt in your cart pass his two-second label check?\n\n#kevintrudeau #saltlabel #himalayansalt #readthelabel #wbdaily",
    "hook": "What is the best salt for you",
    "bytes": 59744775,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-14T10:53",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2745645735893738/",
+    "instagram": "https://www.instagram.com/reel/Dg72VgIBuFz/",
+    "youtube": "https://youtube.com/shorts/2bPWMRG2zhk",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7719193498364169486"
+   },
+   "caption_at_post": "Kevin Trudeau's rule for the salt aisle: if the word \"sodium\" is anywhere on the label, skip it. If it says \"sea salt,\" you're in good shape.\n\nHis example: Himalayan pink salt. Millions of years old, mined from ancient sea beds, never bleached - just ground up, minerals and all.\n\nHis view: you don't have to be perfect about it. Eating out, you eat what they serve.\n\nNext grocery run, would the salt in your cart pass his two-second label check?\n\n#kevintrudeau #saltlabel #himalayansalt #readthelabel #wbdaily",
+   "posted_at": "2026-12-14T11:15"
   }
  ]
 }
