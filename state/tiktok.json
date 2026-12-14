@@ -1,27 +1,27 @@
 {
- "at": "2026-12-14T03:47",
+ "at": "2026-12-14T09:27",
  "account": "wb_organics",
  "profile": {
+  "follower_count": 120,
   "following_count": 4,
-  "likes_count": 1266,
-  "video_count": 137,
-  "follower_count": 120
+  "likes_count": 1277,
+  "video_count": 137
  },
  "videos": {
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 248,
-   "like_count": 11,
+   "view_count": 329,
+   "like_count": 15,
    "comment_count": 0,
-   "share_count": 2,
+   "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7718821437196324110?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 58,
    "posted": "2026-12-13T16:09"
   },
   "KT_BREADCODE/01_THE-CHEMICAL-IN-YOUR-BREAD_48s.mp4": {
    "id": "7718774965759216910",
-   "view_count": 287,
-   "like_count": 9,
+   "view_count": 296,
+   "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7718774965759216910?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,7 +30,7 @@
   },
   "KT_FASTCODE/02_HOW-LONG-YOU-SHOULD-FAST_49s.mp4": {
    "id": "7718636117691469069",
-   "view_count": 374,
+   "view_count": 381,
    "like_count": 14,
    "comment_count": 0,
    "share_count": 5,
@@ -60,7 +60,7 @@
   },
   "KT_OXYGENFIX/01_WHY-YOUR-BREATHING-WRECKS-DIGESTION_93s.mp4": {
    "id": "7717067584130059533",
-   "view_count": 53,
+   "view_count": 54,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -100,7 +100,7 @@
   },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 299,
+   "view_count": 300,
    "like_count": 16,
    "comment_count": 0,
    "share_count": 6,
@@ -210,7 +210,7 @@
   },
   "KT_LUNGCODEH/01_THIS-BREATH-STOPS-A-CRAVING_54s.mp4": {
    "id": "7715283365510794509",
-   "view_count": 38,
+   "view_count": 39,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -440,7 +440,7 @@
   },
   "KT_HYDRATEFIXR4/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4": {
    "id": "7712874400923651358",
-   "view_count": 308,
+   "view_count": 309,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
@@ -800,7 +800,7 @@
   },
   "KT_BRAINHACKS/01_THE-BREATHING-RULE-HE-NEVER-BREAKS_76s.mp4": {
    "id": "7706745870506659085",
-   "view_count": 458,
+   "view_count": 459,
    "like_count": 31,
    "comment_count": 0,
    "share_count": 5,
@@ -860,7 +860,7 @@
   },
   "KT_SCIENCESAYS/02_THE-DYE-BANNED-EVERYWHERE-BUT-HERE_31s.mp4": {
    "id": "7706144930657324318",
-   "view_count": 305,
+   "view_count": 306,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
