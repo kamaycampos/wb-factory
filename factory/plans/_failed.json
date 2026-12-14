@@ -4355,6 +4355,24 @@
     "Never fry food",
     "in vegetable oil"
    ]
+  },
+  "ep_vyc256647e/WHY-GRASS-FED-BEEF-RAISES-TESTOSTERONE": {
+   "plan": "ep_vyc256647e",
+   "source": "vyc256647e.mp4",
+   "brand": "KT_CLABEEF",
+   "tries": 1,
+   "why": [
+    "drop KT_CLABEEF/WHY-GRASS-FED-BEEF-RAISES-TESTOSTERONE: hook - 894px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "WHY-GRASS-FED-BEEF-RAISES-TESTOSTERONE",
+   "in": 1004.72,
+   "out": 1077.72,
+   "start_words": "You want 100% grass-fed beef",
+   "end_words": "It's a natural hormone",
+   "hook": [
+    "How to raise your testosterone",
+    "with grass-fed beef"
+   ]
   }
  },
  "attempts": {
@@ -4412,6 +4430,6 @@
   "ep_v64asb7_p4_r2": 2,
   "ep_v64asb7_p4_r3": 2,
   "ep_v4ka7rn_p3": 2,
-  "ep_vyc256647e": 1
+  "ep_vyc256647e": 2
  }
 }
