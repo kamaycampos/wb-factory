@@ -4175,6 +4175,42 @@
     "Do these 2 shower",
     "pulls to wake your thyroid"
    ]
+  },
+  "ep_v64asb7_p4_r4/WHAT-TO-DRINK-WHILE-YOURE-FASTING": {
+   "plan": "ep_v64asb7_p4_r4",
+   "source": "v64asb7.mp4",
+   "brand": "KT_CLEANROUTINER4",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_WHAT-TO-DRINK-WHILE-YOURE-FASTING_101s.mp4` - sentence starts with no stop: \"herbal But\""
+   ],
+   "slug": "WHAT-TO-DRINK-WHILE-YOURE-FASTING",
+   "in": 1779.7,
+   "out": 1879.8,
+   "start_words": "What kind of water",
+   "end_words": "flushing out toxins properly",
+   "hook": [
+    "The secret to drinking",
+    "water while fasting"
+   ]
+  },
+  "ep_vyc35284ba/WHATS-REALLY-IN-YOUR-SALT": {
+   "plan": "ep_vyc35284ba",
+   "source": "vyc35284ba.mp4",
+   "brand": "KT_SALTCHECK",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_WHATS-REALLY-IN-YOUR-SALT_59s.mp4` - the spoken word was on screen in only 4 of 6 moments"
+   ],
+   "slug": "WHATS-REALLY-IN-YOUR-SALT",
+   "in": 64.28,
+   "out": 123.4,
+   "start_words": "We all consume salt",
+   "end_words": "Doesnt sound good does it",
+   "hook": [
+    "The secret to reading",
+    "a salt label"
+   ]
   }
  },
  "attempts": {
@@ -4229,6 +4265,7 @@
   "ep_v5y9n6n_r3": 2,
   "ep_v4n9vuz_r3": 2,
   "ep_v5bjssb_p2_r2": 3,
-  "ep_v64asb7_p4_r2": 2
+  "ep_v64asb7_p4_r2": 2,
+  "ep_v64asb7_p4_r3": 1
  }
 }
