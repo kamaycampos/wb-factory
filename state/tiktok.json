@@ -1,17 +1,27 @@
 {
- "at": "2026-12-14T09:27",
+ "at": "2026-12-14T14:52",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 120,
+  "follower_count": 121,
   "following_count": 4,
-  "likes_count": 1277,
-  "video_count": 137
+  "likes_count": 1289,
+  "video_count": 138
  },
  "videos": {
+  "KT_FASTCODE/01_WHAT-COUNTS-AS-A-REAL-FAST_82s.mp4": {
+   "id": "7719141457990274317",
+   "view_count": 34,
+   "like_count": 2,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7719141457990274317?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 82,
+   "posted": "2026-12-14T12:51"
+  },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 329,
-   "like_count": 15,
+   "view_count": 361,
+   "like_count": 17,
    "comment_count": 0,
    "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7718821437196324110?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,7 +30,7 @@
   },
   "KT_BREADCODE/01_THE-CHEMICAL-IN-YOUR-BREAD_48s.mp4": {
    "id": "7718774965759216910",
-   "view_count": 296,
+   "view_count": 300,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +40,7 @@
   },
   "KT_FASTCODE/02_HOW-LONG-YOU-SHOULD-FAST_49s.mp4": {
    "id": "7718636117691469069",
-   "view_count": 381,
+   "view_count": 389,
    "like_count": 14,
    "comment_count": 0,
    "share_count": 5,
@@ -100,7 +110,7 @@
   },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 300,
+   "view_count": 301,
    "like_count": 16,
    "comment_count": 0,
    "share_count": 6,
@@ -290,7 +300,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 153,
+   "view_count": 156,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -380,7 +390,7 @@
   },
   "KT_HORMONEFACTS/02_WHY-GRASS-FED-BEEF-RAISES-TESTOSTERONE_100s.mp4": {
    "id": "7713560270236372255",
-   "view_count": 272,
+   "view_count": 273,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 1,
@@ -900,7 +910,7 @@
   },
   "KT_BPJUICEFIX/01_WHAT-LOWERS-YOUR-PRESSURE-NATURALLY_61s.mp4": {
    "id": "7705490258732879135",
-   "view_count": 391,
+   "view_count": 392,
    "like_count": 19,
    "comment_count": 0,
    "share_count": 0,
