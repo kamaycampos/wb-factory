@@ -5245,14 +5245,29 @@
    "caption": "What actually counts as a fast? Kevin Trudeau says most people get it wrong: blending vegetables and drinking them is still eating, just without chewing. A real fast, by his definition, is water only - a gallon a day, nothing else in the body, not even coffee, tea, lemon in your water, lotion on your skin or makeup, because whatever touches the skin gets absorbed too. Dr. Paul Bragg wrote about it decades ago, and Kevin tested it himself. Before you call your next smoothie cleanse a fast, is it actually one?\n\n#kevintrudeau #fasting #waterfast #nutrition #healthtips",
    "hook": "Never call your smoothie fasting",
    "bytes": 57935760,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-14T07:29",
    "cta_keyword": "HEALTH",
    "cta_variant": 6,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1910339746763379/",
+    "instagram": "https://www.instagram.com/reel/Dg7fVQkhx2E/",
+    "youtube": "https://youtube.com/shorts/SDjqths-k8Q",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7719141457990274317"
+   },
+   "caption_at_post": "What actually counts as a fast? Kevin Trudeau says most people get it wrong: blending vegetables and drinking them is still eating, just without chewing. A real fast, by his definition, is water only - a gallon a day, nothing else in the body, not even coffee, tea, lemon in your water, lotion on your skin or makeup, because whatever touches the skin gets absorbed too. Dr. Paul Bragg wrote about it decades ago, and Kevin tested it himself. Before you call your next smoothie cleanse a fast, is it actually one?\n\n#kevintrudeau #fasting #waterfast #nutrition #healthtips",
+   "posted_at": "2026-12-14T07:53"
   },
   {
    "file": "KT_FASTCODE/02_HOW-LONG-YOU-SHOULD-FAST_49s.mp4",
