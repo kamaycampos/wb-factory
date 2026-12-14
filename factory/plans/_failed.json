@@ -4211,6 +4211,42 @@
     "The secret to reading",
     "a salt label"
    ]
+  },
+  "ep_v5f5bbd_p2_r2/THE-5X-FASTER-WOUND-FIX": {
+   "plan": "ep_v5f5bbd_p2_r2",
+   "source": "v5f5bbd.mp4",
+   "brand": "KT_WOUNDFIXR2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_THE-5X-FASTER-WOUND-FIX_42s.mp4` - stray full stop: \"honey. wait\""
+   ],
+   "slug": "THE-5X-FASTER-WOUND-FIX",
+   "in": 1320.74,
+   "out": 1364.44,
+   "start_words": "I've read some research",
+   "end_words": "will heal it five times faster",
+   "hook": [
+    "The secret to a doctor's",
+    "honey fix, 5x faster"
+   ]
+  },
+  "ep_v64asb7_p4_r3/WHY-COLD-SHOWERS-WAKE-YOUR-THYROID": {
+   "plan": "ep_v64asb7_p4_r3",
+   "source": "v64asb7.mp4",
+   "brand": "KT_CLEANROUTINER3",
+   "tries": 3,
+   "why": [
+    "FAIL 01_WHY-COLD-SHOWERS-WAKE-YOUR-THYROID_54s.mp4: ends off the planned words: plan ends 'elated and full of energy', clip ends 'we going to talk about money'"
+   ],
+   "slug": "WHY-COLD-SHOWERS-WAKE-YOUR-THYROID",
+   "in": 1704.5,
+   "out": 1756.6,
+   "start_words": "They had a shower",
+   "end_words": "elated and full of energy",
+   "hook": [
+    "Do these 2 shower",
+    "pulls to wake your thyroid"
+   ]
   }
  },
  "attempts": {
@@ -4266,6 +4302,6 @@
   "ep_v4n9vuz_r3": 2,
   "ep_v5bjssb_p2_r2": 3,
   "ep_v64asb7_p4_r2": 2,
-  "ep_v64asb7_p4_r3": 1
+  "ep_v64asb7_p4_r3": 2
  }
 }
