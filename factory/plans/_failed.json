@@ -4283,6 +4283,42 @@
     "This is why you should",
     "bake your own bread"
    ]
+  },
+  "ep_v5f5bbd_p2_r3/THE-RED-DYE-KID-TEST": {
+   "plan": "ep_v5f5bbd_p2_r3",
+   "source": "v5f5bbd.mp4",
+   "brand": "KT_WOUNDFIXR3",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_THE-RED-DYE-KID-TEST_75s.mp4` - stray full stop: \"cool. we're\""
+   ],
+   "slug": "THE-RED-DYE-KID-TEST",
+   "in": 1699.0,
+   "out": 1774.0,
+   "start_words": "California could ban additives",
+   "end_words": "become possessed by the devil",
+   "hook": [
+    "This is why you should",
+    "fear these food additives"
+   ]
+  },
+  "ep_v5f5bbd_p2_r4/THE-5X-FASTER-WOUND-FIX": {
+   "plan": "ep_v5f5bbd_p2_r4",
+   "source": "v5f5bbd.mp4",
+   "brand": "KT_WOUNDFIXR4",
+   "tries": 3,
+   "why": [
+    "NOT QUEUED** `01_THE-5X-FASTER-WOUND-FIX_42s.mp4` - stray full stop: \"honey. wait\""
+   ],
+   "slug": "THE-5X-FASTER-WOUND-FIX",
+   "in": 1320.74,
+   "out": 1364.44,
+   "start_words": "I've read some research",
+   "end_words": "will heal it five times faster",
+   "hook": [
+    "The secret to a doctor's",
+    "honey fix, 5x faster"
+   ]
   }
  },
  "attempts": {
