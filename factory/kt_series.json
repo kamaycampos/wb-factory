@@ -4040,5 +4040,22 @@
   "brand": "KT_FOODFILER3",
   "note": "2026-12-14 - second chances re-cut of 'The 10 Foods That Will Supercharge Your Sex Life' (Rumble v5vyhjt). Both clips failed _r2 with 'opens mid-sentence' on the LAST word of the sentence right before the intended start - in both cases the prior sentence ends at the exact same timestamp the next one begins (no gap in the cues), so the cut bled back into it. Pushed 'in' about 1.2-1.3s later into the intended sentence on both, same start_words/end_words, to clear that boundary.",
   "clips": []
+ },
+ "ep_vy9fd1f1e8": {
+  "source": "vy9fd1f1e8.mp4",
+  "brand": "KT_NUTRITION",
+  "note": "15 Dec 2026 - 'Why Men Are Losing Testosterone & How To Fix It | TKTS Clips' (Rumble vy9fd1f1e8). GitHub planner (gemini-2.5-flash).",
+  "clips": [
+   {
+    "slug": "HOW-TO-CHOOSE-GRASS-FED-BEEF",
+    "in": 968.92,
+    "out": 1020.43,
+    "hook": [
+     "How to increase",
+     "your testosterone"
+    ],
+    "caption": "Kevin Trudeau explains why standard beef labels can be misleading in the grocery store. In his view, simply seeing grass-fed on a package does not mean cattle ate pasture their whole lives. He looks for 100 percent grass-fed beef that was never switched to feed lots, noting it retains higher natural CLA levels. His practical rule is to check the exact wording on the label before buying your meat.\n\nDo you check whether your beef is 100 percent grass-fed?\n\n#kevintrudeau #grassfedbeef #meatlabel #groceryshopping #nutritiontips #cleanfood"
+   }
+  ]
  }
 }

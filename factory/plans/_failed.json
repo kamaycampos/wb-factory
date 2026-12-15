@@ -4373,6 +4373,24 @@
     "How to raise your testosterone",
     "with grass-fed beef"
    ]
+  },
+  "ep_vy9fd1f1e8/BEST-COOKING-FAT-FOR-FRYING": {
+   "plan": "ep_vy9fd1f1e8",
+   "source": "vy9fd1f1e8.mp4",
+   "brand": "KT_NUTRITION",
+   "tries": 1,
+   "why": [
+    "FAIL 02_BEST-COOKING-FAT-FOR-FRYING_71s.mp4: ends off the planned words: plan ends 'it is healthy for you', clip ends 'to taste fantastic and it hell'"
+   ],
+   "slug": "BEST-COOKING-FAT-FOR-FRYING",
+   "in": 1181.6,
+   "out": 1257.84,
+   "start_words": "What made McDonald's french fries",
+   "end_words": "it is healthy for you",
+   "hook": [
+    "How to cook",
+    "healthy french fries"
+   ]
   }
  },
  "attempts": {
