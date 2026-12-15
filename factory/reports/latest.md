@@ -1,22 +1,11 @@
-## ep_vycaa8a3e1: 1 of 1 clip(s) passed every gate
+## ep_vyde2909d2: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-15 02:46
-  note KT_SUPPLEMENTS/HOW-VITAMIN-PILLS-ARE-MANUFACTURED: end snapped 289.27 -> 289.65s (after 'going to start crumbling')
-  note KT_SUPPLEMENTS/HOW-VITAMIN-PILLS-ARE-MANUFACTURED: ending kept on the planner's words 'going to start crumbling' (next line completes it)
-ep_vycaa8a3e1__s0 (KT_SUPPLEMENTS): 1 of 1 passed pre-render gates
+## 2026-12-15 17:03
+  drop KT_BELLYFAT/APPETITE-CONTROL-WALKING: hook - 803px wide at 44px - over the 780px safe zone, will be cut off on a phone
+  note KT_BELLYFAT/APPLE-CIDER-VINEGAR-BELLY-FAT: end snapped 147.67 -> 147.25s (after 'one tablespoon before every meal.')
+ep_vyde2909d2__s0 (KT_BELLYFAT): 1 of 2 passed pre-render gates
 
-RENDER ep_vycaa8a3e1__s0
-  PASS 01_HOW-VITAMIN-PILLS-ARE-MANUFACTURED_41s.mp4  01_HOW-VITAMIN-PILLS-ARE-MANUFACTURED_41s.mp4          15 captions vs the sound  median +0
-       FIRST 5s : Supplements come primarily in two forms. | LAST  8s : It is going to get rancid, it is going to lose its nutritional value because of oxidation, and it is going to start crumbling.
-TEST MODE - passing clips NOT uploaded or queued: KT_SUPPLEMENTS
-  test clip kept in previews: TEST_KT_SUPPLEMENTS--01_HOW-VITAMIN-PILLS-ARE-MANUFACTURED_41s.mp4
-
-
-## UPLOAD
-1 clip(s) to add:
-   KT_SUPPLEMENTS/01_HOW-VITAMIN-PILLS-ARE-MANUFACTURED_41s.mp4  (30 MB)
-   added KT_SUPPLEMENTS/01_HOW-VITAMIN-PILLS-ARE-MANUFACTURED_41s.mp4  (release media)
-
-manifest now holds 212 clips
-commit and push state/manifest.json to let the machine see them
+RENDER ep_vyde2909d2__s0
+  WARP 01_APPLE-CIDER-VINEGAR-BELLY-FAT_52s.mp4: VINEGAR-BELLY-FAT_52s.mp4               17 captions vs the sound  median +0.24s  worst-10% 0.69s  | words captioned 100% - re-timing each caption once
+  FAIL 01_APPLE-CIDER-VINEGAR-BELLY-FAT_52s.mp4: [FAIL] 01_APPLE-CIDER-VINEGAR-BELLY-FAT_52s.mp4               17 captions vs the sound  median -0.00s  worst-10% 0.62s  | words captioned 100%
