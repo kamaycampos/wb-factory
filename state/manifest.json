@@ -5526,16 +5526,25 @@
    "cta_keyword": "HEALTH",
    "cta_kind": "offer",
    "links": {
-    "facebook": "https://facebook.com/reel/1108796211927845/",
+    "facebook": "https://facebook.com/reel/1794636871615815/",
     "instagram": "https://www.instagram.com/reel/DfaEIa9jKAR/",
-    "youtube": "https://youtube.com/shorts/nnj7oKQQXdA"
+    "youtube": "https://youtube.com/shorts/dMht3uxI5w4",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7719352756791708942"
    },
-   "done": false,
-   "posted_at": null,
+   "done": true,
+   "posted_at": "2026-12-14T21:33",
    "encore_of": "2026-11-06T11:48",
    "added_at": "2026-12-15T01:12",
    "scheduled_at": "2026-12-14T21:10",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "posting": false,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
+   "caption_at_post": "Kevin Trudeau explains why today's milk can sit in a grocery store for three weeks and never go sour, when milk from decades ago spoiled within two or three days and needed a milkman to deliver it fresh.\n\nThe process is called homogenization: the fat and milk molecules are broken down and made the same tiny size, so there's nothing left to separate or turn rancid. That's what gives it the longer shelf life.\n\nHis view: breaking those molecules down that small isn't the form nature intended you to drink it in - goat, buffalo or cow milk, as it naturally comes.\n\nNext time you're in the dairy aisle, what does \"ultra-pasteurized\" on the label actually mean?\n\nKevin Trudeau founded World's Best Nutritionals & Organics. Comment HEALTH and we'll DM you the link to World's Best Daily.\n\n#kevintrudeau #milktruth #foodlabels #realfood #dairy #foodtruth"
   },
   {
    "file": "KT_SLEEPFILER2/01_WHY-YOUR-PHONE-DISRUPTS-YOUR-SLEEP_31s.mp4",
@@ -5565,7 +5574,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-16T08:04",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
