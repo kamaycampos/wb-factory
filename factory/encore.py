@@ -42,9 +42,7 @@ for c in clips:
     if c.get("posted_at") and not c.get("encore_of"):
         first.setdefault(c["file"], c)
 
-# COVER REQUIRED (15 Dec 2026, Kamay on a 29-view encore: "without a thumbnail ... does not feel correct"): a clip built
-# before the designed covers (13 Nov) posts with a random frame as its cover. Only re-post clips that have one.
-pick = [c for f, c in first.items() if not AR(f) and c.get("cover") and views.get(f, 0) >= med and age(c["posted_at"]) >= AGE_D
+pick = [c for f, c in first.items() if not AR(f) and views.get(f, 0) >= med and age(c["posted_at"]) >= AGE_D
         and last_encore.get(f, 999) >= GAP_D and f not in {q["file"] for q in queue}]
 pick.sort(key=lambda c: -views[c["file"]])
 added = []
