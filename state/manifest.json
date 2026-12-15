@@ -5457,7 +5457,9 @@
    "done": false,
    "posted_at": null,
    "encore_of": "2026-11-02T09:11",
-   "added_at": "2026-12-15T01:12"
+   "added_at": "2026-12-15T01:12",
+   "scheduled_at": "2026-12-15T14:19",
+   "cta_variant": 3
   },
   {
    "file": "KT_LIPIDTRUTHR2/01_WHAT-YOUR-CHOLESTEROL-COUNT-LIES-ABOUT_53s.mp4",
@@ -5474,7 +5476,9 @@
    "done": false,
    "posted_at": null,
    "encore_of": "2026-11-06T17:25",
-   "added_at": "2026-12-15T01:12"
+   "added_at": "2026-12-15T01:12",
+   "scheduled_at": "2026-12-15T08:00",
+   "cta_variant": 1
   },
   {
    "file": "KT_PLASTICWATCH/01_WHY-YOUR-GROCERY-BAG-OUTLASTS-YOU_51s.mp4",
@@ -5491,7 +5495,9 @@
    "done": false,
    "posted_at": null,
    "encore_of": "2026-10-31T09:06",
-   "added_at": "2026-12-15T01:12"
+   "added_at": "2026-12-15T01:12",
+   "scheduled_at": "2026-12-15T17:26",
+   "cta_variant": 4
   },
   {
    "file": "KT_REALFOOD/02_WHAT-100-HEALTHY-90-YEAR-OLDS-ATE_148s.mp4",
@@ -5508,7 +5514,9 @@
    "done": false,
    "posted_at": null,
    "encore_of": "2026-10-15T16:20",
-   "added_at": "2026-12-15T01:12"
+   "added_at": "2026-12-15T01:12",
+   "scheduled_at": "2026-12-15T10:53",
+   "cta_variant": 2
   },
   {
    "file": "KT_ARTERYFACTSR2/01_WHY-YOUR-MILK-NEVER-GOES-BAD_134s.mp4",
@@ -5525,7 +5533,9 @@
    "done": false,
    "posted_at": null,
    "encore_of": "2026-11-06T11:48",
-   "added_at": "2026-12-15T01:12"
+   "added_at": "2026-12-15T01:12",
+   "scheduled_at": "2026-12-14T21:10",
+   "cta_variant": 0
   },
   {
    "file": "KT_SLEEPFILER2/01_WHY-YOUR-PHONE-DISRUPTS-YOUR-SLEEP_31s.mp4",
@@ -5543,7 +5553,9 @@
    "done": false,
    "posted_at": null,
    "encore_of": "2026-11-17T09:21",
-   "added_at": "2026-12-15T01:12"
+   "added_at": "2026-12-15T01:12",
+   "scheduled_at": "2026-12-15T19:53",
+   "cta_variant": 5
   }
  ]
 }
