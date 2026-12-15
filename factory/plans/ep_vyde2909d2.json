@@ -1,0 +1,34 @@
+{
+ "source": "vyde2909d2.mp4",
+ "brand": "KT_BELLYFAT",
+ "test": false,
+ "note": "15 Dec 2026 - 'How To Lose Belly Fat | TKTS Clips' (Rumble vyde2909d2). GitHub planner (openai/gpt-oss-120b).",
+ "clips": [
+  {
+   "slug": "APPETITE-CONTROL-WALKING",
+   "in": 632.0,
+   "out": 753.0,
+   "start_words": "making you feel better",
+   "end_words": "burned off a lot of fat",
+   "hook": [
+    "Stop eating without purpose",
+    "when your appetite spikes"
+   ],
+   "send": "A health coach sends this to clients who want to curb cravings - a quick reminder before they skip lunch.",
+   "caption": "Kevin Trudeau's rule for appetite control: walking an hour a day can boost metabolism and curb cravings, so you naturally eat less. His view: “making you feel better and reduces your appetite the next day. It increases your metabolism.” Try a steady, comfortable pace for 45‑60 minutes each day and notice how your appetite steadies. Next time you feel a snack coming on, will you choose a walk instead?\n\n#kevintrudeau #appetitecontrol #walkingtips #metabolismboost #healthhabits #wbdaily"
+  },
+  {
+   "slug": "APPLE-CIDER-VINEGAR-BELLY-FAT",
+   "in": 95.0,
+   "out": 151.0,
+   "start_words": "Apple cider vinegar. Ideally organic raw",
+   "end_words": "one tablespoon before every meal.",
+   "hook": [
+    "The secret to apple cider",
+    "burn belly fat fast"
+   ],
+   "send": "Someone planning meals sends this to anyone looking to trim belly fat - a quick tip before dinner.",
+   "caption": "Kevin Trudeau's tip for apple cider vinegar: if you want to help trim belly fat, drink one tablespoon of organic raw apple cider vinegar with the mother before each meal. Kevin says this simple habit may support modest fat loss and reduce bloating within a week or two. His view: you don’t need fancy supplements, just the vinegar you can find at the grocery aisle. Remember to shake the bottle so the mother is evenly mixed before you sip. Will you try adding this to your daily routine?\n#kevintrudeau #applecidervinegar #bellyfat #healthtip #wbdaily #naturalhabit"
+  }
+ ]
+}
