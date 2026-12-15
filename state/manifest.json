@@ -5504,16 +5504,25 @@
    "cta_keyword": "HEALTH",
    "cta_kind": "offer",
    "links": {
-    "facebook": "https://facebook.com/reel/1678561833685238/",
+    "facebook": "https://facebook.com/reel/3469811133189889/",
     "instagram": "https://www.instagram.com/reel/DfKOHM5nJvV/",
-    "youtube": "https://youtube.com/shorts/rWHCj_QeU-s"
+    "youtube": "https://youtube.com/shorts/tGAQGQ4aTLs",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7719661956830858509"
    },
-   "done": false,
-   "posted_at": null,
+   "done": true,
+   "posted_at": "2026-12-15T17:33",
    "encore_of": "2026-10-31T09:06",
    "added_at": "2026-12-15T01:12",
    "scheduled_at": "2026-12-15T17:26",
-   "cta_variant": 4
+   "cta_variant": 4,
+   "posting": false,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
+   "caption_at_post": "Kevin Trudeau tells a checkout story. Asked \"paper or plastic?\" he always says paper.\n\nHis reasoning: plastic doesn't break down. A paper bag returns to the earth. Plastic, he says, can sit in a landfill for a billion years without disappearing.\n\nHis view: the \"save the trees, use plastic\" message had it backwards. Paper is the renewable one.\n\nYears later, he points out, stores stopped handing out plastic and went back to paper, to keep it out of landfills.\n\nComment HEALTH and we'll send you his checkout breakdown.\n\n#kevintrudeau #plasticfree #readthelabel #wbdaily #healthtruth #naturalhealth"
   },
   {
    "file": "KT_REALFOOD/02_WHAT-100-HEALTHY-90-YEAR-OLDS-ATE_148s.mp4",
