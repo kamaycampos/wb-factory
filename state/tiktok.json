@@ -1,17 +1,37 @@
 {
- "at": "2026-12-16T12:30",
+ "at": "2026-12-16T18:11",
  "account": "wb_organics",
  "profile": {
-  "likes_count": 1375,
-  "video_count": 142,
-  "follower_count": 127,
-  "following_count": 4
+  "video_count": 144,
+  "follower_count": 128,
+  "following_count": 4,
+  "likes_count": 1391
  },
  "videos": {
+  "KT_SUPPLEMENTS/01_HOW-VITAMIN-PILLS-ARE-MANUFACTURED_41s.mp4": {
+   "id": "7719945963858644237",
+   "view_count": 106,
+   "like_count": 1,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7719945963858644237?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 40,
+   "posted": "2026-12-16T16:53"
+  },
+  "KT_NUTRITION/01_HOW-TO-CHOOSE-GRASS-FED-BEEF_51s.mp4": {
+   "id": "7719889394076847373",
+   "view_count": 183,
+   "like_count": 10,
+   "comment_count": 0,
+   "share_count": 1,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7719889394076847373?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 50,
+   "posted": "2026-12-16T13:13"
+  },
   "KT_DIET/01_COOKING-PROTEIN-WITHOUT-OIL_68s.mp4": {
    "id": "7719765587781537037",
-   "view_count": 155,
-   "like_count": 6,
+   "view_count": 199,
+   "like_count": 7,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719765587781537037?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,7 +60,7 @@
   },
   "KT_SALTCHECK/02_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_100s.mp4": {
    "id": "7719193498364169486",
-   "view_count": 426,
+   "view_count": 428,
    "like_count": 31,
    "comment_count": 0,
    "share_count": 5,
@@ -50,7 +70,7 @@
   },
   "KT_FASTCODE/01_WHAT-COUNTS-AS-A-REAL-FAST_82s.mp4": {
    "id": "7719141457990274317",
-   "view_count": 48,
+   "view_count": 49,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -60,7 +80,7 @@
   },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 496,
+   "view_count": 498,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 5,
@@ -340,7 +360,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 157,
+   "view_count": 158,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -680,7 +700,7 @@
   },
   "KT_SLEEPFILER2/01_WHY-YOUR-PHONE-DISRUPTS-YOUR-SLEEP_31s.mp4": {
    "id": "7709150767751482638",
-   "view_count": 316,
+   "view_count": 317,
    "like_count": 15,
    "comment_count": 0,
    "share_count": 5,
@@ -1160,7 +1180,7 @@
   },
   "KT_NUTRIENTFIX/02_WHATS-STEALING-YOUR-SLEEP_66s.mp4": {
    "id": "7700398011343555853",
-   "view_count": 453,
+   "view_count": 454,
    "like_count": 30,
    "comment_count": 1,
    "share_count": 5,
