@@ -4504,7 +4504,7 @@
    "plan": "ep_v4wsipz_p7",
    "source": "v4wsipz.mp4",
    "brand": "KT_BELLYBREATH",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_HOW-TO-CALM-STRESS-IN-FIVE-BREATHS_41s.mp4: [FAIL] 01_HOW-TO-CALM-STRESS-IN-FIVE-BREATHS_41s.mp4          11 captions vs the sound  median +0.55s  worst-10% 0.80s  | words captioned 100%  UNCAPTIONED SPEECH [(30.1, 33.2)]"
    ],
@@ -4516,6 +4516,60 @@
    "hook": [
     "How to calm your body",
     "when stress hits you"
+   ]
+  },
+  "ep_v56da5e_p2/HOW-TO-MAKE-PEANUT-BUTTER-AT-HOME": {
+   "plan": "ep_v56da5e_p2",
+   "source": "v56da5e.mp4",
+   "brand": "KT_KITCHENKING",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-MAKE-PEANUT-BUTTER-AT-HOME_55s.mp4: [FAIL] 01_HOW-TO-MAKE-PEANUT-BUTTER-AT-HOME_55s.mp4           22 captions vs the sound  median +0.08s  worst-10% 0.26s  | words captioned 91%  UNCAPTIONED SPEECH [(40.5, 41.8), (50.6, 51.9)]"
+   ],
+   "slug": "HOW-TO-MAKE-PEANUT-BUTTER-AT-HOME",
+   "in": 1818.44,
+   "out": 1878.56,
+   "start_words": "You want peanut butter? I",
+   "end_words": "eat like a king at my house",
+   "hook": [
+    "How to make your own",
+    "peanut butter at home"
+   ]
+  },
+  "ep_v5a1yc5/HOW-TO-FILTER-YOUR-WHOLE-HOUSE-WATER": {
+   "plan": "ep_v5a1yc5",
+   "source": "v5a1yc5.mp4",
+   "brand": "KT_COFFEECUP",
+   "tries": 1,
+   "why": [
+    "FAIL 02_HOW-TO-FILTER-YOUR-WHOLE-HOUSE-WATER_59s.mp4: ends off the planned words: plan ends 'buying a bottle of water', clip ends 'to go be buying a b'"
+   ],
+   "slug": "HOW-TO-FILTER-YOUR-WHOLE-HOUSE-WATER",
+   "in": 2623.88,
+   "out": 2688.32,
+   "start_words": "I get a whole house filtration",
+   "end_words": "buying a bottle of water",
+   "hook": [
+    "How to filter the water",
+    "in your whole house"
+   ]
+  },
+  "ep_v5a1yc5/NEVER-PUT-HONEY-IN-HOT-COFFEE": {
+   "plan": "ep_v5a1yc5",
+   "source": "v5a1yc5.mp4",
+   "brand": "KT_COFFEECUP",
+   "tries": 1,
+   "why": [
+    "FAIL 01_NEVER-PUT-HONEY-IN-HOT-COFFEE_100s.mp4: [FAIL] 01_NEVER-PUT-HONEY-IN-HOT-COFFEE_100s.mp4              41 captions vs the sound  median +0.00s  worst-10% 0.52s  | words captioned 100%"
+   ],
+   "slug": "NEVER-PUT-HONEY-IN-HOT-COFFEE",
+   "in": 2806.44,
+   "out": 2910.24,
+   "start_words": "I would recommend against honey",
+   "end_words": "you don't want it",
+   "hook": [
+    "Never put honey",
+    "in your hot coffee"
    ]
   }
  },
@@ -4577,6 +4631,7 @@
   "ep_vyc256647e": 2,
   "ep_vyde2909d2": 2,
   "ep_vyde2909d2_p2": 3,
-  "ep_v4wsipz_p7": 2
+  "ep_v4wsipz_p7": 3,
+  "ep_vyc35284ba_r2": 1
  }
 }
