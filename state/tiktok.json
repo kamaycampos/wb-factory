@@ -1,13 +1,23 @@
 {
- "at": "2026-12-15T19:29",
+ "at": "2026-12-16T01:10",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 125,
+  "follower_count": 126,
   "following_count": 4,
-  "likes_count": 1358,
-  "video_count": 140
+  "likes_count": 1364,
+  "video_count": 141
  },
  "videos": {
+  "KT_PLASTICWATCH/01_WHY-YOUR-GROCERY-BAG-OUTLASTS-YOU_51s.mp4": {
+   "id": "7702823310207307039",
+   "view_count": 506,
+   "like_count": 17,
+   "comment_count": 1,
+   "share_count": 3,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7702823310207307039?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 52,
+   "posted": "2026-10-31T13:28"
+  },
   "KT_ARTERYFACTSR2/01_WHY-YOUR-MILK-NEVER-GOES-BAD_134s.mp4": {
    "id": "7705137486888013069",
    "view_count": 198,
@@ -20,7 +30,7 @@
   },
   "KT_SALTCHECK/02_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_100s.mp4": {
    "id": "7719193498364169486",
-   "view_count": 421,
+   "view_count": 423,
    "like_count": 30,
    "comment_count": 0,
    "share_count": 5,
@@ -30,7 +40,7 @@
   },
   "KT_FASTCODE/01_WHAT-COUNTS-AS-A-REAL-FAST_82s.mp4": {
    "id": "7719141457990274317",
-   "view_count": 47,
+   "view_count": 48,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -40,8 +50,8 @@
   },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 486,
-   "like_count": 26,
+   "view_count": 492,
+   "like_count": 27,
    "comment_count": 0,
    "share_count": 5,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7718821437196324110?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +60,7 @@
   },
   "KT_BREADCODE/01_THE-CHEMICAL-IN-YOUR-BREAD_48s.mp4": {
    "id": "7718774965759216910",
-   "view_count": 393,
+   "view_count": 394,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
@@ -490,7 +500,7 @@
   },
   "KT_VITAMINFACT/01_WHY-SCURVY-EXPOSED-YOUR-VITAMIN-C_98s.mp4": {
    "id": "7712588285578726670",
-   "view_count": 57,
+   "view_count": 58,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -870,7 +880,7 @@
   },
   "KT_FASTTRUTH/01_THE-NUMBER-ONE-KILLER-IN-AMERICA_65s.mp4": {
    "id": "7706310300496104734",
-   "view_count": 310,
+   "view_count": 311,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 10,
@@ -970,7 +980,7 @@
   },
   "KT_LIPIDTRUTH/01_THE-DRUG-THAT-LOWERS-YOUR-NUMBER_79s.mp4": {
    "id": "7704713812561235214",
-   "view_count": 252,
+   "view_count": 253,
    "like_count": 8,
    "comment_count": 1,
    "share_count": 1,
@@ -980,7 +990,7 @@
   },
   "KT_BODYLOAD/02_WHY-YOUR-CHOLESTEROL-NUMBER-LIES_61s.mp4": {
    "id": "7704662294655012127",
-   "view_count": 247,
+   "view_count": 248,
    "like_count": 2,
    "comment_count": 3,
    "share_count": 0,
@@ -1097,16 +1107,6 @@
    "share_url": "https://www.tiktok.com/@wb_organics/video/7702880551497223454?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 163,
    "posted": "2026-10-31T17:10"
-  },
-  "KT_PLASTICWATCH/01_WHY-YOUR-GROCERY-BAG-OUTLASTS-YOU_51s.mp4": {
-   "id": "7702823310207307039",
-   "view_count": 506,
-   "like_count": 17,
-   "comment_count": 1,
-   "share_count": 3,
-   "share_url": "https://www.tiktok.com/@wb_organics/video/7702823310207307039?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
-   "duration": 52,
-   "posted": "2026-10-31T13:28"
   },
   "KT_BIOHACK/01_WHY-YOUR-TESTOSTERONE-IS-DROPPING_58s.mp4": {
    "id": "7702260712034340126",
