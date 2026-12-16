@@ -5641,14 +5641,29 @@
    "caption": "Kevin Trudeau's rule for cooking protein: weigh exactly 100\u202fgrams of lean meat before cooking and prepare it without any oil. He says, \u201cIt\u2019s 100 grams of protein that has to be weighed before it\u2019s cooked\u2026 you must cook it without any oil, no oil. You can use sea salt and pepper, and you steam it.\u201d His view: a simple oil\u2011free method that keeps calories low and nutrients intact. Add a handful of steamed vegetables and a small fruit for a complete meal. Will you try weighing and steaming your next protein meal?\n\n#kevintrudeau #protein #oilfree #steaming #healthymeals",
    "hook": "Never miss protein 100 grams, no oil",
    "bytes": 50668232,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-15T23:59",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1146611928197472/",
+    "instagram": "https://www.instagram.com/reel/Dg_0jGesQFk/",
+    "youtube": "https://youtube.com/shorts/X_HqIN7mQ2w",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7719765587781537037"
+   },
+   "caption_at_post": "Kevin Trudeau's rule for cooking protein: weigh exactly 100\u202fgrams of lean meat before cooking and prepare it without any oil. He says, \u201cIt\u2019s 100 grams of protein that has to be weighed before it\u2019s cooked\u2026 you must cook it without any oil, no oil. You can use sea salt and pepper, and you steam it.\u201d His view: a simple oil\u2011free method that keeps calories low and nutrients intact. Add a handful of steamed vegetables and a small fruit for a complete meal. Will you try weighing and steaming your next protein meal?\n\n#kevintrudeau #protein #oilfree #steaming #healthymeals",
+   "posted_at": "2026-12-16T00:15"
   }
  ]
 }
