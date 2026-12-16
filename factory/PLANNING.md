@@ -8,6 +8,15 @@
 > politics, a guest or already mined; (4) write all plans, then run check_plan on all of them in ONE call;
 > (5) no `git log` archaeology - the prep prints what you need. Same quality, fewer turns.
 
+> **BUILD THE HOOK FIRST, BEFORE YOU CUT (16 Dec 2026, Kamay: "whoever is making the hooks ... should already build them from scratch").**
+> For every moment, write the hook before anything else, in this order: (1) find the one complaint or belief the
+> moment fixes, named the way a viewer feels it (belly fat, bloating, tired, bad sleep, joint pain) or the food they
+> eat; (2) put it after a proven opener from THE HOOK FORMULA below ("The secret to", "How to", "This is why you
+> should", "Never", "Stop"); (3) say it as ONE whole plain sentence of 5-10 words, split into 2 lines where a phrase
+> ends, never ending on "your body / your brain / your health"; (4) read it aloud as a stranger: if they would ask
+> "what?", rewrite it; if no honest hook fits the words, drop the moment. check_plan.py is only the backstop: a plan
+> it refuses was written wrong, not unlucky.
+
 > **THE HOOK IS ONE PLAIN SENTENCE A STRANGER UNDERSTANDS (16 Dec 2026, Kamay on "Never miss / 30 people, one
 > week", 31 views: "one of the worst hooks I ever seeing ... we have so many bad hooks").** Measured on 176 KT clips
 > posted 10 Nov - 15 Dec (Instagram median 245): these shapes filled the bottom quarter, and `check_plan.py`
