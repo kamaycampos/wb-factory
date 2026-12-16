@@ -4134,5 +4134,32 @@
   "brand": "KT_BELLYFATR2",
   "note": "16 Dec 2026 - 'How To Lose Belly Fat | TKTS Clips' (Rumble vyde2909d2). Second chances, Claude Duet picker.",
   "clips": []
+ },
+ "ep_vyde2909d2_p2_r2": {
+  "source": "vyde2909d2.mp4",
+  "brand": "KT_FLATWALKR2",
+  "note": "16 Dec 2026 - second chances for ep_vyde2909d2_p2: hook narrowed to fit the phone, green tea ends on a whole sentence.",
+  "clips": [
+   {
+    "slug": "WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH",
+    "in": 488.74,
+    "out": 580.15,
+    "hook": [
+     "The secret to weight loss",
+     "is walking"
+    ],
+    "caption": "Running, sprints and burpees make you stronger and help your heart. But Kevin Trudeau says they are not the way to a flat stomach.\n\nHe points to a 1970s program called the Neuropsychology of Weight Control. Its answer was slow rhythmic movement: walking.\n\nHis routine: one hour a day at a good pace, outside if you can. Add a light weight vest if you want stronger bones. Take the dog. Bring your partner.\n\nWould you swap one workout for a daily walk?\n\n#kevintrudeau #walking #flatstomach #weightloss #dailywalk #wbdaily"
+   },
+   {
+    "slug": "HOW-TO-PICK-THE-RIGHT-GREEN-TEA",
+    "in": 775.34,
+    "out": 848.71,
+    "hook": [
+     "How to know if",
+     "your green tea is good"
+    ],
+    "caption": "Kevin Trudeau says the green tea to drink is matcha, and there is an easy way to tell a good one.\n\nIf it tastes bitter, it is a low grade. If it tastes smooth, it is a good grade.\n\nMatcha is not steeped like a tea bag. The leaf is dried and ground into powder, so you drink the whole leaf. He learned the traditional way: a bowl, hot water and a bamboo whisk until small bubbles form.\n\nHave you tried matcha, bitter or smooth?\n\n#kevintrudeau #matcha #greentea #healthyhabits #naturalliving #wbdaily"
+   }
+  ]
  }
 }

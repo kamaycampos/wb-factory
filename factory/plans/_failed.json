@@ -4468,7 +4468,7 @@
    "plan": "ep_vyde2909d2_p2",
    "source": "vyde2909d2.mp4",
    "brand": "KT_FLATWALK",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "drop KT_FLATWALK/WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH: hook - 820px wide at 44px - over the 780px safe zone, will be cut off on a phone"
    ],
@@ -4486,7 +4486,7 @@
    "plan": "ep_vyde2909d2_p2",
    "source": "vyde2909d2.mp4",
    "brand": "KT_FLATWALK",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_HOW-TO-PICK-THE-RIGHT-GREEN-TEA_70s.mp4: ends off the planned words: plan ends 'The powder then dissolves in the water.', clip ends 'and then turned into a powder'"
    ],
@@ -4558,6 +4558,6 @@
   "ep_v4ka7rn_p3": 2,
   "ep_vyc256647e": 2,
   "ep_vyde2909d2": 2,
-  "ep_vyde2909d2_p2": 2
+  "ep_vyde2909d2_p2": 3
  }
 }
