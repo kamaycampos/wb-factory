@@ -1,37 +1,47 @@
 {
- "at": "2026-12-16T18:11",
+ "at": "2026-12-16T21:22",
  "account": "wb_organics",
  "profile": {
-  "video_count": 144,
-  "follower_count": 128,
+  "follower_count": 130,
   "following_count": 4,
-  "likes_count": 1391
+  "likes_count": 1404,
+  "video_count": 145
  },
  "videos": {
-  "KT_SUPPLEMENTS/01_HOW-VITAMIN-PILLS-ARE-MANUFACTURED_41s.mp4": {
-   "id": "7719945963858644237",
-   "view_count": 106,
-   "like_count": 1,
+  "KT_GARLIC/01_WHY-YOUR-GARLIC-HAS-NO-TASTE_68s.mp4": {
+   "id": "7719997596403535117",
+   "view_count": 118,
+   "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7719997596403535117?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 68,
+   "posted": "2026-12-16T20:14"
+  },
+  "KT_SUPPLEMENTS/01_HOW-VITAMIN-PILLS-ARE-MANUFACTURED_41s.mp4": {
+   "id": "7719945963858644237",
+   "view_count": 194,
+   "like_count": 4,
+   "comment_count": 0,
+   "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719945963858644237?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 40,
    "posted": "2026-12-16T16:53"
   },
   "KT_NUTRITION/01_HOW-TO-CHOOSE-GRASS-FED-BEEF_51s.mp4": {
    "id": "7719889394076847373",
-   "view_count": 183,
-   "like_count": 10,
+   "view_count": 227,
+   "like_count": 15,
    "comment_count": 0,
-   "share_count": 1,
+   "share_count": 3,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719889394076847373?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 50,
    "posted": "2026-12-16T13:13"
   },
   "KT_DIET/01_COOKING-PROTEIN-WITHOUT-OIL_68s.mp4": {
    "id": "7719765587781537037",
-   "view_count": 199,
-   "like_count": 7,
+   "view_count": 215,
+   "like_count": 8,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719765587781537037?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -60,7 +70,7 @@
   },
   "KT_SALTCHECK/02_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_100s.mp4": {
    "id": "7719193498364169486",
-   "view_count": 428,
+   "view_count": 430,
    "like_count": 31,
    "comment_count": 0,
    "share_count": 5,
@@ -70,7 +80,7 @@
   },
   "KT_FASTCODE/01_WHAT-COUNTS-AS-A-REAL-FAST_82s.mp4": {
    "id": "7719141457990274317",
-   "view_count": 49,
+   "view_count": 50,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -80,7 +90,7 @@
   },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 498,
+   "view_count": 499,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 5,
@@ -90,7 +100,7 @@
   },
   "KT_BREADCODE/01_THE-CHEMICAL-IN-YOUR-BREAD_48s.mp4": {
    "id": "7718774965759216910",
-   "view_count": 394,
+   "view_count": 395,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
@@ -100,7 +110,7 @@
   },
   "KT_FASTCODE/02_HOW-LONG-YOU-SHOULD-FAST_49s.mp4": {
    "id": "7718636117691469069",
-   "view_count": 409,
+   "view_count": 410,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 5,
@@ -170,7 +180,7 @@
   },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 305,
+   "view_count": 306,
    "like_count": 16,
    "comment_count": 0,
    "share_count": 6,
@@ -490,7 +500,7 @@
   },
   "KT_SCALETRUTH/02_THE-GINGER-TEA-THAT-BURNS-FAT_47s.mp4": {
    "id": "7713074640582708493",
-   "view_count": 61,
+   "view_count": 62,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -890,7 +900,7 @@
   },
   "KT_FASTTRUTH/02_HE-SURVIVED-12-DAYS-NO-WATER_128s.mp4": {
    "id": "7706587048601308447",
-   "view_count": 296,
+   "view_count": 298,
    "like_count": 8,
    "comment_count": 2,
    "share_count": 1,
