@@ -1,0 +1,66 @@
+{
+ "source": "vyde2909d2.mp4",
+ "brand": "KT_FLATWALKR2",
+ "test": false,
+ "note": "16 Dec 2026 - second chances for ep_vyde2909d2_p2: hook narrowed to fit the phone, green tea ends on a whole sentence.",
+ "clips": [
+  {
+   "slug": "WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH",
+   "in": 488.0,
+   "out": 579.0,
+   "start_words": "The Neuropsychology of Weight Control talked about",
+   "end_words": "Go with your lover for a walk.",
+   "hook": [
+    "The secret to weight loss",
+    "is walking"
+   ],
+   "send": "A wife sends it to her husband doing burpees every morning: shock that a plain walk wins.",
+   "caption": "Running, sprints and burpees make you stronger and help your heart. But Kevin Trudeau says they are not the way to a flat stomach.\n\nHe points to a 1970s program called the Neuropsychology of Weight Control. Its answer was slow rhythmic movement: walking.\n\nHis routine: one hour a day at a good pace, outside if you can. Add a light weight vest if you want stronger bones. Take the dog. Bring your partner.\n\nWould you swap one workout for a daily walk?\n\n#kevintrudeau #walking #flatstomach #weightloss #dailywalk #wbdaily",
+   "trial_hooks": [
+    [
+     "1 hour a day",
+     "beats every sprint"
+    ],
+    [
+     "Your gym routine",
+     "misses this one"
+    ],
+    [
+     "A 1970s study",
+     "picked walking"
+    ],
+    [
+     "What runners miss",
+     "about belly fat"
+    ],
+    [
+     "Italians walked after",
+     "every big dinner"
+    ],
+    [
+     "Kevin Trudeau's flat",
+     "stomach walk rule"
+    ],
+    [
+     "Burpees lose to",
+     "a slow walk"
+    ]
+   ],
+   "retry_of": "ep_vyde2909d2_p2/WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH"
+  },
+  {
+   "slug": "HOW-TO-PICK-THE-RIGHT-GREEN-TEA",
+   "in": 775.0,
+   "out": 849.5,
+   "start_words": "You've heard of green tea.",
+   "end_words": "This is the matcha.",
+   "hook": [
+    "How to know if",
+    "your green tea is good"
+   ],
+   "send": "A tea lover sends it to a friend who quit matcha because it tasted bitter: they bought a low grade.",
+   "caption": "Kevin Trudeau says the green tea to drink is matcha, and there is an easy way to tell a good one.\n\nIf it tastes bitter, it is a low grade. If it tastes smooth, it is a good grade.\n\nMatcha is not steeped like a tea bag. The leaf is dried and ground into powder, so you drink the whole leaf. He learned the traditional way: a bowl, hot water and a bamboo whisk until small bubbles form.\n\nHave you tried matcha, bitter or smooth?\n\n#kevintrudeau #matcha #greentea #healthyhabits #naturalliving #wbdaily",
+   "retry_of": "ep_vyde2909d2_p2/HOW-TO-PICK-THE-RIGHT-GREEN-TEA"
+  }
+ ]
+}
