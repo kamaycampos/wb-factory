@@ -1,7 +1,7 @@
 ## ep_vyb15ca586: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-16 18:04
+## 2026-12-16 18:47
   note KT_GARLIC/WHY-YOUR-GARLIC-HAS-NO-TASTE: end snapped 206.62 -> 205.92s (after 'it wasn't offensive.')
   note KT_GARLIC/WHY-YOUR-GARLIC-HAS-NO-TASTE: ending kept on the planner's words 'it wasn't offensive.' (ends inside a quote)
 ep_vyb15ca586__s0 (KT_GARLIC): 1 of 1 passed pre-render gates
@@ -16,7 +16,7 @@ TEST MODE - passing clips NOT uploaded or queued: KT_GARLIC
 ## ep_vybf1d4d9f: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-16 18:02
+## 2026-12-16 18:42
   note KT_RAWFOOD/WHAT-100-YEAR-OLDS-EAT-COOKED: end snapped 360.15 -> 360.57s (after 'they didn't die.')
 ep_vybf1d4d9f__s0 (KT_RAWFOOD): 1 of 1 passed pre-render gates
 
@@ -30,7 +30,7 @@ TEST MODE - passing clips NOT uploaded or queued: KT_RAWFOOD
 ## ep_vyde2909d2_p2: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-16 18:13
+## 2026-12-16 18:58
   drop KT_FLATWALK/WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH: hook - 820px wide at 44px - over the 780px safe zone, will be cut off on a phone
   note KT_FLATWALK/HOW-TO-PICK-THE-RIGHT-GREEN-TEA: ending kept on the planner's words 'The powder then dissolves in the water.' (cuts mid-sentence)
 ep_vyde2909d2_p2__s0 (KT_FLATWALK): 1 of 2 passed pre-render gates
@@ -39,10 +39,12 @@ RENDER ep_vyde2909d2_p2__s0
   FAIL 01_HOW-TO-PICK-THE-RIGHT-GREEN-TEA_70s.mp4: ends off the planned words: plan ends 'The powder then dissolves in the water.', clip ends 'and then turned into a powder'
 
 
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+
 ## ep_vyde2909d2_r2: 1 of 2 clip(s) passed every gate
 
 
-## 2026-12-16 18:25
+## 2026-12-16 19:16
   note KT_BELLYFATR2/HOW-TO-PICK-APPLE-CIDER-VINEGAR: end snapped 158.87 -> 157.92s (after 'with a little extra virgin olive oil.')
   note KT_BELLYFATR2/HOW-TO-PICK-APPLE-CIDER-VINEGAR: ending kept on the planner's words 'with a little extra virgin olive oil.' (cuts mid-sentence)
   note KT_BELLYFATR2/HOW-TO-WALK-OFF-YOUR-APPETITE: end snapped 753.99 -> 753.41s (after 'burned off a lot of fat')
@@ -62,13 +64,4 @@ TEST MODE - passing clips NOT uploaded or queued: KT_BELLYFATR2
 - **NOT QUEUED** `02_HOW-TO-WALK-OFF-YOUR-APPETITE_122s.mp4` - word repeated: "the The"
 
 ## UPLOAD
-2 clip(s) to add:
-   KT_GARLIC/01_WHY-YOUR-GARLIC-HAS-NO-TASTE_68s.mp4  (35 MB)
-   KT_RAWFOOD/01_WHAT-100-YEAR-OLDS-EAT-COOKED_41s.mp4  (22 MB)
-      + 01_WHY-YOUR-GARLIC-HAS-NO-TASTE_68s__story.mp4
-      + 01_WHY-YOUR-GARLIC-HAS-NO-TASTE_68s__yt59.mp4
-   added KT_GARLIC/01_WHY-YOUR-GARLIC-HAS-NO-TASTE_68s.mp4  (release media)
-   added KT_RAWFOOD/01_WHAT-100-YEAR-OLDS-EAT-COOKED_41s.mp4  (release media)
-
-manifest now holds 215 clips
-commit and push state/manifest.json to let the machine see them
+nothing new to add

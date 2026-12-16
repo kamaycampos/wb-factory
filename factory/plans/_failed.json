@@ -4432,7 +4432,7 @@
    "plan": "ep_vyde2909d2_r2",
    "source": "vyde2909d2.mp4",
    "brand": "KT_BELLYFATR2",
-   "tries": 2,
+   "tries": 3,
    "why": [
     "FAIL 01_HOW-TO-PICK-APPLE-CIDER-VINEGAR_63s.mp4: [FAIL] 01_HOW-TO-PICK-APPLE-CIDER-VINEGAR_63s.mp4             23 captions vs the sound  median +0.00s  worst-10% 0.52s  | words captioned 99%"
    ],
@@ -4450,7 +4450,7 @@
    "plan": "ep_vyde2909d2_r2",
    "source": "vyde2909d2.mp4",
    "brand": "KT_BELLYFATR2",
-   "tries": 2,
+   "tries": 3,
    "why": [
     "NOT QUEUED** `02_HOW-TO-WALK-OFF-YOUR-APPETITE_122s.mp4` - word repeated: \"the The\""
    ],
@@ -4462,6 +4462,42 @@
    "hook": [
     "How to feel better",
     "so you eat less food"
+   ]
+  },
+  "ep_vyde2909d2_p2/WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH": {
+   "plan": "ep_vyde2909d2_p2",
+   "source": "vyde2909d2.mp4",
+   "brand": "KT_FLATWALK",
+   "tries": 1,
+   "why": [
+    "drop KT_FLATWALK/WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH: hook - 820px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH",
+   "in": 488.0,
+   "out": 579.0,
+   "start_words": "The Neuropsychology of Weight Control talked about",
+   "end_words": "Go with your lover for a walk.",
+   "hook": [
+    "The secret to weight control",
+    "is walking"
+   ]
+  },
+  "ep_vyde2909d2_p2/HOW-TO-PICK-THE-RIGHT-GREEN-TEA": {
+   "plan": "ep_vyde2909d2_p2",
+   "source": "vyde2909d2.mp4",
+   "brand": "KT_FLATWALK",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-PICK-THE-RIGHT-GREEN-TEA_70s.mp4: ends off the planned words: plan ends 'The powder then dissolves in the water.', clip ends 'and then turned into a powder'"
+   ],
+   "slug": "HOW-TO-PICK-THE-RIGHT-GREEN-TEA",
+   "in": 775.0,
+   "out": 846.0,
+   "start_words": "You've heard of green tea.",
+   "end_words": "The powder then dissolves in the water.",
+   "hook": [
+    "How to know if",
+    "your green tea is good"
    ]
   }
  },
@@ -4522,6 +4558,6 @@
   "ep_v4ka7rn_p3": 2,
   "ep_vyc256647e": 2,
   "ep_vyde2909d2": 2,
-  "ep_vyde2909d2_p2": 1
+  "ep_vyde2909d2_p2": 2
  }
 }
