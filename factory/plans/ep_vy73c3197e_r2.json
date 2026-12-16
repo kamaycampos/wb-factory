@@ -1,0 +1,52 @@
+{
+ "source": "vy73c3197e.mp4",
+ "brand": "KT_HYDRATEWATCHR2",
+ "test": false,
+ "note": "16 Dec 2026 - 'How Does Drinking Different Types of Water Affect Your Mind | TKTS Clips' (Rumble vy73c3197e). Second chance: ends one sentence earlier on 'spring water out of the ground' (the build misheard 'humans have drank'); new hook. Weekly agent, run 4.",
+ "clips": [
+  {
+   "slug": "HOW-TO-PICK-THE-BEST-WATER",
+   "retry_of": "ep_vy73c3197e/WHATS-THE-BEST-WATER-TO-DRINK",
+   "in": 19.52,
+   "out": 64.96,
+   "start_words": "Let's talk about water",
+   "end_words": "spring water out of the ground",
+   "hook": [
+    "How to pick the water",
+    "you drink every day"
+   ],
+   "trial_hooks": [
+    [
+     "The water humans drank",
+     "for all of history"
+    ],
+    [
+     "Distilled water was",
+     "never meant for daily"
+    ],
+    [
+     "Spring water first,",
+     "filtered water second"
+    ],
+    [
+     "Most people drink",
+     "the wrong water daily"
+    ],
+    [
+     "How Kevin ranks",
+     "the water he drinks"
+    ],
+    [
+     "Kevin Trudeau's ranking",
+     "of drinking water"
+    ],
+    [
+     "Never drink distilled",
+     "water every day"
+    ]
+   ],
+   "send": "A roommate sends it to the friend who buys distilled water by the gallon - mild alarm about what it pulls out, plus the simple ranking to switch to.",
+   "caption": "Spring, filtered or distilled: which water should you drink every day?\n\nKevin Trudeau ranks spring water first and filtered water second, with osmosis or activated charcoal filters.\n\nDistilled water does not exist in nature. His view: it leaches and pulls, so he keeps it for a few weeks in specific cases, not for daily drinking.\n\nRainwater and water from the ground are what people have drunk through history.\n\nWhich water fills your glass right now?\n\n#kevintrudeau #springwater #drinkingwater #hydration #waterquality #wbdaily"
+  }
+ ]
+}

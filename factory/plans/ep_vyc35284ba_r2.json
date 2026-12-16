@@ -1,0 +1,52 @@
+{
+ "source": "vyc35284ba.mp4",
+ "brand": "KT_SALTCHECKR2",
+ "test": false,
+ "note": "16 Dec 2026 - 'Eat This Salt & Lose Weight | TKTS Clips' (Rumble vyc35284ba). Second chance: captions drifted in the last stretch, so the clip now ends on 'it's not all the same' (also drops the health-claim lines); new hook. Weekly agent, run 4.",
+ "clips": [
+  {
+   "slug": "HOW-TO-SPOT-THE-HIDDEN-SALT",
+   "retry_of": "ep_vyc35284ba/WHATS-REALLY-IN-YOUR-SALT",
+   "in": 64.28,
+   "out": 105.52,
+   "start_words": "We all consume salt",
+   "end_words": "it's not all the same",
+   "hook": [
+    "How to spot the hidden salt",
+    "in your food"
+   ],
+   "trial_hooks": [
+    [
+     "Most of your salt",
+     "never touched a shaker"
+    ],
+    [
+     "The label word that",
+     "means added salt"
+    ],
+    [
+     "Salt hides behind",
+     "the word sodium"
+    ],
+    [
+     "You eat more salt",
+     "than you think"
+    ],
+    [
+     "How Kevin reads",
+     "the sodium on labels"
+    ],
+    [
+     "Kevin Trudeau on",
+     "where your salt hides"
+    ],
+    [
+     "Stop blaming",
+     "your salt shaker"
+    ]
+   ],
+   "send": "A mum sends it to her sister who never salts her food: the salt she is already eating, hidden in the packages she buys.",
+   "caption": "You can skip the salt shaker and still eat plenty of salt.\n\nKevin Trudeau's point: salt comes in two ways. One is what you sprinkle on your plate. The other, and the bigger one, is already inside the processed food you buy.\n\nOn the ingredient list it hides as sodium, sodium nitrite, or sodium anything. Sometimes the label just says salt.\n\nAnd in his view, it is not all the same salt.\n\nWhat is the first packaged food you will check tonight?\n\n#kevintrudeau #readthelabel #sodium #hiddensalt #realfood #wbdaily"
+  }
+ ]
+}
