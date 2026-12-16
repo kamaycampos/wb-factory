@@ -88,7 +88,7 @@ MAX_TRIES = 3
 # second chances shipped was handed the whole backlog since 23 Sept - 24 episodes for
 # KT, 29 clips for AR - fanned out 21 agents and hit the account's usage limit with
 # nothing pushed. The rest wait for the next daily run.
-AGAIN = int(sys.argv[sys.argv.index("--again") + 1]) if "--again" in sys.argv else 3
+AGAIN = int(sys.argv[sys.argv.index("--again") + 1]) if "--again" in sys.argv else (6 if LANE else 3)
 SECOND_MIN_EP, SECOND_FREE = 30, 15     # second pass: episodes of 30+ min with 15+ unused min
 # A brand with its own lane (WB: health only) has few HD episodes, mostly 7-20 minute clips
 # shows; its second pass takes any 10+ minute episode with 4+ unused minutes (29 Oct 2026).
@@ -111,12 +111,41 @@ for k, e in _f.items():
 blind = {v: [(k, e) for k, e in items if not (e.get("why") and e.get("start_words"))] for v, items in again.items()}
 again = {v: [(k, e) for k, e in items if e.get("why") and e.get("start_words")] for v, items in again.items()}
 again = {v: items for v, items in again.items() if items}
+# WB REACH (16 Dec 2026, Kamay: 4-6 clips a day per brand). WB's runs kept offering the same 3
+# episodes: a re-cut gets a new key (_r2, _r3 ...), so one moment came back 5-7 times, and a
+# 480p source can never pass the 720p gate. For a lane brand: a moment refused 3 times in all
+# is dropped, sources under 720p are skipped, and the episodes tried least come first, so the
+# 29 that waited behind them are reached.
+if LANE:
+    _chain = {}
+    for k, e in _f.items():
+        if k.startswith(MINE):
+            _c = (e["source"], e.get("slug") or k.split("/")[-1])
+            _chain[_c] = max(_chain.get(_c, 0), e.get("tries", 1))
+    _nchain = {}
+    for k, e in _f.items():
+        if k.startswith(MINE):
+            _c = (e["source"], e.get("slug") or k.split("/")[-1])
+            _nchain[_c] = _nchain.get(_c, 0) + 1
+    _worn = {c for c in _nchain if _nchain[c] >= MAX_TRIES or _chain[c] >= MAX_TRIES}
+    _low = {v for v in again if idx.get(v, {}).get("height", 0) < 720}
+    again = {v: [(k, e) for k, e in items if (e["source"], e.get("slug") or k.split("/")[-1]) not in _worn]
+             for v, items in again.items() if v not in _low}
+    again = {v: items for v, items in again.items() if items}
+    _tried = {}
+    for k, e in _f.items():
+        if k.startswith(MINE):
+            _tried[e["source"][:-4]] = _tried.get(e["source"][:-4], 0) + 1
+    again = dict(sorted(again.items(), key=lambda kv: (_tried.get(kv[0], 0), -len(kv[1]))))
+    if _low:
+        print(f"(second chances: {len(_low)} episode(s) under 720p skipped - they can never pass the HD gate)")
 n_blind = sum(len(v) for v in blind.values())
 if n_blind:
     print(f"(second chances: {n_blind} refused clip(s) have no recorded reason or words - not offered)")
 waiting = 0
 if len(again) > AGAIN:
-    keep = sorted(again, key=lambda v: (v not in undercut, -len(again[v])))[:AGAIN]
+    keep = (list(again)[:AGAIN] if LANE else
+            sorted(again, key=lambda v: (v not in undercut, -len(again[v])))[:AGAIN])
     keep += [v for v in again if v in undercut and v not in keep]
     waiting = len(again) - AGAIN
     again = {v: again[v] for v in keep}
@@ -124,7 +153,7 @@ if again:
     n = sum(len(v) for v in again.values())
     print(f"SECOND CHANCES: {n} clip(s) on {len(again)} episode(s) failed a gate - re-cut these FIRST "
           f"(PLANNING.md step 2c). Cues for each: work/<id>.srt")
-    for v, items in sorted(again.items(), key=lambda kv: (kv[0] not in undercut, -len(kv[1]))):
+    for v, items in (again.items() if LANE else sorted(again.items(), key=lambda kv: (kv[0] not in undercut, -len(kv[1])))):
         print(f"  {v}  ({items[0][1]['plan']}, brand {items[0][1]['brand']})")
         for k, e in items:
             print(f"    {k}  in {e.get('in')} out {e.get('out')}  tries {e.get('tries', 1)}")
@@ -200,9 +229,41 @@ if not AR:
         if LANE:      # a lane brand only tops up from episodes whose title is on its lane (29 Oct 2026:
             _tw = set(json.load(open(os.path.join(ROOT, "my_brand", "lane.json"))).get("topic_words", []))
             _spare = [v for v in _spare if _tw & set(re.findall(r"[a-z]+", idx[v].get("title", "").lower()))]
+            # 16 Dec 2026: titles with "energy", "life" or "healthy" let money and mindset episodes fill
+            # every slot, so the health-talk reading below never ran. A lane brand now fills from
+            # TikTok replacements, second pass and HEALTH INSIDE (what Kevin says), not from titles.
+            _spare = []
         if _spare:    # WB was handed 62 money episodes here, ignored them, and never reached its second pass)
             print(f"MONTH LIST USED UP - also ready (stocked, transcribed, never planned): {len(_spare)}")
         ready += _spare[:MAX - len(ready)]
+    # TIKTOK TAKEDOWN REPLACEMENTS (16 Dec 2026). The takedowns were printed but their episodes were
+    # never read, so no replacement was ever cut. A lane brand now reads each takedown's episode
+    # (HD, transcribed, nothing of it waiting to post) with the minutes already used marked.
+    if LANE:
+        try:
+            _gone_src = []
+            _bsrc = {q.get("brand"): q.get("source", "")[:-4] for k, q in _allplans.items() if k.startswith(MINE)}
+            for g in reversed(_gone):
+                v = _bsrc.get(g["file"].split("/")[0])
+                if v and v not in _gone_src:
+                    _gone_src.append(v)
+            _qsrc = {_bsrc.get(c["file"].split("/")[0]) for c in queue}
+            _gone_src = [v for v in _gone_src if v in idx and idx[v].get("transcript")
+                         and idx[v].get("height", 0) >= 720 and v not in _qsrc and v not in again and v not in ready]
+            for _i, v in enumerate(_gone_src[:2]):
+                second[v] = sorted((float(c["in"]), float(c["out"]), c["slug"]) for k, q in _allplans.items()
+                                   if k.startswith(MINE) and q.get("source", "")[:-4] == v for c in q.get("clips", []))
+                _p = 2
+                while f"ep_{v}_p{_p}" in _allplans:
+                    _p += 1
+                print(f"TIKTOK REPLACEMENT - PLAN THIS: {v} '{idx[v]['title'][:50]}': TikTok took a clip of this "
+                      f"episode down. Write factory/plans/ep_{v}_p{_p}.json with 2-4 NEW arcs, a different angle, "
+                      f"no minutes already used, nothing TikTok could read as medical advice.")
+                ready.insert(_i, v)    # inside the first MAX, so its reading is written
+            if len(_gone_src) > 2:
+                print(f"  ({len(_gone_src) - 2} more takedown episode(s) wait for the next run)")
+        except Exception as ex:
+            print(f"(takedown replacements skipped: {ex})")
     # SECOND PASS (16 Oct 2026). An episode was "done" once planned, after 6-9 clips. KT's
     # 37 planned episodes run 1,295 minutes and their plans touch 302 of them; a full read
     # of two long interviews found 8 and 10 new arcs in the unused minutes, as strong as
@@ -249,7 +310,9 @@ if not AR:
     # a lane brand now reads what he SAYS in them, not their titles. A 30-second block with 3+
     # lane words is a health block; an episode with 4+ of them (2+ minutes) is offered, the
     # most health talk first, and its reading holds only those stretches (+-60 s of context).
-    if LANE and len(ready) < MAX:
+    # 16 Dec 2026 (coordinator for Kamay: 4-6 posted clips a day): a lane brand reads at least one
+    # health-talk episode every run, even when the list and replacements filled the slots.
+    if LANE:
         _vague = {"brain", "energy", "heart", "body", "pressure", "drug", "drugs", "drink", "water", "ate", "label", "labels"}
         _tw = set(json.load(open(os.path.join(ROOT, "my_brand", "lane.json"))).get("topic_words", [])) - _vague
         _scored = []
@@ -260,7 +323,8 @@ if not AR:
                     or e.get("height", 0) < 1080 or e.get("status") in ("fetch_failed", "rejected")
                     or v in (globals().get("_busy") or set())):
                 continue
-            _taken = [(a, b) for a, b, _s in (globals().get("_used") or {}).get(v, [])]
+            _taken = [(float(c["in"]), float(c["out"])) for k, q in _allplans.items()
+                      if k.startswith(MINE) and q.get("source", "")[:-4] == v for c in q.get("clips", [])]
             try:
                 open(f"/tmp/{v}.srt.enc", "wb").write(get(f"{v}.srt.enc"))
                 txt = subprocess.run(["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-pass", "env:TRANSCRIPT_KEY",
@@ -280,7 +344,7 @@ if not AR:
             print(f"HEALTH INSIDE OTHER EPISODES - {len(_scored)} HD episode(s) not titled health hold health talk "
                   f"({sum(n for n, _v, _d in _scored) / 2:.0f} min). Plan ONLY their health stretches "
                   f"(PLANNING.md 'HEALTH INSIDE'): write factory/plans/ep_<id>.json as usual:")
-        for n, v, dense in _scored[:MAX - len(ready)]:
+        for n, v, dense in _scored[:max(MAX - len(ready), 1)]:
             focus[v] = dense
             print(f"  {v} '{idx[v]['title'][:50]}' {idx[v].get('duration', 0) / 60:.0f} min, ~{n / 2:.0f} min of health talk")
             ready.append(v)
@@ -342,7 +406,7 @@ for _f in os.listdir(os.path.join(HERE, "plans")):
 _taken_all = {k: sorted(x) for k, x in _taken_all.items()}
 print(f"READY TO PLAN: {len(ready)} episode(s); preparing {min(MAX, len(ready))}")
 # the second-chance episodes' cues come too, after the new ones (they need only work/<id>.srt)
-for v in ready[:MAX] + [v for v in again if v not in ready[:MAX] and v in idx and idx[v].get("transcript")]:
+for v in ready[:MAX] + [v for v in list(again) + list(focus) if v not in ready[:MAX] and v in idx and idx[v].get("transcript")]:
     open(f"/tmp/{v}.srt.enc", "wb").write(get(f"{v}.srt.enc"))
     srt = os.path.join(WORK, f"{v}.srt")
     r = subprocess.run(["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-pass", "env:TRANSCRIPT_KEY",
@@ -415,6 +479,13 @@ if len(_left) < 6:
               "prayer, the Brotherhood, the subconscious, energy, meditation, manifesting, disclosure. "
               "Never money, health or politics. Stocked ones above can be planned on the next run.")
     else:
-        print(f"CANDIDATES to append to {PLAN_FILE} - PICK HOUSE/PROPERTY EPISODES FIRST:")
+        if LANE:   # 16 Dec 2026: WB's list was handed only money episodes here
+            _tw2 = set(json.load(open(os.path.join(ROOT, "my_brand", "lane.json"))).get("topic_words", [])) - {
+                "energy", "body", "heart", "brain", "water", "drink", "life", "pressure", "recipe", "ingredient",
+                "ingredients", "rich", "wealth", "healthy"}
+            cands = [c for c in cands if _tw2 & set(re.findall(r"[a-z]+", c[2]["title"].lower()))]
+            print(f"CANDIDATES to append to {PLAN_FILE} - HEALTH AND FOOD EPISODES ONLY, KEVIN SPEAKING:")
+        else:
+            print(f"CANDIDATES to append to {PLAN_FILE} - PICK HOUSE/PROPERTY EPISODES FIRST:")
     for d, u, e in sorted(cands, reverse=True)[:25 if AR else 15]:
         print(f"  {re.search(r'/(v[a-z0-9]+)-', u)[1]} {d} {e['dur'] // 60}m {e['height']}p {e['title'][:80]}")
