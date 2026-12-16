@@ -1,0 +1,36 @@
+{
+ "source": "vyde2909d2.mp4",
+ "brand": "KT_BELLYFATR2",
+ "test": false,
+ "note": "16 Dec 2026 - 'How To Lose Belly Fat | TKTS Clips' (Rumble vyde2909d2). Second chances, Claude Duet picker.",
+ "clips": [
+  {
+   "slug": "HOW-TO-PICK-APPLE-CIDER-VINEGAR",
+   "retry_of": "ep_vyde2909d2/APPLE-CIDER-VINEGAR-BELLY-FAT",
+   "in": 95.0,
+   "out": 158.0,
+   "start_words": "Apple cider vinegar. Ideally organic raw",
+   "end_words": "with a little extra virgin olive oil.",
+   "hook": [
+    "How to read the label",
+    "on your vinegar"
+   ],
+   "send": "A friend sends it to the one who bought the cheap clear vinegar: surprise that the cloudy 'mother' is the point.",
+   "caption": "Not every bottle of apple cider vinegar is the same, and Kevin Trudeau says the label tells you which one to buy.\n\nHis pick: organic, raw, with the mother. The mother is the cloudy part left from fermentation, the starter that made the vinegar in the first place.\n\nHow he uses it: shake the bottle, one tablespoon before a meal, or on a salad with extra virgin olive oil.\n\nIs your bottle clear or cloudy?\n\n#kevintrudeau #applecidervinegar #readthelabel #guthealth #naturalliving #wbdaily"
+  },
+  {
+   "slug": "HOW-TO-WALK-OFF-YOUR-APPETITE",
+   "retry_of": "ep_vyde2909d2/APPETITE-CONTROL-WALKING",
+   "in": 632.0,
+   "out": 753.0,
+   "start_words": "making you feel better",
+   "end_words": "burned off a lot of fat",
+   "hook": [
+    "How to feel better",
+    "so you eat less food"
+   ],
+   "send": "Someone sends it to the friend stuck on the scale: relief that the scale was never the real measure.",
+   "caption": "Kevin Trudeau's view: a daily walk does more than burn calories. He says it lifts your mood and you end up eating less the next day.\n\nHe also tells people to stop staring at the scale. If your pants are looser but the number barely moved, you may have gained muscle and lost fat at the same time.\n\nHis measure is simple: how do your clothes fit?\n\nWhat do you go by, the scale or the mirror?\n\n#kevintrudeau #walking #dailywalk #healthyhabits #bodycomposition #wbdaily"
+  }
+ ]
+}
