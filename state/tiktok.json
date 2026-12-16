@@ -1,13 +1,23 @@
 {
- "at": "2026-12-16T01:10",
+ "at": "2026-12-16T06:50",
  "account": "wb_organics",
  "profile": {
   "follower_count": 126,
   "following_count": 4,
-  "likes_count": 1364,
-  "video_count": 141
+  "likes_count": 1369,
+  "video_count": 142
  },
  "videos": {
+  "KT_DIET/01_COOKING-PROTEIN-WITHOUT-OIL_68s.mp4": {
+   "id": "7719765587781537037",
+   "view_count": 104,
+   "like_count": 2,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7719765587781537037?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 67,
+   "posted": "2026-12-16T05:13"
+  },
   "KT_PLASTICWATCH/01_WHY-YOUR-GROCERY-BAG-OUTLASTS-YOU_51s.mp4": {
    "id": "7702823310207307039",
    "view_count": 506,
@@ -30,8 +40,8 @@
   },
   "KT_SALTCHECK/02_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_100s.mp4": {
    "id": "7719193498364169486",
-   "view_count": 423,
-   "like_count": 30,
+   "view_count": 425,
+   "like_count": 31,
    "comment_count": 0,
    "share_count": 5,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719193498364169486?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +60,7 @@
   },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 492,
+   "view_count": 495,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 5,
@@ -170,7 +180,7 @@
   },
   "KT_LUNGCODE/01_WHY-MOST-PEOPLE-BREATHE-WRONG_118s.mp4": {
    "id": "7716242722188692749",
-   "view_count": 75,
+   "view_count": 76,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 1,
@@ -390,7 +400,7 @@
   },
   "KT_BREATHRULER2/01_STRESS-HORMONE-GIVES-YOU-BELLY-FAT_45s.mp4": {
    "id": "7713594174251076895",
-   "view_count": 293,
+   "view_count": 294,
    "like_count": 12,
    "comment_count": 0,
    "share_count": 1,
@@ -840,7 +850,7 @@
   },
   "KT_BRAINHACKS/01_THE-BREATHING-RULE-HE-NEVER-BREAKS_76s.mp4": {
    "id": "7706745870506659085",
-   "view_count": 459,
+   "view_count": 460,
    "like_count": 31,
    "comment_count": 0,
    "share_count": 5,
@@ -1150,7 +1160,7 @@
   },
   "KT_NUTRIENTFIX/02_WHATS-STEALING-YOUR-SLEEP_66s.mp4": {
    "id": "7700398011343555853",
-   "view_count": 451,
+   "view_count": 453,
    "like_count": 30,
    "comment_count": 1,
    "share_count": 5,
