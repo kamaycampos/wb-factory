@@ -5700,14 +5700,29 @@
    "caption": "Kevin Trudeau remembers when one small clove of garlic filled the whole house with its smell. Today, he says, most garlic comes from China and you need a handful to taste anything.\n\nHis point: what you eat comes out through your skin. Back then, nobody ordered garlic on a date unless both did.\n\nIt is a reason to look at where your food comes from, not just what it is.\n\nDo you buy local garlic or the supermarket kind?\n\n#kevintrudeau #garlic #realfood #wherefoodcomesfrom #cooking",
    "hook": "This is why garlic in your food is weak",
    "bytes": 35490950,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-16T14:58",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1159034063548818/",
+    "instagram": "https://www.instagram.com/reel/DhBbnpKxw9e/",
+    "youtube": "https://youtube.com/shorts/9Hc5YshwCRQ",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7719997596403535117"
+   },
+   "caption_at_post": "Kevin Trudeau remembers when one small clove of garlic filled the whole house with its smell. Today, he says, most garlic comes from China and you need a handful to taste anything.\n\nHis point: what you eat comes out through your skin. Back then, nobody ordered garlic on a date unless both did.\n\nIt is a reason to look at where your food comes from, not just what it is.\n\nDo you buy local garlic or the supermarket kind?\n\n#kevintrudeau #garlic #realfood #wherefoodcomesfrom #cooking",
+   "posted_at": "2026-12-16T15:16"
   },
   {
    "file": "KT_RAWFOOD/01_WHAT-100-YEAR-OLDS-EAT-COOKED_41s.mp4",
@@ -5731,7 +5746,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-17T01:09",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_FLATWALKR2/02_HOW-TO-PICK-THE-RIGHT-GREEN-TEA_74s.mp4",
@@ -5741,7 +5760,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-16T21:01",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
