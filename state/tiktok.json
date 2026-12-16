@@ -1,17 +1,17 @@
 {
- "at": "2026-12-16T08:49",
+ "at": "2026-12-16T12:30",
  "account": "wb_organics",
  "profile": {
+  "likes_count": 1375,
+  "video_count": 142,
   "follower_count": 127,
-  "following_count": 4,
-  "likes_count": 1371,
-  "video_count": 142
+  "following_count": 4
  },
  "videos": {
   "KT_DIET/01_COOKING-PROTEIN-WITHOUT-OIL_68s.mp4": {
    "id": "7719765587781537037",
-   "view_count": 121,
-   "like_count": 2,
+   "view_count": 155,
+   "like_count": 6,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719765587781537037?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,7 +40,7 @@
   },
   "KT_SALTCHECK/02_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_100s.mp4": {
    "id": "7719193498364169486",
-   "view_count": 425,
+   "view_count": 426,
    "like_count": 31,
    "comment_count": 0,
    "share_count": 5,
