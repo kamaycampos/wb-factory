@@ -5729,14 +5729,29 @@
    "caption": "Kevin Trudeau tried an all raw food diet for three months, with a raw food chef in his house. His word for it: brutal.\n\nThe idea behind it is that cooking takes the living enzymes out of food. His answer is to look at people who reach 100 around the world.\n\nThey may eat a raw apple or a salad, but they cook most of their food, and always have.\n\nWould you go fully raw, or keep some cooked meals?\n\n#kevintrudeau #rawfood #healthyeating #longevity #nutrition",
    "hook": "All healthy people over 100 cook most food",
    "bytes": 22425661,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-16T18:09",
    "cta_keyword": "HEALTH",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1708079784294682/",
+    "instagram": "https://www.instagram.com/reel/DhBwN-UhMjZ/",
+    "youtube": "https://youtube.com/shorts/af7-x22BuTs",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7720043810432044301"
+   },
+   "caption_at_post": "Kevin Trudeau tried an all raw food diet for three months, with a raw food chef in his house. His word for it: brutal.\n\nThe idea behind it is that cooking takes the living enzymes out of food. His answer is to look at people who reach 100 around the world.\n\nThey may eat a raw apple or a salad, but they cook most of their food, and always have.\n\nWould you go fully raw, or keep some cooked meals?\n\n#kevintrudeau #rawfood #healthyeating #longevity #nutrition",
+   "posted_at": "2026-12-16T18:15"
   },
   {
    "file": "KT_FLATWALKR2/01_WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH_91s.mp4",
@@ -5774,7 +5789,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-17T08:12",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
