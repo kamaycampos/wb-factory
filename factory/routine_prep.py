@@ -254,10 +254,13 @@ if not AR:
         _tw = set(json.load(open(os.path.join(ROOT, "my_brand", "lane.json"))).get("topic_words", [])) - _vague
         _scored = []
         for v, e in idx.items():
+            # 16 Dec 2026 (Kamay: "hundreds of hours of KT ... make infinite clips"): an episode WB already
+            # cut is offered again for the health stretches no clip has used; never-cut episodes still go first.
             if (v in ready or v in _theirs or not e.get("transcript") or e.get("test")
                     or e.get("height", 0) < 1080 or e.get("status") in ("fetch_failed", "rejected")
-                    or f'"{v}.mp4"' in plans_txt):
+                    or v in (globals().get("_busy") or set())):
                 continue
+            _taken = [(a, b) for a, b, _s in (globals().get("_used") or {}).get(v, [])]
             try:
                 open(f"/tmp/{v}.srt.enc", "wb").write(get(f"{v}.srt.enc"))
                 txt = subprocess.run(["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-pass", "env:TRANSCRIPT_KEY",
@@ -268,10 +271,11 @@ if not AR:
             for h, m, sec, _ms, t in re.findall(r"(\d+):(\d+):(\d+)[,.](\d+) --> [^\n]+\n(.+?)(?:\n\n|\Z)", txt, re.S):
                 k = (int(h) * 3600 + int(m) * 60 + int(sec)) // 30 * 30
                 hits[k] = hits.get(k, 0) + sum(1 for w in re.findall(r"[a-z]+", t.lower()) if w in _tw)
-            dense = sorted(k for k, n in hits.items() if n >= 3)
+            dense = sorted(k for k, n in hits.items() if n >= 3 and not any(a - 30 <= k <= b for a, b in _taken))
             if len(dense) >= 4:
-                _scored.append((len(dense), v, dense))
+                _scored.append((not _taken, len(dense), v, dense))
         _scored.sort(reverse=True)
+        _scored = [(n, v, d) for _new, n, v, d in _scored]
         if _scored:
             print(f"HEALTH INSIDE OTHER EPISODES - {len(_scored)} HD episode(s) not titled health hold health talk "
                   f"({sum(n for n, _v, _d in _scored) / 2:.0f} min). Plan ONLY their health stretches "
