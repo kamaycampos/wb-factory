@@ -18,6 +18,9 @@
 > 4. A 1-2 word line that means nothing alone ("Never miss").
 > 5. A story about someone else with nothing for the viewer ("Why he was rich at fifteen" 70, "The guru's love was a lie" 69).
 > 6. ALL-CAPS shouting ("THE VEGETARIAN MONK who ate steak" 83).
+> 7. WB ONLY - the vague health hook: the payoff is "your body / your brain / your health" ("What oxygen does for
+> your body", "What music does to your brain" 9 views). A WB hook names ONE everyday complaint + Kevin's ONE fix
+> ("2 things that stop heartburn"), or ONE common belief he turns over with a fact ("Why your milk never goes bad").
 > A GOOD HOOK: one whole plain sentence, 5-10 words, a proven opener + the viewer's own thing + the result, that makes
 > sense with no video. Any number sits inside the sentence and says what it means for YOU. Proof: "The rich get in
 > before you" 39,627; "The secret to money fits in one small book" 7,235; "How to turn $3,000 into millions" 3,376;

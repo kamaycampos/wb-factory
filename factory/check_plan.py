@@ -327,7 +327,7 @@ for path in sys.argv[1:]:
         for e in lint(c.get("hook") or [], b): errs.append(f"{s}: hook - {e}")
         if _sense:
             try:
-                for _e in _sense.problems(c.get("hook") or []):
+                for _e in _sense.problems(c.get("hook") or []) + (_sense.vague_health(c.get("hook") or []) if _lane() else []):
                     if STAKES_WARN: print(f"   ~ {s}: hook - {_e}")
                     else: errs.append(f"{s}: hook - {_e}")
             except Exception as _e2:
