@@ -4427,6 +4427,42 @@
     "The secret to apple cider",
     "burn belly fat fast"
    ]
+  },
+  "ep_vyde2909d2_r2/HOW-TO-PICK-APPLE-CIDER-VINEGAR": {
+   "plan": "ep_vyde2909d2_r2",
+   "source": "vyde2909d2.mp4",
+   "brand": "KT_BELLYFATR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_HOW-TO-PICK-APPLE-CIDER-VINEGAR_63s.mp4: [FAIL] 01_HOW-TO-PICK-APPLE-CIDER-VINEGAR_63s.mp4             23 captions vs the sound  median +0.00s  worst-10% 0.52s  | words captioned 99%"
+   ],
+   "slug": "HOW-TO-PICK-APPLE-CIDER-VINEGAR",
+   "in": 95.0,
+   "out": 158.0,
+   "start_words": "Apple cider vinegar. Ideally organic raw",
+   "end_words": "with a little extra virgin olive oil.",
+   "hook": [
+    "How to read the label",
+    "on your vinegar"
+   ]
+  },
+  "ep_vyde2909d2_r2/HOW-TO-WALK-OFF-YOUR-APPETITE": {
+   "plan": "ep_vyde2909d2_r2",
+   "source": "vyde2909d2.mp4",
+   "brand": "KT_BELLYFATR2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `02_HOW-TO-WALK-OFF-YOUR-APPETITE_122s.mp4` - word repeated: \"the The\""
+   ],
+   "slug": "HOW-TO-WALK-OFF-YOUR-APPETITE",
+   "in": 632.0,
+   "out": 753.0,
+   "start_words": "making you feel better",
+   "end_words": "burned off a lot of fat",
+   "hook": [
+    "How to feel better",
+    "so you eat less food"
+   ]
   }
  },
  "attempts": {
@@ -4485,6 +4521,7 @@
   "ep_v64asb7_p4_r3": 2,
   "ep_v4ka7rn_p3": 2,
   "ep_vyc256647e": 2,
-  "ep_vyde2909d2": 2
+  "ep_vyde2909d2": 2,
+  "ep_vyde2909d2_p2": 1
  }
 }
