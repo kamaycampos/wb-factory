@@ -5758,14 +5758,29 @@
    "caption": "Running, sprints and burpees make you stronger and help your heart. But Kevin Trudeau says they are not the way to a flat stomach.\n\nHe points to a 1970s program called the Neuropsychology of Weight Control. Its answer was slow rhythmic movement: walking.\n\nHis routine: one hour a day at a good pace, outside if you can. Add a light weight vest if you want stronger bones. Take the dog. Bring your partner.\n\nWould you swap one workout for a daily walk?\n\n#kevintrudeau #walking #flatstomach #weightloss #dailywalk",
    "hook": "The secret to weight loss is walking",
    "bytes": 67719326,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-17T01:09",
    "cta_keyword": "HEALTH",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1141557825166090/",
+    "instagram": "https://www.instagram.com/reel/DhCgcA3K3cA/",
+    "youtube": "https://youtube.com/shorts/kNpMZDMEMlE",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7720152708098870542"
+   },
+   "caption_at_post": "Running, sprints and burpees make you stronger and help your heart. But Kevin Trudeau says they are not the way to a flat stomach.\n\nHe points to a 1970s program called the Neuropsychology of Weight Control. Its answer was slow rhythmic movement: walking.\n\nHis routine: one hour a day at a good pace, outside if you can. Add a light weight vest if you want stronger bones. Take the dog. Bring your partner.\n\nWould you swap one workout for a daily walk?\n\n#kevintrudeau #walking #flatstomach #weightloss #dailywalk",
+   "posted_at": "2026-12-17T01:18"
   },
   {
    "file": "KT_FLATWALKR2/02_HOW-TO-PICK-THE-RIGHT-GREEN-TEA_74s.mp4",
