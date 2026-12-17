@@ -1,26 +1,56 @@
 {
- "at": "2026-12-17T16:52",
+ "at": "2026-12-17T22:27",
  "account": "wb_organics",
  "profile": {
-  "video_count": 148,
-  "follower_count": 132,
   "following_count": 4,
-  "likes_count": 1447
+  "likes_count": 1457,
+  "video_count": 151,
+  "follower_count": 133
  },
  "videos": {
-  "KT_FLATWALKR2/01_WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH_91s.mp4": {
-   "id": "7720152708098870542",
-   "view_count": 254,
-   "like_count": 14,
+  "KT_KITCHENKING/02_NEVER-COOK-OLIVE-OIL-ON-HIGH-HEAT_64s.mp4": {
+   "id": "7720399894443216142",
+   "view_count": 1,
+   "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7720399894443216142?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 64,
+   "posted": "2026-12-17T22:15"
+  },
+  "KT_HUNGERDAY/01_HOW-TO-STOP-FEELING-HUNGRY-WHILE-FASTING_76s.mp4": {
+   "id": "7720353901265931534",
+   "view_count": 40,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7720353901265931534?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 75,
+   "posted": "2026-12-17T19:16"
+  },
+  "KT_CLABEEFR2/01_HOW-GRASS-FED-BEEF-BOOSTS-TESTOSTERONE_74s.mp4": {
+   "id": "7720322768708963598",
+   "view_count": 137,
+   "like_count": 5,
+   "comment_count": 0,
+   "share_count": 2,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7720322768708963598?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 73,
+   "posted": "2026-12-17T17:15"
+  },
+  "KT_FLATWALKR2/01_WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH_91s.mp4": {
+   "id": "7720152708098870542",
+   "view_count": 260,
+   "like_count": 14,
+   "comment_count": 0,
+   "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720152708098870542?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 90,
    "posted": "2026-12-17T06:15"
   },
   "KT_FLATWALKR2/02_HOW-TO-PICK-THE-RIGHT-GREEN-TEA_74s.mp4": {
    "id": "7720090539009330445",
-   "view_count": 146,
+   "view_count": 158,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +60,7 @@
   },
   "KT_RAWFOOD/01_WHAT-100-YEAR-OLDS-EAT-COOKED_41s.mp4": {
    "id": "7719945963858644237",
-   "view_count": 271,
+   "view_count": 279,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
@@ -40,7 +70,7 @@
   },
   "KT_GARLIC/01_WHY-YOUR-GARLIC-HAS-NO-TASTE_68s.mp4": {
    "id": "7719997596403535117",
-   "view_count": 285,
+   "view_count": 288,
    "like_count": 14,
    "comment_count": 2,
    "share_count": 0,
@@ -50,8 +80,8 @@
   },
   "KT_NUTRITION/01_HOW-TO-CHOOSE-GRASS-FED-BEEF_51s.mp4": {
    "id": "7719889394076847373",
-   "view_count": 315,
-   "like_count": 22,
+   "view_count": 327,
+   "like_count": 25,
    "comment_count": 0,
    "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719889394076847373?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -90,7 +120,7 @@
   },
   "KT_SALTCHECK/02_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_100s.mp4": {
    "id": "7719193498364169486",
-   "view_count": 431,
+   "view_count": 432,
    "like_count": 31,
    "comment_count": 0,
    "share_count": 5,
@@ -110,7 +140,7 @@
   },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 504,
+   "view_count": 506,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 5,
@@ -140,7 +170,7 @@
   },
   "KT_NOSEFIX/01_MOUTH-BREATHING-WRECKS-YOUR-METABOLISM_46s.mp4": {
    "id": "7718037245600484621",
-   "view_count": 72,
+   "view_count": 73,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -1230,7 +1260,7 @@
   },
   "KT_CHOLESTEROLR2/01_WHAT-YOUR-CHOLESTEROL-IS-REALLY-DOING_113s.mp4": {
    "id": "7699286475640179982",
-   "view_count": 2711,
+   "view_count": 2712,
    "like_count": 83,
    "comment_count": 14,
    "share_count": 33,
