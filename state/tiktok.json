@@ -1,17 +1,17 @@
 {
- "at": "2026-12-17T11:11",
+ "at": "2026-12-17T13:43",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 131,
+  "follower_count": 132,
   "following_count": 4,
-  "likes_count": 1434,
+  "likes_count": 1442,
   "video_count": 148
  },
  "videos": {
   "KT_FLATWALKR2/01_WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH_91s.mp4": {
    "id": "7720152708098870542",
-   "view_count": 126,
-   "like_count": 6,
+   "view_count": 192,
+   "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720152708098870542?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,8 +20,8 @@
   },
   "KT_FLATWALKR2/02_HOW-TO-PICK-THE-RIGHT-GREEN-TEA_74s.mp4": {
    "id": "7720090539009330445",
-   "view_count": 126,
-   "like_count": 0,
+   "view_count": 132,
+   "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720090539009330445?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,7 +30,7 @@
   },
   "KT_RAWFOOD/01_WHAT-100-YEAR-OLDS-EAT-COOKED_41s.mp4": {
    "id": "7719945963858644237",
-   "view_count": 265,
+   "view_count": 267,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
@@ -40,8 +40,8 @@
   },
   "KT_GARLIC/01_WHY-YOUR-GARLIC-HAS-NO-TASTE_68s.mp4": {
    "id": "7719997596403535117",
-   "view_count": 263,
-   "like_count": 11,
+   "view_count": 282,
+   "like_count": 14,
    "comment_count": 1,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719997596403535117?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +50,7 @@
   },
   "KT_NUTRITION/01_HOW-TO-CHOOSE-GRASS-FED-BEEF_51s.mp4": {
    "id": "7719889394076847373",
-   "view_count": 310,
+   "view_count": 311,
    "like_count": 22,
    "comment_count": 0,
    "share_count": 4,
@@ -60,7 +60,7 @@
   },
   "KT_DIET/01_COOKING-PROTEIN-WITHOUT-OIL_68s.mp4": {
    "id": "7719765587781537037",
-   "view_count": 244,
+   "view_count": 245,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
@@ -1210,7 +1210,7 @@
   },
   "KT_NUTRIENTFIX/02_WHATS-STEALING-YOUR-SLEEP_66s.mp4": {
    "id": "7700398011343555853",
-   "view_count": 454,
+   "view_count": 455,
    "like_count": 30,
    "comment_count": 1,
    "share_count": 5,
