@@ -1,0 +1,66 @@
+{
+ "source": "v5a1yc5.mp4",
+ "brand": "KT_COFFEECUPR2",
+ "test": false,
+ "note": "17 Dec 2026 - 'Inflation, Manipulation & How To Become A Better You | Ep. 37' (Rumble v5a1yc5). Second chances on the 16 Dec cuts: water filter ends earlier on 'That's what I do' (the build clipped 'bottle of water'); honey opens one sentence earlier and ends one sentence earlier to re-time the captions. Weekly agent, run 6.",
+ "clips": [
+  {
+   "slug": "HOW-TO-FILTER-YOUR-HOUSE-WATER",
+   "retry_of": "ep_v5a1yc5/HOW-TO-FILTER-YOUR-WHOLE-HOUSE-WATER",
+   "in": 2623.88,
+   "out": 2678.8,
+   "start_words": "I get a whole house filtration",
+   "end_words": "as well. That's what I do",
+   "hook": [
+    "How to filter the water",
+    "in your whole house"
+   ],
+   "send": "A new homeowner sends it to their partner planning the house budget: the exact filter setup to copy, shower included.",
+   "caption": "Kevin Trudeau does not only filter the glass he drinks. He filters the whole house.\n\nHis setup: a whole-house unit with granular activated charcoal, plus a pre-filter and a post-filter. The main thing he wants out is the chlorine.\n\nThat way the water that washes his clothes and sheets is filtered too, not just what he drinks.\n\nOn top of that, a shower filter, replaced once a year, every year. The whole-house unit is backwashed and cleaned once a year as well.\n\nWhich tap would you filter first?\n\n#kevintrudeau #waterfilter #showerfilter #cleanwater #healthyhome #wbdaily"
+  },
+  {
+   "slug": "NEVER-HEAT-HONEY-IN-COFFEE",
+   "retry_of": "ep_v5a1yc5/NEVER-PUT-HONEY-IN-HOT-COFFEE",
+   "in": 2801.52,
+   "out": 2910.24,
+   "start_words": "You want to use a natural sweetener",
+   "end_words": "should be nothing else in it",
+   "hook": [
+    "Never put honey",
+    "in your hot coffee"
+   ],
+   "trial_hooks": [
+    [
+     "Heat changes",
+     "what honey is"
+    ],
+    [
+     "Cane sugar beats",
+     "honey in coffee"
+    ],
+    [
+     "Almond milk needs",
+     "only 3 ingredients"
+    ],
+    [
+     "Your oat milk",
+     "has too many ingredients"
+    ],
+    [
+     "How Kevin sweetens",
+     "his morning coffee"
+    ],
+    [
+     "Kevin Trudeau's coffee",
+     "sweetener rule"
+    ],
+    [
+     "Stop heating",
+     "your raw honey"
+    ]
+   ],
+   "send": "Someone sends it to the friend who stirs honey into every hot coffee thinking it is the healthy swap - surprise, plus the 3-ingredient rule for their almond milk.",
+   "caption": "Honey in hot coffee feels like the healthy swap. Kevin Trudeau says skip it.\n\nHis view: heat turns honey rancid, so keep it for things you do not cook or bake. To sweeten coffee he uses a little pure organic cane sugar.\n\nFor milk, he likes organic milk, cream or half and half from grass-fed cows.\n\nAnd almond, oat or cashew milk? Read the label. Three ingredients at most: almonds, water, sea salt. Anything more, put it back.\n\nWhat is in the carton in your fridge?\n\n#kevintrudeau #coffee #honey #almondmilk #readthelabel #wbdaily"
+  }
+ ]
+}

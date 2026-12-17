@@ -1,0 +1,22 @@
+{
+ "source": "v5ic3lf.mp4",
+ "brand": "KT_HIDDENCORNR2",
+ "test": false,
+ "note": "17 Dec 2026 - 'The 10 Foods You Should Never Eat | TKTS Clips' (Rumble v5ic3lf). Second chance: the build misheard the old end, so the clip now opens on the corn sentence and ends on 'at the ingredients' before the artificial-sweetener section; new hook. Weekly agent, run 6.",
+ "clips": [
+  {
+   "slug": "HOW-TO-SPOT-HIDDEN-CORN",
+   "retry_of": "ep_v5ic3lf_p5/WHAT-CORN-HIDES-ON-A-LABEL",
+   "in": 133.92,
+   "out": 184.86,
+   "start_words": "Monsanto corn, which is almost all",
+   "end_words": "You look at the ingredients",
+   "hook": [
+    "How to spot the corn",
+    "in your food labels"
+   ],
+   "send": "A mum sends it to her sister who reads calorie counts but never the ingredient list - surprise at how many corn names hide on one label.",
+   "caption": "Corn is not only the cob on your plate. It hides on the label under other names.\n\nKevin Trudeau's view: most corn today was bred to put weight on cattle fast, and he links it to weight gain and allergic reactions in people too.\n\nHis rule is simple. Read the ingredients and look for the word corn: corn syrup solids, high fructose corn syrup, corn starch, corn meal, corn flour.\n\nIt is not hard. It just takes ten seconds in the aisle.\n\nHow many of those did you find in your kitchen?\n\n#kevintrudeau #readthelabel #cornsyrup #ingredients #cleaneating #wbdaily"
+  }
+ ]
+}
