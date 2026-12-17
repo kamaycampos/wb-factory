@@ -4571,6 +4571,60 @@
     "Never put honey",
     "in your hot coffee"
    ]
+  },
+  "ep_v5a1yc5_r2/HOW-TO-FILTER-YOUR-HOUSE-WATER": {
+   "plan": "ep_v5a1yc5_r2",
+   "source": "v5a1yc5.mp4",
+   "brand": "KT_COFFEECUPR2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_HOW-TO-FILTER-YOUR-HOUSE-WATER_49s.mp4` - phrase scrambled around \"your sheets against your\""
+   ],
+   "slug": "HOW-TO-FILTER-YOUR-HOUSE-WATER",
+   "in": 2623.88,
+   "out": 2678.8,
+   "start_words": "I get a whole house filtration",
+   "end_words": "as well. That's what I do",
+   "hook": [
+    "How to filter the water",
+    "in your whole house"
+   ]
+  },
+  "ep_v5a1yc5_r2/NEVER-HEAT-HONEY-IN-COFFEE": {
+   "plan": "ep_v5a1yc5_r2",
+   "source": "v5a1yc5.mp4",
+   "brand": "KT_COFFEECUPR2",
+   "tries": 2,
+   "why": [
+    "FAIL 02_NEVER-HEAT-HONEY-IN-COFFEE_98s.mp4: [FAIL] 02_NEVER-HEAT-HONEY-IN-COFFEE_98s.mp4                  38 captions vs the sound  median +0.02s  worst-10% 0.74s  | words captioned 98%"
+   ],
+   "slug": "NEVER-HEAT-HONEY-IN-COFFEE",
+   "in": 2801.52,
+   "out": 2910.24,
+   "start_words": "You want to use a natural sweetener",
+   "end_words": "should be nothing else in it",
+   "hook": [
+    "Never put honey",
+    "in your hot coffee"
+   ]
+  },
+  "ep_vyc35284ba_r2/HOW-TO-SPOT-THE-HIDDEN-SALT": {
+   "plan": "ep_vyc35284ba_r2",
+   "source": "vyc35284ba.mp4",
+   "brand": "KT_SALTCHECKR2",
+   "tries": 2,
+   "why": [
+    "drop KT_SALTCHECKR2/HOW-TO-SPOT-THE-HIDDEN-SALT: hook - 783px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "HOW-TO-SPOT-THE-HIDDEN-SALT",
+   "in": 64.28,
+   "out": 105.52,
+   "start_words": "We all consume salt",
+   "end_words": "it's not all the same",
+   "hook": [
+    "How to spot the hidden salt",
+    "in your food"
+   ]
   }
  },
  "attempts": {
@@ -4632,6 +4686,8 @@
   "ep_vyde2909d2": 2,
   "ep_vyde2909d2_p2": 3,
   "ep_v4wsipz_p7": 3,
-  "ep_vyc35284ba_r2": 1
+  "ep_vyc35284ba_r2": 2,
+  "ep_v4oml32": 1,
+  "ep_v5ic3lf_p5_r2": 1
  }
 }
