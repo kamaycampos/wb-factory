@@ -1,17 +1,17 @@
 {
- "at": "2026-12-17T13:43",
+ "at": "2026-12-17T16:52",
  "account": "wb_organics",
  "profile": {
+  "video_count": 148,
   "follower_count": 132,
   "following_count": 4,
-  "likes_count": 1442,
-  "video_count": 148
+  "likes_count": 1447
  },
  "videos": {
   "KT_FLATWALKR2/01_WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH_91s.mp4": {
    "id": "7720152708098870542",
-   "view_count": 192,
-   "like_count": 10,
+   "view_count": 254,
+   "like_count": 14,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720152708098870542?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,7 +20,7 @@
   },
   "KT_FLATWALKR2/02_HOW-TO-PICK-THE-RIGHT-GREEN-TEA_74s.mp4": {
    "id": "7720090539009330445",
-   "view_count": 132,
+   "view_count": 146,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +30,7 @@
   },
   "KT_RAWFOOD/01_WHAT-100-YEAR-OLDS-EAT-COOKED_41s.mp4": {
    "id": "7719945963858644237",
-   "view_count": 267,
+   "view_count": 271,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
@@ -40,9 +40,9 @@
   },
   "KT_GARLIC/01_WHY-YOUR-GARLIC-HAS-NO-TASTE_68s.mp4": {
    "id": "7719997596403535117",
-   "view_count": 282,
+   "view_count": 285,
    "like_count": 14,
-   "comment_count": 1,
+   "comment_count": 2,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719997596403535117?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 68,
@@ -50,7 +50,7 @@
   },
   "KT_NUTRITION/01_HOW-TO-CHOOSE-GRASS-FED-BEEF_51s.mp4": {
    "id": "7719889394076847373",
-   "view_count": 311,
+   "view_count": 315,
    "like_count": 22,
    "comment_count": 0,
    "share_count": 4,
@@ -60,7 +60,7 @@
   },
   "KT_DIET/01_COOKING-PROTEIN-WITHOUT-OIL_68s.mp4": {
    "id": "7719765587781537037",
-   "view_count": 245,
+   "view_count": 248,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
@@ -110,7 +110,7 @@
   },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 503,
+   "view_count": 504,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 5,
@@ -390,7 +390,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 159,
+   "view_count": 161,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -980,7 +980,7 @@
   },
   "KT_NATURALFIXR3/02_WHATS-ABSORBED-THROUGH-YOUR-SKIN_47s.mp4": {
    "id": "7705781305706810637",
-   "view_count": 293,
+   "view_count": 295,
    "like_count": 5,
    "comment_count": 1,
    "share_count": 1,
