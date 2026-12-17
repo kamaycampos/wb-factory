@@ -5816,14 +5816,28 @@
    "caption": "Kevin Trudeau's rule for the salt aisle: if the word \"sodium\" is anywhere on the label, throw it away. If it says \"sea salt,\" you're in good shape.\n\nHis example: Himalayan pink salt. Millions of years old, mined from ancient sea beds, never bleached - just ground up, minerals and all.\n\nHis view: you don't have to be perfect about it. Eating out, you eat what they serve.\n\nNext grocery run, would the salt in your cart pass his two-second label check?\n\n#kevintrudeau #saltlabel #himalayansalt #readthelabel #wbdaily",
    "hook": "What is the best salt for you",
    "bytes": 76725301,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-17T08:12",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1910521383621738/",
+    "instagram": "https://www.instagram.com/reel/Dg72VgIBuFz/",
+    "youtube": "https://youtube.com/shorts/WhS23jgCeBQ",
+    "tiktok": "https://www.tiktok.com/@wb_organics/video/7719193498364169486?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "caption_at_post": "Kevin Trudeau's rule for the salt aisle: if the word \"sodium\" is anywhere on the label, throw it away. If it says \"sea salt,\" you're in good shape.\n\nHis example: Himalayan pink salt. Millions of years old, mined from ancient sea beds, never bleached - just ground up, minerals and all.\n\nHis view: you don't have to be perfect about it. Eating out, you eat what they serve.\n\nNext grocery run, would the salt in your cart pass his two-second label check?\n\n#kevintrudeau #saltlabel #himalayansalt #readthelabel #wbdaily",
+   "posted_at": "2026-12-17T08:33"
   },
   {
    "file": "KT_CLABEEFR2/01_HOW-GRASS-FED-BEEF-BOOSTS-TESTOSTERONE_74s.mp4",
