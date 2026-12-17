@@ -4679,6 +4679,42 @@
     "How to spot the corn",
     "in your food labels"
    ]
+  },
+  "ep_v5h647u_r3/HOW-TO-STOP-DANDRUFF-THE-NATURAL-WAY": {
+   "plan": "ep_v5h647u_r3",
+   "source": "v5h647u.mp4",
+   "brand": "KT_TRUTHFILER3",
+   "tries": 2,
+   "why": [
+    "FAIL 01_HOW-TO-STOP-DANDRUFF-THE-NATURAL-WAY_81s.mp4: [FAIL] 01_HOW-TO-STOP-DANDRUFF-THE-NATURAL-WAY_81s.mp4        25 captions vs the sound  median +0.08s  worst-10% 0.67s  | words captioned 97%  UNCAPTIONED SPEECH [(30.2, 32.1)]"
+   ],
+   "slug": "HOW-TO-STOP-DANDRUFF-THE-NATURAL-WAY",
+   "in": 3244.9,
+   "out": 3325.24,
+   "start_words": "The worst thing somebody",
+   "end_words": "it's leaching into your body",
+   "hook": [
+    "How to stop dandruff",
+    "with better food"
+   ]
+  },
+  "ep_vyc35284ba_r3/HOW-TO-SPOT-THE-HIDDEN-SALT": {
+   "plan": "ep_vyc35284ba_r3",
+   "source": "vyc35284ba.mp4",
+   "brand": "KT_SALTCHECKR3",
+   "tries": 2,
+   "why": [
+    "FAIL 01_HOW-TO-SPOT-THE-HIDDEN-SALT_41s.mp4: [FAIL] 01_HOW-TO-SPOT-THE-HIDDEN-SALT_41s.mp4                 14 captions vs the sound  median +0.00s  worst-10% 0.73s  | words captioned 100%"
+   ],
+   "slug": "HOW-TO-SPOT-THE-HIDDEN-SALT",
+   "in": 64.28,
+   "out": 105.52,
+   "start_words": "We all consume salt",
+   "end_words": "it's not all the same",
+   "hook": [
+    "How to spot hidden salt",
+    "in your food"
+   ]
   }
  },
  "attempts": {
@@ -4743,7 +4779,7 @@
   "ep_vyc35284ba_r2": 2,
   "ep_v4oml32": 2,
   "ep_v5ic3lf_p5_r2": 2,
-  "ep_v5h647u_r3": 1,
-  "ep_vyc35284ba_r3": 1
+  "ep_v5h647u_r3": 2,
+  "ep_vyc35284ba_r3": 2
  }
 }
