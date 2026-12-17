@@ -1,16 +1,26 @@
 {
- "at": "2026-12-17T05:31",
+ "at": "2026-12-17T06:33",
  "account": "wb_organics",
  "profile": {
   "follower_count": 131,
   "following_count": 4,
-  "likes_count": 1422,
-  "video_count": 147
+  "likes_count": 1425,
+  "video_count": 148
  },
  "videos": {
+  "KT_FLATWALKR2/01_WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH_91s.mp4": {
+   "id": "7720152708098870542",
+   "view_count": 20,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7720152708098870542?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 90,
+   "posted": "2026-12-17T06:15"
+  },
   "KT_FLATWALKR2/02_HOW-TO-PICK-THE-RIGHT-GREEN-TEA_74s.mp4": {
    "id": "7720090539009330445",
-   "view_count": 102,
+   "view_count": 110,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -20,7 +30,7 @@
   },
   "KT_RAWFOOD/01_WHAT-100-YEAR-OLDS-EAT-COOKED_41s.mp4": {
    "id": "7719945963858644237",
-   "view_count": 260,
+   "view_count": 262,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
@@ -30,8 +40,8 @@
   },
   "KT_GARLIC/01_WHY-YOUR-GARLIC-HAS-NO-TASTE_68s.mp4": {
    "id": "7719997596403535117",
-   "view_count": 240,
-   "like_count": 10,
+   "view_count": 244,
+   "like_count": 11,
    "comment_count": 1,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719997596403535117?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,8 +50,8 @@
   },
   "KT_NUTRITION/01_HOW-TO-CHOOSE-GRASS-FED-BEEF_51s.mp4": {
    "id": "7719889394076847373",
-   "view_count": 296,
-   "like_count": 19,
+   "view_count": 301,
+   "like_count": 20,
    "comment_count": 0,
    "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719889394076847373?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +60,7 @@
   },
   "KT_DIET/01_COOKING-PROTEIN-WITHOUT-OIL_68s.mp4": {
    "id": "7719765587781537037",
-   "view_count": 242,
+   "view_count": 244,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
