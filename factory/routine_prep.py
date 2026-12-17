@@ -316,12 +316,16 @@ if not AR:
         _vague = {"brain", "energy", "heart", "body", "pressure", "drug", "drugs", "drink", "water", "ate", "label", "labels"}
         _tw = set(json.load(open(os.path.join(ROOT, "my_brand", "lane.json"))).get("topic_words", [])) - _vague
         _scored = []
+        # never an episode with a clip waiting to post, a plan not built yet, or a second chance this run
+        _bs = {q.get("brand"): q.get("source", "")[:-4] for q in _allplans.values()}
+        _hbusy = (set(again) | {_bs.get(c["file"].split("/")[0]) for c in queue}
+                  | {q.get("source", "")[:-4] for k, q in _allplans.items() if k not in _builtplans})
         for v, e in idx.items():
             # 16 Dec 2026 (Kamay: "hundreds of hours of KT ... make infinite clips"): an episode WB already
             # cut is offered again for the health stretches no clip has used; never-cut episodes still go first.
             if (v in ready or v in _theirs or not e.get("transcript") or e.get("test")
                     or e.get("height", 0) < 1080 or e.get("status") in ("fetch_failed", "rejected")
-                    or v in (globals().get("_busy") or set())):
+                    or v in (globals().get("_busy") or set()) or v in _hbusy):
                 continue
             _taken = [(float(c["in"]), float(c["out"])) for k, q in _allplans.items()
                       if k.startswith(MINE) and q.get("source", "")[:-4] == v for c in q.get("clips", [])]
@@ -337,14 +341,14 @@ if not AR:
                 hits[k] = hits.get(k, 0) + sum(1 for w in re.findall(r"[a-z]+", t.lower()) if w in _tw)
             dense = sorted(k for k, n in hits.items() if n >= 3 and not any(a - 30 <= k <= b for a, b in _taken))
             if len(dense) >= 4:
-                _scored.append((not _taken, len(dense), v, dense))
-        _scored.sort(reverse=True)
-        _scored = [(n, v, d) for _new, n, v, d in _scored]
+                _scored.append((len(dense), not _taken, v, dense))
+        _scored.sort(reverse=True)      # the most unused health talk first (17 Dec 2026: never-cut-first
+        _scored = [(n, v, d) for n, _new, v, d in _scored]   # handed it spy episodes with 8 min of health)
         if _scored:
             print(f"HEALTH INSIDE OTHER EPISODES - {len(_scored)} HD episode(s) not titled health hold health talk "
                   f"({sum(n for n, _v, _d in _scored) / 2:.0f} min). Plan ONLY their health stretches "
                   f"(PLANNING.md 'HEALTH INSIDE'): write factory/plans/ep_<id>.json as usual:")
-        for n, v, dense in _scored[:max(MAX - len(ready), 1)]:
+        for n, v, dense in _scored[:max(MAX - len(ready), 2)]:   # 2 a run (17 Dec 2026): ~500 min wait here
             focus[v] = dense
             print(f"  {v} '{idx[v]['title'][:50]}' {idx[v].get('duration', 0) / 60:.0f} min, ~{n / 2:.0f} min of health talk")
             ready.append(v)
@@ -484,6 +488,10 @@ if len(_left) < 6:
                 "energy", "body", "heart", "brain", "water", "drink", "life", "pressure", "recipe", "ingredient",
                 "ingredients", "rich", "wealth", "healthy"}
             cands = [c for c in cands if _tw2 & set(re.findall(r"[a-z]+", c[2]["title"].lower()))]
+            _hi = len(globals().get("_scored") or [])
+            if _hi >= 10:   # 17 Dec 2026: this line read as "WB is running dry" - it is not
+                print(f"NO NEW LIST EPISODES NEEDED: {_hi} HD episodes still hold Kevin's health talk no clip has "
+                      f"used (HEALTH INSIDE above, 2 a run). Append one below only if it is clearly health or food.")
             print(f"CANDIDATES to append to {PLAN_FILE} - HEALTH AND FOOD EPISODES ONLY, KEVIN SPEAKING:")
         else:
             print(f"CANDIDATES to append to {PLAN_FILE} - PICK HOUSE/PROPERTY EPISODES FIRST:")
