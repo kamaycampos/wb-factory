@@ -1,0 +1,22 @@
+{
+ "source": "v4wdtni.mp4",
+ "brand": "KT_PILLFACTSR3",
+ "test": false,
+ "note": "17 Dec 2026 - 'v4wdtni' (Rumble v4wdtni). Second chance: 'it It' at the old opening; now opens later on 'Many of the capsules are plastic' and ends on the cheapest-thing line. Weekly agent, run 9.",
+ "clips": [
+  {
+   "slug": "HOW-TO-CHECK-YOUR-VITAMIN-CAPSULE",
+   "retry_of": "ep_v4wdtni_r2/WHAT-YOUR-VITAMIN-CAPSULE-IS-MADE-OF",
+   "in": 1274.0,
+   "out": 1320.0,
+   "start_words": "Many of the capsules are plastic",
+   "end_words": "the cheapest thing they can",
+   "hook": [
+    "How to check",
+    "your vitamin capsule"
+   ],
+   "send": "Someone who just bought a big tub of supplements sends it to the friend who recommended them - the unease of a label line neither of them ever read.",
+   "caption": "Flip your supplement bottle over. One line on the ingredient list tells you what the capsule itself is made of.\n\nKevin Trudeau says many capsules are a kind of plastic. What you want to see is cellulose capsule, and ideally organic cellulose capsule, a plant-based shell.\n\nIf the label does not say that, his advice is to put it back.\n\nWhy is the cheaper shell so common? In his view, the better capsule costs more, and most buyers never check.\n\nWhat does your bottle say?\n\n#kevintrudeau #supplements #readthelabel #vitamins #capsules #wbdaily"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "source": "v5sykye.mp4",
+ "brand": "KT_NIGHTCAPR2",
+ "test": false,
+ "note": "17 Dec 2026 - 'v5sykye' (Rumble v5sykye). Second chance: old start ran on from 'Anyway,'; now opens on 'Number one, when you drink alcohol'. Weekly agent, run 9.",
+ "clips": [
+  {
+   "slug": "NEVER-DRINK-ALCOHOL-RIGHT-BEFORE-BED",
+   "retry_of": "ep_v5sykye_p2/WHY-ALCOHOL-WRECKS-YOUR-SLEEP",
+   "in": 2593.28,
+   "out": 2665.44,
+   "start_words": "when you drink alcohol, the liver",
+   "end_words": "go to sleep as possible",
+   "hook": [
+    "Never drink alcohol",
+    "right before bed"
+   ],
+   "send": "Someone who has 'one glass to relax' every night sends it to the partner who pours it - the anxiety of finding out the nightcap is what keeps them tossing.",
+   "caption": "That glass of wine at bedtime is meant to help you sleep. Kevin Trudeau explains why it does the opposite.\n\nFirst, your liver has to process the alcohol, so it is working all night while you are trying to rest.\n\nSecond, alcohol dries you out, and a dry throat is more likely to snore. Hydrated tissue rubs quietly; dry tissue makes the sound.\n\nHis simple rule: if you drink, do it as far from bedtime as you can.\n\nHow late is your last drink usually?\n\n#kevintrudeau #sleep #bettersleep #hydration #snoring #wbdaily"
+  }
+ ]
+}
