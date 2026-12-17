@@ -6,7 +6,8 @@
   "freewish": "https://freeyourwish.kevintrudeau.com/?ref=a43c8j",
   "herpes": "https://herpescurebook.com/?ref=a43c8j",
   "freecall": "https://freecallwithkevin.com/?ref=a43c8j",
-  "gin": "https://globalinformationnetwork.com/?ref=a43c8j"
+  "gin": "https://globalinformationnetwork.com/?ref=a43c8j",
+  "freecall_success": "https://freecallwithkevin.com/exclusive?ref=a43c8j"
  },
  "youtube": {
   "first": [
@@ -43,6 +44,18 @@
    "when": "",
    "line": "FREE live training with Kevin Trudeau, {when}. Free seats are limited - save yours: {freecall}",
    "_note": "Parked until freecallwithkevin.com posts a date. Then: when = e.g. 'Saturday, Dec 12, 11 AM Central', from = 14 days before, until = the call day. The daily strategist sets it."
+  },
+  {
+   "name": "free_call_success",
+   "platforms": [
+    "youtube",
+    "facebook"
+   ],
+   "from": "2026-12-17",
+   "until": "2026-12-31",
+   "line": "FREE training with Kevin Trudeau: why people fail, and how to neutralize what stops them. Watch it free: {freecall_success}",
+   "dm_line": "P.S. Kevin has a free training right now on why people fail, and how to neutralize what stops them. Watch it free: {freecall_success}",
+   "_note": "17 Dec 2026, Kamay's yes ('Switch it on'): Dustin's new free page 'How to Manifest Success' (Kevin's recorded call). Registering through this link ties the person to us. Runs to 31 Dec (GIN initiation goes up Jan 1). Its own name so the daily free_call dating never moves it. Value first, no income promise."
   }
  ],
  "instagram": {
