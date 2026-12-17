@@ -1,17 +1,27 @@
 {
- "at": "2026-12-16T23:51",
+ "at": "2026-12-17T05:31",
  "account": "wb_organics",
  "profile": {
-  "likes_count": 1412,
-  "video_count": 146,
-  "follower_count": 130,
-  "following_count": 4
+  "follower_count": 131,
+  "following_count": 4,
+  "likes_count": 1422,
+  "video_count": 147
  },
  "videos": {
+  "KT_FLATWALKR2/02_HOW-TO-PICK-THE-RIGHT-GREEN-TEA_74s.mp4": {
+   "id": "7720090539009330445",
+   "view_count": 102,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7720090539009330445?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 73,
+   "posted": "2026-12-17T02:14"
+  },
   "KT_RAWFOOD/01_WHAT-100-YEAR-OLDS-EAT-COOKED_41s.mp4": {
    "id": "7719945963858644237",
-   "view_count": 216,
-   "like_count": 5,
+   "view_count": 260,
+   "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719945963858644237?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,8 +30,8 @@
   },
   "KT_GARLIC/01_WHY-YOUR-GARLIC-HAS-NO-TASTE_68s.mp4": {
    "id": "7719997596403535117",
-   "view_count": 183,
-   "like_count": 7,
+   "view_count": 240,
+   "like_count": 10,
    "comment_count": 1,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719997596403535117?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,18 +40,18 @@
   },
   "KT_NUTRITION/01_HOW-TO-CHOOSE-GRASS-FED-BEEF_51s.mp4": {
    "id": "7719889394076847373",
-   "view_count": 260,
-   "like_count": 17,
+   "view_count": 296,
+   "like_count": 19,
    "comment_count": 0,
-   "share_count": 3,
+   "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719889394076847373?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 50,
    "posted": "2026-12-16T13:13"
   },
   "KT_DIET/01_COOKING-PROTEIN-WITHOUT-OIL_68s.mp4": {
    "id": "7719765587781537037",
-   "view_count": 221,
-   "like_count": 9,
+   "view_count": 242,
+   "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719765587781537037?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -90,7 +100,7 @@
   },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 499,
+   "view_count": 500,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 5,
@@ -180,7 +190,7 @@
   },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 306,
+   "view_count": 308,
    "like_count": 16,
    "comment_count": 0,
    "share_count": 6,
@@ -370,7 +380,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 158,
+   "view_count": 159,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -700,7 +710,7 @@
   },
   "KT_SLEEPFILEWO/02_THE-CHEMICALS-IN-YOUR-LAUNDRY-SOAP_56s.mp4": {
    "id": "7709335804014775566",
-   "view_count": 333,
+   "view_count": 334,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 1,
@@ -890,7 +900,7 @@
   },
   "KT_RIGHTFILE/02_THE-FAKE-ORGANIC-OIL-TRICK_38s.mp4": {
    "id": "7706651903396023582",
-   "view_count": 160,
+   "view_count": 161,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
