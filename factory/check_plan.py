@@ -49,14 +49,37 @@ except Exception as e:
     _real = None
 
 
+# THE WIDTH CHECK RUNS WHERE THE PICKER RUNS (17 Dec 2026). The renderer does not load in the
+# picker's cloud session, so the pixel check waited for the factory: "you start rebounder exercise"
+# (829px) and "How to spot the hidden salt" (783px) were pushed and dropped at build, 2 clips lost.
+# Same font, same 44px floor, same 780px safe zone as the build gate - measured here before the push.
+def _width(h):
+    try:
+        from PIL import ImageFont
+        f = ImageFont.truetype(os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "mont_black.ttf"), 44)
+    except Exception:
+        return []
+    out = []
+    for line in h:
+        b = f.getbbox(str(line).upper())
+        if b[2] - b[0] > 780:
+            out.append(f'"{line}" is {b[2] - b[0]}px wide at 44px - over the 780px safe zone, '
+                       f"will be cut off on a phone; shorten this line")
+    return out
+
+
 def lint(h, b):
     if _real is None:
-        return _core(h, b)
-    try:
-        return _real(h, b)
-    except Exception as e:
-        print(f"(hook lint failed on {h}: {type(e).__name__}; using the core rules)")
-        return _core(h, b)
+        r = _core(h, b)
+    else:
+        try:
+            r = _real(h, b)
+        except Exception as e:
+            print(f"(hook lint failed on {h}: {type(e).__name__}; using the core rules)")
+            r = _core(h, b)
+    if not any("px wide" in x for x in r):
+        r = list(r) + _width(h)
+    return r
 
 # NO STAKES, NO HOOK. 5 Oct 2026, Kamay sent "WHY IT TOOK HER / 3 HOURS" (Ep. 86,
 # KAMAY's account): "its so stupid, so useless... if i read that hook i absolutely pass
