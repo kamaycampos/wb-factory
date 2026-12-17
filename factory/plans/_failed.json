@@ -4625,6 +4625,60 @@
     "How to spot the hidden salt",
     "in your food"
    ]
+  },
+  "ep_v4oml32/BE-CAREFUL-ON-A-REBOUNDER": {
+   "plan": "ep_v4oml32",
+   "source": "v4oml32.mp4",
+   "brand": "KT_REBOUND",
+   "tries": 1,
+   "why": [
+    "drop KT_REBOUND/BE-CAREFUL-ON-A-REBOUNDER: hook - 829px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "BE-CAREFUL-ON-A-REBOUNDER",
+   "in": 4112.64,
+   "out": 4238.24,
+   "start_words": "I had this rebounder, and I",
+   "end_words": "throws up. I go, I told you",
+   "hook": [
+    "Be careful how fast",
+    "you start rebounder exercise"
+   ]
+  },
+  "ep_v58xdrp_p5/BONELESS-WINGS-CAN-HAVE-BONES": {
+   "plan": "ep_v58xdrp_p5",
+   "source": "v58xdrp.mp4",
+   "brand": "KT_WINGLAW",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_BONELESS-WINGS-CAN-HAVE-BONES_84s.mp4` - the spoken word was on screen in only 4 of 7 moments"
+   ],
+   "slug": "BONELESS-WINGS-CAN-HAVE-BONES",
+   "in": 2610.0,
+   "out": 2694.0,
+   "start_words": "if you look up the word boneless",
+   "end_words": "can have bones after all",
+   "hook": [
+    "Be careful: your boneless",
+    "chicken can have bones"
+   ]
+  },
+  "ep_v5ic3lf_p5_r2/HOW-TO-SPOT-HIDDEN-CORN": {
+   "plan": "ep_v5ic3lf_p5_r2",
+   "source": "v5ic3lf.mp4",
+   "brand": "KT_HIDDENCORNR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_HOW-TO-SPOT-HIDDEN-CORN_41s.mp4: [FAIL] 01_HOW-TO-SPOT-HIDDEN-CORN_41s.mp4                     14 captions vs the sound  median +0.00s  worst-10% 0.64s  | words captioned 100%"
+   ],
+   "slug": "HOW-TO-SPOT-HIDDEN-CORN",
+   "in": 133.92,
+   "out": 184.86,
+   "start_words": "Monsanto corn, which is almost all",
+   "end_words": "You look at the ingredients",
+   "hook": [
+    "How to spot the corn",
+    "in your food labels"
+   ]
   }
  },
  "attempts": {
@@ -4687,7 +4741,9 @@
   "ep_vyde2909d2_p2": 3,
   "ep_v4wsipz_p7": 3,
   "ep_vyc35284ba_r2": 2,
-  "ep_v4oml32": 1,
-  "ep_v5ic3lf_p5_r2": 1
+  "ep_v4oml32": 2,
+  "ep_v5ic3lf_p5_r2": 2,
+  "ep_v5h647u_r3": 1,
+  "ep_vyc35284ba_r3": 1
  }
 }
