@@ -5988,14 +5988,28 @@
    "caption": "Remember when fast-food fries tasted better? Kevin Trudeau says it was never the potato.\n\nIt was the fat. The old fries were cooked in beef fat, not the seed oils used today.\n\nHis picks for frying at home: beef fat from 100% grass-fed cows, duck fat, or lard, ideally organic.\n\nWhy those three? He says they have a high flash point, so you can turn up the heat without the oil breaking down.\n\nWhich fat is in your pan right now?\n\n#kevintrudeau #frenchfries #beeftallow #cookingfat #seedoils",
    "hook": "The secret to great french fries is the fat",
    "bytes": 27706801,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-18T08:20",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/4321349611332595/",
+    "instagram": "https://www.instagram.com/reel/DhF3pjWhKpu/",
+    "youtube": "https://youtube.com/shorts/z2iWKRmffeQ",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7720637006493142286"
+   },
+   "caption_at_post": "Remember when fast-food fries tasted better? Kevin Trudeau says it was never the potato.\n\nIt was the fat. The old fries were cooked in beef fat, not the seed oils used today.\n\nHis picks for frying at home: beef fat from 100% grass-fed cows, duck fat, or lard, ideally organic.\n\nWhy those three? He says they have a high flash point, so you can turn up the heat without the oil breaking down.\n\nWhich fat is in your pan right now?\n\n#kevintrudeau #frenchfries #beeftallow #cookingfat #seedoils",
+   "posted_at": "2026-12-18T08:37"
   },
   {
    "file": "KT_IMPORTCHECK/01_BE-CAREFUL-WITH-IMPORTED-ORGANIC-FOOD_53s.mp4",
@@ -6089,7 +6103,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-19T11:34",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SLEEPROOM/02_NEVER-SLEEP-IN-A-HOT-BEDROOM_47s.mp4",
@@ -6099,7 +6117,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-19T14:09",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SLEEPROOM/02_WHY-YOU-SHOULD-LIMIT-SODA-AND-COFFEE_59s.mp4",
@@ -6109,7 +6131,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-20T01:09",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 2,
+   "cta_kind": "question"
   }
  ]
 }
