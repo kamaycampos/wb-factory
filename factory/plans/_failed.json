@@ -4751,6 +4751,60 @@
     "How to choose",
     "your coffee beans"
    ]
+  },
+  "ep_v4oml32_r2/BE-CAREFUL-ON-A-REBOUNDER": {
+   "plan": "ep_v4oml32_r2",
+   "source": "v4oml32.mp4",
+   "brand": "KT_REBOUNDR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_BE-CAREFUL-ON-A-REBOUNDER_121s.mp4: [FAIL] 01_BE-CAREFUL-ON-A-REBOUNDER_121s.mp4                  10 captions vs the sound  median +0.00s  worst-10% 0.83s  | words captioned 101%"
+   ],
+   "slug": "BE-CAREFUL-ON-A-REBOUNDER",
+   "in": 4112.64,
+   "out": 4238.24,
+   "start_words": "I had this rebounder, and I",
+   "end_words": "throws up. I go, I told you",
+   "hook": [
+    "Be careful how fast you",
+    "start rebounder exercise"
+   ]
+  },
+  "ep_v5sykye_p3/HOW-TO-SPOT-ULTRA-PROCESSED-FOOD": {
+   "plan": "ep_v5sykye_p3",
+   "source": "v5sykye.mp4",
+   "brand": "KT_SLEEPROOM",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_HOW-TO-SPOT-ULTRA-PROCESSED-FOOD_73s.mp4` - ends mid-thought on \"all ultra processed\"; sentence starts with no stop: \"the They\""
+   ],
+   "slug": "HOW-TO-SPOT-ULTRA-PROCESSED-FOOD",
+   "in": 2126.8,
+   "out": 2200.96,
+   "start_words": "You go into a restaurant",
+   "end_words": "mayonnaise, all ultra-processed",
+   "hook": [
+    "How to spot processed",
+    "food at your restaurant"
+   ]
+  },
+  "ep_vy73c3197e_p2/NEVER-COUNT-YOUR-COFFEE-AS-WATER": {
+   "plan": "ep_vy73c3197e_p2",
+   "source": "vy73c3197e.mp4",
+   "brand": "KT_WATERCOUNT",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_NEVER-COUNT-YOUR-COFFEE-AS-WATER_54s.mp4` - word repeated after one: \"Water is water.\""
+   ],
+   "slug": "NEVER-COUNT-YOUR-COFFEE-AS-WATER",
+   "in": 72.2,
+   "out": 130.04,
+   "start_words": "He said, I can't remember",
+   "end_words": "energy drinks. That's not water",
+   "hook": [
+    "Never count your coffee",
+    "as drinking water"
+   ]
   }
  },
  "attempts": {
@@ -4817,6 +4871,8 @@
   "ep_v5ic3lf_p5_r2": 2,
   "ep_v5h647u_r3": 2,
   "ep_vyc35284ba_r3": 2,
-  "ep_v4oml32_r2": 1
+  "ep_v4oml32_r2": 2,
+  "ep_v5e9fal_p2": 1,
+  "ep_v64asb7_p6": 1
  }
 }
