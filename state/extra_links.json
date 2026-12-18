@@ -7,7 +7,8 @@
   "herpes": "https://herpescurebook.com/?ref=a43c8j",
   "freecall": "https://freecallwithkevin.com/?ref=a43c8j",
   "gin": "https://globalinformationnetwork.com/?ref=a43c8j",
-  "freecall_success": "https://freecallwithkevin.com/exclusive?ref=a43c8j"
+  "freecall_success": "https://freecallwithkevin.com/exclusive?ref=a43c8j",
+  "winter_sale": "https://worldsbestnutritionals.com/collections/all-products?view=mix&ref=a43c8j"
  },
  "youtube": {
   "first": [
@@ -56,6 +57,17 @@
    "line": "FREE training with Kevin Trudeau: why people fail, and how to neutralize what stops them. Watch it free: {freecall_success}",
    "dm_line": "P.S. Kevin has a free training right now on why people fail, and how to neutralize what stops them. Watch it free: {freecall_success}",
    "_note": "17 Dec 2026, Kamay's yes ('Switch it on'): Dustin's new free page 'How to Manifest Success' (Kevin's recorded call). Registering through this link ties the person to us. Runs to 31 Dec (GIN initiation goes up Jan 1). Its own name so the daily free_call dating never moves it. Value first, no income promise."
+  },
+  {
+   "name": "winter_sale",
+   "platforms": [
+    "youtube",
+    "facebook"
+   ],
+   "from": "2026-12-18",
+   "until": "2026-12-18",
+   "line": "Winter Stock-Up Sale at World's Best Nutritionals & Organics: mix any of their vitamins and minerals (Vitamin C, D3, E, Zinc, Calcium-Magnesium). 6 months saves 30%, 12 months saves 40%. Ends Friday, Dec 18 at midnight Central: {winter_sale}",
+   "_note": "18 Dec 2026, Kamay asked to push the WB winter promo on the WB pages ('you can take action'). Facts copied from worldsbestnutritionals.com/collections/all-products and ?view=mix on 18 Dec: 'WINTER STOCK-UP SALE', 6+ months saves 30%, 12+ saves 40%, one-time purchase, 'Sale ends Friday, Dec 18 at midnight Central'. Runs only on 18 Dec (New York date), so it stops by itself. No health claims. Basic Daily itself is sold out (ships Jan-Feb 2027), so it is not pushed."
   }
  ],
  "instagram": {
