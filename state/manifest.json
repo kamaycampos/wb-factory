@@ -5873,14 +5873,28 @@
    "caption": "Good news first: Kevin Trudeau says drink coffee. Coffee is good, organic is better.\n\nBut if your order is a latte, his point is that you are mostly drinking milk, not coffee.\n\nHis view on most store milk: cows that do not move, fed corn instead of grass, homogenized and pasteurized. He calls it completely unnatural.\n\nSo the coffee is not the question. The milk is.\n\nHow do you take yours?\n\n#kevintrudeau #coffee #latte #organicmilk #grassfed",
    "hook": "This is why your latte isn't really coffee",
    "bytes": 58229978,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-18T00:22",
    "cta_keyword": "HEALTH",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1610478634461974/",
+    "instagram": "https://www.instagram.com/reel/DhFAsG2zB28/",
+    "youtube": "https://youtube.com/shorts/Ks9r2YFen7Q",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7720513536916524301"
+   },
+   "caption_at_post": "Good news first: Kevin Trudeau says drink coffee. Coffee is good, organic is better.\n\nBut if your order is a latte, his point is that you are mostly drinking milk, not coffee.\n\nHis view on most store milk: cows that do not move, fed corn instead of grass, homogenized and pasteurized. He calls it completely unnatural.\n\nSo the coffee is not the question. The milk is.\n\nHow do you take yours?\n\n#kevintrudeau #coffee #latte #organicmilk #grassfed",
+   "posted_at": "2026-12-18T00:37"
   },
   {
    "file": "KT_HUNGERDAY/01_HOW-TO-STOP-FEELING-HUNGRY-WHILE-FASTING_76s.mp4",
