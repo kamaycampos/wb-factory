@@ -4715,6 +4715,42 @@
     "How to spot hidden salt",
     "in your food"
    ]
+  },
+  "ep_v4n9vuz_p2/THE-SECRET-TO-PASTA-WITH-NO-BLOATING": {
+   "plan": "ep_v4n9vuz_p2",
+   "source": "v4n9vuz.mp4",
+   "brand": "KT_ITALPASTA",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-SECRET-TO-PASTA-WITH-NO-BLOATING_57s.mp4` - sentence starts with no stop: \"you're So\""
+   ],
+   "slug": "THE-SECRET-TO-PASTA-WITH-NO-BLOATING",
+   "in": 5008.88,
+   "out": 5065.6,
+   "start_words": "I like pasta. I'm Italian.",
+   "end_words": "stay away from wheat as best you can",
+   "hook": [
+    "The secret to eating pasta",
+    "with no bloating"
+   ]
+  },
+  "ep_v5a1yc5_p2/HOW-TO-PICK-COFFEE-BEANS-WITHOUT-PESTICIDES": {
+   "plan": "ep_v5a1yc5_p2",
+   "source": "v5a1yc5.mp4",
+   "brand": "KT_FILTERBEANS",
+   "tries": 1,
+   "why": [
+    "FAIL 02_HOW-TO-PICK-COFFEE-BEANS-WITHOUT-PESTICIDES_50s.mp4: [FAIL] 02_HOW-TO-PICK-COFFEE-BEANS-WITHOUT-PESTICIDES_50s.m   14 captions vs the sound  median -0.00s  worst-10% 0.90s  | words captioned 100%"
+   ],
+   "slug": "HOW-TO-PICK-COFFEE-BEANS-WITHOUT-PESTICIDES",
+   "in": 2732.24,
+   "out": 2790.08,
+   "start_words": "Your coffee beans. Okay, if",
+   "end_words": "pesticides and herbicides on them",
+   "hook": [
+    "How to choose",
+    "your coffee beans"
+   ]
   }
  },
  "attempts": {
@@ -4780,6 +4816,7 @@
   "ep_v4oml32": 2,
   "ep_v5ic3lf_p5_r2": 2,
   "ep_v5h647u_r3": 2,
-  "ep_vyc35284ba_r3": 2
+  "ep_vyc35284ba_r3": 2,
+  "ep_v4oml32_r2": 1
  }
 }
