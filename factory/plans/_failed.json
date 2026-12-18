@@ -4805,6 +4805,42 @@
     "Never count your coffee",
     "as drinking water"
    ]
+  },
+  "ep_v5e9fal_p2/WHY-YOU-SHOULD-READ-YOUR-DRESSING-LABEL": {
+   "plan": "ep_v5e9fal_p2",
+   "source": "v5e9fal.mp4",
+   "brand": "KT_DRESSING",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WHY-YOU-SHOULD-READ-YOUR-DRESSING-LABEL_54s.mp4: ends off the planned words: plan ends 'virgin olive oil on there', clip ends 'put extra virgin olive oil on'"
+   ],
+   "slug": "WHY-YOU-SHOULD-READ-YOUR-DRESSING-LABEL",
+   "in": 1934.0,
+   "out": 1988.0,
+   "start_words": "Let's take an organic Italian",
+   "end_words": "virgin olive oil on there",
+   "hook": [
+    "This is why you should",
+    "read your dressing label"
+   ]
+  },
+  "ep_v64asb7_p6/THIS-IS-WHY-YOU-SHOULD-JUICE-FRESH": {
+   "plan": "ep_v64asb7_p6",
+   "source": "v64asb7.mp4",
+   "brand": "KT_FRESHJUICE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THIS-IS-WHY-YOU-SHOULD-JUICE-FRESH_42s.mp4: speaker not in the posted frame (no face in the opening second of the posted frame)"
+   ],
+   "slug": "THIS-IS-WHY-YOU-SHOULD-JUICE-FRESH",
+   "in": 3340.32,
+   "out": 3390.48,
+   "start_words": "Ideally, a squeezer type juicer",
+   "end_words": "It's just not as good",
+   "hook": [
+    "This is why you should",
+    "juice fresh every day"
+   ]
   }
  },
  "attempts": {
@@ -4872,7 +4908,7 @@
   "ep_v5h647u_r3": 2,
   "ep_vyc35284ba_r3": 2,
   "ep_v4oml32_r2": 2,
-  "ep_v5e9fal_p2": 1,
-  "ep_v64asb7_p6": 1
+  "ep_v5e9fal_p2": 2,
+  "ep_v64asb7_p6": 2
  }
 }
