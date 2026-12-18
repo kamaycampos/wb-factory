@@ -1,26 +1,36 @@
 {
- "at": "2026-12-18T13:19",
+ "at": "2026-12-18T15:33",
  "account": "wb_organics",
  "profile": {
   "follower_count": 135,
   "following_count": 4,
-  "likes_count": 1503,
-  "video_count": 153
+  "likes_count": 1518,
+  "video_count": 154
  },
  "videos": {
+  "KT_NUTRITIONR2/01_THE-SECRET-TO-OLD-FRENCH-FRIES_55s.mp4": {
+   "id": "7720637006493142286",
+   "view_count": 128,
+   "like_count": 5,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7720637006493142286?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 54,
+   "posted": "2026-12-18T13:34"
+  },
   "KT_COFFEECUP/01_WHY-YOUR-LATTE-ISNT-REALLY-COFFEE_80s.mp4": {
    "id": "7720513536916524301",
-   "view_count": 278,
-   "like_count": 18,
-   "comment_count": 1,
-   "share_count": 2,
+   "view_count": 313,
+   "like_count": 21,
+   "comment_count": 4,
+   "share_count": 3,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720513536916524301?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 79,
    "posted": "2026-12-18T05:35"
   },
   "KT_HYDRATEWATCHR2/01_HOW-TO-PICK-THE-BEST-WATER_41s.mp4": {
    "id": "7720461584941763854",
-   "view_count": 140,
+   "view_count": 147,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -30,8 +40,8 @@
   },
   "KT_KITCHENKING/02_NEVER-COOK-OLIVE-OIL-ON-HIGH-HEAT_64s.mp4": {
    "id": "7720399894443216142",
-   "view_count": 101,
-   "like_count": 2,
+   "view_count": 122,
+   "like_count": 4,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720399894443216142?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,8 +50,8 @@
   },
   "KT_HUNGERDAY/01_HOW-TO-STOP-FEELING-HUNGRY-WHILE-FASTING_76s.mp4": {
    "id": "7720353901265931534",
-   "view_count": 175,
-   "like_count": 10,
+   "view_count": 198,
+   "like_count": 15,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720353901265931534?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,9 +60,9 @@
   },
   "KT_CLABEEFR2/01_HOW-GRASS-FED-BEEF-BOOSTS-TESTOSTERONE_74s.mp4": {
    "id": "7720322768708963598",
-   "view_count": 183,
+   "view_count": 191,
    "like_count": 8,
-   "comment_count": 1,
+   "comment_count": 2,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720322768708963598?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 73,
@@ -60,7 +70,7 @@
   },
   "KT_FLATWALKR2/01_WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH_91s.mp4": {
    "id": "7720152708098870542",
-   "view_count": 267,
+   "view_count": 271,
    "like_count": 15,
    "comment_count": 0,
    "share_count": 1,
@@ -160,7 +170,7 @@
   },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 510,
+   "view_count": 512,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 5,
@@ -180,7 +190,7 @@
   },
   "KT_FASTCODE/02_HOW-LONG-YOU-SHOULD-FAST_49s.mp4": {
    "id": "7718636117691469069",
-   "view_count": 410,
+   "view_count": 411,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 5,
@@ -190,7 +200,7 @@
   },
   "KT_NOSEFIX/01_MOUTH-BREATHING-WRECKS-YOUR-METABOLISM_46s.mp4": {
    "id": "7718037245600484621",
-   "view_count": 73,
+   "view_count": 74,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
