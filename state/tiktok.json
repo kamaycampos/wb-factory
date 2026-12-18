@@ -1,26 +1,26 @@
 {
- "at": "2026-12-18T05:52",
+ "at": "2026-12-18T09:52",
  "account": "wb_organics",
  "profile": {
-  "video_count": 153,
   "follower_count": 135,
   "following_count": 4,
-  "likes_count": 1482
+  "likes_count": 1494,
+  "video_count": 153
  },
  "videos": {
   "KT_COFFEECUP/01_WHY-YOUR-LATTE-ISNT-REALLY-COFFEE_80s.mp4": {
    "id": "7720513536916524301",
-   "view_count": 80,
-   "like_count": 2,
+   "view_count": 215,
+   "like_count": 13,
    "comment_count": 0,
-   "share_count": 0,
+   "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720513536916524301?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 79,
    "posted": "2026-12-18T05:35"
   },
   "KT_HYDRATEWATCHR2/01_HOW-TO-PICK-THE-BEST-WATER_41s.mp4": {
    "id": "7720461584941763854",
-   "view_count": 115,
+   "view_count": 127,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -40,7 +40,7 @@
   },
   "KT_HUNGERDAY/01_HOW-TO-STOP-FEELING-HUNGRY-WHILE-FASTING_76s.mp4": {
    "id": "7720353901265931534",
-   "view_count": 140,
+   "view_count": 160,
    "like_count": 9,
    "comment_count": 0,
    "share_count": 0,
@@ -50,7 +50,7 @@
   },
   "KT_CLABEEFR2/01_HOW-GRASS-FED-BEEF-BOOSTS-TESTOSTERONE_74s.mp4": {
    "id": "7720322768708963598",
-   "view_count": 171,
+   "view_count": 176,
    "like_count": 7,
    "comment_count": 1,
    "share_count": 2,
@@ -70,7 +70,7 @@
   },
   "KT_FLATWALKR2/02_HOW-TO-PICK-THE-RIGHT-GREEN-TEA_74s.mp4": {
    "id": "7720090539009330445",
-   "view_count": 163,
+   "view_count": 165,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -80,8 +80,8 @@
   },
   "KT_RAWFOOD/01_WHAT-100-YEAR-OLDS-EAT-COOKED_41s.mp4": {
    "id": "7719945963858644237",
-   "view_count": 281,
-   "like_count": 8,
+   "view_count": 282,
+   "like_count": 9,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719945963858644237?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -90,7 +90,7 @@
   },
   "KT_GARLIC/01_WHY-YOUR-GARLIC-HAS-NO-TASTE_68s.mp4": {
    "id": "7719997596403535117",
-   "view_count": 290,
+   "view_count": 292,
    "like_count": 14,
    "comment_count": 2,
    "share_count": 0,
@@ -100,8 +100,8 @@
   },
   "KT_NUTRITION/01_HOW-TO-CHOOSE-GRASS-FED-BEEF_51s.mp4": {
    "id": "7719889394076847373",
-   "view_count": 341,
-   "like_count": 26,
+   "view_count": 344,
+   "like_count": 27,
    "comment_count": 0,
    "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7719889394076847373?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -160,7 +160,7 @@
   },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 507,
+   "view_count": 510,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 5,
@@ -280,7 +280,7 @@
   },
   "KT_LUNGCODE/01_WHY-MOST-PEOPLE-BREATHE-WRONG_118s.mp4": {
    "id": "7716242722188692749",
-   "view_count": 77,
+   "view_count": 78,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 1,
@@ -300,7 +300,7 @@
   },
   "KT_CLEANROUTINEHHL/01_A-HOT-TUB-BOOSTS-YOUR-ENERGY_74s.mp4": {
    "id": "7715809343370808590",
-   "view_count": 610,
+   "view_count": 611,
    "like_count": 41,
    "comment_count": 0,
    "share_count": 7,
