@@ -1,16 +1,26 @@
 {
- "at": "2026-12-17T22:32",
+ "at": "2026-12-18T04:12",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 133,
+  "follower_count": 134,
   "following_count": 4,
-  "likes_count": 1458,
-  "video_count": 151
+  "likes_count": 1473,
+  "video_count": 152
  },
  "videos": {
+  "KT_HYDRATEWATCHR2/01_HOW-TO-PICK-THE-BEST-WATER_41s.mp4": {
+   "id": "7720461584941763854",
+   "view_count": 105,
+   "like_count": 2,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7720461584941763854?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 40,
+   "posted": "2026-12-18T02:13"
+  },
   "KT_KITCHENKING/02_NEVER-COOK-OLIVE-OIL-ON-HIGH-HEAT_64s.mp4": {
    "id": "7720399894443216142",
-   "view_count": 1,
+   "view_count": 86,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -20,8 +30,8 @@
   },
   "KT_HUNGERDAY/01_HOW-TO-STOP-FEELING-HUNGRY-WHILE-FASTING_76s.mp4": {
    "id": "7720353901265931534",
-   "view_count": 40,
-   "like_count": 0,
+   "view_count": 125,
+   "like_count": 6,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720353901265931534?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,9 +40,9 @@
   },
   "KT_CLABEEFR2/01_HOW-GRASS-FED-BEEF-BOOSTS-TESTOSTERONE_74s.mp4": {
    "id": "7720322768708963598",
-   "view_count": 137,
-   "like_count": 5,
-   "comment_count": 0,
+   "view_count": 163,
+   "like_count": 6,
+   "comment_count": 1,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720322768708963598?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 73,
@@ -40,7 +50,7 @@
   },
   "KT_FLATWALKR2/01_WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH_91s.mp4": {
    "id": "7720152708098870542",
-   "view_count": 260,
+   "view_count": 264,
    "like_count": 14,
    "comment_count": 0,
    "share_count": 1,
@@ -50,7 +60,7 @@
   },
   "KT_FLATWALKR2/02_HOW-TO-PICK-THE-RIGHT-GREEN-TEA_74s.mp4": {
    "id": "7720090539009330445",
-   "view_count": 158,
+   "view_count": 162,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -60,7 +70,7 @@
   },
   "KT_RAWFOOD/01_WHAT-100-YEAR-OLDS-EAT-COOKED_41s.mp4": {
    "id": "7719945963858644237",
-   "view_count": 279,
+   "view_count": 281,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
@@ -70,7 +80,7 @@
   },
   "KT_GARLIC/01_WHY-YOUR-GARLIC-HAS-NO-TASTE_68s.mp4": {
    "id": "7719997596403535117",
-   "view_count": 288,
+   "view_count": 290,
    "like_count": 14,
    "comment_count": 2,
    "share_count": 0,
@@ -80,7 +90,7 @@
   },
   "KT_NUTRITION/01_HOW-TO-CHOOSE-GRASS-FED-BEEF_51s.mp4": {
    "id": "7719889394076847373",
-   "view_count": 328,
+   "view_count": 338,
    "like_count": 26,
    "comment_count": 0,
    "share_count": 4,
@@ -90,7 +100,7 @@
   },
   "KT_DIET/01_COOKING-PROTEIN-WITHOUT-OIL_68s.mp4": {
    "id": "7719765587781537037",
-   "view_count": 248,
+   "view_count": 250,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
@@ -110,7 +120,7 @@
   },
   "KT_ARTERYFACTSR2/01_WHY-YOUR-MILK-NEVER-GOES-BAD_134s.mp4": {
    "id": "7705137486888013069",
-   "view_count": 198,
+   "view_count": 199,
    "like_count": 6,
    "comment_count": 0,
    "share_count": 2,
@@ -230,7 +240,7 @@
   },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 308,
+   "view_count": 309,
    "like_count": 16,
    "comment_count": 0,
    "share_count": 6,
@@ -420,7 +430,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 161,
+   "view_count": 163,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -920,7 +930,7 @@
   },
   "KT_BRAINHACKS/01_WHAT-MUSIC-DOES-TO-YOUR-BRAIN_98s.mp4": {
    "id": "7706945250840841503",
-   "view_count": 335,
+   "view_count": 337,
    "like_count": 28,
    "comment_count": 0,
    "share_count": 9,
@@ -1240,7 +1250,7 @@
   },
   "KT_NUTRIENTFIX/02_WHATS-STEALING-YOUR-SLEEP_66s.mp4": {
    "id": "7700398011343555853",
-   "view_count": 455,
+   "view_count": 456,
    "like_count": 30,
    "comment_count": 1,
    "share_count": 5,
@@ -1260,7 +1270,7 @@
   },
   "KT_CHOLESTEROLR2/01_WHAT-YOUR-CHOLESTEROL-IS-REALLY-DOING_113s.mp4": {
    "id": "7699286475640179982",
-   "view_count": 2712,
+   "view_count": 2713,
    "like_count": 83,
    "comment_count": 14,
    "share_count": 33,
