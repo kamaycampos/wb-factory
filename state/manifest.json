@@ -6100,14 +6100,28 @@
    "caption": "Flip your supplement bottle over. One line on the ingredient list tells you what the capsule itself is made of.\n\nKevin Trudeau says many capsules are a kind of plastic. What you want to see is cellulose capsule, and ideally organic cellulose capsule, a plant-based shell.\n\nIf the label does not say that, his advice is to put it back.\n\nWhy is the cheaper shell so common? In his view, the better capsule costs more, and most buyers never check.\n\nWhat does your bottle say?\n\n#kevintrudeau #supplements #readthelabel #vitamins #capsules",
    "hook": "How to check your vitamin capsule",
    "bytes": 31850923,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-18T20:22",
    "cta_keyword": "HEALTH",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2664386834074875/",
+    "instagram": "https://www.instagram.com/reel/DhHKIBBRfa2/",
+    "youtube": "https://youtube.com/shorts/yNvjbPwybns",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7720822540536532237"
+   },
+   "caption_at_post": "Flip your supplement bottle over. One line on the ingredient list tells you what the capsule itself is made of.\n\nKevin Trudeau says many capsules are a kind of plastic. What you want to see is cellulose capsule, and ideally organic cellulose capsule, a plant-based shell.\n\nIf the label does not say that, his advice is to put it back.\n\nWhy is the cheaper shell so common? In his view, the better capsule costs more, and most buyers never check.\n\nWhat does your bottle say?\n\n#kevintrudeau #supplements #readthelabel #vitamins #capsules",
+   "posted_at": "2026-12-18T20:37"
   },
   {
    "file": "KT_FILTERBEANS/01_BE-CAREFUL-WITH-AN-OLD-WATER-FILTER_126s.mp4",
@@ -6187,7 +6201,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-20T14:42",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_ITALPASTAR2/01_THE-SECRET-TO-PASTA-WITH-NO-BLOATING_54s.mp4",
@@ -6197,7 +6215,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-19T20:50",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_PANTRYPICKS/01_THIS-IS-WHY-YOU-SHOULD-STOP-AT-ONE-DRINK_77s.mp4",
@@ -6207,7 +6229,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-20T11:34",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_PANTRYPICKS/02_NEVER-TAKE-GINSENG-EVERY-DAY_45s.mp4",
@@ -6217,7 +6243,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-19T17:03",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SLEEPROOMR2/01_HOW-TO-SPOT-ULTRA-PROCESSED-FOOD_45s.mp4",
@@ -6227,7 +6257,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-20T08:36",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 2,
+   "cta_kind": "question"
   }
  ]
 }
