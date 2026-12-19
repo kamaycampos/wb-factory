@@ -1,17 +1,17 @@
 {
- "at": "2026-12-19T05:42",
+ "at": "2026-12-19T08:33",
  "account": "wb_organics",
  "profile": {
   "follower_count": 138,
   "following_count": 4,
-  "likes_count": 1564,
+  "likes_count": 1573,
   "video_count": 159
  },
  "videos": {
   "KT_FILTERBEANS/01_BE-CAREFUL-WITH-AN-OLD-WATER-FILTER_126s.mp4": {
    "id": "7720885111599811854",
-   "view_count": 1,
-   "like_count": 0,
+   "view_count": 133,
+   "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720885111599811854?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,8 +30,8 @@
   },
   "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
    "id": "7720730026815065358",
-   "view_count": 119,
-   "like_count": 4,
+   "view_count": 140,
+   "like_count": 5,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720730026815065358?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,8 +40,8 @@
   },
   "KT_IMPORTCHECK/01_BE-CAREFUL-WITH-IMPORTED-ORGANIC-FOOD_53s.mp4": {
    "id": "7720637006493142286",
-   "view_count": 212,
-   "like_count": 16,
+   "view_count": 237,
+   "like_count": 18,
    "comment_count": 0,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720637006493142286?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,8 +50,8 @@
   },
   "KT_COFFEECUP/01_WHY-YOUR-LATTE-ISNT-REALLY-COFFEE_80s.mp4": {
    "id": "7720513536916524301",
-   "view_count": 438,
-   "like_count": 31,
+   "view_count": 445,
+   "like_count": 32,
    "comment_count": 4,
    "share_count": 6,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720513536916524301?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -70,7 +70,7 @@
   },
   "KT_KITCHENKING/02_NEVER-COOK-OLIVE-OIL-ON-HIGH-HEAT_64s.mp4": {
    "id": "7720399894443216142",
-   "view_count": 291,
+   "view_count": 295,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
@@ -80,7 +80,7 @@
   },
   "KT_HUNGERDAY/01_HOW-TO-STOP-FEELING-HUNGRY-WHILE-FASTING_76s.mp4": {
    "id": "7720353901265931534",
-   "view_count": 249,
+   "view_count": 259,
    "like_count": 19,
    "comment_count": 0,
    "share_count": 0,
@@ -90,7 +90,7 @@
   },
   "KT_CLABEEFR2/01_HOW-GRASS-FED-BEEF-BOOSTS-TESTOSTERONE_74s.mp4": {
    "id": "7720322768708963598",
-   "view_count": 345,
+   "view_count": 348,
    "like_count": 17,
    "comment_count": 2,
    "share_count": 2,
@@ -100,8 +100,8 @@
   },
   "KT_FLATWALKR2/01_WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH_91s.mp4": {
    "id": "7720152708098870542",
-   "view_count": 289,
-   "like_count": 16,
+   "view_count": 291,
+   "like_count": 17,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720152708098870542?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -200,7 +200,7 @@
   },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 515,
+   "view_count": 516,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 5,
@@ -630,7 +630,7 @@
   },
   "KT_HYDRATEFIXR4/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4": {
    "id": "7712874400923651358",
-   "view_count": 310,
+   "view_count": 311,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
