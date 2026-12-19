@@ -4864,7 +4864,7 @@
    "plan": "ep_v4wdtni_p4",
    "source": "v4wdtni.mp4",
    "brand": "KT_FOODRATIO",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_THE-MINERAL-VITAMIN-E-NEEDS_78s.mp4: ends off the planned words: plan ends 'but your body still needs', clip ends 'that been discovered yet but your'"
    ],

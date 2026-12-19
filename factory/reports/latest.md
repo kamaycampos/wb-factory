@@ -1,7 +1,7 @@
 ## ep_v4wdtni_p4: 1 of 2 clip(s) passed every gate
 
 
-## 2026-12-19 13:20
+## 2026-12-19 14:24
   note KT_FOODRATIO/THE-MINERAL-VITAMIN-E-NEEDS: end snapped 3011.65 -> 3011.47s (after 'but your body still needs')
   note KT_FOODRATIO/THE-MINERAL-VITAMIN-E-NEEDS: ending kept on the planner's words 'but your body still needs' (cuts mid-sentence)
 ep_v4wdtni_p4__s0 (KT_FOODRATIO): 2 of 2 passed pre-render gates
@@ -18,7 +18,7 @@ TEST MODE - passing clips NOT uploaded or queued: KT_FOODRATIO
 ## ep_v5jqctd_p3: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-19 12:44
+## 2026-12-19 13:35
   note KT_CHOLCOUNT/WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES: end snapped 764.39 -> 763.40s (after 'So it's not the amount')
   note KT_CHOLCOUNT/WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES: ending kept on the planner's words 'So it's not the amount' (cuts mid-sentence)
 ep_v5jqctd_p3__s0 (KT_CHOLCOUNT): 1 of 1 passed pre-render gates
@@ -31,15 +31,4 @@ TEST MODE - passing clips NOT uploaded or queued: KT_CHOLCOUNT
 
 
 ## UPLOAD
-2 clip(s) to add:
-   KT_CHOLCOUNT/01_WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES_64s.mp4  (50 MB)
-   KT_FOODRATIO/02_WHY-GREAT-INGREDIENTS-MAKE-BAD-SOUP_137s.mp4  (102 MB)
-      + 01_WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES_64s__story.mp4
-      + 01_WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES_64s__yt59.mp4
-   added KT_CHOLCOUNT/01_WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES_64s.mp4  (release media)
-      + 02_WHY-GREAT-INGREDIENTS-MAKE-BAD-SOUP_137s__story.mp4
-      + 02_WHY-GREAT-INGREDIENTS-MAKE-BAD-SOUP_137s__yt59.mp4
-   added KT_FOODRATIO/02_WHY-GREAT-INGREDIENTS-MAKE-BAD-SOUP_137s.mp4  (release media)
-
-manifest now holds 240 clips
-commit and push state/manifest.json to let the machine see them
+nothing new to add
