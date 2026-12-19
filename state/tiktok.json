@@ -1,16 +1,26 @@
 {
- "at": "2026-12-18T22:25",
+ "at": "2026-12-19T02:53",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 136,
-  "following_count": 4,
-  "likes_count": 1531,
-  "video_count": 157
+  "likes_count": 1554,
+  "video_count": 158,
+  "follower_count": 138,
+  "following_count": 4
  },
  "videos": {
+  "KT_PILLFACTSR3/01_HOW-TO-CHECK-YOUR-VITAMIN-CAPSULE_46s.mp4": {
+   "id": "7720822540536532237",
+   "view_count": 4,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7720822540536532237?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 46,
+   "posted": "2026-12-19T01:35"
+  },
   "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
    "id": "7720730026815065358",
-   "view_count": 3,
+   "view_count": 53,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -20,27 +30,27 @@
   },
   "KT_IMPORTCHECK/01_BE-CAREFUL-WITH-IMPORTED-ORGANIC-FOOD_53s.mp4": {
    "id": "7720637006493142286",
-   "view_count": 164,
-   "like_count": 8,
+   "view_count": 192,
+   "like_count": 14,
    "comment_count": 0,
-   "share_count": 1,
+   "share_count": 2,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720637006493142286?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 54,
    "posted": "2026-12-18T13:34"
   },
   "KT_COFFEECUP/01_WHY-YOUR-LATTE-ISNT-REALLY-COFFEE_80s.mp4": {
    "id": "7720513536916524301",
-   "view_count": 387,
-   "like_count": 26,
+   "view_count": 422,
+   "like_count": 30,
    "comment_count": 4,
-   "share_count": 5,
+   "share_count": 6,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720513536916524301?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 79,
    "posted": "2026-12-18T05:35"
   },
   "KT_HYDRATEWATCHR2/01_HOW-TO-PICK-THE-BEST-WATER_41s.mp4": {
    "id": "7720461584941763854",
-   "view_count": 150,
+   "view_count": 156,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -50,8 +60,8 @@
   },
   "KT_KITCHENKING/02_NEVER-COOK-OLIVE-OIL-ON-HIGH-HEAT_64s.mp4": {
    "id": "7720399894443216142",
-   "view_count": 142,
-   "like_count": 5,
+   "view_count": 287,
+   "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720399894443216142?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -60,7 +70,7 @@
   },
   "KT_HUNGERDAY/01_HOW-TO-STOP-FEELING-HUNGRY-WHILE-FASTING_76s.mp4": {
    "id": "7720353901265931534",
-   "view_count": 222,
+   "view_count": 239,
    "like_count": 19,
    "comment_count": 0,
    "share_count": 0,
@@ -70,8 +80,8 @@
   },
   "KT_CLABEEFR2/01_HOW-GRASS-FED-BEEF-BOOSTS-TESTOSTERONE_74s.mp4": {
    "id": "7720322768708963598",
-   "view_count": 194,
-   "like_count": 8,
+   "view_count": 323,
+   "like_count": 16,
    "comment_count": 2,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720322768708963598?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -80,8 +90,8 @@
   },
   "KT_FLATWALKR2/01_WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH_91s.mp4": {
    "id": "7720152708098870542",
-   "view_count": 284,
-   "like_count": 15,
+   "view_count": 287,
+   "like_count": 16,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720152708098870542?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -90,7 +100,7 @@
   },
   "KT_FLATWALKR2/02_HOW-TO-PICK-THE-RIGHT-GREEN-TEA_74s.mp4": {
    "id": "7720090539009330445",
-   "view_count": 170,
+   "view_count": 172,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -100,7 +110,7 @@
   },
   "KT_RAWFOOD/01_WHAT-100-YEAR-OLDS-EAT-COOKED_41s.mp4": {
    "id": "7719945963858644237",
-   "view_count": 283,
+   "view_count": 284,
    "like_count": 9,
    "comment_count": 0,
    "share_count": 1,
@@ -110,7 +120,7 @@
   },
   "KT_GARLIC/01_WHY-YOUR-GARLIC-HAS-NO-TASTE_68s.mp4": {
    "id": "7719997596403535117",
-   "view_count": 296,
+   "view_count": 297,
    "like_count": 14,
    "comment_count": 2,
    "share_count": 0,
@@ -120,7 +130,7 @@
   },
   "KT_NUTRITION/01_HOW-TO-CHOOSE-GRASS-FED-BEEF_51s.mp4": {
    "id": "7719889394076847373",
-   "view_count": 353,
+   "view_count": 356,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 4,
@@ -270,7 +280,7 @@
   },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 310,
+   "view_count": 314,
    "like_count": 16,
    "comment_count": 0,
    "share_count": 6,
@@ -460,7 +470,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 163,
+   "view_count": 165,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
