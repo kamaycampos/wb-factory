@@ -1,17 +1,17 @@
 {
- "at": "2026-12-19T12:44",
+ "at": "2026-12-19T14:14",
  "account": "wb_organics",
  "profile": {
+  "follower_count": 139,
   "following_count": 4,
-  "likes_count": 1577,
-  "video_count": 160,
-  "follower_count": 138
+  "likes_count": 1580,
+  "video_count": 160
  },
  "videos": {
   "KT_SALTPLASTIC/01_THE-SECRET-TO-FEWER-MUSCLE-CRAMPS_45s.mp4": {
    "id": "7720992862137027854",
-   "view_count": 0,
-   "like_count": 0,
+   "view_count": 3,
+   "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720992862137027854?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,7 +20,7 @@
   },
   "KT_FILTERBEANS/01_BE-CAREFUL-WITH-AN-OLD-WATER-FILTER_126s.mp4": {
    "id": "7720885111599811854",
-   "view_count": 145,
+   "view_count": 153,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +30,7 @@
   },
   "KT_PILLFACTSR3/01_HOW-TO-CHECK-YOUR-VITAMIN-CAPSULE_46s.mp4": {
    "id": "7720822540536532237",
-   "view_count": 9,
+   "view_count": 11,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -40,7 +40,7 @@
   },
   "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
    "id": "7720730026815065358",
-   "view_count": 145,
+   "view_count": 146,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 1,
@@ -50,7 +50,7 @@
   },
   "KT_IMPORTCHECK/01_BE-CAREFUL-WITH-IMPORTED-ORGANIC-FOOD_53s.mp4": {
    "id": "7720637006493142286",
-   "view_count": 254,
+   "view_count": 256,
    "like_count": 21,
    "comment_count": 0,
    "share_count": 2,
@@ -60,8 +60,8 @@
   },
   "KT_COFFEECUP/01_WHY-YOUR-LATTE-ISNT-REALLY-COFFEE_80s.mp4": {
    "id": "7720513536916524301",
-   "view_count": 448,
-   "like_count": 32,
+   "view_count": 450,
+   "like_count": 33,
    "comment_count": 4,
    "share_count": 6,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720513536916524301?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -90,7 +90,7 @@
   },
   "KT_HUNGERDAY/01_HOW-TO-STOP-FEELING-HUNGRY-WHILE-FASTING_76s.mp4": {
    "id": "7720353901265931534",
-   "view_count": 260,
+   "view_count": 262,
    "like_count": 19,
    "comment_count": 0,
    "share_count": 0,
@@ -130,7 +130,7 @@
   },
   "KT_RAWFOOD/01_WHAT-100-YEAR-OLDS-EAT-COOKED_41s.mp4": {
    "id": "7719945963858644237",
-   "view_count": 284,
+   "view_count": 285,
    "like_count": 9,
    "comment_count": 0,
    "share_count": 1,
@@ -210,7 +210,7 @@
   },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 516,
+   "view_count": 517,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 5,
@@ -610,7 +610,7 @@
   },
   "KT_TRUTHFILEW/01_WHAT-FLUORIDE-DOES-TO-YOUR-THYROID_46s.mp4": {
    "id": "7713262971744505118",
-   "view_count": 404,
+   "view_count": 405,
    "like_count": 15,
    "comment_count": 0,
    "share_count": 5,
