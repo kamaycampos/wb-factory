@@ -1,17 +1,27 @@
 {
- "at": "2026-12-19T02:53",
+ "at": "2026-12-19T05:42",
  "account": "wb_organics",
  "profile": {
-  "likes_count": 1554,
-  "video_count": 158,
   "follower_count": 138,
-  "following_count": 4
+  "following_count": 4,
+  "likes_count": 1564,
+  "video_count": 159
  },
  "videos": {
+  "KT_FILTERBEANS/01_BE-CAREFUL-WITH-AN-OLD-WATER-FILTER_126s.mp4": {
+   "id": "7720885111599811854",
+   "view_count": 1,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7720885111599811854?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 126,
+   "posted": "2026-12-19T05:37"
+  },
   "KT_PILLFACTSR3/01_HOW-TO-CHECK-YOUR-VITAMIN-CAPSULE_46s.mp4": {
    "id": "7720822540536532237",
-   "view_count": 4,
-   "like_count": 0,
+   "view_count": 8,
+   "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720822540536532237?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,18 +30,18 @@
   },
   "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
    "id": "7720730026815065358",
-   "view_count": 53,
-   "like_count": 0,
+   "view_count": 119,
+   "like_count": 4,
    "comment_count": 0,
-   "share_count": 0,
+   "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720730026815065358?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 71,
    "posted": "2026-12-18T19:36"
   },
   "KT_IMPORTCHECK/01_BE-CAREFUL-WITH-IMPORTED-ORGANIC-FOOD_53s.mp4": {
    "id": "7720637006493142286",
-   "view_count": 192,
-   "like_count": 14,
+   "view_count": 212,
+   "like_count": 16,
    "comment_count": 0,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720637006493142286?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,8 +50,8 @@
   },
   "KT_COFFEECUP/01_WHY-YOUR-LATTE-ISNT-REALLY-COFFEE_80s.mp4": {
    "id": "7720513536916524301",
-   "view_count": 422,
-   "like_count": 30,
+   "view_count": 438,
+   "like_count": 31,
    "comment_count": 4,
    "share_count": 6,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720513536916524301?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -60,7 +70,7 @@
   },
   "KT_KITCHENKING/02_NEVER-COOK-OLIVE-OIL-ON-HIGH-HEAT_64s.mp4": {
    "id": "7720399894443216142",
-   "view_count": 287,
+   "view_count": 291,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
@@ -70,7 +80,7 @@
   },
   "KT_HUNGERDAY/01_HOW-TO-STOP-FEELING-HUNGRY-WHILE-FASTING_76s.mp4": {
    "id": "7720353901265931534",
-   "view_count": 239,
+   "view_count": 249,
    "like_count": 19,
    "comment_count": 0,
    "share_count": 0,
@@ -80,8 +90,8 @@
   },
   "KT_CLABEEFR2/01_HOW-GRASS-FED-BEEF-BOOSTS-TESTOSTERONE_74s.mp4": {
    "id": "7720322768708963598",
-   "view_count": 323,
-   "like_count": 16,
+   "view_count": 345,
+   "like_count": 17,
    "comment_count": 2,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720322768708963598?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -90,7 +100,7 @@
   },
   "KT_FLATWALKR2/01_WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH_91s.mp4": {
    "id": "7720152708098870542",
-   "view_count": 287,
+   "view_count": 289,
    "like_count": 16,
    "comment_count": 0,
    "share_count": 1,
@@ -120,7 +130,7 @@
   },
   "KT_GARLIC/01_WHY-YOUR-GARLIC-HAS-NO-TASTE_68s.mp4": {
    "id": "7719997596403535117",
-   "view_count": 297,
+   "view_count": 298,
    "like_count": 14,
    "comment_count": 2,
    "share_count": 0,
@@ -130,7 +140,7 @@
   },
   "KT_NUTRITION/01_HOW-TO-CHOOSE-GRASS-FED-BEEF_51s.mp4": {
    "id": "7719889394076847373",
-   "view_count": 356,
+   "view_count": 358,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 4,
@@ -800,7 +810,7 @@
   },
   "KT_SLEEPFILEWO/02_THE-CHEMICALS-IN-YOUR-LAUNDRY-SOAP_56s.mp4": {
    "id": "7709335804014775566",
-   "view_count": 334,
+   "view_count": 335,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 1,
@@ -1270,7 +1280,7 @@
   },
   "KT_TOXINWATCH/02_WHY-YOUR-COOKING-OIL-BACKFIRES_121s.mp4": {
    "id": "7701527479600581901",
-   "view_count": 211,
+   "view_count": 212,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 5,
