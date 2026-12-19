@@ -4859,6 +4859,24 @@
     "The secret to buying",
     "the healthy salmon"
    ]
+  },
+  "ep_v4wdtni_p4/THE-MINERAL-VITAMIN-E-NEEDS": {
+   "plan": "ep_v4wdtni_p4",
+   "source": "v4wdtni.mp4",
+   "brand": "KT_FOODRATIO",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-MINERAL-VITAMIN-E-NEEDS_78s.mp4: ends off the planned words: plan ends 'but your body still needs', clip ends 'that been discovered yet but your'"
+   ],
+   "slug": "THE-MINERAL-VITAMIN-E-NEEDS",
+   "in": 2936.0,
+   "out": 3011.0,
+   "start_words": "Back in the '60s, researchers said",
+   "end_words": "but your body still needs",
+   "hook": [
+    "The secret to your vitamin E",
+    "1960s researchers found"
+   ]
   }
  },
  "attempts": {
