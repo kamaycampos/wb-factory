@@ -1,0 +1,22 @@
+{
+ "source": "v5sykye.mp4",
+ "brand": "KT_SLEEPROOMR2",
+ "test": false,
+ "note": "19 Dec 2026 - 'Conquer Your Sleep Insomnia: DO THIS To Sleep Through The Night | Ep. 68' (Rumble v5sykye). SECOND CHANCE: the ultra-processed clip ended mid-thought and had a scrambled line in the restaurant part; now opens on the jar/can/box list and ends on the sleep payoff. Weekly agent, run 19.",
+ "clips": [
+  {
+   "slug": "HOW-TO-SPOT-ULTRA-PROCESSED-FOOD",
+   "in": 2170.72,
+   "out": 2216.0,
+   "start_words": "I have a box of Cheez-Its",
+   "end_words": "hard for many people to sleep",
+   "hook": [
+    "How to spot processed",
+    "food in your kitchen"
+   ],
+   "send": "Someone sends it to the friend who can't sleep and snacks late: the jar, can and box test in one line (useful, a little alarming).",
+   "caption": "Kevin Trudeau's quick test for ultra-processed food: if it comes in a jar, a can or a box, it is almost always ultra-processed.\n\nHe starts with a box of crackers. Most food bars and protein shakes too. A frozen pizza you just reheat. Salad dressing, ketchup, mustard and mayonnaise.\n\nHis view: almost everything people eat now is ultra-processed, and he links the chemicals in it to the hormones in your brain and to why so many people sleep badly.\n\nWhich of these is in your kitchen right now?\n\n#kevintrudeau #ultraprocessedfood #realfood #readthelabel #sleepbetter #healthyeating",
+   "retry_of": "ep_v5sykye_p3/HOW-TO-SPOT-ULTRA-PROCESSED-FOOD"
+  }
+ ]
+}

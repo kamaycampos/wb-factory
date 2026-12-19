@@ -1,0 +1,52 @@
+{
+ "source": "v5e9fal.mp4",
+ "brand": "KT_DRESSINGR2",
+ "test": false,
+ "note": "19 Dec 2026 - 'How The Media Creates The Narrative Before The Facts | Ep. 46' (Rumble v5e9fal). SECOND CHANCE: the dressing label clip ended off its planned words; now ends on the full question at 1993s, before the harsh line. Weekly agent, run 19.",
+ "clips": [
+  {
+   "slug": "WHY-YOU-SHOULD-READ-YOUR-DRESSING-LABEL",
+   "in": 1934.0,
+   "out": 1993.0,
+   "start_words": "Let's take an organic Italian",
+   "end_words": "in the Italian salad dressing",
+   "hook": [
+    "This is why you should",
+    "read your dressing label"
+   ],
+   "trial_hooks": [
+    [
+     "Ten organic dressings",
+     "zero olive oil"
+    ],
+    [
+     "The oil hiding",
+     "in your dressing"
+    ],
+    [
+     "Italians never use",
+     "these oils"
+    ],
+    [
+     "You never read",
+     "the oil line"
+    ],
+    [
+     "Newman's Own is",
+     "organic, but read it"
+    ],
+    [
+     "Kevin Trudeau reads",
+     "dressing labels"
+    ],
+    [
+     "Organic soybean oil",
+     "in Italian dressing"
+    ]
+   ],
+   "send": "Someone sends it to the friend who buys organic and assumes it is fine: 'check which oil is in yours' (a quick label check).",
+   "caption": "Organic does not tell you which oil is inside.\n\nKevin Trudeau lines up 100% organic Italian salad dressings and reads each label. The first says organic canola oil. The next, organic avocado oil. Then organic sunflower oil. Then organic soybean oil.\n\nHis point: Italians do not dress a salad with any of those. They use extra virgin olive oil. So why is there no olive oil in the Italian dressing?\n\nNext time, read the oil line before the word organic.\n\nWhat oil is in your dressing?\n\n#kevintrudeau #saladdressing #oliveoil #readthelabel #organicfood #healthyeating",
+   "retry_of": "ep_v5e9fal_p2/WHY-YOU-SHOULD-READ-YOUR-DRESSING-LABEL"
+  }
+ ]
+}
