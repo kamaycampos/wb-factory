@@ -4841,6 +4841,24 @@
     "This is why you should",
     "juice fresh every day"
    ]
+  },
+  "ep_v5vyhjt_p2/THE-SECRET-TO-BUYING-THE-BEST-SALMON": {
+   "plan": "ep_v5vyhjt_p2",
+   "source": "v5vyhjt.mp4",
+   "brand": "KT_PANTRYPICKS",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-SECRET-TO-BUYING-THE-BEST-SALMON_74s.mp4` - opens mid-sentence on \"wild.\""
+   ],
+   "slug": "THE-SECRET-TO-BUYING-THE-BEST-SALMON",
+   "in": 353.0,
+   "out": 426.0,
+   "start_words": "There are a lot of different salmon",
+   "end_words": "which help the circulation",
+   "hook": [
+    "The secret to buying",
+    "the healthy salmon"
+   ]
   }
  },
  "attempts": {
