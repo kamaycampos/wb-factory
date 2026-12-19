@@ -12,6 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 LANE = os.path.exists(os.path.join(ROOT, "my_brand", "lane.json"))   # a brand with its own lane (WB)
 BASE = "https://github.com/kamaycampos/wb-factory/releases/download/sources/"
 MAX = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 4
+HEALTH_MIN = int(os.environ.get("HEALTH_MIN", "6"))   # health-talk episodes read every run (lane brands)
 # WHOSE MACHINE IS THIS RUN FOR. Two accounts, two lists, two sets of plans, and
 # a source is never allowed to serve both (factory/pipeline/kt_fence.py).
 AR = "--brand" in sys.argv and sys.argv[sys.argv.index("--brand") + 1].lower() == "ar"
@@ -348,7 +349,9 @@ if not AR:
             print(f"HEALTH INSIDE OTHER EPISODES - {len(_scored)} HD episode(s) not titled health hold health talk "
                   f"({sum(n for n, _v, _d in _scored) / 2:.0f} min). Plan ONLY their health stretches "
                   f"(PLANNING.md 'HEALTH INSIDE'): write factory/plans/ep_<id>.json as usual:")
-        for n, v, dense in _scored[:max(MAX - len(ready), 2)]:   # 2 a run (17 Dec 2026): ~500 min wait here
+        # 6 a run (19 Dec 2026): with 2 a run the WB evening pick found nothing new to cut while 64 HD
+        # episodes still held ~390 min of unused health talk. Each reading holds only those stretches.
+        for n, v, dense in _scored[:max(MAX - len(ready), HEALTH_MIN)]:
             focus[v] = dense
             print(f"  {v} '{idx[v]['title'][:50]}' {idx[v].get('duration', 0) / 60:.0f} min, ~{n / 2:.0f} min of health talk")
             ready.append(v)
@@ -491,7 +494,7 @@ if len(_left) < 6:
             _hi = len(globals().get("_scored") or [])
             if _hi >= 10:   # 17 Dec 2026: this line read as "WB is running dry" - it is not
                 print(f"NO NEW LIST EPISODES NEEDED: {_hi} HD episodes still hold Kevin's health talk no clip has "
-                      f"used (HEALTH INSIDE above, 2 a run). Append one below only if it is clearly health or food.")
+                      f"used (HEALTH INSIDE above, {HEALTH_MIN} a run). Append one below only if it is clearly health or food.")
             print(f"CANDIDATES to append to {PLAN_FILE} - HEALTH AND FOOD EPISODES ONLY, KEVIN SPEAKING:")
         else:
             print(f"CANDIDATES to append to {PLAN_FILE} - PICK HOUSE/PROPERTY EPISODES FIRST:")
