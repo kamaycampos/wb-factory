@@ -237,6 +237,32 @@ if not AR:
         if _spare:    # WB was handed 62 money episodes here, ignored them, and never reached its second pass)
             print(f"MONTH LIST USED UP - also ready (stocked, transcribed, never planned): {len(_spare)}")
         ready += _spare[:MAX - len(ready)]
+    if LANE:
+        _vague = {"brain", "energy", "heart", "body", "pressure", "drug", "drugs", "drink", "water", "ate", "label", "labels"}
+        _tw = set(json.load(open(os.path.join(ROOT, "my_brand", "lane.json"))).get("topic_words", [])) - _vague
+        _dcache = {}
+
+        def _hdense(v):
+            """The 30 s blocks of health talk (3+ lane words) in episode v that no WB plan has used yet."""
+            if v in _dcache:
+                return _dcache[v]
+            _taken = [(float(c["in"]), float(c["out"])) for k, q in _allplans.items()
+                      if k.startswith(MINE) and q.get("source", "")[:-4] == v for c in q.get("clips", [])]
+            try:
+                open(f"/tmp/{v}.srt.enc", "wb").write(get(f"{v}.srt.enc"))
+                txt = subprocess.run(["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-pass", "env:TRANSCRIPT_KEY",
+                                      "-in", f"/tmp/{v}.srt.enc"], capture_output=True).stdout.decode("utf-8", "ignore")
+            except Exception:
+                _dcache[v] = None
+                return None
+            hits = {}
+            for h, m, sec, _ms, t in re.findall(r"(\d+):(\d+):(\d+)[,.](\d+) --> [^\n]+\n(.+?)(?:\n\n|\Z)", txt, re.S):
+                k = (int(h) * 3600 + int(m) * 60 + int(sec)) // 30 * 30
+                hits[k] = hits.get(k, 0) + sum(1 for w in re.findall(r"[a-z]+", t.lower()) if w in _tw)
+            _dcache[v] = (sorted(k for k, n in hits.items() if n >= 3 and not any(a - 30 <= k <= b for a, b in _taken)),
+                          bool(_taken))
+            return _dcache[v]
+
     # TIKTOK TAKEDOWN REPLACEMENTS (16 Dec 2026). The takedowns were printed but their episodes were
     # never read, so no replacement was ever cut. A lane brand now reads each takedown's episode
     # (HD, transcribed, nothing of it waiting to post) with the minutes already used marked.
@@ -250,7 +276,8 @@ if not AR:
                     _gone_src.append(v)
             _qsrc = {_bsrc.get(c["file"].split("/")[0]) for c in queue}
             _gone_src = [v for v in _gone_src if v in idx and idx[v].get("transcript")
-                         and idx[v].get("height", 0) >= 720 and v not in _qsrc and v not in again and v not in ready]
+                         and idx[v].get("height", 0) >= 720 and v not in _qsrc and v not in again and v not in ready
+                         and (_hdense(v) is None or len(_hdense(v)[0]) >= 4)]   # used up: the next takedown comes up
             for _i, v in enumerate(_gone_src[:2]):
                 second[v] = sorted((float(c["in"]), float(c["out"]), c["slug"]) for k, q in _allplans.items()
                                    if k.startswith(MINE) and q.get("source", "")[:-4] == v for c in q.get("clips", []))
@@ -314,8 +341,16 @@ if not AR:
     # 16 Dec 2026 (coordinator for Kamay: 4-6 posted clips a day): a lane brand reads at least one
     # health-talk episode every run, even when the list and replacements filled the slots.
     if LANE:
-        _vague = {"brain", "energy", "heart", "body", "pressure", "drug", "drugs", "drink", "water", "ate", "label", "labels"}
-        _tw = set(json.load(open(os.path.join(ROOT, "my_brand", "lane.json"))).get("topic_words", [])) - _vague
+        # USED-UP EPISODES MOVE ASIDE (20 Dec 2026). A replacement, new upload or second-pass episode that
+        # no plan came from stayed at the top of every reading: the WB evening picks of 18 and 19 Dec read
+        # the same 4 episodes, found nothing new and pushed 0 clips. An episode with under 2 minutes of
+        # unused health talk now leaves the reading, so the next ones (and more health episodes) come up.
+        _spent = [v for v in ready if _hdense(v) is not None and len(_hdense(v)[0]) < 4]
+        if _spent:
+            ready = [v for v in ready if v not in _spent]
+            for v in _spent:
+                second.pop(v, None)
+            print(f"(used up - under 2 min of unused health talk, not offered: {', '.join(_spent)})")
         _scored = []
         # never an episode with a clip waiting to post, a plan not built yet, or a second chance this run
         _bs = {q.get("brand"): q.get("source", "")[:-4] for q in _allplans.values()}
@@ -328,21 +363,12 @@ if not AR:
                     or e.get("height", 0) < 1080 or e.get("status") in ("fetch_failed", "rejected")
                     or v in (globals().get("_busy") or set()) or v in _hbusy):
                 continue
-            _taken = [(float(c["in"]), float(c["out"])) for k, q in _allplans.items()
-                      if k.startswith(MINE) and q.get("source", "")[:-4] == v for c in q.get("clips", [])]
-            try:
-                open(f"/tmp/{v}.srt.enc", "wb").write(get(f"{v}.srt.enc"))
-                txt = subprocess.run(["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-pass", "env:TRANSCRIPT_KEY",
-                                      "-in", f"/tmp/{v}.srt.enc"], capture_output=True).stdout.decode("utf-8", "ignore")
-            except Exception:
+            r = _hdense(v)
+            if not r:
                 continue
-            hits = {}
-            for h, m, sec, _ms, t in re.findall(r"(\d+):(\d+):(\d+)[,.](\d+) --> [^\n]+\n(.+?)(?:\n\n|\Z)", txt, re.S):
-                k = (int(h) * 3600 + int(m) * 60 + int(sec)) // 30 * 30
-                hits[k] = hits.get(k, 0) + sum(1 for w in re.findall(r"[a-z]+", t.lower()) if w in _tw)
-            dense = sorted(k for k, n in hits.items() if n >= 3 and not any(a - 30 <= k <= b for a, b in _taken))
+            dense, _was = r
             if len(dense) >= 4:
-                _scored.append((len(dense), not _taken, v, dense))
+                _scored.append((len(dense), not _was, v, dense))
         _scored.sort(reverse=True)      # the most unused health talk first (17 Dec 2026: never-cut-first
         _scored = [(n, v, d) for n, _new, v, d in _scored]   # handed it spy episodes with 8 min of health)
         if _scored:
