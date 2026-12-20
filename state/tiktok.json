@@ -1,13 +1,23 @@
 {
- "at": "2026-12-20T01:34",
+ "at": "2026-12-20T05:37",
  "account": "wb_organics",
  "profile": {
+  "video_count": 164,
   "follower_count": 140,
   "following_count": 4,
-  "likes_count": 1602,
-  "video_count": 163
+  "likes_count": 1612
  },
  "videos": {
+  "KT_ITALPASTAR2/01_THE-SECRET-TO-PASTA-WITH-NO-BLOATING_54s.mp4": {
+   "id": "7721199336360545550",
+   "view_count": 146,
+   "like_count": 5,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7721199336360545550?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 54,
+   "posted": "2026-12-20T01:57"
+  },
   "KT_PANTRYPICKS/02_NEVER-TAKE-GINSENG-EVERY-DAY_45s.mp4": {
    "id": "7720992862137027854",
    "view_count": 6,
@@ -30,8 +40,8 @@
   },
   "KT_FILTERBEANS/01_BE-CAREFUL-WITH-AN-OLD-WATER-FILTER_126s.mp4": {
    "id": "7720885111599811854",
-   "view_count": 198,
-   "like_count": 7,
+   "view_count": 214,
+   "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720885111599811854?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +60,7 @@
   },
   "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
    "id": "7720730026815065358",
-   "view_count": 214,
+   "view_count": 221,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 1,
@@ -60,7 +70,7 @@
   },
   "KT_IMPORTCHECK/01_BE-CAREFUL-WITH-IMPORTED-ORGANIC-FOOD_53s.mp4": {
    "id": "7720637006493142286",
-   "view_count": 272,
+   "view_count": 279,
    "like_count": 22,
    "comment_count": 0,
    "share_count": 2,
@@ -70,8 +80,8 @@
   },
   "KT_COFFEECUP/01_WHY-YOUR-LATTE-ISNT-REALLY-COFFEE_80s.mp4": {
    "id": "7720513536916524301",
-   "view_count": 474,
-   "like_count": 36,
+   "view_count": 479,
+   "like_count": 37,
    "comment_count": 4,
    "share_count": 6,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720513536916524301?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -80,7 +90,7 @@
   },
   "KT_HYDRATEWATCHR2/01_HOW-TO-PICK-THE-BEST-WATER_41s.mp4": {
    "id": "7720461584941763854",
-   "view_count": 158,
+   "view_count": 179,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -90,7 +100,7 @@
   },
   "KT_KITCHENKING/02_NEVER-COOK-OLIVE-OIL-ON-HIGH-HEAT_64s.mp4": {
    "id": "7720399894443216142",
-   "view_count": 300,
+   "view_count": 302,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
@@ -100,7 +110,7 @@
   },
   "KT_HUNGERDAY/01_HOW-TO-STOP-FEELING-HUNGRY-WHILE-FASTING_76s.mp4": {
    "id": "7720353901265931534",
-   "view_count": 266,
+   "view_count": 267,
    "like_count": 19,
    "comment_count": 0,
    "share_count": 1,
@@ -120,7 +130,7 @@
   },
   "KT_FLATWALKR2/01_WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH_91s.mp4": {
    "id": "7720152708098870542",
-   "view_count": 291,
+   "view_count": 293,
    "like_count": 17,
    "comment_count": 0,
    "share_count": 1,
@@ -200,7 +210,7 @@
   },
   "KT_SALTCHECK/02_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_100s.mp4": {
    "id": "7719193498364169486",
-   "view_count": 432,
+   "view_count": 433,
    "like_count": 31,
    "comment_count": 0,
    "share_count": 5,
@@ -500,7 +510,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 166,
+   "view_count": 167,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -830,7 +840,7 @@
   },
   "KT_SLEEPFILEWO/02_THE-CHEMICALS-IN-YOUR-LAUNDRY-SOAP_56s.mp4": {
    "id": "7709335804014775566",
-   "view_count": 335,
+   "view_count": 336,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 1,
@@ -1160,9 +1170,9 @@
   },
   "KT_BODYLOAD/02_WHY-YOUR-CHOLESTEROL-NUMBER-LIES_61s.mp4": {
    "id": "7704662294655012127",
-   "view_count": 248,
+   "view_count": 250,
    "like_count": 2,
-   "comment_count": 3,
+   "comment_count": 4,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7704662294655012127?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 60,
