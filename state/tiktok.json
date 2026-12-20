@@ -1,17 +1,17 @@
 {
- "at": "2026-12-20T07:15",
+ "at": "2026-12-20T12:50",
  "account": "wb_organics",
  "profile": {
-  "likes_count": 1616,
   "video_count": 165,
   "follower_count": 140,
-  "following_count": 4
+  "following_count": 4,
+  "likes_count": 1619
  },
  "videos": {
   "KT_SLEEPROOM/02_WHY-YOU-SHOULD-LIMIT-SODA-AND-COFFEE_59s.mp4": {
    "id": "7721266451100798221",
-   "view_count": 34,
-   "like_count": 0,
+   "view_count": 36,
+   "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721266451100798221?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,8 +20,8 @@
   },
   "KT_ITALPASTAR2/01_THE-SECRET-TO-PASTA-WITH-NO-BLOATING_54s.mp4": {
    "id": "7721199336360545550",
-   "view_count": 158,
-   "like_count": 5,
+   "view_count": 170,
+   "like_count": 6,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721199336360545550?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,10 +50,10 @@
   },
   "KT_FILTERBEANS/01_BE-CAREFUL-WITH-AN-OLD-WATER-FILTER_126s.mp4": {
    "id": "7720885111599811854",
-   "view_count": 214,
+   "view_count": 217,
    "like_count": 10,
    "comment_count": 0,
-   "share_count": 0,
+   "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720885111599811854?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 126,
    "posted": "2026-12-19T05:37"
@@ -70,7 +70,7 @@
   },
   "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
    "id": "7720730026815065358",
-   "view_count": 222,
+   "view_count": 223,
    "like_count": 11,
    "comment_count": 2,
    "share_count": 1,
@@ -80,10 +80,10 @@
   },
   "KT_IMPORTCHECK/01_BE-CAREFUL-WITH-IMPORTED-ORGANIC-FOOD_53s.mp4": {
    "id": "7720637006493142286",
-   "view_count": 280,
+   "view_count": 282,
    "like_count": 22,
    "comment_count": 0,
-   "share_count": 2,
+   "share_count": 3,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720637006493142286?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 54,
    "posted": "2026-12-18T13:34"
@@ -120,7 +120,7 @@
   },
   "KT_HUNGERDAY/01_HOW-TO-STOP-FEELING-HUNGRY-WHILE-FASTING_76s.mp4": {
    "id": "7720353901265931534",
-   "view_count": 268,
+   "view_count": 269,
    "like_count": 20,
    "comment_count": 0,
    "share_count": 1,
