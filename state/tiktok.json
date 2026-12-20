@@ -1,16 +1,36 @@
 {
- "at": "2026-12-20T12:55",
+ "at": "2026-12-20T18:35",
  "account": "wb_organics",
  "profile": {
   "follower_count": 140,
   "following_count": 4,
-  "likes_count": 1619,
-  "video_count": 165
+  "likes_count": 1647,
+  "video_count": 167
  },
  "videos": {
+  "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
+   "id": "7720730026815065358",
+   "view_count": 226,
+   "like_count": 11,
+   "comment_count": 2,
+   "share_count": 1,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7720730026815065358?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 71,
+   "posted": "2026-12-18T19:36"
+  },
+  "KT_SLEEPROOMR2/01_HOW-TO-SPOT-ULTRA-PROCESSED-FOOD_45s.mp4": {
+   "id": "7721384872496942350",
+   "view_count": 261,
+   "like_count": 21,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7721384872496942350?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 45,
+   "posted": "2026-12-20T13:57"
+  },
   "KT_SLEEPROOM/02_WHY-YOU-SHOULD-LIMIT-SODA-AND-COFFEE_59s.mp4": {
    "id": "7721266451100798221",
-   "view_count": 36,
+   "view_count": 41,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -20,8 +40,8 @@
   },
   "KT_ITALPASTAR2/01_THE-SECRET-TO-PASTA-WITH-NO-BLOATING_54s.mp4": {
    "id": "7721199336360545550",
-   "view_count": 170,
-   "like_count": 6,
+   "view_count": 198,
+   "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721199336360545550?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,7 +50,7 @@
   },
   "KT_PANTRYPICKS/02_NEVER-TAKE-GINSENG-EVERY-DAY_45s.mp4": {
    "id": "7720992862137027854",
-   "view_count": 6,
+   "view_count": 7,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -40,7 +60,7 @@
   },
   "KT_SLEEPROOM/01_NEVER-GUESS-HOW-MUCH-WATER-YOU-NEED_41s.mp4": {
    "id": "7721054893968002318",
-   "view_count": 2,
+   "view_count": 4,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -50,17 +70,17 @@
   },
   "KT_FILTERBEANS/01_BE-CAREFUL-WITH-AN-OLD-WATER-FILTER_126s.mp4": {
    "id": "7720885111599811854",
-   "view_count": 217,
+   "view_count": 222,
    "like_count": 10,
    "comment_count": 0,
-   "share_count": 1,
+   "share_count": 2,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720885111599811854?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 126,
    "posted": "2026-12-19T05:37"
   },
   "KT_PILLFACTSR3/01_HOW-TO-CHECK-YOUR-VITAMIN-CAPSULE_46s.mp4": {
    "id": "7720822540536532237",
-   "view_count": 12,
+   "view_count": 13,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -68,19 +88,9 @@
    "duration": 46,
    "posted": "2026-12-19T01:35"
   },
-  "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
-   "id": "7720730026815065358",
-   "view_count": 223,
-   "like_count": 11,
-   "comment_count": 2,
-   "share_count": 1,
-   "share_url": "https://www.tiktok.com/@wb_organics/video/7720730026815065358?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
-   "duration": 71,
-   "posted": "2026-12-18T19:36"
-  },
   "KT_IMPORTCHECK/01_BE-CAREFUL-WITH-IMPORTED-ORGANIC-FOOD_53s.mp4": {
    "id": "7720637006493142286",
-   "view_count": 282,
+   "view_count": 285,
    "like_count": 22,
    "comment_count": 0,
    "share_count": 3,
@@ -90,7 +100,7 @@
   },
   "KT_COFFEECUP/01_WHY-YOUR-LATTE-ISNT-REALLY-COFFEE_80s.mp4": {
    "id": "7720513536916524301",
-   "view_count": 480,
+   "view_count": 488,
    "like_count": 38,
    "comment_count": 4,
    "share_count": 6,
@@ -120,7 +130,7 @@
   },
   "KT_HUNGERDAY/01_HOW-TO-STOP-FEELING-HUNGRY-WHILE-FASTING_76s.mp4": {
    "id": "7720353901265931534",
-   "view_count": 269,
+   "view_count": 270,
    "like_count": 20,
    "comment_count": 0,
    "share_count": 1,
@@ -260,7 +270,7 @@
   },
   "KT_FASTCODE/02_HOW-LONG-YOU-SHOULD-FAST_49s.mp4": {
    "id": "7718636117691469069",
-   "view_count": 411,
+   "view_count": 412,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 5,
@@ -520,7 +530,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 167,
+   "view_count": 168,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -530,7 +540,7 @@
   },
   "KT_CLEANROUTINE/01_THE-WATER-TRICK-FOR-YOUR-POTASSIUM_45s.mp4": {
    "id": "7714336162332167454",
-   "view_count": 90,
+   "view_count": 91,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -630,7 +640,7 @@
   },
   "KT_FOODRULESR2/01_WHAT-PORK-DOES-INSIDE-YOUR-BODY_45s.mp4": {
    "id": "7713355259933920542",
-   "view_count": 354,
+   "view_count": 356,
    "like_count": 24,
    "comment_count": 0,
    "share_count": 2,
@@ -660,7 +670,7 @@
   },
   "KT_HEARTFACTS/01_WHY-YOUR-WATER-HAS-HIDDEN-CHLORINE_42s.mp4": {
    "id": "7712935190150270238",
-   "view_count": 19,
+   "view_count": 20,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -1360,7 +1370,7 @@
   },
   "KT_CHOLESTEROLR2/01_WHAT-YOUR-CHOLESTEROL-IS-REALLY-DOING_113s.mp4": {
    "id": "7699286475640179982",
-   "view_count": 2713,
+   "view_count": 2714,
    "like_count": 83,
    "comment_count": 14,
    "share_count": 33,
