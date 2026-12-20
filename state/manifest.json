@@ -6240,14 +6240,28 @@
    "caption": "Coffee is not the only place caffeine hides. Kevin Trudeau reminds us it also comes from soda, tea and even chocolate.\n\nHis first tip for better sleep: limit caffeine through the day, all of it, so your body can calm down at night.\n\nHis second: move every day. He says if you exercise during the day, you sleep better. Strength training, biking, a jog, or short intense bursts like sprints all count.\n\nWhich one could you start today?\n\n#kevintrudeau #sleepbetter #caffeine #exercise #sleeptips",
    "hook": "This is why you should limit soda and coffee",
    "bytes": 42370807,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-20T01:09",
    "cta_keyword": "HEALTH",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/29574766212150587/",
+    "instagram": "https://www.instagram.com/reel/DhKPIpvq0dv/",
+    "youtube": "https://youtube.com/shorts/Kk6Qs8dOne8",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7721266451100798221"
+   },
+   "caption_at_post": "Coffee is not the only place caffeine hides. Kevin Trudeau reminds us it also comes from soda, tea and even chocolate.\n\nHis first tip for better sleep: limit caffeine through the day, all of it, so your body can calm down at night.\n\nHis second: move every day. He says if you exercise during the day, you sleep better. Strength training, biking, a jog, or short intense bursts like sprints all count.\n\nWhich one could you start today?\n\n#kevintrudeau #sleepbetter #caffeine #exercise #sleeptips",
+   "posted_at": "2026-12-20T01:19"
   },
   {
    "file": "KT_DRESSINGR2/01_WHY-YOU-SHOULD-READ-YOUR-DRESSING-LABEL_59s.mp4",
