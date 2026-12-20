@@ -33,6 +33,9 @@ brands, kinds, report = set(), {}, []
 # passes every gate the new file takes the old one's slot and the old entry leaves the queue.
 # If it does not pass, nothing changes. A posted clip is never touched.
 replaces = {}
+# HEALTH HOOKS WAIT FOR A PERSON (20 Dec 2026, Kamay): a plan clip carrying "compliance_review" (gh_planner.py:
+# a health word in the hook, said by the speaker) is queued HELD - done, never scheduled - and named in the report.
+review = {}
 carded = set()                                    # clips that got the free-ebook end card (endcard.py)
 built_look = {}                                   # file -> the look that built it (5 Dec 2026)
 LOOK_NOW = ((os.environ.get("KT_LOOK") or "classic") + ("+" + os.environ["KT_HEAD"] if os.environ.get("KT_HEAD") else ""))
@@ -139,6 +142,9 @@ for plan, rs in sorted(by_plan.items()):
     if not p.get("replaces"):                      # a re-build of a queued clip is not a failure to re-plan
         note_failures(plan, p, {c["slug"] for c in passed}, "\n".join(report))
     for c in passed:
+        _pc = next((x for x in p["clips"] if x.get("slug") == c["slug"]), {})
+        if _pc.get("compliance_review"):
+            review[(p["brand"], c["slug"])] = _pc["compliance_review"]
         if (p.get("replaces") or {}).get(c["slug"]):
             replaces[(p["brand"], c["slug"])] = p["replaces"][c["slug"]]
     for r in rs:
@@ -204,6 +210,13 @@ if brands:
         man["clips"].remove(old)
         report.append(f"- REPLACED `{old_file}` with `{new['file']}` in its slot {new.get('scheduled_at')}")
         print(f"  REPLACED {old_file} -> {new['file']}", flush=True)
+    for (brand, slug), why in review.items():
+        for c in man["clips"]:
+            if c["file"].startswith(brand + "/") and f"_{slug}_" in c["file"] and not c.get("posted_at") \
+                    and not c.get("posting") and not any((c.get("status") or {}).values()):
+                c["done"], c["scheduled_at"], c["held"] = True, None, "compliance review: " + why
+                report.append(f"- **HELD FOR COMPLIANCE REVIEW** `{c['file']}` - hook {c.get('hook')!r}: {why}")
+                print(f"  HELD {c['file']}: compliance review", flush=True)
     json.dump(man, open(man_p, "w"), indent=1)
     subprocess.run([sys.executable, "make_thumbs.py"], cwd=MACHINE, capture_output=True)
 # TRIAL REEL VARIANTS (1 Nov 2026, build_shard.py): upload each to the media release and list

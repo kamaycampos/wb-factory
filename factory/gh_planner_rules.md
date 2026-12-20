@@ -17,6 +17,7 @@ EDGES:
 
 HOOK = two short lines, 5-9 words in all, each line at most 20 characters, naming the health subject. It MUST start with one of these openers:
 "The secret to ...", "This is why you should ...", "All healthy people ...", "Never ...", "Stop ...", "Be careful ...", "The only 3 ...", "Do these 3 things if you want ...", "How to ...", "What is the best ...", "Do you know what ...".
+- HIS WORDS ONLY (checked in code against the transcript; a hook that breaks it is dropped): EVERY word of the hook must be a word the speaker SAYS between start_words and end_words. You may add only a / an / the / and / of / to. Never add a number, a sum, a claim, "rich", "secret", "never" or any phrase he does not say there. So choose moments where he himself says an opener like the ones below, and cut his own sentence into the two lines. If no honest hook fits, return no clip. Health-claim words (cleanse, detox, testosterone, burn fat, vitamins, supplements, heal, cure, liver...) only when the speaker says them in the clip; such a clip is held for a compliance review before it can post.
 - One concrete thing (a food, a number, a label word). No wordplay, riddle or names. It asks or names, never states harm.
 - The hook must use a subject word that Kevin says in his first ~12 words of the clip.
 - Line 1 never ends on the/your/of/to/a/every/and.
