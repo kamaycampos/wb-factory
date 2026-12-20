@@ -6352,14 +6352,28 @@
    "caption": "Kevin Trudeau's quick test for ultra-processed food: if it comes in a jar, a can or a box, it is almost always ultra-processed.\n\nHe starts with a box of crackers. Most food bars and protein shakes too. A frozen pizza you just reheat. Salad dressing, ketchup, mustard and mayonnaise.\n\nHis view: almost everything people eat now is ultra-processed, and he links the chemicals in it to the hormones in your brain and to why so many people sleep badly.\n\nWhich of these is in your kitchen right now?\n\n#kevintrudeau #ultraprocessedfood #realfood #readthelabel #sleepbetter",
    "hook": "How to spot processed food in your kitchen",
    "bytes": 32374079,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-20T08:36",
    "cta_keyword": "HEALTH",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1542541924409938/",
+    "instagram": "https://www.instagram.com/reel/DhLD0sookJ_/",
+    "youtube": "https://youtube.com/shorts/CeqWpFKTXJs",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7721384872496942350"
+   },
+   "caption_at_post": "Kevin Trudeau's quick test for ultra-processed food: if it comes in a jar, a can or a box, it is almost always ultra-processed.\n\nHe starts with a box of crackers. Most food bars and protein shakes too. A frozen pizza you just reheat. Salad dressing, ketchup, mustard and mayonnaise.\n\nHis view: almost everything people eat now is ultra-processed, and he links the chemicals in it to the hormones in your brain and to why so many people sleep badly.\n\nWhich of these is in your kitchen right now?\n\n#kevintrudeau #ultraprocessedfood #realfood #readthelabel #sleepbetter",
+   "posted_at": "2026-12-20T08:58"
   },
   {
    "file": "KT_CHOLCOUNT/01_WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES_64s.mp4",
