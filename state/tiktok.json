@@ -1,16 +1,26 @@
 {
- "at": "2026-12-20T05:37",
+ "at": "2026-12-20T07:15",
  "account": "wb_organics",
  "profile": {
-  "video_count": 164,
+  "likes_count": 1616,
+  "video_count": 165,
   "follower_count": 140,
-  "following_count": 4,
-  "likes_count": 1612
+  "following_count": 4
  },
  "videos": {
+  "KT_SLEEPROOM/02_WHY-YOU-SHOULD-LIMIT-SODA-AND-COFFEE_59s.mp4": {
+   "id": "7721266451100798221",
+   "view_count": 34,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7721266451100798221?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 58,
+   "posted": "2026-12-20T06:17"
+  },
   "KT_ITALPASTAR2/01_THE-SECRET-TO-PASTA-WITH-NO-BLOATING_54s.mp4": {
    "id": "7721199336360545550",
-   "view_count": 146,
+   "view_count": 158,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
@@ -60,9 +70,9 @@
   },
   "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
    "id": "7720730026815065358",
-   "view_count": 221,
-   "like_count": 10,
-   "comment_count": 0,
+   "view_count": 222,
+   "like_count": 11,
+   "comment_count": 2,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720730026815065358?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 71,
@@ -70,7 +80,7 @@
   },
   "KT_IMPORTCHECK/01_BE-CAREFUL-WITH-IMPORTED-ORGANIC-FOOD_53s.mp4": {
    "id": "7720637006493142286",
-   "view_count": 279,
+   "view_count": 280,
    "like_count": 22,
    "comment_count": 0,
    "share_count": 2,
@@ -80,8 +90,8 @@
   },
   "KT_COFFEECUP/01_WHY-YOUR-LATTE-ISNT-REALLY-COFFEE_80s.mp4": {
    "id": "7720513536916524301",
-   "view_count": 479,
-   "like_count": 37,
+   "view_count": 480,
+   "like_count": 38,
    "comment_count": 4,
    "share_count": 6,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720513536916524301?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -90,7 +100,7 @@
   },
   "KT_HYDRATEWATCHR2/01_HOW-TO-PICK-THE-BEST-WATER_41s.mp4": {
    "id": "7720461584941763854",
-   "view_count": 179,
+   "view_count": 180,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -110,8 +120,8 @@
   },
   "KT_HUNGERDAY/01_HOW-TO-STOP-FEELING-HUNGRY-WHILE-FASTING_76s.mp4": {
    "id": "7720353901265931534",
-   "view_count": 267,
-   "like_count": 19,
+   "view_count": 268,
+   "like_count": 20,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720353901265931534?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1020,7 +1030,7 @@
   },
   "KT_BRAINHACKS/01_THE-BREATHING-RULE-HE-NEVER-BREAKS_76s.mp4": {
    "id": "7706745870506659085",
-   "view_count": 460,
+   "view_count": 462,
    "like_count": 31,
    "comment_count": 0,
    "share_count": 5,
