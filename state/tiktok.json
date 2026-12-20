@@ -1,22 +1,22 @@
 {
- "at": "2026-12-19T21:39",
+ "at": "2026-12-20T01:34",
  "account": "wb_organics",
  "profile": {
   "follower_count": 140,
   "following_count": 4,
-  "likes_count": 1595,
-  "video_count": 162
+  "likes_count": 1602,
+  "video_count": 163
  },
  "videos": {
-  "KT_SLEEPROOM/02_NEVER-SLEEP-IN-A-HOT-BEDROOM_47s.mp4": {
-   "id": "7721095990043823390",
-   "view_count": 1,
+  "KT_PANTRYPICKS/02_NEVER-TAKE-GINSENG-EVERY-DAY_45s.mp4": {
+   "id": "7720992862137027854",
+   "view_count": 6,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
-   "share_url": "https://www.tiktok.com/@wb_organics/video/7721095990043823390?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
-   "duration": 46,
-   "posted": "2026-12-19T19:16"
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7720992862137027854?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 44,
+   "posted": "2026-12-19T12:35"
   },
   "KT_SLEEPROOM/01_NEVER-GUESS-HOW-MUCH-WATER-YOU-NEED_41s.mp4": {
    "id": "7721054893968002318",
@@ -28,20 +28,10 @@
    "duration": 40,
    "posted": "2026-12-19T16:36"
   },
-  "KT_SALTPLASTIC/01_THE-SECRET-TO-FEWER-MUSCLE-CRAMPS_45s.mp4": {
-   "id": "7720992862137027854",
-   "view_count": 6,
-   "like_count": 1,
-   "comment_count": 0,
-   "share_count": 0,
-   "share_url": "https://www.tiktok.com/@wb_organics/video/7720992862137027854?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
-   "duration": 44,
-   "posted": "2026-12-19T12:35"
-  },
   "KT_FILTERBEANS/01_BE-CAREFUL-WITH-AN-OLD-WATER-FILTER_126s.mp4": {
    "id": "7720885111599811854",
-   "view_count": 181,
-   "like_count": 5,
+   "view_count": 198,
+   "like_count": 7,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720885111599811854?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -60,7 +50,7 @@
   },
   "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
    "id": "7720730026815065358",
-   "view_count": 211,
+   "view_count": 214,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 1,
@@ -70,7 +60,7 @@
   },
   "KT_IMPORTCHECK/01_BE-CAREFUL-WITH-IMPORTED-ORGANIC-FOOD_53s.mp4": {
    "id": "7720637006493142286",
-   "view_count": 269,
+   "view_count": 272,
    "like_count": 22,
    "comment_count": 0,
    "share_count": 2,
@@ -80,7 +70,7 @@
   },
   "KT_COFFEECUP/01_WHY-YOUR-LATTE-ISNT-REALLY-COFFEE_80s.mp4": {
    "id": "7720513536916524301",
-   "view_count": 467,
+   "view_count": 474,
    "like_count": 36,
    "comment_count": 4,
    "share_count": 6,
@@ -100,7 +90,7 @@
   },
   "KT_KITCHENKING/02_NEVER-COOK-OLIVE-OIL-ON-HIGH-HEAT_64s.mp4": {
    "id": "7720399894443216142",
-   "view_count": 299,
+   "view_count": 300,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
@@ -110,10 +100,10 @@
   },
   "KT_HUNGERDAY/01_HOW-TO-STOP-FEELING-HUNGRY-WHILE-FASTING_76s.mp4": {
    "id": "7720353901265931534",
-   "view_count": 264,
+   "view_count": 266,
    "like_count": 19,
    "comment_count": 0,
-   "share_count": 0,
+   "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720353901265931534?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 75,
    "posted": "2026-12-17T19:16"
@@ -600,7 +590,7 @@
   },
   "KT_HORMONEFACTS/02_WHY-GRASS-FED-BEEF-RAISES-TESTOSTERONE_100s.mp4": {
    "id": "7713560270236372255",
-   "view_count": 273,
+   "view_count": 274,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 1,
@@ -1080,7 +1070,7 @@
   },
   "KT_SCIENCESAYS/02_THE-DYE-BANNED-EVERYWHERE-BUT-HERE_31s.mp4": {
    "id": "7706144930657324318",
-   "view_count": 306,
+   "view_count": 307,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
