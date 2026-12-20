@@ -1,0 +1,34 @@
+{
+ "source": "vyc35284ba.mp4",
+ "brand": "KT_SALT2",
+ "test": false,
+ "note": "20 Dec 2026 - 'Eat This Salt & Lose Weight | TKTS Clips' (Rumble vyc35284ba). GitHub planner (gemini-3.8-flash, gemini-3.6-flash, gemini-3-flash-preview).",
+ "clips": [
+  {
+   "slug": "THE-TRUTH-ABOUT-TABLE-SALT",
+   "in": 126.4,
+   "out": 199.04,
+   "start_words": "What type of salt should",
+   "end_words": "bleach it because they want",
+   "hook": [
+    "What is the best",
+    "salt for you"
+   ],
+   "send": "A person who buys the groceries sends this to their partner to explain why they are switching from the standard blue salt container to sea salt.",
+   "caption": "Kevin Trudeau explains the difference between refined table salt and mineral-rich salt from the earth. Most commercial salts are heavily processed, ground down, and bleached to achieve that pure white color. His view: the processing of common table salt strips away the natural minerals that your body actually needs. When choosing salt, look for options that haven't been chemically treated or bleached for appearance.\n\nDo you check the processing method on your salt label before buying?\n\n#kevintrudeau #saltfacts #refinedsalt #minerals #healthyeating #wbdaily"
+  },
+  {
+   "slug": "THE-BENEFITS-OF-SEA-SALT",
+   "in": 495.44,
+   "out": 551.28,
+   "start_words": "Hand-harvested, unrefined sea salt has",
+   "end_words": "them on the label.",
+   "hook": [
+    "What is the best",
+    "sea salt for you"
+   ],
+   "send": "Someone interested in clean eating sends this to a family member to explain why they are spending a little more on hand-harvested salt.",
+   "caption": "Kevin Trudeau breaks down why hand-harvested, unrefined sea salt is a different choice for your kitchen. Unlike refined salt, which is mostly sodium chloride, unrefined sea salt retains trace minerals that contribute to flavor. He describes the natural solar evaporation process used to collect these crystals without using high heat or bleach. His view: keeping the natural mineral profile intact makes the salt a healthy addition to your diet.\n\nHave you ever tried hand-harvested solar evaporated salt?\n\n#kevintrudeau #seasalt #traceminerals #unrefined #healthyliving #wbdaily"
+  }
+ ]
+}
