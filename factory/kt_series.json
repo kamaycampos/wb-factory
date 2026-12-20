@@ -4512,7 +4512,8 @@
      "How to spot processed",
      "food in your kitchen"
     ],
-    "caption": "Kevin Trudeau's quick test for ultra-processed food: if it comes in a jar, a can or a box, it is almost always ultra-processed.\n\nHe starts with a box of crackers. Most food bars and protein shakes too. A frozen pizza you just reheat. Salad dressing, ketchup, mustard and mayonnaise.\n\nHis view: almost everything people eat now is ultra-processed, and he links the chemicals in it to the hormones in your brain and to why so many people sleep badly.\n\nWhich of these is in your kitchen right now?\n\n#kevintrudeau #ultraprocessedfood #realfood #readthelabel #sleepbetter #healthyeating"
+    "caption": "Kevin Trudeau's quick test for ultra-processed food: if it comes in a jar, a can or a box, it is almost always ultra-processed.\n\nHe starts with a box of crackers. Most food bars and protein shakes too. A frozen pizza you just reheat. Salad dressing, ketchup, mustard and mayonnaise.\n\nHis view: almost everything people eat now is ultra-processed, and he links the chemicals in it to the hormones in your brain and to why so many people sleep badly.\n\nWhich of these is in your kitchen right now?\n\n#kevintrudeau #ultraprocessedfood #realfood #readthelabel #sleepbetter #healthyeating",
+    "locked": true
    }
   ]
  },
@@ -4540,7 +4541,8 @@
      "This is why you should",
      "stop at one drink"
     ],
-    "caption": "Kevin Trudeau's rule on a night out: one drink, with food. Not two, three or four.\n\nHis reason goes beyond one evening. Alcohol has to be processed by the liver, and he calls the liver a critical part of how your body makes hormones.\n\nSo he points at the habit many people don't count: two or three glasses of wine every night to relax. In his view that adds sugar, adds weight and throws your hormones off.\n\nHis advice: cut back on the other nights too.\n\nHow many drinks is a normal night for you?\n\n#kevintrudeau #alcohol #wine #liverhealth #hormones #healthyhabits"
+    "caption": "Kevin Trudeau's rule on a night out: one drink, with food. Not two, three or four.\n\nHis reason goes beyond one evening. Alcohol has to be processed by the liver, and he calls the liver a critical part of how your body makes hormones.\n\nSo he points at the habit many people don't count: two or three glasses of wine every night to relax. In his view that adds sugar, adds weight and throws your hormones off.\n\nHis advice: cut back on the other nights too.\n\nHow many drinks is a normal night for you?\n\n#kevintrudeau #alcohol #wine #liverhealth #hormones #healthyhabits",
+    "locked": true
    }
   ]
  },
@@ -4616,5 +4618,44 @@
     "caption": "Kevin Trudeau breaks down why hand-harvested, unrefined sea salt is a different choice for your kitchen. Unlike refined salt, which is mostly sodium chloride, unrefined sea salt retains trace minerals that contribute to flavor. He describes the natural solar evaporation process used to collect these crystals without using high heat or bleach. His view: keeping the natural mineral profile intact makes the salt a healthy addition to your diet.\n\nHave you ever tried hand-harvested solar evaporated salt?\n\n#kevintrudeau #seasalt #traceminerals #unrefined #healthyliving #wbdaily"
    }
   ]
+ },
+ "ep_v4sow6o_p2": {
+  "source": "v4sow6o.mp4",
+  "brand": "KT_SALT3",
+  "note": "20 Dec 2026 - 'The Books & Movies You Need To Become Successful | The Kevin Trudeau Show | Ep. 11' (Rumble v4sow6o). GitHub planner (gemini-3.8-flash, gemini-3.6-flash).",
+  "clips": [
+   {
+    "slug": "THE-HEALTHIEST-SALT-FOR-YOUR-BODY",
+    "in": 3854.2,
+    "out": 3926.85,
+    "hook": [
+     "What is the best",
+     "salt for you"
+    ],
+    "caption": "Kevin Trudeau's recommendation for the kitchen counter: unrefined Mexican sea salt or French Fleur de Sel.\n\nHis view: when you use raw, mineral-rich salt instead of refined table salt, it helps balance your body's pH, supports healthy circulation, and aids stomach acid production for better digestion without bloating.\n\nHave you switched your daily table salt to a raw, unrefined sea salt yet?\n\n#kevintrudeau #healthysalt #seasalt #digestiontips #readthelabel #wbdaily"
+   }
+  ]
+ },
+ "ep_v64asb7_p7": {
+  "source": "v64asb7.mp4",
+  "brand": "KT_FASTING",
+  "note": "20 Dec 2026 - 'The Miracle Of Juice Fasting | Ep. 78' (Rumble v64asb7). GitHub planner (gemini-3.8-flash, gemini-3.6-flash, gemini-3-flash-preview, gemini-3.5-flash-lite).",
+  "clips": [
+   {
+    "slug": "THE-FASTING-BENEFIT-START-DAY",
+    "in": 852.66,
+    "out": 910.06,
+    "hook": [
+     "The secret to fasting days"
+    ],
+    "caption": "Kevin Trudeau discusses the timeline of a multi-day fast. He notes that the first few days involve your body adjusting to आयोग the shift, but around the third or fourth day, the benefits really begin to kick in.\n\nHis view: giving your body time to rest and reset can be a powerful tool for overall wellness and vitality.\n\nHave you ever tried taking a few days to reset your routine?\n\n#kevintrudeau #fastingbenefits #healthreset #wellnesshabits #wbdaily #healthtruth"
+   }
+  ]
+ },
+ "ep_vy73c3197e_p3": {
+  "source": "vy73c3197e.mp4",
+  "brand": "KT_WATER",
+  "note": "20 Dec 2026 - 'How Does Drinking Different Types of Water Affect Your Mind | TKTS Clips' (Rumble vy73c3197e). GitHub planner (gemini-3.8-flash, gemini-3.6-flash).",
+  "clips": []
  }
 }

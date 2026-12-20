@@ -4948,6 +4948,24 @@
     "How to eat",
     "any food you want"
    ]
+  },
+  "ep_vy73c3197e_p3/HOW-TO-HYDRATE-YOUR-BODY-FOR-PAIN-RELIEF": {
+   "plan": "ep_vy73c3197e_p3",
+   "source": "vy73c3197e.mp4",
+   "brand": "KT_WATER",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_HOW-TO-HYDRATE-YOUR-BODY-FOR-PAIN-RELIEF_60s.mp4` - sentence starts with no stop: \"your That\""
+   ],
+   "slug": "HOW-TO-HYDRATE-YOUR-BODY-FOR-PAIN-RELIEF",
+   "in": 426.14,
+   "out": 494.6,
+   "start_words": "The hack is drink water.",
+   "end_words": "and overtaxing the kidneys.",
+   "hook": [
+    "This is why you",
+    "should drink water"
+   ]
   }
  },
  "attempts": {
