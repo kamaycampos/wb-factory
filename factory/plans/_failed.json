@@ -4930,6 +4930,24 @@
     "What is the best",
     "salt for you"
    ]
+  },
+  "ep_v4oml32_p2/THE-SHAOLIN-MONK-DIET-SECRET": {
+   "plan": "ep_v4oml32_p2",
+   "source": "v4oml32.mp4",
+   "brand": "KT_DIET2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-SHAOLIN-MONK-DIET-SECRET_40s.mp4: ends off the planned words: plan ends 'if you have less.', clip ends 'go maybe it better if you'"
+   ],
+   "slug": "THE-SHAOLIN-MONK-DIET-SECRET",
+   "in": 4977.68,
+   "out": 5023.84,
+   "start_words": "I eat steak and I",
+   "end_words": "if you have less.",
+   "hook": [
+    "How to eat",
+    "any food you want"
+   ]
   }
  },
  "attempts": {
@@ -4999,6 +5017,6 @@
   "ep_v4oml32_r2": 2,
   "ep_v5e9fal_p2": 2,
   "ep_v64asb7_p6": 2,
-  "ep_v4oml32_p2": 1
+  "ep_v4oml32_p2": 2
  }
 }
