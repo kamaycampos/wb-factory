@@ -4877,6 +4877,59 @@
     "The secret to your vitamin E",
     "1960s researchers found"
    ]
+  },
+  "ep_vy9fd1f1e8_p2/HOW-TO-MAKE-REAL-PEANUT-BUTTER": {
+   "plan": "ep_vy9fd1f1e8_p2",
+   "source": "vy9fd1f1e8.mp4",
+   "brand": "KT_TESTOSTERONE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_HOW-TO-MAKE-REAL-PEANUT-BUTTER_49s.mp4` - opens mid-sentence on \"thing.\""
+   ],
+   "slug": "HOW-TO-MAKE-REAL-PEANUT-BUTTER",
+   "in": 914.4,
+   "out": 970.96,
+   "start_words": "You want peanut butter? I throw",
+   "end_words": "mashed potatoes and gravy?",
+   "hook": [
+    "How to make your own",
+    "clean peanut butter"
+   ]
+  },
+  "ep_vy9fd1f1e8_p2/WHAT-IS-THE-BEST-FAT-FOR-HIGH-HEAT": {
+   "plan": "ep_vy9fd1f1e8_p2",
+   "source": "vy9fd1f1e8.mp4",
+   "brand": "KT_TESTOSTERONE",
+   "tries": 1,
+   "why": [
+    "FAIL 02_WHAT-IS-THE-BEST-FAT-FOR-HIGH-HEAT_49s.mp4: [FAIL] 02_WHAT-IS-THE-BEST-FAT-FOR-HIGH-HEAT_49s.mp4          17 captions vs the sound  median +0.00s  worst-10% 0.58s  | words captioned 99%"
+   ],
+   "slug": "WHAT-IS-THE-BEST-FAT-FOR-HIGH-HEAT",
+   "in": 1339.76,
+   "out": 1393.36,
+   "start_words": "Butter will burn, so you can",
+   "end_words": "probably not so good.",
+   "hook": [
+    "Stop burning your butter"
+   ]
+  },
+  "ep_vyc35284ba_p3/THE-TRUTH-ABOUT-TABLE-SALT": {
+   "plan": "ep_vyc35284ba_p3",
+   "source": "vyc35284ba.mp4",
+   "brand": "KT_SALT2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-TRUTH-ABOUT-TABLE-SALT_69s.mp4: ends off the planned words: plan ends 'bleach it because they want', clip ends 'what they do they bleach it'"
+   ],
+   "slug": "THE-TRUTH-ABOUT-TABLE-SALT",
+   "in": 126.4,
+   "out": 199.04,
+   "start_words": "What type of salt should",
+   "end_words": "bleach it because they want",
+   "hook": [
+    "What is the best",
+    "salt for you"
+   ]
   }
  },
  "attempts": {
@@ -4945,6 +4998,7 @@
   "ep_vyc35284ba_r3": 2,
   "ep_v4oml32_r2": 2,
   "ep_v5e9fal_p2": 2,
-  "ep_v64asb7_p6": 2
+  "ep_v64asb7_p6": 2,
+  "ep_v4oml32_p2": 1
  }
 }
