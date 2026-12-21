@@ -6501,14 +6501,28 @@
    "caption": "French fries used to be cooked in beef fat, not the oils most kitchens use today.\n\nKevin Trudeau's view: those older fats, from 100% grass-fed cows or duck, have a high flashpoint, so you can turn up the heat.\n\nFries, chicken, okra, any frying or sauteing, he cooks in one of those fats.\n\nHis words: it tastes fantastic and it is healthy for you.\n\nWhat do you cook with at home right now?\n\n#kevintrudeau #cookingoil #beeftallow #realfood #healthycooking",
    "hook": "If you want to fry, cook in beef fat",
    "bytes": 24613062,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-21T08:08",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2333119940562506/",
+    "instagram": "https://www.instagram.com/reel/DhNkJbDzxsf/",
+    "youtube": "https://youtube.com/shorts/oKKqGon7fN8",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7721745987504491789"
+   },
+   "caption_at_post": "French fries used to be cooked in beef fat, not the oils most kitchens use today.\n\nKevin Trudeau's view: those older fats, from 100% grass-fed cows or duck, have a high flashpoint, so you can turn up the heat.\n\nFries, chicken, okra, any frying or sauteing, he cooks in one of those fats.\n\nHis words: it tastes fantastic and it is healthy for you.\n\nWhat do you cook with at home right now?\n\n#kevintrudeau #cookingoil #beeftallow #realfood #healthycooking",
+   "posted_at": "2026-12-21T08:19"
   }
  ]
 }
