@@ -5002,6 +5002,60 @@
     "You need deep sleep",
     "to lose weight"
    ]
+  },
+  "ep_v5sykye_p5/IF-YOU-WAKE-UP-GROGGY": {
+   "plan": "ep_v5sykye_p5",
+   "source": "v5sykye.mp4",
+   "brand": "KT_SLEEPDARK",
+   "tries": 1,
+   "why": [
+    "FAIL 01_IF-YOU-WAKE-UP-GROGGY_117s.mp4: [FAIL] 01_IF-YOU-WAKE-UP-GROGGY_117s.mp4                      39 captions vs the sound  median +0.00s  worst-10% 1.02s  | words captioned 105%"
+   ],
+   "slug": "IF-YOU-WAKE-UP-GROGGY",
+   "in": 1846.8,
+   "out": 1966.48,
+   "start_words": "Next, when you wake up",
+   "end_words": "we never had that issue",
+   "hook": [
+    "If you wake up groggy",
+    "you didn't sleep good"
+   ]
+  },
+  "ep_v5sykye_p5/IF-YOU-WANT-GOOD-SLEEP-GO-PITCH-DARK": {
+   "plan": "ep_v5sykye_p5",
+   "source": "v5sykye.mp4",
+   "brand": "KT_SLEEPDARK",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_IF-YOU-WANT-GOOD-SLEEP-GO-PITCH-DARK_72s.mp4` - phrase scrambled around \"It's I think it's\""
+   ],
+   "slug": "IF-YOU-WANT-GOOD-SLEEP-GO-PITCH-DARK",
+   "in": 2807.04,
+   "out": 2884.8,
+   "start_words": "If you want a good",
+   "end_words": "always have them with me",
+   "hook": [
+    "If you want good sleep",
+    "have pitch dark blackness"
+   ]
+  },
+  "ep_v5sykye_p5/YOU-NEED-CALCIUM-AND-MAGNESIUM": {
+   "plan": "ep_v5sykye_p5",
+   "source": "v5sykye.mp4",
+   "brand": "KT_SLEEPDARK",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-NEED-CALCIUM-AND-MAGNESIUM_42s.mp4: [FAIL] 01_YOU-NEED-CALCIUM-AND-MAGNESIUM_42s.mp4              8 captions vs the sound  median -0.00s  worst-10% 0.84s  | words captioned 98%"
+   ],
+   "slug": "YOU-NEED-CALCIUM-AND-MAGNESIUM",
+   "in": 2981.36,
+   "out": 3032.08,
+   "start_words": "Next is calcium and magnesium",
+   "end_words": "Definitely promote great sleep",
+   "hook": [
+    "You need magnesium",
+    "to promote great sleep"
+   ]
   }
  },
  "attempts": {
