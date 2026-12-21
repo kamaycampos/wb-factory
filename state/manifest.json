@@ -6533,8 +6533,11 @@
    "status": {},
    "media_tag": "media",
    "look": "cinema+health",
-   "scheduled_at": null,
-   "compliance_cleared": "21 Dec 2026, Kamay: \"Post both\" (compliance review: Kevin recommends melatonin and deer antle)"
+   "scheduled_at": "2026-12-21T21:10",
+   "compliance_cleared": "21 Dec 2026, Kamay: \"Post both\" (compliance review: Kevin recommends melatonin and deer antle)",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SOILFOOD/01_THE-ONLY-INGREDIENT-SHOULD-BE-FOOD_70s.mp4",
@@ -6545,8 +6548,11 @@
    "status": {},
    "media_tag": "media",
    "look": "cinema+health",
-   "scheduled_at": null,
-   "compliance_cleared": "21 Dec 2026, Kamay: \"Post both\" (compliance review: Supplement talk: Kevin says pesticide-spr)"
+   "scheduled_at": "2026-12-21T23:59",
+   "compliance_cleared": "21 Dec 2026, Kamay: \"Post both\" (compliance review: Supplement talk: Kevin says pesticide-spr)",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
