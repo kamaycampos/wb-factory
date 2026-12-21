@@ -4966,6 +4966,24 @@
     "This is why you",
     "should drink water"
    ]
+  },
+  "ep_v5zv1nk_p3/HOW-TO-LOSE-FAT-NOT-MUSCLE": {
+   "plan": "ep_v5zv1nk_p3",
+   "source": "v5zv1nk.mp4",
+   "brand": "KT_THE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_HOW-TO-LOSE-FAT-NOT-MUSCLE_51s.mp4` - opens mid-sentence on \"how to lose\""
+   ],
+   "slug": "HOW-TO-LOSE-FAT-NOT-MUSCLE",
+   "in": 130.0,
+   "out": 184.48,
+   "start_words": "how to lose 30 pounds",
+   "end_words": "Creskin, just passed away.",
+   "hook": [
+    "How to lose",
+    "fat not muscle"
+   ]
   }
  },
  "attempts": {

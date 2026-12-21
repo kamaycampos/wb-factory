@@ -4495,7 +4495,8 @@
      "This is why you should",
      "read your dressing label"
     ],
-    "caption": "Organic does not tell you which oil is inside.\n\nKevin Trudeau lines up 100% organic Italian salad dressings and reads each label. The first says organic canola oil. The next, organic avocado oil. Then organic sunflower oil. Then organic soybean oil.\n\nHis point: Italians do not dress a salad with any of those. They use extra virgin olive oil. So why is there no olive oil in the Italian dressing?\n\nNext time, read the oil line before the word organic.\n\nWhat oil is in your dressing?\n\n#kevintrudeau #saladdressing #oliveoil #readthelabel #organicfood #healthyeating"
+    "caption": "Organic does not tell you which oil is inside.\n\nKevin Trudeau lines up 100% organic Italian salad dressings and reads each label. The first says organic canola oil. The next, organic avocado oil. Then organic sunflower oil. Then organic soybean oil.\n\nHis point: Italians do not dress a salad with any of those. They use extra virgin olive oil. So why is there no olive oil in the Italian dressing?\n\nNext time, read the oil line before the word organic.\n\nWhat oil is in your dressing?\n\n#kevintrudeau #saladdressing #oliveoil #readthelabel #organicfood #healthyeating",
+    "locked": true
    }
   ]
  },
@@ -4559,7 +4560,8 @@
      "The secret to great soup",
      "is your ingredient ratio"
     ],
-    "caption": "Picture the perfect soup: filtered water, rice, escarole, egg, organic chicken bones, carrots, onions, celery, tomatoes.\n\nNow Kevin Trudeau changes one thing. Half a cup of water, 45 chicken bones, one sliver of celery, 50 bay leaves. The same beautiful ingredients, and the soup is horrible.\n\nHis point: food works the same way. Baking is chemistry, and so is your body. The nutrients in real food come in proportion to one another, and in his view that ratio is the part a lab can't copy.\n\nHave you ever ruined a recipe with one wrong amount?\n\n#kevintrudeau #wholefood #nutrition #nutrients #realfood #healthyeating"
+    "caption": "Picture the perfect soup: filtered water, rice, escarole, egg, organic chicken bones, carrots, onions, celery, tomatoes.\n\nNow Kevin Trudeau changes one thing. Half a cup of water, 45 chicken bones, one sliver of celery, 50 bay leaves. The same beautiful ingredients, and the soup is horrible.\n\nHis point: food works the same way. Baking is chemistry, and so is your body. The nutrients in real food come in proportion to one another, and in his view that ratio is the part a lab can't copy.\n\nHave you ever ruined a recipe with one wrong amount?\n\n#kevintrudeau #wholefood #nutrition #nutrients #realfood #healthyeating",
+    "locked": true
    }
   ]
  },
@@ -4576,7 +4578,8 @@
      "Never judge your arteries",
      "by cholesterol alone"
     ],
-    "caption": "Some people have cholesterol counts of 600 or 700 and their arteries are wide open. Some have very low counts and their arteries are fully blocked.\n\nKevin Trudeau asks the question most people never hear: if the number decided everything, how can both be true?\n\nHis answer: LDL can attach to an artery wall, yes. But in his view the amount in the blood is not what decides it. Something else makes it stick in one person and not in another.\n\nHad you ever heard that the count alone isn't the whole story?\n\n#kevintrudeau #cholesterol #arteries #ldl #hearthealth #healthfacts"
+    "caption": "Some people have cholesterol counts of 600 or 700 and their arteries are wide open. Some have very low counts and their arteries are fully blocked.\n\nKevin Trudeau asks the question most people never hear: if the number decided everything, how can both be true?\n\nHis answer: LDL can attach to an artery wall, yes. But in his view the amount in the blood is not what decides it. Something else makes it stick in one person and not in another.\n\nHad you ever heard that the count alone isn't the whole story?\n\n#kevintrudeau #cholesterol #arteries #ldl #hearthealth #healthfacts",
+    "locked": true
    }
   ]
  },
@@ -4656,6 +4659,12 @@
   "source": "vy73c3197e.mp4",
   "brand": "KT_WATER",
   "note": "20 Dec 2026 - 'How Does Drinking Different Types of Water Affect Your Mind | TKTS Clips' (Rumble vy73c3197e). GitHub planner (gemini-3.8-flash, gemini-3.6-flash).",
+  "clips": []
+ },
+ "ep_v5zv1nk_p3": {
+  "source": "v5zv1nk.mp4",
+  "brand": "KT_THE",
+  "note": "21 Dec 2026 - 'The Weight Loss Cure ‘They’ Don’t Want You To Know About | Ep. 74' (Rumble v5zv1nk). GitHub planner (gemini-3.7-flash, gemini-3.6-flash, gemini-3-flash-preview).",
   "clips": []
  }
 }
