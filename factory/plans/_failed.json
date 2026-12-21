@@ -5056,6 +5056,60 @@
     "You need magnesium",
     "to promote great sleep"
    ]
+  },
+  "ep_v5zv1nk_p4/HOW-TO-RESET-YOUR-METABOLISM": {
+   "plan": "ep_v5zv1nk_p4",
+   "source": "v5zv1nk.mp4",
+   "brand": "KT_WEIGHT",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-RESET-YOUR-METABOLISM_66s.mp4: ends off the planned words: plan ends 'So I did it.', clip ends 'it amazing he goes it reset'"
+   ],
+   "slug": "HOW-TO-RESET-YOUR-METABOLISM",
+   "in": 2136.32,
+   "out": 2207.4,
+   "start_words": "The other thing it does",
+   "end_words": "So I did it.",
+   "hook": [
+    "How to reset",
+    "your body weight"
+   ]
+  },
+  "ep_vy9fd1f1e8_p3/THE-BEST-CHEESE-FROM-EUROPE": {
+   "plan": "ep_vy9fd1f1e8_p3",
+   "source": "vy9fd1f1e8.mp4",
+   "brand": "KT_WHY",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THE-BEST-CHEESE-FROM-EUROPE_53s.mp4: ends off the planned words: plan ends 'to have easier periods.', clip ends 'which means you going to hav'"
+   ],
+   "slug": "THE-BEST-CHEESE-FROM-EUROPE",
+   "in": 1081.04,
+   "out": 1135.44,
+   "start_words": "If you're going to eat cheese",
+   "end_words": "to have easier periods.",
+   "hook": [
+    "What is the best",
+    "cheese for you"
+   ]
+  },
+  "ep_vy9fd1f1e8_p3/WHY-YOU-NEED-A-WATER-FILTER": {
+   "plan": "ep_vy9fd1f1e8_p3",
+   "source": "vy9fd1f1e8.mp4",
+   "brand": "KT_WHY",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_WHY-YOU-NEED-A-WATER-FILTER_59s.mp4` - opens mid-sentence on \"supplies around the\""
+   ],
+   "slug": "WHY-YOU-NEED-A-WATER-FILTER",
+   "in": 356.0,
+   "out": 424.48,
+   "start_words": "water supplies around the U.S.",
+   "end_words": "the world it varies.",
+   "hook": [
+    "This is why you need",
+    "a water filter"
+   ]
   }
  },
  "attempts": {
@@ -5126,6 +5180,6 @@
   "ep_v5e9fal_p2": 2,
   "ep_v64asb7_p6": 2,
   "ep_v4oml32_p2": 2,
-  "ep_v5zv1nk_p4": 1
+  "ep_v5zv1nk_p4": 2
  }
 }
