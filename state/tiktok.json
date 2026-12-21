@@ -1,17 +1,17 @@
 {
- "at": "2026-12-21T06:16",
+ "at": "2026-12-21T11:36",
  "account": "wb_organics",
  "profile": {
-  "video_count": 170,
   "follower_count": 140,
   "following_count": 4,
-  "likes_count": 1673
+  "likes_count": 1683,
+  "video_count": 170
  },
  "videos": {
   "KT_FOODRATIO/02_WHY-GREAT-INGREDIENTS-MAKE-BAD-SOUP_137s.mp4": {
    "id": "7721576298144877837",
-   "view_count": 142,
-   "like_count": 4,
+   "view_count": 169,
+   "like_count": 5,
    "comment_count": 1,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721576298144877837?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,8 +20,8 @@
   },
   "KT_CHOLCOUNT/01_WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES_64s.mp4": {
    "id": "7721519009379683598",
-   "view_count": 240,
-   "like_count": 12,
+   "view_count": 281,
+   "like_count": 14,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721519009379683598?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,8 +30,8 @@
   },
   "KT_DRESSINGR2/01_WHY-YOU-SHOULD-READ-YOUR-DRESSING-LABEL_59s.mp4": {
    "id": "7721474474393996557",
-   "view_count": 126,
-   "like_count": 2,
+   "view_count": 137,
+   "like_count": 5,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721474474393996557?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,8 +40,8 @@
   },
   "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
    "id": "7720730026815065358",
-   "view_count": 236,
-   "like_count": 12,
+   "view_count": 238,
+   "like_count": 13,
    "comment_count": 4,
    "share_count": 3,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720730026815065358?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +50,7 @@
   },
   "KT_SLEEPROOMR2/01_HOW-TO-SPOT-ULTRA-PROCESSED-FOOD_45s.mp4": {
    "id": "7721384872496942350",
-   "view_count": 276,
+   "view_count": 280,
    "like_count": 21,
    "comment_count": 0,
    "share_count": 0,
@@ -130,7 +130,7 @@
   },
   "KT_COFFEECUP/01_WHY-YOUR-LATTE-ISNT-REALLY-COFFEE_80s.mp4": {
    "id": "7720513536916524301",
-   "view_count": 505,
+   "view_count": 506,
    "like_count": 40,
    "comment_count": 4,
    "share_count": 7,
@@ -280,7 +280,7 @@
   },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 520,
+   "view_count": 521,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 5,
@@ -370,7 +370,7 @@
   },
   "KT_MILKSECRET/02_WHY-MILK-GOT-A-SHELF-LIFE_139s.mp4": {
    "id": "7716366290532732173",
-   "view_count": 315,
+   "view_count": 316,
    "like_count": 16,
    "comment_count": 0,
    "share_count": 6,
@@ -1330,7 +1330,7 @@
   },
   "KT_ARTERYCARE/01_HOW-TO-READ-YOUR-MILK-LABEL_163s.mp4": {
    "id": "7702880551497223454",
-   "view_count": 287,
+   "view_count": 288,
    "like_count": 12,
    "comment_count": 0,
    "share_count": 0,
