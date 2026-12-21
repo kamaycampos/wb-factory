@@ -1,17 +1,27 @@
 {
- "at": "2026-12-21T00:15",
+ "at": "2026-12-21T05:56",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 140,
   "following_count": 4,
-  "likes_count": 1651,
-  "video_count": 169
+  "likes_count": 1670,
+  "video_count": 170,
+  "follower_count": 140
  },
  "videos": {
+  "KT_FOODRATIO/02_WHY-GREAT-INGREDIENTS-MAKE-BAD-SOUP_137s.mp4": {
+   "id": "7721576298144877837",
+   "view_count": 139,
+   "like_count": 3,
+   "comment_count": 1,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7721576298144877837?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 137,
+   "posted": "2026-12-21T02:19"
+  },
   "KT_CHOLCOUNT/01_WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES_64s.mp4": {
    "id": "7721519009379683598",
-   "view_count": 1,
-   "like_count": 0,
+   "view_count": 226,
+   "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721519009379683598?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,8 +30,8 @@
   },
   "KT_DRESSINGR2/01_WHY-YOU-SHOULD-READ-YOUR-DRESSING-LABEL_59s.mp4": {
    "id": "7721474474393996557",
-   "view_count": 98,
-   "like_count": 0,
+   "view_count": 126,
+   "like_count": 2,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721474474393996557?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,7 +40,7 @@
   },
   "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
    "id": "7720730026815065358",
-   "view_count": 231,
+   "view_count": 236,
    "like_count": 12,
    "comment_count": 4,
    "share_count": 3,
@@ -40,7 +50,7 @@
   },
   "KT_SLEEPROOMR2/01_HOW-TO-SPOT-ULTRA-PROCESSED-FOOD_45s.mp4": {
    "id": "7721384872496942350",
-   "view_count": 275,
+   "view_count": 276,
    "like_count": 21,
    "comment_count": 0,
    "share_count": 0,
@@ -60,8 +70,8 @@
   },
   "KT_ITALPASTAR2/01_THE-SECRET-TO-PASTA-WITH-NO-BLOATING_54s.mp4": {
    "id": "7721199336360545550",
-   "view_count": 206,
-   "like_count": 12,
+   "view_count": 213,
+   "like_count": 14,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721199336360545550?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -80,7 +90,7 @@
   },
   "KT_SLEEPROOM/01_NEVER-GUESS-HOW-MUCH-WATER-YOU-NEED_41s.mp4": {
    "id": "7721054893968002318",
-   "view_count": 4,
+   "view_count": 6,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -120,10 +130,10 @@
   },
   "KT_COFFEECUP/01_WHY-YOUR-LATTE-ISNT-REALLY-COFFEE_80s.mp4": {
    "id": "7720513536916524301",
-   "view_count": 493,
-   "like_count": 39,
+   "view_count": 504,
+   "like_count": 40,
    "comment_count": 4,
-   "share_count": 6,
+   "share_count": 7,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720513536916524301?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 79,
    "posted": "2026-12-18T05:35"
@@ -200,7 +210,7 @@
   },
   "KT_GARLIC/01_WHY-YOUR-GARLIC-HAS-NO-TASTE_68s.mp4": {
    "id": "7719997596403535117",
-   "view_count": 300,
+   "view_count": 301,
    "like_count": 14,
    "comment_count": 2,
    "share_count": 0,
@@ -640,7 +650,7 @@
   },
   "KT_HORMONEFACTS/02_WHY-GRASS-FED-BEEF-RAISES-TESTOSTERONE_100s.mp4": {
    "id": "7713560270236372255",
-   "view_count": 274,
+   "view_count": 275,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 1,
@@ -950,7 +960,7 @@
   },
   "KT_QUIETRULES/02_THE-ONE-HABIT-TO-ADD-FIRST_75s.mp4": {
    "id": "7708397962895871262",
-   "view_count": 432,
+   "view_count": 433,
    "like_count": 32,
    "comment_count": 2,
    "share_count": 2,
@@ -1210,7 +1220,7 @@
   },
   "KT_BODYLOAD/02_WHY-YOUR-CHOLESTEROL-NUMBER-LIES_61s.mp4": {
    "id": "7704662294655012127",
-   "view_count": 250,
+   "view_count": 251,
    "like_count": 2,
    "comment_count": 5,
    "share_count": 0,
