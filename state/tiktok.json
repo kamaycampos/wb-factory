@@ -1,16 +1,26 @@
 {
- "at": "2026-12-20T21:54",
+ "at": "2026-12-21T00:15",
  "account": "wb_organics",
  "profile": {
   "follower_count": 140,
   "following_count": 4,
-  "likes_count": 1650,
-  "video_count": 168
+  "likes_count": 1651,
+  "video_count": 169
  },
  "videos": {
+  "KT_CHOLCOUNT/01_WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES_64s.mp4": {
+   "id": "7721519009379683598",
+   "view_count": 1,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7721519009379683598?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 63,
+   "posted": "2026-12-20T22:37"
+  },
   "KT_DRESSINGR2/01_WHY-YOU-SHOULD-READ-YOUR-DRESSING-LABEL_59s.mp4": {
    "id": "7721474474393996557",
-   "view_count": 92,
+   "view_count": 98,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 1,
@@ -20,17 +30,17 @@
   },
   "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
    "id": "7720730026815065358",
-   "view_count": 228,
-   "like_count": 11,
+   "view_count": 231,
+   "like_count": 12,
    "comment_count": 4,
-   "share_count": 1,
+   "share_count": 3,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720730026815065358?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 71,
    "posted": "2026-12-18T19:36"
   },
   "KT_SLEEPROOMR2/01_HOW-TO-SPOT-ULTRA-PROCESSED-FOOD_45s.mp4": {
    "id": "7721384872496942350",
-   "view_count": 273,
+   "view_count": 275,
    "like_count": 21,
    "comment_count": 0,
    "share_count": 0,
@@ -50,7 +60,7 @@
   },
   "KT_ITALPASTAR2/01_THE-SECRET-TO-PASTA-WITH-NO-BLOATING_54s.mp4": {
    "id": "7721199336360545550",
-   "view_count": 203,
+   "view_count": 206,
    "like_count": 12,
    "comment_count": 0,
    "share_count": 0,
@@ -80,7 +90,7 @@
   },
   "KT_FILTERBEANS/01_BE-CAREFUL-WITH-AN-OLD-WATER-FILTER_126s.mp4": {
    "id": "7720885111599811854",
-   "view_count": 224,
+   "view_count": 226,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 2,
@@ -110,7 +120,7 @@
   },
   "KT_COFFEECUP/01_WHY-YOUR-LATTE-ISNT-REALLY-COFFEE_80s.mp4": {
    "id": "7720513536916524301",
-   "view_count": 490,
+   "view_count": 493,
    "like_count": 39,
    "comment_count": 4,
    "share_count": 6,
@@ -130,7 +140,7 @@
   },
   "KT_KITCHENKING/02_NEVER-COOK-OLIVE-OIL-ON-HIGH-HEAT_64s.mp4": {
    "id": "7720399894443216142",
-   "view_count": 302,
+   "view_count": 303,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
@@ -190,7 +200,7 @@
   },
   "KT_GARLIC/01_WHY-YOUR-GARLIC-HAS-NO-TASTE_68s.mp4": {
    "id": "7719997596403535117",
-   "view_count": 299,
+   "view_count": 300,
    "like_count": 14,
    "comment_count": 2,
    "share_count": 0,
