@@ -4984,6 +4984,24 @@
     "How to lose",
     "fat not muscle"
    ]
+  },
+  "ep_v5sykye_p4/IF-YOU-WANT-TO-LOSE-WEIGHT-GET-DEEP-SLEEP": {
+   "plan": "ep_v5sykye_p4",
+   "source": "v5sykye.mp4",
+   "brand": "KT_DEEPSLEEP",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_IF-YOU-WANT-TO-LOSE-WEIGHT-GET-DEEP-SLEEP_43s.mp4` - word repeated after one: \"deep sleep deep\""
+   ],
+   "slug": "IF-YOU-WANT-TO-LOSE-WEIGHT-GET-DEEP-SLEEP",
+   "in": 1554.5,
+   "out": 1599.52,
+   "start_words": "If you want your wrinkles",
+   "end_words": "this myriad of challenges",
+   "hook": [
+    "You need deep sleep",
+    "to lose weight"
+   ]
   }
  },
  "attempts": {
