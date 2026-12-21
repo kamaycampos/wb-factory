@@ -1,17 +1,27 @@
 {
- "at": "2026-12-21T11:36",
+ "at": "2026-12-21T16:09",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 140,
+  "follower_count": 141,
   "following_count": 4,
-  "likes_count": 1683,
-  "video_count": 170
+  "likes_count": 1694,
+  "video_count": 171
  },
  "videos": {
+  "KT_FRYFAT/01_WHAT-FRENCH-FRIES-USED-TO-BE-COOKED-IN_51s.mp4": {
+   "id": "7721745987504491789",
+   "view_count": 128,
+   "like_count": 4,
+   "comment_count": 1,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7721745987504491789?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 51,
+   "posted": "2026-12-21T13:18"
+  },
   "KT_FOODRATIO/02_WHY-GREAT-INGREDIENTS-MAKE-BAD-SOUP_137s.mp4": {
    "id": "7721576298144877837",
-   "view_count": 169,
-   "like_count": 5,
+   "view_count": 190,
+   "like_count": 7,
    "comment_count": 1,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721576298144877837?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,8 +30,8 @@
   },
   "KT_CHOLCOUNT/01_WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES_64s.mp4": {
    "id": "7721519009379683598",
-   "view_count": 281,
-   "like_count": 14,
+   "view_count": 298,
+   "like_count": 15,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721519009379683598?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,8 +40,8 @@
   },
   "KT_DRESSINGR2/01_WHY-YOU-SHOULD-READ-YOUR-DRESSING-LABEL_59s.mp4": {
    "id": "7721474474393996557",
-   "view_count": 137,
-   "like_count": 5,
+   "view_count": 146,
+   "like_count": 6,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721474474393996557?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,17 +50,17 @@
   },
   "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
    "id": "7720730026815065358",
-   "view_count": 238,
+   "view_count": 243,
    "like_count": 13,
    "comment_count": 4,
-   "share_count": 3,
+   "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720730026815065358?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 71,
    "posted": "2026-12-18T19:36"
   },
   "KT_SLEEPROOMR2/01_HOW-TO-SPOT-ULTRA-PROCESSED-FOOD_45s.mp4": {
    "id": "7721384872496942350",
-   "view_count": 280,
+   "view_count": 281,
    "like_count": 21,
    "comment_count": 0,
    "share_count": 0,
@@ -60,7 +70,7 @@
   },
   "KT_SLEEPROOM/02_WHY-YOU-SHOULD-LIMIT-SODA-AND-COFFEE_59s.mp4": {
    "id": "7721266451100798221",
-   "view_count": 44,
+   "view_count": 45,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -70,7 +80,7 @@
   },
   "KT_ITALPASTAR2/01_THE-SECRET-TO-PASTA-WITH-NO-BLOATING_54s.mp4": {
    "id": "7721199336360545550",
-   "view_count": 213,
+   "view_count": 217,
    "like_count": 14,
    "comment_count": 0,
    "share_count": 0,
@@ -1220,7 +1230,7 @@
   },
   "KT_BODYLOAD/02_WHY-YOUR-CHOLESTEROL-NUMBER-LIES_61s.mp4": {
    "id": "7704662294655012127",
-   "view_count": 251,
+   "view_count": 252,
    "like_count": 2,
    "comment_count": 5,
    "share_count": 0,
