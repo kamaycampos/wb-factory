@@ -1,27 +1,27 @@
 {
- "at": "2026-12-21T17:16",
+ "at": "2026-12-21T22:56",
  "account": "wb_organics",
  "profile": {
-  "likes_count": 1697,
-  "video_count": 171,
-  "follower_count": 142,
-  "following_count": 4
+  "follower_count": 143,
+  "following_count": 4,
+  "likes_count": 1711,
+  "video_count": 171
  },
  "videos": {
   "KT_FRYFAT/01_WHAT-FRENCH-FRIES-USED-TO-BE-COOKED-IN_51s.mp4": {
    "id": "7721745987504491789",
-   "view_count": 149,
-   "like_count": 7,
+   "view_count": 200,
+   "like_count": 17,
    "comment_count": 1,
-   "share_count": 0,
+   "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721745987504491789?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 51,
    "posted": "2026-12-21T13:18"
   },
   "KT_FOODRATIO/02_WHY-GREAT-INGREDIENTS-MAKE-BAD-SOUP_137s.mp4": {
    "id": "7721576298144877837",
-   "view_count": 194,
-   "like_count": 7,
+   "view_count": 206,
+   "like_count": 8,
    "comment_count": 1,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721576298144877837?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,8 +30,8 @@
   },
   "KT_CHOLCOUNT/01_WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES_64s.mp4": {
    "id": "7721519009379683598",
-   "view_count": 303,
-   "like_count": 15,
+   "view_count": 337,
+   "like_count": 18,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721519009379683598?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,7 +40,7 @@
   },
   "KT_DRESSINGR2/01_WHY-YOU-SHOULD-READ-YOUR-DRESSING-LABEL_59s.mp4": {
    "id": "7721474474393996557",
-   "view_count": 146,
+   "view_count": 151,
    "like_count": 6,
    "comment_count": 0,
    "share_count": 1,
@@ -50,7 +50,7 @@
   },
   "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
    "id": "7720730026815065358",
-   "view_count": 244,
+   "view_count": 246,
    "like_count": 13,
    "comment_count": 4,
    "share_count": 4,
@@ -60,7 +60,7 @@
   },
   "KT_SLEEPROOMR2/01_HOW-TO-SPOT-ULTRA-PROCESSED-FOOD_45s.mp4": {
    "id": "7721384872496942350",
-   "view_count": 282,
+   "view_count": 286,
    "like_count": 21,
    "comment_count": 0,
    "share_count": 0,
@@ -70,7 +70,7 @@
   },
   "KT_SLEEPROOM/02_WHY-YOU-SHOULD-LIMIT-SODA-AND-COFFEE_59s.mp4": {
    "id": "7721266451100798221",
-   "view_count": 45,
+   "view_count": 47,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -80,7 +80,7 @@
   },
   "KT_ITALPASTAR2/01_THE-SECRET-TO-PASTA-WITH-NO-BLOATING_54s.mp4": {
    "id": "7721199336360545550",
-   "view_count": 217,
+   "view_count": 218,
    "like_count": 14,
    "comment_count": 0,
    "share_count": 0,
@@ -120,7 +120,7 @@
   },
   "KT_PILLFACTSR3/01_HOW-TO-CHECK-YOUR-VITAMIN-CAPSULE_46s.mp4": {
    "id": "7720822540536532237",
-   "view_count": 13,
+   "view_count": 14,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -290,7 +290,7 @@
   },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 521,
+   "view_count": 522,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 5,
@@ -1120,7 +1120,7 @@
   },
   "KT_FASTTRUTH/01_THE-NUMBER-ONE-KILLER-IN-AMERICA_65s.mp4": {
    "id": "7706310300496104734",
-   "view_count": 311,
+   "view_count": 312,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 10,
@@ -1180,7 +1180,7 @@
   },
   "KT_BPJUICEFIX/01_WHAT-LOWERS-YOUR-PRESSURE-NATURALLY_61s.mp4": {
    "id": "7705490258732879135",
-   "view_count": 392,
+   "view_count": 393,
    "like_count": 19,
    "comment_count": 0,
    "share_count": 0,
