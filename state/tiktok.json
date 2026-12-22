@@ -1,11 +1,11 @@
 {
- "at": "2026-12-22T21:37",
+ "at": "2026-12-22T23:31",
  "account": "wb_organics",
  "profile": {
-  "video_count": 176,
   "follower_count": 145,
   "following_count": 4,
-  "likes_count": 1800
+  "likes_count": 1801,
+  "video_count": 176
  },
  "videos": {
   "KT_WATER2/01_WATER-FILTER-FOR-YOUR-HOUSE_47s.mp4": {
@@ -20,7 +20,7 @@
   },
   "KT_FASTING2/01_THE-SECRET-TO-JUICE-FASTING_52s.mp4": {
    "id": "7722106988364090637",
-   "view_count": 4,
+   "view_count": 5,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +30,7 @@
   },
   "KT_SOILFOOD/01_THE-ONLY-INGREDIENT-SHOULD-BE-FOOD_70s.mp4": {
    "id": "7721994040299818254",
-   "view_count": 312,
+   "view_count": 313,
    "like_count": 32,
    "comment_count": 0,
    "share_count": 1,
@@ -40,7 +40,7 @@
   },
   "KT_YOUR/01_WHY-THE-SOIL-HAS-NO-MINERALS_50s.mp4": {
    "id": "7721947076224978189",
-   "view_count": 169,
+   "view_count": 170,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
@@ -50,8 +50,8 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 343,
-   "like_count": 40,
+   "view_count": 346,
+   "like_count": 41,
    "comment_count": 0,
    "share_count": 3,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721904865546456333?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -770,7 +770,7 @@
   },
   "KT_HYDRATEFIXR4/01_THE-SWEETENER-RULE-YOURE-GETTING-WRONG_113s.mp4": {
    "id": "7712874400923651358",
-   "view_count": 312,
+   "view_count": 313,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
@@ -1460,7 +1460,7 @@
   },
   "KT_CHOLESTEROLR2/01_WHAT-YOUR-CHOLESTEROL-IS-REALLY-DOING_113s.mp4": {
    "id": "7699286475640179982",
-   "view_count": 2714,
+   "view_count": 2715,
    "like_count": 83,
    "comment_count": 14,
    "share_count": 33,
