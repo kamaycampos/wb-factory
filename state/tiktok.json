@@ -1,16 +1,26 @@
 {
- "at": "2026-12-21T22:56",
+ "at": "2026-12-22T00:59",
  "account": "wb_organics",
  "profile": {
   "follower_count": 143,
   "following_count": 4,
-  "likes_count": 1711,
-  "video_count": 171
+  "likes_count": 1714,
+  "video_count": 172
  },
  "videos": {
+  "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
+   "id": "7721904865546456333",
+   "view_count": 73,
+   "like_count": 3,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7721904865546456333?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 65,
+   "posted": "2026-12-21T23:34"
+  },
   "KT_FRYFAT/01_WHAT-FRENCH-FRIES-USED-TO-BE-COOKED-IN_51s.mp4": {
    "id": "7721745987504491789",
-   "view_count": 200,
+   "view_count": 215,
    "like_count": 17,
    "comment_count": 1,
    "share_count": 1,
@@ -20,7 +30,7 @@
   },
   "KT_FOODRATIO/02_WHY-GREAT-INGREDIENTS-MAKE-BAD-SOUP_137s.mp4": {
    "id": "7721576298144877837",
-   "view_count": 206,
+   "view_count": 210,
    "like_count": 8,
    "comment_count": 1,
    "share_count": 0,
@@ -30,7 +40,7 @@
   },
   "KT_CHOLCOUNT/01_WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES_64s.mp4": {
    "id": "7721519009379683598",
-   "view_count": 337,
+   "view_count": 339,
    "like_count": 18,
    "comment_count": 0,
    "share_count": 0,
@@ -50,7 +60,7 @@
   },
   "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
    "id": "7720730026815065358",
-   "view_count": 246,
+   "view_count": 247,
    "like_count": 13,
    "comment_count": 4,
    "share_count": 4,
@@ -60,7 +70,7 @@
   },
   "KT_SLEEPROOMR2/01_HOW-TO-SPOT-ULTRA-PROCESSED-FOOD_45s.mp4": {
    "id": "7721384872496942350",
-   "view_count": 286,
+   "view_count": 287,
    "like_count": 21,
    "comment_count": 0,
    "share_count": 0,
@@ -80,7 +90,7 @@
   },
   "KT_ITALPASTAR2/01_THE-SECRET-TO-PASTA-WITH-NO-BLOATING_54s.mp4": {
    "id": "7721199336360545550",
-   "view_count": 218,
+   "view_count": 220,
    "like_count": 14,
    "comment_count": 0,
    "share_count": 0,
@@ -130,7 +140,7 @@
   },
   "KT_IMPORTCHECK/01_BE-CAREFUL-WITH-IMPORTED-ORGANIC-FOOD_53s.mp4": {
    "id": "7720637006493142286",
-   "view_count": 285,
+   "view_count": 286,
    "like_count": 22,
    "comment_count": 0,
    "share_count": 3,
@@ -140,7 +150,7 @@
   },
   "KT_COFFEECUP/01_WHY-YOUR-LATTE-ISNT-REALLY-COFFEE_80s.mp4": {
    "id": "7720513536916524301",
-   "view_count": 506,
+   "view_count": 507,
    "like_count": 40,
    "comment_count": 4,
    "share_count": 7,
@@ -160,7 +170,7 @@
   },
   "KT_KITCHENKING/02_NEVER-COOK-OLIVE-OIL-ON-HIGH-HEAT_64s.mp4": {
    "id": "7720399894443216142",
-   "view_count": 303,
+   "view_count": 304,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
@@ -190,7 +200,7 @@
   },
   "KT_FLATWALKR2/01_WALKING-BEATS-RUNNING-FOR-A-FLAT-STOMACH_91s.mp4": {
    "id": "7720152708098870542",
-   "view_count": 293,
+   "view_count": 294,
    "like_count": 17,
    "comment_count": 0,
    "share_count": 1,
@@ -230,7 +240,7 @@
   },
   "KT_NUTRITION/01_HOW-TO-CHOOSE-GRASS-FED-BEEF_51s.mp4": {
    "id": "7719889394076847373",
-   "view_count": 361,
+   "view_count": 362,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 4,
@@ -240,7 +250,7 @@
   },
   "KT_DIET/01_COOKING-PROTEIN-WITHOUT-OIL_68s.mp4": {
    "id": "7719765587781537037",
-   "view_count": 251,
+   "view_count": 252,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
@@ -270,7 +280,7 @@
   },
   "KT_SALTCHECK/02_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_100s.mp4": {
    "id": "7719193498364169486",
-   "view_count": 433,
+   "view_count": 434,
    "like_count": 31,
    "comment_count": 0,
    "share_count": 5,
@@ -280,7 +290,7 @@
   },
   "KT_FASTCODE/01_WHAT-COUNTS-AS-A-REAL-FAST_82s.mp4": {
    "id": "7719141457990274317",
-   "view_count": 51,
+   "view_count": 52,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -300,7 +310,7 @@
   },
   "KT_BREADCODE/01_THE-CHEMICAL-IN-YOUR-BREAD_48s.mp4": {
    "id": "7718774965759216910",
-   "view_count": 395,
+   "view_count": 396,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
@@ -310,7 +320,7 @@
   },
   "KT_FASTCODE/02_HOW-LONG-YOU-SHOULD-FAST_49s.mp4": {
    "id": "7718636117691469069",
-   "view_count": 412,
+   "view_count": 413,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 5,
@@ -900,7 +910,7 @@
   },
   "KT_SLEEPFILEWO/02_THE-CHEMICALS-IN-YOUR-LAUNDRY-SOAP_56s.mp4": {
    "id": "7709335804014775566",
-   "view_count": 336,
+   "view_count": 338,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 1,
@@ -1140,7 +1150,7 @@
   },
   "KT_SCIENCESAYS/02_THE-DYE-BANNED-EVERYWHERE-BUT-HERE_31s.mp4": {
    "id": "7706144930657324318",
-   "view_count": 307,
+   "view_count": 308,
    "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
