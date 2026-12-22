@@ -13,6 +13,9 @@ LANE = os.path.exists(os.path.join(ROOT, "my_brand", "lane.json"))   # a brand w
 BASE = "https://github.com/kamaycampos/wb-factory/releases/download/sources/"
 MAX = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 4
 HEALTH_MIN = int(os.environ.get("HEALTH_MIN", "6"))   # health-talk episodes read every run (lane brands)
+# 22 Dec 2026: episodes the free planner just read with 0 clips (state/gh_planner_tried.json) go to the back of
+# HEALTH INSIDE, so each run reaches fresh ones of the ~60 HD episodes that still hold unused health talk.
+PREP_SKIP = {x for x in os.environ.get("PREP_SKIP", "").split(",") if x}
 # WHOSE MACHINE IS THIS RUN FOR. Two accounts, two lists, two sets of plans, and
 # a source is never allowed to serve both (factory/pipeline/kt_fence.py).
 AR = "--brand" in sys.argv and sys.argv[sys.argv.index("--brand") + 1].lower() == "ar"
@@ -371,6 +374,7 @@ if not AR:
                 _scored.append((len(dense), not _was, v, dense))
         _scored.sort(reverse=True)      # the most unused health talk first (17 Dec 2026: never-cut-first
         _scored = [(n, v, d) for n, _new, v, d in _scored]   # handed it spy episodes with 8 min of health)
+        _scored = [x for x in _scored if x[1] not in PREP_SKIP] + [x for x in _scored if x[1] in PREP_SKIP]
         if _scored:
             print(f"HEALTH INSIDE OTHER EPISODES - {len(_scored)} HD episode(s) not titled health hold health talk "
                   f"({sum(n for n, _v, _d in _scored) / 2:.0f} min). Plan ONLY their health stretches "
