@@ -545,7 +545,12 @@ def check(path, plan):
             probs.setdefault(m.group(1), []).append(m.group(2).strip())
         elif re.match(r"\s+- ", line):
             general.append(line.strip()[2:])
+    if SOFT_STAKES[0]:   # after one rewrite, "no stakes" alone (a wording judgement) no longer drops a clip
+        probs = {k: v for k, v in ((k, [x for x in v if not x.startswith("hook - no stakes")]) for k, v in probs.items()) if v}
     return probs, general
+
+
+SOFT_STAKES = [False]   # 22 Dec 2026: the merge job only warns on "no stakes"; the planner now gives it ONE rewrite
 
 
 def context(blocks, t0, t1):
@@ -620,7 +625,9 @@ def plan_episode(v, title):
         return 0
     plan = {"source": f"{v}.mp4", "brand": brand_name(brand_word or title.split()[0]), "test": False,
             "note": f"{dt.date.today():%d %b %Y} - '{title}' (Rumble {v}). GitHub planner ({', '.join(USED) or 'no AI'}).", "clips": []}
+    SOFT_STAKES[0] = False
     for rnd in range(TRIES):
+        SOFT_STAKES[0] = rnd >= 1
         placed = [c for c in clips if not c.get("_why")]
         plan["clips"] = [clean(c) for c in placed]
         probs, general = check(path, plan) if placed else ({}, [])
