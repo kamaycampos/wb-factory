@@ -1,0 +1,35 @@
+{
+ "source": "v5zv1nk.mp4",
+ "brand": "KT_DIET3",
+ "test": false,
+ "note": "22 Dec 2026 - 'The Weight Loss Cure ‘They’ Don’t Want You To Know About | Ep. 74' (Rumble v5zv1nk). GitHub planner (gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-3.5-flash-lite, gemini-3.1-flash-lite).",
+ "clips": [
+  {
+   "slug": "STOP-THE-MISERY-OF-THE-DIET",
+   "in": 687.44,
+   "out": 747.44,
+   "start_words": "Susan Powder, stop the insanity.",
+   "end_words": "get on the scale.",
+   "hook": [
+    "Stop the insanity",
+    "of the diet"
+   ],
+   "send": "Someone who is frustrated with restrictive dieting sends this to a friend who is starting a new program.",
+   "caption": "Kevin Trudeau discusses the cycle of dieting and why most programs leave you miserable, hungry, and irritable. He explains that if you are constantly hungry on a diet, it is not working for you. His view is that the constant struggle and hunger are signs that the approach is flawed. Have you ever felt like you were starving while trying to lose weight? \n\n#kevintrudeau #dieting #weightloss #healthtruth #wbdaily #wellness",
+   "compliance_review": "Mentions dieting and weight loss, which are health results."
+  },
+  {
+   "slug": "WHY-DIETS-FAIL-YOU",
+   "in": 3093.18,
+   "out": 3139.68,
+   "start_words": "the only reason that you",
+   "end_words": "and makes people fat",
+   "hook": [
+    "The only reason",
+    "is the additives"
+   ],
+   "send": "Someone frustrated with dieting sends this to a friend who is struggling to lose weight.",
+   "caption": "Kevin Trudeau explains that the reason many people struggle with weight is not the diet itself, but the additives in modern food. He lists ingredients like high fructose corn syrup, artificial sweeteners, and bovine growth hormones as culprits that disrupt metabolism and insulin production. He suggests that these processed ingredients are what truly interfere with your body's natural balance. What is one ingredient you try to avoid in your grocery shopping?\n\n#kevintrudeau #foodadditives #insulinresistance #metabolism #wbdaily #healthtruth"
+  }
+ ]
+}
