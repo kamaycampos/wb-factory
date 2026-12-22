@@ -6573,14 +6573,28 @@
    "caption": "Kevin Trudeau explains why our food lacks the flavor and nutrients it had decades ago. Due to the Dust Bowl and modern farming practices, the minerals in our topsoil have largely vanished.\n\nHis view: because the soil is depleted, even organic food may lack essential vitamins and minerals. This makes high-quality, whole-food supplementation more critical than ever before.\n\nDo you feel like your food is less satisfying than it used to be?\n\n#kevintrudeau #soilhealth #minerals #nutrition #organicfood",
    "hook": "This is why you need minerals",
    "bytes": 36592757,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-21T21:10",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1164789013088356/",
+    "instagram": "https://www.instagram.com/reel/DhO9deAhUJy/",
+    "youtube": "https://youtube.com/shorts/aQYtHcV06xg",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7721947076224978189"
+   },
+   "caption_at_post": "Kevin Trudeau explains why our food lacks the flavor and nutrients it had decades ago. Due to the Dust Bowl and modern farming practices, the minerals in our topsoil have largely vanished.\n\nHis view: because the soil is depleted, even organic food may lack essential vitamins and minerals. This makes high-quality, whole-food supplementation more critical than ever before.\n\nDo you feel like your food is less satisfying than it used to be?\n\n#kevintrudeau #soilhealth #minerals #nutrition #organicfood",
+   "posted_at": "2026-12-21T21:20"
   }
  ]
 }
