@@ -6643,14 +6643,28 @@
    "caption": "Kevin Trudeau explains why a water filter is essential for your home. Your body is the largest organ, and it absorbs everything you shower in. When water supplies are analyzed, they often contain unwanted substances. His advice: filter your water to protect your body. Do you have a water filter installed in your home?\n\n#kevintrudeau #waterfilter #healthtips #cleanwater #wbdaily",
    "hook": "You need to have a water filter",
    "bytes": 24084985,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-22T11:27",
    "cta_keyword": "HEALTH",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2144476833622269/",
+    "instagram": "https://www.instagram.com/reel/DhQf_NLB27P/",
+    "youtube": "https://youtube.com/shorts/WyF5X526PEY",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7722168883414682893"
+   },
+   "caption_at_post": "Kevin Trudeau explains why a water filter is essential for your home. Your body is the largest organ, and it absorbs everything you shower in. When water supplies are analyzed, they often contain unwanted substances. His advice: filter your water to protect your body. Do you have a water filter installed in your home?\n\n#kevintrudeau #waterfilter #healthtips #cleanwater #wbdaily",
+   "posted_at": "2026-12-22T11:41"
   }
  ]
 }
