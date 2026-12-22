@@ -760,7 +760,12 @@ def short_youtube_description(clip):
     if len(text) > 200:                       # keep whole sentences, at most ~2 lines
         cut = [m.end() for m in re.finditer(r"[.!?](?=\s)", text) if m.end() <= 200]
         text = text[:cut[-1]] if cut else text[:197].rsplit(" ", 1)[0] + "..."
-    return f"{text}\n{url}".strip() if url else text
+    # 22 Dec 2026, Kamay: the free herpes ebook link goes under the offer link (state/extra_links.json "first").
+    try:
+        more = [l for l in extra_link_lines("youtube", lead=True) if l and l not in text]
+    except Exception:
+        more = []
+    return "\n".join([text] + ([url] if url else []) + more).strip()
 
 
 def title_for(path, caption):
