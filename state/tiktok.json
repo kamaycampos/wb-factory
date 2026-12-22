@@ -1,16 +1,16 @@
 {
- "at": "2026-12-22T14:35",
+ "at": "2026-12-22T15:57",
  "account": "wb_organics",
  "profile": {
+  "likes_count": 1798,
+  "video_count": 175,
   "follower_count": 145,
-  "following_count": 4,
-  "likes_count": 1797,
-  "video_count": 175
+  "following_count": 4
  },
  "videos": {
   "KT_FASTING2/01_THE-SECRET-TO-JUICE-FASTING_52s.mp4": {
    "id": "7722106988364090637",
-   "view_count": 2,
+   "view_count": 3,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +30,7 @@
   },
   "KT_YOUR/01_WHY-THE-SOIL-HAS-NO-MINERALS_50s.mp4": {
    "id": "7721947076224978189",
-   "view_count": 167,
+   "view_count": 168,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
@@ -40,8 +40,8 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 329,
-   "like_count": 38,
+   "view_count": 334,
+   "like_count": 39,
    "comment_count": 0,
    "share_count": 3,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721904865546456333?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +50,7 @@
   },
   "KT_FRYFAT/01_WHAT-FRENCH-FRIES-USED-TO-BE-COOKED-IN_51s.mp4": {
    "id": "7721745987504491789",
-   "view_count": 255,
+   "view_count": 256,
    "like_count": 22,
    "comment_count": 1,
    "share_count": 1,
@@ -70,7 +70,7 @@
   },
   "KT_CHOLCOUNT/01_WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES_64s.mp4": {
    "id": "7721519009379683598",
-   "view_count": 356,
+   "view_count": 358,
    "like_count": 18,
    "comment_count": 0,
    "share_count": 0,
