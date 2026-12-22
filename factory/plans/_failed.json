@@ -5110,6 +5110,24 @@
     "This is why you need",
     "a water filter"
    ]
+  },
+  "ep_v5sykye_p6/HOW-TO-BREATHE-FOR-BETTER-SLEEP": {
+   "plan": "ep_v5sykye_p6",
+   "source": "v5sykye.mp4",
+   "brand": "KT_SLEEP",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-BREATHE-FOR-BETTER-SLEEP_57s.mp4: ends off the planned words: plan ends 'much better at night.', clip ends 'nervous system you sleep much be'"
+   ],
+   "slug": "HOW-TO-BREATHE-FOR-BETTER-SLEEP",
+   "in": 3098.16,
+   "out": 3161.2,
+   "start_words": "your breathing should be in",
+   "end_words": "much better at night.",
+   "hook": [
+    "Stop and breathe",
+    "for better sleep"
+   ]
   }
  },
  "attempts": {
@@ -5181,6 +5199,6 @@
   "ep_v64asb7_p6": 2,
   "ep_v4oml32_p2": 2,
   "ep_v5zv1nk_p4": 2,
-  "ep_v5sykye_p6": 1
+  "ep_v5sykye_p6": 2
  }
 }
