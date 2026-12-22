@@ -4704,7 +4704,8 @@
      "The only ingredient",
      "you take should be food"
     ],
-    "caption": "Kevin Trudeau says to look at what is actually inside a supplement.\n\nHis rule: the ingredients should be only ground up dehydrated food. Broccoli, carrots, acerola cherry, herbs and plants.\n\nAnd organically grown, he says, because a plant rushed with chemical fertilizers and sprayed with pesticides is not the same plant.\n\nHe also warns about irradiation at harvest, which he says leaves the enzymes no good.\n\nWhen did you last read the ingredient list on yours?\n\n#kevintrudeau #supplements #wholefood #organic #readthelabel #nutrition"
+    "caption": "Kevin Trudeau says to look at what is actually inside a supplement.\n\nHis rule: the ingredients should be only ground up dehydrated food. Broccoli, carrots, acerola cherry, herbs and plants.\n\nAnd organically grown, he says, because a plant rushed with chemical fertilizers and sprayed with pesticides is not the same plant.\n\nHe also warns about irradiation at harvest, which he says leaves the enzymes no good.\n\nWhen did you last read the ingredient list on yours?\n\n#kevintrudeau #supplements #wholefood #organic #readthelabel #nutrition",
+    "locked": true
    }
   ]
  },
@@ -4721,7 +4722,8 @@
      "You should have plants",
      "to help you sleep better"
     ],
-    "caption": "Kevin Trudeau's bedroom checklist has something most people never think about.\n\nLiving plants. His view: they throw off oxygen, stimulate the air and help you sleep better.\n\nHe also talks about melatonin, a liquid fermented one he likes, and deer antler velvet.\n\nAnd if you want a scent in the room, one drop of lavender oil on your wrist to calm the system down.\n\nHow many living plants are in your bedroom right now?\n\n#kevintrudeau #sleepbetter #houseplants #lavender #bedroom #naturalsleep"
+    "caption": "Kevin Trudeau's bedroom checklist has something most people never think about.\n\nLiving plants. His view: they throw off oxygen, stimulate the air and help you sleep better.\n\nHe also talks about melatonin, a liquid fermented one he likes, and deer antler velvet.\n\nAnd if you want a scent in the room, one drop of lavender oil on your wrist to calm the system down.\n\nHow many living plants are in your bedroom right now?\n\n#kevintrudeau #sleepbetter #houseplants #lavender #bedroom #naturalsleep",
+    "locked": true
    }
   ]
  },
@@ -4738,7 +4740,8 @@
      "This is why",
      "you need minerals"
     ],
-    "caption": "Kevin Trudeau explains why our food lacks the flavor and nutrients it had decades ago. Due to the Dust Bowl and modern farming practices, the minerals in our topsoil have largely vanished.\n\nHis view: because the soil is depleted, even organic food may lack essential vitamins and minerals. This makes high-quality, whole-food supplementation more critical than ever before.\n\nDo you feel like your food is less satisfying than it used to be?\n\n#kevintrudeau #soilhealth #minerals #nutrition #organicfood #healthyliving"
+    "caption": "Kevin Trudeau explains why our food lacks the flavor and nutrients it had decades ago. Due to the Dust Bowl and modern farming practices, the minerals in our topsoil have largely vanished.\n\nHis view: because the soil is depleted, even organic food may lack essential vitamins and minerals. This makes high-quality, whole-food supplementation more critical than ever before.\n\nDo you feel like your food is less satisfying than it used to be?\n\n#kevintrudeau #soilhealth #minerals #nutrition #organicfood #healthyliving",
+    "locked": true
    }
   ]
  },
@@ -4747,5 +4750,38 @@
   "brand": "KT_WHY",
   "note": "21 Dec 2026 - 'Why Men Are Losing Testosterone & How To Fix It | TKTS Clips' (Rumble vy9fd1f1e8). GitHub planner (gemini-3.8-flash, gemini-3.7-flash, gemini-3-flash-preview).",
   "clips": []
+ },
+ "ep_v64asb7_p8": {
+  "source": "v64asb7.mp4",
+  "brand": "KT_FASTING2",
+  "note": "22 Dec 2026 - 'The Miracle Of Juice Fasting | Ep. 78' (Rumble v64asb7). GitHub planner (gemini-3.5-flash, gemini-3-flash-preview, gemini-3.5-flash-lite, gemini-3.1-flash-lite).",
+  "clips": [
+   {
+    "slug": "THE-SECRET-TO-JUICE-FASTING",
+    "in": 85.14,
+    "out": 137.67,
+    "hook": [
+     "The secret to juice fasting"
+    ],
+    "caption": "Kevin Trudeau explains the secret to juice fasting. He shares how this ancient method can help with longevity, youthfulness, and energy. It is a simple, natural way to reset your body. Have you ever tried a juice fast to improve your health? \n\n#kevintrudeau #juicefasting #healthtips #naturalhealth #wellness #wbdaily"
+   }
+  ]
+ },
+ "ep_vyc256647e_p3": {
+  "source": "vyc256647e.mp4",
+  "brand": "KT_WATER2",
+  "note": "22 Dec 2026 - 'The SOLUTION to Low Testosterone' (Rumble vyc256647e). GitHub planner (gemini-3.5-flash, gemini-3-flash-preview, gemini-3.5-flash-lite, gemini-3.1-flash-lite).",
+  "clips": [
+   {
+    "slug": "WATER-FILTER-FOR-YOUR-HOUSE",
+    "in": 389.19,
+    "out": 436.15,
+    "hook": [
+     "You need to have",
+     "a water filter"
+    ],
+    "caption": "Kevin Trudeau explains why a water filter is essential for your home. Your body is the largest organ, and it absorbs everything you shower in. When water supplies are analyzed, they often contain unwanted substances. His advice: filter your water to protect your body. Do you have a water filter installed in your home?\n\n#kevintrudeau #waterfilter #healthtips #cleanwater #wbdaily #healthtruth"
+   }
+  ]
  }
 }
