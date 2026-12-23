@@ -1,11 +1,11 @@
 {
- "at": "2026-12-23T14:18",
+ "at": "2026-12-23T14:38",
  "account": "wb_organics",
  "profile": {
-  "likes_count": 1889,
-  "video_count": 178,
   "follower_count": 145,
-  "following_count": 4
+  "following_count": 4,
+  "likes_count": 1894,
+  "video_count": 178
  },
  "videos": {
   "KT_DIET4/01_NEVER-FEEL-LIKE-A-GLUTTON_47s.mp4": {
@@ -20,7 +20,7 @@
   },
   "KT_MOVIES/01_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_49s.mp4": {
    "id": "7722168883414682893",
-   "view_count": 136,
+   "view_count": 137,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -30,8 +30,8 @@
   },
   "KT_FASTING2/01_THE-SECRET-TO-JUICE-FASTING_52s.mp4": {
    "id": "7722106988364090637",
-   "view_count": 355,
-   "like_count": 25,
+   "view_count": 383,
+   "like_count": 30,
    "comment_count": 0,
    "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722106988364090637?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +50,7 @@
   },
   "KT_YOUR/01_WHY-THE-SOIL-HAS-NO-MINERALS_50s.mp4": {
    "id": "7721947076224978189",
-   "view_count": 185,
+   "view_count": 187,
    "like_count": 12,
    "comment_count": 0,
    "share_count": 0,
