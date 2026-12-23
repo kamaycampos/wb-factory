@@ -1,13 +1,21 @@
-## ep_vyc256647e_p4: 0 of 1 clip(s) passed every gate
+## ep_v4wdtni_p7: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-23 15:20
-  note KT_INGREDIENTS/STOP-READING-THE-FRONT-OF-LABELS: end snapped 846.61 -> 846.46s (after 'Relax a little bit. Okay.')
-ep_vyc256647e_p4__s0 (KT_INGREDIENTS): 1 of 1 passed pre-render gates
+## 2026-12-23 15:40
+ep_v4wdtni_p7__s0 (KT_SUPPLEMENTS2): 1 of 1 passed pre-render gates
 
-RENDER ep_vyc256647e_p4__s0
-  WARP 01_STOP-READING-THE-FRONT-OF-LABELS_61s.mp4: -THE-FRONT-OF-LABELS_61s.mp4            17 captions vs the sound  median +0.11s  worst-10% 0.67s  | words captioned 101% - re-timing each caption once
-  FAIL 01_STOP-READING-THE-FRONT-OF-LABELS_61s.mp4: [FAIL] 01_STOP-READING-THE-FRONT-OF-LABELS_61s.mp4            17 captions vs the sound  median +0.00s  worst-10% 0.52s  | words captioned 101%
+RENDER ep_v4wdtni_p7__s0
+  WARP 01_WHY-EATING-AN-ORANGE-BEATS-JUICE_58s.mp4: AN-ORANGE-BEATS-JUICE_58s.mp4            15 captions vs the sound  median +0.15s  worst-10% 0.69s  | words captioned 99% - re-timing each caption once
+  PASS 01_WHY-EATING-AN-ORANGE-BEATS-JUICE_58s.mp4  01_WHY-EATING-AN-ORANGE-BEATS-JUICE_58s.mp4            15 captions vs the sound  median -0
+       FIRST 5s : This is why eating an orange is better than drinking orange juice, because when you eat the orange, | LAST  8s : Vitamin E, vitamin A, and they have what's next to it. You know that you're being scammed.
+TEST MODE - passing clips NOT uploaded or queued: KT_SUPPLEMENTS2
+  test clip kept in previews: TEST_KT_SUPPLEMENTS2--01_WHY-EATING-AN-ORANGE-BEATS-JUICE_58s.mp4
 
 
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+## UPLOAD
+1 clip(s) to add:
+   KT_SUPPLEMENTS2/01_WHY-EATING-AN-ORANGE-BEATS-JUICE_58s.mp4  (38 MB)
+   added KT_SUPPLEMENTS2/01_WHY-EATING-AN-ORANGE-BEATS-JUICE_58s.mp4  (release media)
+
+manifest now holds 252 clips
+commit and push state/manifest.json to let the machine see them
