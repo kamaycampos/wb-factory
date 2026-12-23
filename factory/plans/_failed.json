@@ -5237,6 +5237,24 @@
     "Don't read the front",
     "of the label"
    ]
+  },
+  "ep_vy9fd1f1e8_p4/DONT-READ-THE-FRONT-OF-THE-LABEL": {
+   "plan": "ep_vy9fd1f1e8_p4",
+   "source": "vy9fd1f1e8.mp4",
+   "brand": "KT_LABEL",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_DONT-READ-THE-FRONT-OF-THE-LABEL_61s.mp4` - the spoken word was on screen in only 8 of 11 moments"
+   ],
+   "slug": "DONT-READ-THE-FRONT-OF-THE-LABEL",
+   "in": 777.28,
+   "out": 842.32,
+   "start_words": "don't read the front of",
+   "end_words": "the label, throw it away.",
+   "hook": [
+    "Don't read the front",
+    "of the label"
+   ]
   }
  },
  "attempts": {
@@ -5312,6 +5330,9 @@
   "ep_v56da5e_p3": 2,
   "ep_v5zv1nk_p5": 2,
   "ep_v6tccff": 2,
-  "ep_vyc256647e_p4": 2
+  "ep_vyc256647e_p4": 2,
+  "ep_v4wdtni_p8": 1,
+  "ep_v4xs1cn": 1,
+  "ep_v5a1yc5_p3": 1
  }
 }
