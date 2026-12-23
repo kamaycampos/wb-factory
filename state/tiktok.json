@@ -1,17 +1,27 @@
 {
- "at": "2026-12-23T03:18",
+ "at": "2026-12-23T06:30",
  "account": "wb_organics",
  "profile": {
   "follower_count": 145,
   "following_count": 4,
-  "likes_count": 1812,
-  "video_count": 177
+  "likes_count": 1831,
+  "video_count": 178
  },
  "videos": {
+  "KT_DIET4/01_NEVER-FEEL-LIKE-A-GLUTTON_47s.mp4": {
+   "id": "7722313503419190542",
+   "view_count": 129,
+   "like_count": 1,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7722313503419190542?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 48,
+   "posted": "2026-12-23T02:00"
+  },
   "KT_MOVIES/01_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_49s.mp4": {
    "id": "7722168883414682893",
-   "view_count": 98,
-   "like_count": 0,
+   "view_count": 121,
+   "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722168883414682893?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,8 +30,8 @@
   },
   "KT_FASTING2/01_THE-SECRET-TO-JUICE-FASTING_52s.mp4": {
    "id": "7722106988364090637",
-   "view_count": 105,
-   "like_count": 6,
+   "view_count": 177,
+   "like_count": 10,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722106988364090637?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,8 +40,8 @@
   },
   "KT_SOILFOOD/01_THE-ONLY-INGREDIENT-SHOULD-BE-FOOD_70s.mp4": {
    "id": "7721994040299818254",
-   "view_count": 340,
-   "like_count": 33,
+   "view_count": 422,
+   "like_count": 41,
    "comment_count": 1,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721994040299818254?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,7 +50,7 @@
   },
   "KT_YOUR/01_WHY-THE-SOIL-HAS-NO-MINERALS_50s.mp4": {
    "id": "7721947076224978189",
-   "view_count": 182,
+   "view_count": 183,
    "like_count": 12,
    "comment_count": 0,
    "share_count": 0,
@@ -50,7 +60,7 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 358,
+   "view_count": 360,
    "like_count": 41,
    "comment_count": 0,
    "share_count": 3,
@@ -60,8 +70,8 @@
   },
   "KT_FRYFAT/01_WHAT-FRENCH-FRIES-USED-TO-BE-COOKED-IN_51s.mp4": {
    "id": "7721745987504491789",
-   "view_count": 270,
-   "like_count": 22,
+   "view_count": 273,
+   "like_count": 23,
    "comment_count": 1,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721745987504491789?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -70,8 +80,8 @@
   },
   "KT_FOODRATIO/02_WHY-GREAT-INGREDIENTS-MAKE-BAD-SOUP_137s.mp4": {
    "id": "7721576298144877837",
-   "view_count": 221,
-   "like_count": 9,
+   "view_count": 222,
+   "like_count": 10,
    "comment_count": 1,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721576298144877837?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -101,7 +111,7 @@
   "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
    "id": "7720730026815065358",
    "view_count": 247,
-   "like_count": 13,
+   "like_count": 14,
    "comment_count": 4,
    "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7720730026815065358?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -220,7 +230,7 @@
   },
   "KT_HUNGERDAY/01_HOW-TO-STOP-FEELING-HUNGRY-WHILE-FASTING_76s.mp4": {
    "id": "7720353901265931534",
-   "view_count": 272,
+   "view_count": 274,
    "like_count": 20,
    "comment_count": 0,
    "share_count": 1,
@@ -490,7 +500,7 @@
   },
   "KT_ALLNATURAL/01_WHY-YOUR-FOOD-LABEL-MEANS-NOTHING_59s.mp4": {
    "id": "7715623727643282702",
-   "view_count": 128,
+   "view_count": 129,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -620,7 +630,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 176,
+   "view_count": 177,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
