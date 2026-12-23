@@ -6727,14 +6727,28 @@
    "caption": "Kevin Trudeau compares eating an orange to drinking orange juice. When you eat the whole fruit, the fiber slows down assimilation so your body absorbs the vitamin C in the intestine instead of the stomach.\n\nHis view: drinking juice breaks down right in the stomach, which can upset your system with too much acid and miss the full nutritional value.\n\nAnimals in the wild do not use juice machines. Whole food always beats processed.\n\nNext time you want fruit, will you eat it whole or pour a glass?\n\n#kevintrudeau #orangejuice #wholefoods #nutritiontips #wbdaily",
    "hook": "This is why eating an orange is better",
    "bytes": 37812061,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-23T11:35",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2205890616675528/",
+    "instagram": "https://www.instagram.com/reel/DhTE5M6IGrS/",
+    "youtube": "https://youtube.com/shorts/HKwzEC8-1ks",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7722540365227494669"
+   },
+   "caption_at_post": "Kevin Trudeau compares eating an orange to drinking orange juice. When you eat the whole fruit, the fiber slows down assimilation so your body absorbs the vitamin C in the intestine instead of the stomach.\n\nHis view: drinking juice breaks down right in the stomach, which can upset your system with too much acid and miss the full nutritional value.\n\nAnimals in the wild do not use juice machines. Whole food always beats processed.\n\nNext time you want fruit, will you eat it whole or pour a glass?\n\n#kevintrudeau #orangejuice #wholefoods #nutritiontips #wbdaily",
+   "posted_at": "2026-12-23T11:43"
   }
  ]
 }
