@@ -1,8 +1,8 @@
 {
- "at": "2026-12-23T08:58",
+ "at": "2026-12-23T14:18",
  "account": "wb_organics",
  "profile": {
-  "likes_count": 1839,
+  "likes_count": 1889,
   "video_count": 178,
   "follower_count": 145,
   "following_count": 4
@@ -10,7 +10,7 @@
  "videos": {
   "KT_DIET4/01_NEVER-FEEL-LIKE-A-GLUTTON_47s.mp4": {
    "id": "7722313503419190542",
-   "view_count": 144,
+   "view_count": 158,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -20,7 +20,7 @@
   },
   "KT_MOVIES/01_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_49s.mp4": {
    "id": "7722168883414682893",
-   "view_count": 129,
+   "view_count": 136,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -30,18 +30,18 @@
   },
   "KT_FASTING2/01_THE-SECRET-TO-JUICE-FASTING_52s.mp4": {
    "id": "7722106988364090637",
-   "view_count": 220,
-   "like_count": 16,
+   "view_count": 355,
+   "like_count": 25,
    "comment_count": 0,
-   "share_count": 3,
+   "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722106988364090637?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 52,
    "posted": "2026-12-22T12:39"
   },
   "KT_SOILFOOD/01_THE-ONLY-INGREDIENT-SHOULD-BE-FOOD_70s.mp4": {
    "id": "7721994040299818254",
-   "view_count": 432,
-   "like_count": 41,
+   "view_count": 435,
+   "like_count": 42,
    "comment_count": 1,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721994040299818254?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +50,7 @@
   },
   "KT_YOUR/01_WHY-THE-SOIL-HAS-NO-MINERALS_50s.mp4": {
    "id": "7721947076224978189",
-   "view_count": 183,
+   "view_count": 185,
    "like_count": 12,
    "comment_count": 0,
    "share_count": 0,
@@ -60,8 +60,8 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 363,
-   "like_count": 41,
+   "view_count": 860,
+   "like_count": 81,
    "comment_count": 0,
    "share_count": 3,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721904865546456333?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -90,7 +90,7 @@
   },
   "KT_CHOLCOUNT/01_WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES_64s.mp4": {
    "id": "7721519009379683598",
-   "view_count": 366,
+   "view_count": 367,
    "like_count": 19,
    "comment_count": 0,
    "share_count": 0,
@@ -160,7 +160,7 @@
   },
   "KT_SLEEPROOM/01_NEVER-GUESS-HOW-MUCH-WATER-YOU-NEED_41s.mp4": {
    "id": "7721054893968002318",
-   "view_count": 6,
+   "view_count": 7,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -1470,7 +1470,7 @@
   },
   "KT_CHOLESTEROLR2/01_WHAT-YOUR-CHOLESTEROL-IS-REALLY-DOING_113s.mp4": {
    "id": "7699286475640179982",
-   "view_count": 2715,
+   "view_count": 2716,
    "like_count": 83,
    "comment_count": 14,
    "share_count": 33,
