@@ -5343,6 +5343,41 @@
     "Don't read the front",
     "of the label"
    ]
+  },
+  "ep_v4wdtni_p8_r2/DONT-SWALLOW-YOUR-FOOD": {
+   "plan": "ep_v4wdtni_p8_r2",
+   "source": "v4wdtni.mp4",
+   "brand": "KT_TEETHR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_DONT-SWALLOW-YOUR-FOOD_69s.mp4: ends off the planned words: plan ends 'not going to absorb them.', clip ends 'down in the stomach you goi'"
+   ],
+   "slug": "DONT-SWALLOW-YOUR-FOOD",
+   "in": 1705.0,
+   "out": 1774.0,
+   "start_words": "don't swallow your food",
+   "end_words": "not going to absorb them.",
+   "hook": [
+    "Don't swallow your food"
+   ]
+  },
+  "ep_v5a1yc5_p3_r2/THE-NUMBER-ONE-INGREDIENT-YOU-THINK-IS": {
+   "plan": "ep_v5a1yc5_p3_r2",
+   "source": "v5a1yc5.mp4",
+   "brand": "KT_BEANSR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_THE-NUMBER-ONE-INGREDIENT-YOU-THINK-IS_51s.mp4: ends off the planned words: plan ends 'See, it's got chlorine.', clip ends 'i go on the internet see'"
+   ],
+   "slug": "THE-NUMBER-ONE-INGREDIENT-YOU-THINK-IS",
+   "in": 2234.56,
+   "out": 2287.72,
+   "start_words": "The number one ingredient you",
+   "end_words": "See, it's got chlorine.",
+   "hook": [
+    "The number one ingredient",
+    "you think is coffee beans"
+   ]
   }
  },
  "attempts": {
@@ -5422,7 +5457,9 @@
   "ep_v4wdtni_p8": 2,
   "ep_v4xs1cn": 2,
   "ep_v5a1yc5_p3": 2,
-  "ep_v4wdtni_p8_r2": 1,
-  "ep_v5a1yc5_p3_r2": 1
+  "ep_v4wdtni_p8_r2": 2,
+  "ep_v5a1yc5_p3_r2": 2,
+  "ep_v4wdtni_p8_r3": 1,
+  "ep_v5a1yc5_p3_r3": 1
  }
 }
