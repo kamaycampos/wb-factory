@@ -5255,6 +5255,94 @@
     "Don't read the front",
     "of the label"
    ]
+  },
+  "ep_v4wdtni_p8/DONT-SWALLOW-YOUR-FOOD": {
+   "plan": "ep_v4wdtni_p8",
+   "source": "v4wdtni.mp4",
+   "brand": "KT_TEETH",
+   "tries": 1,
+   "why": [
+    "FAIL 01_DONT-SWALLOW-YOUR-FOOD_73s.mp4: ends off the planned words: plan ends 'for it to be absorbed.', clip ends 'down in the intestine in orde'"
+   ],
+   "slug": "DONT-SWALLOW-YOUR-FOOD",
+   "in": 1705.0,
+   "out": 1778.0,
+   "start_words": "don't swallow your food",
+   "end_words": "for it to be absorbed.",
+   "hook": [
+    "Don't swallow your food"
+   ]
+  },
+  "ep_v4xs1cn/STOP-DRINKING-THE-WATER": {
+   "plan": "ep_v4xs1cn",
+   "source": "v4xs1cn.mp4",
+   "brand": "KT_FLUORIDE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_STOP-DRINKING-THE-WATER_47s.mp4: ends off the planned words: plan ends 'So that's number one.', clip ends 'effects of fluoride by drinking it'"
+   ],
+   "slug": "STOP-DRINKING-THE-WATER",
+   "in": 3159.76,
+   "out": 3210.4,
+   "start_words": "stop drinking the water.",
+   "end_words": "So that's number one.",
+   "hook": [
+    "Stop drinking the water"
+   ]
+  },
+  "ep_v4xs1cn_r2/STOP-DRINKING-THE-WATER": {
+   "plan": "ep_v4xs1cn_r2",
+   "source": "v4xs1cn.mp4",
+   "brand": "KT_FLUORIDER2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_STOP-DRINKING-THE-WATER_47s.mp4: ends off the planned words: plan ends 'So that's number one.', clip ends 'effects of fluoride by drinking it'",
+    "NOT QUEUED** `01_STOP-DRINKING-THE-WATER_46s.mp4` - opens mid-sentence on \"drinking\""
+   ],
+   "slug": "STOP-DRINKING-THE-WATER",
+   "in": 3159.76,
+   "out": 3210.4,
+   "start_words": "stop drinking the water.",
+   "end_words": "effects of fluoride by drinking it.",
+   "hook": [
+    "Stop drinking the water"
+   ]
+  },
+  "ep_v5a1yc5_p3/THE-NUMBER-ONE-INGREDIENT-YOU-THINK-IS": {
+   "plan": "ep_v5a1yc5_p3",
+   "source": "v5a1yc5.mp4",
+   "brand": "KT_BEANS",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-NUMBER-ONE-INGREDIENT-YOU-THINK-IS_57s.mp4: ends off the planned words: plan ends 'chlorine is a deadly poison.', clip ends 'the water and chlorine a deadly'"
+   ],
+   "slug": "THE-NUMBER-ONE-INGREDIENT-YOU-THINK-IS",
+   "in": 2234.56,
+   "out": 2295.72,
+   "start_words": "The number one ingredient you",
+   "end_words": "chlorine is a deadly poison.",
+   "hook": [
+    "The number one ingredient",
+    "you think is coffee beans"
+   ]
+  },
+  "ep_vy9fd1f1e8_p4_r2/DONT-READ-THE-FRONT-OF-THE-LABEL": {
+   "plan": "ep_vy9fd1f1e8_p4_r2",
+   "source": "vy9fd1f1e8.mp4",
+   "brand": "KT_LABELR2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_DONT-READ-THE-FRONT-OF-THE-LABEL_61s.mp4` - the spoken word was on screen in only 8 of 11 moments"
+   ],
+   "slug": "DONT-READ-THE-FRONT-OF-THE-LABEL",
+   "in": 777.28,
+   "out": 842.32,
+   "start_words": "don't read the front of",
+   "end_words": "the label, throw it away.",
+   "hook": [
+    "Don't read the front",
+    "of the label"
+   ]
   }
  },
  "attempts": {
@@ -5331,8 +5419,10 @@
   "ep_v5zv1nk_p5": 2,
   "ep_v6tccff": 2,
   "ep_vyc256647e_p4": 2,
-  "ep_v4wdtni_p8": 1,
-  "ep_v4xs1cn": 1,
-  "ep_v5a1yc5_p3": 1
+  "ep_v4wdtni_p8": 2,
+  "ep_v4xs1cn": 2,
+  "ep_v5a1yc5_p3": 2,
+  "ep_v4wdtni_p8_r2": 1,
+  "ep_v5a1yc5_p3_r2": 1
  }
 }
