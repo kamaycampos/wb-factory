@@ -1,16 +1,16 @@
 {
- "at": "2026-12-23T06:30",
+ "at": "2026-12-23T08:58",
  "account": "wb_organics",
  "profile": {
+  "likes_count": 1839,
+  "video_count": 178,
   "follower_count": 145,
-  "following_count": 4,
-  "likes_count": 1831,
-  "video_count": 178
+  "following_count": 4
  },
  "videos": {
   "KT_DIET4/01_NEVER-FEEL-LIKE-A-GLUTTON_47s.mp4": {
    "id": "7722313503419190542",
-   "view_count": 129,
+   "view_count": 144,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -20,8 +20,8 @@
   },
   "KT_MOVIES/01_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_49s.mp4": {
    "id": "7722168883414682893",
-   "view_count": 121,
-   "like_count": 1,
+   "view_count": 129,
+   "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722168883414682893?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,17 +30,17 @@
   },
   "KT_FASTING2/01_THE-SECRET-TO-JUICE-FASTING_52s.mp4": {
    "id": "7722106988364090637",
-   "view_count": 177,
-   "like_count": 10,
+   "view_count": 220,
+   "like_count": 16,
    "comment_count": 0,
-   "share_count": 1,
+   "share_count": 3,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722106988364090637?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 52,
    "posted": "2026-12-22T12:39"
   },
   "KT_SOILFOOD/01_THE-ONLY-INGREDIENT-SHOULD-BE-FOOD_70s.mp4": {
    "id": "7721994040299818254",
-   "view_count": 422,
+   "view_count": 432,
    "like_count": 41,
    "comment_count": 1,
    "share_count": 2,
@@ -60,7 +60,7 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 360,
+   "view_count": 363,
    "like_count": 41,
    "comment_count": 0,
    "share_count": 3,
@@ -110,7 +110,7 @@
   },
   "KT_MATCHAGRADE/01_HOW-TO-GET-MORE-FROM-YOUR-GREEN-TEA_70s.mp4": {
    "id": "7720730026815065358",
-   "view_count": 247,
+   "view_count": 248,
    "like_count": 14,
    "comment_count": 4,
    "share_count": 4,
@@ -230,7 +230,7 @@
   },
   "KT_HUNGERDAY/01_HOW-TO-STOP-FEELING-HUNGRY-WHILE-FASTING_76s.mp4": {
    "id": "7720353901265931534",
-   "view_count": 274,
+   "view_count": 275,
    "like_count": 20,
    "comment_count": 0,
    "share_count": 1,
@@ -240,7 +240,7 @@
   },
   "KT_CLABEEFR2/01_HOW-GRASS-FED-BEEF-BOOSTS-TESTOSTERONE_74s.mp4": {
    "id": "7720322768708963598",
-   "view_count": 352,
+   "view_count": 353,
    "like_count": 17,
    "comment_count": 2,
    "share_count": 2,
@@ -710,7 +710,7 @@
   },
   "KT_STINKFACTS/01_IF-YOU-STINK-YOURE-TOXIC_107s.mp4": {
    "id": "7713631009320832286",
-   "view_count": 327,
+   "view_count": 328,
    "like_count": 9,
    "comment_count": 2,
    "share_count": 1,
