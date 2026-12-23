@@ -1,12 +1,10 @@
-## ep_v6tccff: 0 of 1 clip(s) passed every gate
+## ep_vyc256647e_p4: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-23 05:37
-  note KT_HEALTH/NEVER-SLEEP-LIKE-A-GURU: end snapped 2837.92 -> 2837.77s (after 'So I don't watch that stuff.')
-ep_v6tccff__s0 (KT_HEALTH): 1 of 1 passed pre-render gates
+## 2026-12-23 14:32
+  note KT_INGREDIENTS/STOP-READING-THE-FRONT-OF-LABELS: end snapped 846.61 -> 846.46s (after 'Relax a little bit. Okay.')
+ep_vyc256647e_p4__s0 (KT_INGREDIENTS): 1 of 1 passed pre-render gates
 
-RENDER ep_v6tccff__s0
-  FAIL 01_NEVER-SLEEP-LIKE-A-GURU_77s.mp4: ends off the planned words: plan ends 'So I don't watch that stuff.', clip ends 'i do want that in my'
-
-
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+RENDER ep_vyc256647e_p4__s0
+  WARP 01_STOP-READING-THE-FRONT-OF-LABELS_61s.mp4: -THE-FRONT-OF-LABELS_61s.mp4            17 captions vs the sound  median +0.11s  worst-10% 0.67s  | words captioned 101% - re-timing each caption once
+  FAIL 01_STOP-READING-THE-FRONT-OF-LABELS_61s.mp4: [FAIL] 01_STOP-READING-THE-FRONT-OF-LABELS_61s.mp4            17 captions vs the sound  median +0.00s  worst-10% 0.52s  | words captioned 101%
