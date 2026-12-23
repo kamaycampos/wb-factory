@@ -346,6 +346,10 @@ def raw(words, i, n):
 def place(clip, words):
     """Snap start_words / end_words to the transcript's exact words + cue times. Returns a problem string or None."""
     near = float(clip.get("approx_start") or clip.get("in") or 0)
+    if not str(clip.get("start_words") or "").strip() or str(clip.get("start_words")).strip() == "None":
+        # 23 Dec 2026: no start words from the model - the clip starts where he says the hook (his own words)
+        hk = clip.get("hook") or []
+        clip["start_words"] = " ".join((" ".join(hk) if isinstance(hk, list) else str(hk)).split()[:5])
     s = find(words, clip.get("start_words", ""), near=near)
     hit = s[0] if s else fuzzy(words, clip.get("start_words", ""), near - 60, near + 60)
     if not hit:
