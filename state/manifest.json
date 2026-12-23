@@ -6783,14 +6783,28 @@
    "caption": "Kevin Trudeau: \"The number one ingredient you think is coffee beans, ground up coffee beans.\"\n\n\"No, the number one ingredient is water. So what is the quality of the water you're using? So many people just go to the tap. They may drink bottled water or filtered water, but then when they make coffee or tea, they just go to the tap. The problem with the tap water is it has chlorine in it.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
    "hook": "The number one ingredient you think is coffee beans",
    "bytes": 38647972,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-23T17:02",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2421697905335087/",
+    "instagram": "https://www.instagram.com/reel/DhTr144hZPy/",
+    "youtube": "https://youtube.com/shorts/4M1F4uXX1Hs",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7722627963954482446"
+   },
+   "caption_at_post": "Kevin Trudeau: \"The number one ingredient you think is coffee beans, ground up coffee beans.\"\n\n\"No, the number one ingredient is water. So what is the quality of the water you're using? So many people just go to the tap. They may drink bottled water or filtered water, but then when they make coffee or tea, they just go to the tap. The problem with the tap water is it has chlorine in it.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2026-12-23T17:23"
   }
  ]
 }
