@@ -5447,6 +5447,41 @@
     "This is why you should",
     "avoid artificial sweeteners"
    ]
+  },
+  "ep_v4xs1cn_r4/STOP-DRINKING-THE-WATER": {
+   "plan": "ep_v4xs1cn_r4",
+   "source": "v4xs1cn.mp4",
+   "brand": "KT_FLUORIDER4",
+   "tries": 4,
+   "why": [
+    "FAIL 01_STOP-DRINKING-THE-WATER_47s.mp4: [FAIL] 01_STOP-DRINKING-THE-WATER_47s.mp4                     8 captions vs the sound  median -0.00s  worst-10% 0.55s  | words captioned 100%"
+   ],
+   "slug": "STOP-DRINKING-THE-WATER",
+   "in": 3159.76,
+   "out": 3210.4,
+   "start_words": "stop drinking the water.",
+   "end_words": "effects of fluoride by drinking it.",
+   "hook": [
+    "Stop drinking the water"
+   ]
+  },
+  "ep_v5ao7jx_p3/DRINK-MINIMUM-EIGHT-GLASSES-OF-PURE-WATER": {
+   "plan": "ep_v5ao7jx_p3",
+   "source": "v5ao7jx.mp4",
+   "brand": "KT_GLASSES",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_DRINK-MINIMUM-EIGHT-GLASSES-OF-PURE-WATER_43s.mp4` - opens mid-sentence on \"is drink\""
+   ],
+   "slug": "DRINK-MINIMUM-EIGHT-GLASSES-OF-PURE-WATER",
+   "in": 3654.7,
+   "out": 3701.06,
+   "start_words": "drink minimum eight glasses of",
+   "end_words": "you will start feeling better.",
+   "hook": [
+    "Drink minimum eight glasses",
+    "of pure water a day"
+   ]
   }
  },
  "attempts": {
@@ -5530,6 +5565,9 @@
   "ep_v5a1yc5_p3_r2": 2,
   "ep_v4wdtni_p8_r3": 2,
   "ep_v5a1yc5_p3_r3": 1,
-  "ep_v4xs1cn_r4": 1
+  "ep_v4xs1cn_r4": 2,
+  "ep_v4wdtni_p8_r5": 1,
+  "ep_v4y99ab": 1,
+  "ep_v5btpf9": 1
  }
 }
