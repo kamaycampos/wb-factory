@@ -162,9 +162,7 @@ def call(pv, model, messages):
 
 # STRONG MODELS FIRST, ACROSS PROVIDERS (21 Dec 2026): flash-lite / gemma answered most calls and almost none of
 # their clips passed (Dec 20-21: 0 of ~150 offers), so Groq's big models were never reached. Small models go last.
-# 23 Dec 2026: gemma (31B, a far larger free daily allowance) now goes right after the full flash models, ahead of
-# flash-lite: when the flash models' 20 calls a day are spent, the run keeps planning with the next-best writer.
-WEAK = re.compile(r"lite|(?<![0-9])(?:8b|20b)|instant|tts|image", re.I)
+WEAK = re.compile(r"lite|gemma|(?<![0-9])(?:8b|20b)|instant|tts|image", re.I)
 answers = [0]
 REST = {}   # (provider, model) -> when a busy model may answer again (22 Dec 2026)
 
