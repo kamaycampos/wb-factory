@@ -5146,6 +5146,61 @@
     "What is the best",
     "cheese for you"
    ]
+  },
+  "ep_v5ic3lf_p6/AVOID-THESE-10-FOODS": {
+   "plan": "ep_v5ic3lf_p6",
+   "source": "v5ic3lf.mp4",
+   "brand": "KT_NUTRITION2",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_AVOID-THESE-10-FOODS_56s.mp4` - the spoken word was on screen in only 4 of 7 moments"
+   ],
+   "slug": "AVOID-THESE-10-FOODS",
+   "in": 26.92,
+   "out": 86.4,
+   "start_words": "The 10 foods you should",
+   "end_words": "means it's been processed.",
+   "hook": [
+    "Never eat these 10 foods"
+   ]
+  },
+  "ep_v5zv1nk_p5/STOP-THE-MISERY-OF-THE-DIET": {
+   "plan": "ep_v5zv1nk_p5",
+   "source": "v5zv1nk.mp4",
+   "brand": "KT_DIET3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_STOP-THE-MISERY-OF-THE-DIET_54s.mp4: ends off the planned words: plan ends 'get on the scale.', clip ends 'you wake up and you supposed'"
+   ],
+   "slug": "STOP-THE-MISERY-OF-THE-DIET",
+   "in": 687.44,
+   "out": 747.44,
+   "start_words": "Susan Powder, stop the insanity.",
+   "end_words": "get on the scale.",
+   "hook": [
+    "Stop the insanity",
+    "of the diet"
+   ]
+  },
+  "ep_v5zv1nk_p5/WHY-DIETS-FAIL-YOU": {
+   "plan": "ep_v5zv1nk_p5",
+   "source": "v5zv1nk.mp4",
+   "brand": "KT_DIET3",
+   "tries": 1,
+   "why": [
+    "note KT_DIET3/WHY-DIETS-FAIL-YOU: end snapped 3141.67 -> 3140.20s (after 'and makes people fat')",
+    "note KT_DIET3/WHY-DIETS-FAIL-YOU: ending kept on the planner's words 'and makes people fat' (cuts mid-sentence)",
+    "FAIL 02_WHY-DIETS-FAIL-YOU_45s.mp4: ends off the planned words: plan ends 'and makes people fat', clip ends 'you insulin resistant and makes people'"
+   ],
+   "slug": "WHY-DIETS-FAIL-YOU",
+   "in": 3093.18,
+   "out": 3139.68,
+   "start_words": "the only reason that you",
+   "end_words": "and makes people fat",
+   "hook": [
+    "The only reason",
+    "is the additives"
+   ]
   }
  },
  "attempts": {
@@ -5219,6 +5274,7 @@
   "ep_v5zv1nk_p4": 2,
   "ep_v5sykye_p6": 2,
   "ep_v56da5e_p3": 2,
-  "ep_v5zv1nk_p5": 1
+  "ep_v5zv1nk_p5": 2,
+  "ep_v6tccff": 1
  }
 }
