@@ -1,0 +1,66 @@
+# ONE-OFF (23 Dec 2026, Kamay "Yes, post it"): posts ONE public comment from @wb_organics on the
+# Dec 21 French fries reel (instagram.com/reel/DhNkJbDzxsf) and checks the Facebook comment-bot key.
+# Runs once on push of this file; skips the comment if it is already there. Writes only counts,
+# ids and Meta's error text to state/oneoff_result.json - never a key.
+name: oneoff_tallow
+on:
+  push:
+    paths: [".github/workflows/oneoff_tallow.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comment + key check
+        shell: python
+        run: |
+          import json, os, urllib.parse, urllib.request, datetime
+          G = "https://graph.facebook.com/v21.0"
+          TEXT = "Comment TALLOW if you cook with beef fat or duck fat, or tell me what oil you use now."
+          SHORT = "DhNkJbDzxsf"
+          out = {"at": datetime.datetime.utcnow().isoformat() + "Z"}
+          def call(url, data=None):
+              try:
+                  req = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode() if data else None)
+                  return json.load(urllib.request.urlopen(req, timeout=30))
+              except urllib.error.HTTPError as e:
+                  try: return {"error": json.load(e).get("error", {})}
+                  except Exception: return {"error": str(e)}
+          ig, tok = os.environ["IG_USER_ID"], os.environ["IG_ACCESS_TOKEN"]
+          media, url = None, f"{G}/{ig}/media?fields=id,permalink,comments_count&limit=50&access_token={tok}"
+          for _ in range(4):
+              d = call(url)
+              if "error" in d: out["media_error"] = d["error"]; break
+              for m in d.get("data", []):
+                  if SHORT in (m.get("permalink") or ""): media = m; break
+              url = (d.get("paging") or {}).get("next")
+              if media or not url: break
+          out["media_found"] = bool(media)
+          if media:
+              out["media_id"], out["comments_before"] = media["id"], media.get("comments_count")
+              cs = call(f"{G}/{media['id']}/comments?fields=id,text&limit=50&access_token={tok}")
+              if any((c.get("text") or "").strip() == TEXT for c in cs.get("data", [])):
+                  out["comment"] = "already there"
+              else:
+                  r = call(f"{G}/{media['id']}/comments", {"message": TEXT, "access_token": tok})
+                  out["comment"] = ("posted " + r["id"]) if "id" in r else r
+          fb = call(f"{G}/{os.environ['FB_PAGE_ID']}?fields=name,followers_count&access_token={os.environ['FB_ACCESS_TOKEN']}")
+          out["fb_key"] = {"page": fb.get("name"), "followers": fb.get("followers_count")} if "error" not in fb else {"error": fb["error"].get("message") if isinstance(fb["error"], dict) else fb["error"]}
+          out["fb_page_is_1299201109937288"] = os.environ.get("FB_PAGE_ID") == "1299201109937288"
+          os.makedirs("state", exist_ok=True)
+          json.dump(out, open("state/oneoff_result.json", "w"), indent=1)
+          print(json.dumps(out, indent=1))
+      - name: Save result
+        run: |
+          git config user.name kt-factory; git config user.email kt-factory@users.noreply.github.com
+          git add state/oneoff_result.json && git commit -q -m "oneoff: TALLOW comment result" || exit 0
+          for k in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep 4; done
