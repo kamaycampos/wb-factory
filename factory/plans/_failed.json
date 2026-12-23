@@ -5201,6 +5201,24 @@
     "The only reason",
     "is the additives"
    ]
+  },
+  "ep_v6tccff/NEVER-SLEEP-LIKE-A-GURU": {
+   "plan": "ep_v6tccff",
+   "source": "v6tccff.mp4",
+   "brand": "KT_HEALTH",
+   "tries": 1,
+   "why": [
+    "FAIL 01_NEVER-SLEEP-LIKE-A-GURU_77s.mp4: ends off the planned words: plan ends 'So I don't watch that stuff.', clip ends 'i do want that in my'"
+   ],
+   "slug": "NEVER-SLEEP-LIKE-A-GURU",
+   "in": 2760.0,
+   "out": 2837.0,
+   "start_words": "Like Winston Churchill never slept.",
+   "end_words": "So I don't watch that stuff.",
+   "hook": [
+    "Never sleep like",
+    "the average person"
+   ]
   }
  },
  "attempts": {
@@ -5275,6 +5293,6 @@
   "ep_v5sykye_p6": 2,
   "ep_v56da5e_p3": 2,
   "ep_v5zv1nk_p5": 2,
-  "ep_v6tccff": 1
+  "ep_v6tccff": 2
  }
 }
