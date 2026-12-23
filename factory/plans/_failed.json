@@ -5378,6 +5378,23 @@
     "The number one ingredient",
     "you think is coffee beans"
    ]
+  },
+  "ep_v4wdtni_p8_r3/DONT-SWALLOW-YOUR-FOOD": {
+   "plan": "ep_v4wdtni_p8_r3",
+   "source": "v4wdtni.mp4",
+   "brand": "KT_TEETHR3",
+   "tries": 3,
+   "why": [
+    "FAIL 01_DONT-SWALLOW-YOUR-FOOD_69s.mp4: ends off the planned words: plan ends 'not going to absorb them.', clip ends 'down in the stomach you going'"
+   ],
+   "slug": "DONT-SWALLOW-YOUR-FOOD",
+   "in": 1705.0,
+   "out": 1776.2,
+   "start_words": "don't swallow your food",
+   "end_words": "not going to absorb them.",
+   "hook": [
+    "Don't swallow your food"
+   ]
   }
  },
  "attempts": {
@@ -5459,7 +5476,7 @@
   "ep_v5a1yc5_p3": 2,
   "ep_v4wdtni_p8_r2": 2,
   "ep_v5a1yc5_p3_r2": 2,
-  "ep_v4wdtni_p8_r3": 1,
+  "ep_v4wdtni_p8_r3": 2,
   "ep_v5a1yc5_p3_r3": 1
  }
 }
