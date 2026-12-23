@@ -862,7 +862,7 @@ def main():
         skip = ",".join(v for v, ts in _t.items() if time.time() - float(ts) < 2 * 86400)
     except Exception:
         skip = ""
-    prep = sh(sys.executable, os.path.join(HERE, "routine_prep.py"), "--max", "5", cwd=ROOT,
+    prep = sh(sys.executable, os.path.join(HERE, "routine_prep.py"), "--max", "12", cwd=ROOT,
               env=dict(os.environ, PREP_SKIP=skip)).stdout
     print("\n".join(l for l in prep.splitlines() if l.startswith(("QUEUE", "READY", "  v"))))
     titles = dict(re.findall(r"^\s+(\w+): '(.*?)' \d+ min -> work/", prep, re.M))
