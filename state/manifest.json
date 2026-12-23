@@ -6755,14 +6755,28 @@
    "caption": "Kevin Trudeau: \"Don't add anything to the coffee.\"\n\n\"No, no, no. Then at lunchtime and dinner, and every meal is the same. It's 100 grams of protein that has to be weighed before it's cooked. It could be very, very lean beef like filet mignon. It can be lean chicken breast, no skin, or a lean white fish like a cod or a haddock or a halibut.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
    "hook": "Don't add anything to the coffee",
    "bytes": 38371508,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-23T15:03",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2029070578497978/",
+    "instagram": "https://www.instagram.com/reel/DhTeGu2BqES/",
+    "youtube": "https://youtube.com/shorts/kAl-KwzFGhQ",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7722597002093006094"
+   },
+   "caption_at_post": "Kevin Trudeau: \"Don't add anything to the coffee.\"\n\n\"No, no, no. Then at lunchtime and dinner, and every meal is the same. It's 100 grams of protein that has to be weighed before it's cooked. It could be very, very lean beef like filet mignon. It can be lean chicken breast, no skin, or a lean white fish like a cod or a haddock or a halibut.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2026-12-23T15:22"
   },
   {
    "file": "KT_BEANSR3/01_THE-NUMBER-ONE-INGREDIENT-YOU-THINK-IS_52s.mp4",
