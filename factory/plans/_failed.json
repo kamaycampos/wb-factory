@@ -5219,6 +5219,24 @@
     "Never sleep like",
     "the average person"
    ]
+  },
+  "ep_vyc256647e_p4/STOP-READING-THE-FRONT-OF-LABELS": {
+   "plan": "ep_vyc256647e_p4",
+   "source": "vyc256647e.mp4",
+   "brand": "KT_INGREDIENTS",
+   "tries": 1,
+   "why": [
+    "FAIL 01_STOP-READING-THE-FRONT-OF-LABELS_61s.mp4: [FAIL] 01_STOP-READING-THE-FRONT-OF-LABELS_61s.mp4            17 captions vs the sound  median +0.00s  worst-10% 0.52s  | words captioned 101%"
+   ],
+   "slug": "STOP-READING-THE-FRONT-OF-LABELS",
+   "in": 785.72,
+   "out": 846.72,
+   "start_words": "This is not rocket science.",
+   "end_words": "Relax a little bit. Okay.",
+   "hook": [
+    "Don't read the front",
+    "of the label"
+   ]
   }
  },
  "attempts": {
@@ -5294,6 +5312,6 @@
   "ep_v56da5e_p3": 2,
   "ep_v5zv1nk_p5": 2,
   "ep_v6tccff": 2,
-  "ep_vyc256647e_p4": 1
+  "ep_vyc256647e_p4": 2
  }
 }
