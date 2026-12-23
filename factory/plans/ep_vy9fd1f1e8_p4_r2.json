@@ -1,0 +1,22 @@
+{
+ "source": "vy9fd1f1e8.mp4",
+ "brand": "KT_LABELR2",
+ "test": false,
+ "note": "23 Dec 2026 - 'Why Men Are Losing Testosterone & How To Fix It | TKTS Clips' (Rumble vy9fd1f1e8). Claude pick (Kamay: keep everything posting).",
+ "clips": [
+  {
+   "slug": "DONT-READ-THE-FRONT-OF-THE-LABEL",
+   "in": 777.28,
+   "out": 842.32,
+   "start_words": "don't read the front of",
+   "end_words": "the label, throw it away.",
+   "hook": [
+    "Don't read the front",
+    "of the label"
+   ],
+   "send": "Someone who cares about what their family eats sends this to whoever does the shopping - one simple thing to change this week",
+   "caption": "Kevin Trudeau: \"Don't read the front of the label.\"\n\n\"If it says all natural, throw it away. All natural means nothing. If it says 100% organic, now you're looking pretty good. You have to read the label. So number one, look for 100% organic.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness #naturalhealth",
+   "retry_of": "ep_vy9fd1f1e8_p4/DONT-READ-THE-FRONT-OF-THE-LABEL"
+  }
+ ]
+}

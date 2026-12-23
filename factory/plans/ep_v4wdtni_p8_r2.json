@@ -1,0 +1,21 @@
+{
+ "source": "v4wdtni.mp4",
+ "brand": "KT_TEETHR2",
+ "test": false,
+ "note": "23 Dec 2026 - 'Your Nutritional Supplements Are Killing You! | The Kevin Trudeau Show | Ep. 14' (Rumble v4wdtni). Claude pick (Kamay: keep everything posting).",
+ "clips": [
+  {
+   "slug": "DONT-SWALLOW-YOUR-FOOD",
+   "in": 1705.0,
+   "out": 1774.0,
+   "start_words": "don't swallow your food",
+   "end_words": "not going to absorb them.",
+   "hook": [
+    "Don't swallow your food"
+   ],
+   "send": "Someone who cares about what their family eats sends this to whoever does the shopping - one simple thing to change this week",
+   "caption": "Kevin Trudeau: \"Don't swallow your food because your stomach doesn't have any teeth.\"\n\n\"Chew your food. So when you chew your food, chew. Chew. Really? Keep chewing. Keep chewing. Two more. The saliva and the bacteria begins to break down and mingle with the food. This is how the body is designed. Then you swallow it and it goes into the stomach. And the food, all food, has some fiber in it.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness #naturalhealth",
+   "retry_of": "ep_v4wdtni_p8/DONT-SWALLOW-YOUR-FOOD"
+  }
+ ]
+}
