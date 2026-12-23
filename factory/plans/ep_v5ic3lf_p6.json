@@ -1,0 +1,20 @@
+{
+ "source": "v5ic3lf.mp4",
+ "brand": "KT_NUTRITION2",
+ "test": false,
+ "note": "23 Dec 2026 - 'The 10 Foods You Should Never Eat| TKTS Clips' (Rumble v5ic3lf). GitHub planner (gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite).",
+ "clips": [
+  {
+   "slug": "AVOID-THESE-10-FOODS",
+   "in": 26.92,
+   "out": 86.4,
+   "start_words": "The 10 foods you should",
+   "end_words": "means it's been processed.",
+   "hook": [
+    "Never eat these 10 foods"
+   ],
+   "send": "Someone who wants to clean up their diet sends this to a friend who is trying to eat better.",
+   "caption": "Kevin Trudeau's list of 10 foods to avoid starts with corn. His view: most corn in America is grown from Monsanto seed. He says if you want better health, start by reducing the amount of these processed foods you eat. It's not all or nothing, but reducing makes a difference. Have you checked your food labels for corn ingredients lately?\n\n#kevintrudeau #corn #foodlabels #healthtips #wbdaily #nutrition"
+  }
+ ]
+}
