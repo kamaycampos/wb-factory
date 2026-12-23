@@ -5395,6 +5395,40 @@
    "hook": [
     "Don't swallow your food"
    ]
+  },
+  "ep_v4wdtni_p8_r4/DONT-SWALLOW-YOUR-FOOD": {
+   "plan": "ep_v4wdtni_p8_r4",
+   "source": "v4wdtni.mp4",
+   "brand": "KT_TEETHR4",
+   "tries": 4,
+   "why": [
+    "NOT QUEUED** `01_DONT-SWALLOW-YOUR-FOOD_73s.mp4` - ends mid-thought on \"And that's why\"; phrase scrambled around \"your food because your\""
+   ],
+   "slug": "DONT-SWALLOW-YOUR-FOOD",
+   "in": 1705.0,
+   "out": 1778.0,
+   "start_words": "don't swallow your food",
+   "end_words": "for it to be absorbed.",
+   "hook": [
+    "Don't swallow your food"
+   ]
+  },
+  "ep_v4xs1cn_r3/STOP-DRINKING-THE-WATER": {
+   "plan": "ep_v4xs1cn_r3",
+   "source": "v4xs1cn.mp4",
+   "brand": "KT_FLUORIDER3",
+   "tries": 3,
+   "why": [
+    "NOT QUEUED** `01_STOP-DRINKING-THE-WATER_47s.mp4` - opens mid-sentence on \"drinking\""
+   ],
+   "slug": "STOP-DRINKING-THE-WATER",
+   "in": 3159.76,
+   "out": 3210.4,
+   "start_words": "stop drinking the water.",
+   "end_words": "effects of fluoride by drinking it.",
+   "hook": [
+    "Stop drinking the water"
+   ]
   }
  },
  "attempts": {
