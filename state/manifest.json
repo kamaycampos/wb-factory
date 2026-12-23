@@ -6699,14 +6699,28 @@
    "caption": "Kevin Trudeau explains the moment he finally stopped feeling like a glutton around food. He describes a shift where he didn't have an addiction to food anymore, and could finally eat without relying on willpower or deprivation. His view: when you are truly satisfied, you don't have to force yourself to stop eating. Have you ever felt this kind of freedom with your meals, or are you tired of the constant cycle of willpower and misery?\n\n#kevintrudeau #foodfreedom #healthylifestyle #wbdaily #healthtruth",
    "hook": "Never forget it the food",
    "bytes": 36596157,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-22T23:58",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1682272463702342/",
+    "instagram": "https://www.instagram.com/reel/DhR0uTMhd0Y/",
+    "youtube": "https://youtube.com/shorts/l0g9q5ezg3g",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7722359686317542670"
+   },
+   "caption_at_post": "Kevin Trudeau explains the moment he finally stopped feeling like a glutton around food. He describes a shift where he didn't have an addiction to food anymore, and could finally eat without relying on willpower or deprivation. His view: when you are truly satisfied, you don't have to force yourself to stop eating. Have you ever felt this kind of freedom with your meals, or are you tired of the constant cycle of willpower and misery?\n\n#kevintrudeau #foodfreedom #healthylifestyle #wbdaily #healthtruth",
+   "posted_at": "2026-12-23T00:01"
   }
  ]
 }
