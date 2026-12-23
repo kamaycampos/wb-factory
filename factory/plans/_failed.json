@@ -5429,6 +5429,24 @@
    "hook": [
     "Stop drinking the water"
    ]
+  },
+  "ep_v4n9vuz_p3/WHY-ARTIFICIAL-SWEETENERS-MAKE-YOU-FAT": {
+   "plan": "ep_v4n9vuz_p3",
+   "source": "v4n9vuz.mp4",
+   "brand": "KT_HEALTH2",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_WHY-ARTIFICIAL-SWEETENERS-MAKE-YOU-FAT_45s.mp4` - opens mid-sentence on \"artificial sweeteners.\""
+   ],
+   "slug": "WHY-ARTIFICIAL-SWEETENERS-MAKE-YOU-FAT",
+   "in": 3619.2,
+   "out": 3672.48,
+   "start_words": "artificial sweeteners. The two main",
+   "end_words": "and manipulated and brainwashed.",
+   "hook": [
+    "This is why you should",
+    "avoid artificial sweeteners"
+   ]
   }
  },
  "attempts": {
