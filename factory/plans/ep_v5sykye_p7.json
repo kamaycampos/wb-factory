@@ -1,0 +1,22 @@
+{
+ "source": "v5sykye.mp4",
+ "brand": "KT_SLEEP2",
+ "test": false,
+ "note": "24 Dec 2026 - 'Conquer Your Sleep Insomnia: DO THIS To Sleep Through The Night | The Kevin Trudeau Show | Ep. 68' (Rumble v5sykye). GitHub planner (gemini-3-flash-preview, gemini-3.1-flash-lite, gemini-3.5-flash-lite).",
+ "clips": [
+  {
+   "slug": "CLIP",
+   "in": 0.0,
+   "out": 70.08,
+   "start_words": "You have a hard time sleeping.",
+   "end_words": "and why you're not.",
+   "hook": [
+    "The secret to a perfect",
+    "night sleep"
+   ],
+   "send": "Someone struggling with sleep sends this to a friend who is always tired.",
+   "caption": "Kevin Trudeau discusses the common struggle of waking up tired or tossing and turning all night. He emphasizes that quality rest is essential for maintaining energy and vitality. He shares his perspective on why so many people struggle to get the rest they need and how to improve your sleep habits. What is one thing you do to help yourself fall asleep faster?\n\n#kevintrudeau #sleep #rest #energy #vitality #wbdaily",
+   "compliance_review": "Speaker uses the word 'heal' in the source audio."
+  }
+ ]
+}
