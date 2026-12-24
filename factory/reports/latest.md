@@ -1,43 +1,37 @@
-## ep_v5sykye_p8: 1 of 1 clip(s) passed every gate
+## ep_v5vyhjt_p3: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-24 10:00
-  note KT_SLEEP3/WHAT-IS-THE-BEST-WATER-TO-DRINK: end snapped 2745.55 -> 2746.34s (after 'Water is water and nothing else in it.')
-  note KT_SLEEP3/WHAT-IS-THE-BEST-WATER-TO-DRINK: ending kept on the planner's words 'Water is water and nothing else in it.' (cuts mid-sentence)
-ep_v5sykye_p8__s0 (KT_SLEEP3): 1 of 1 passed pre-render gates
+## 2026-12-24 12:38
+  note KT_THE3/WHAT-IS-THE-BEST-SALT-FOR-YOU: end snapped 1757.98 -> 1758.59s (after 'the two best kinds')
+ep_v5vyhjt_p3__s0 (KT_THE3): 1 of 1 passed pre-render gates
 
-RENDER ep_v5sykye_p8__s0
-  PASS 01_WHAT-IS-THE-BEST-WATER-TO-DRINK_65s.mp4  01_WHAT-IS-THE-BEST-WATER-TO-DRINK_65s.mp4             17 captions vs the sound  median +0
-       FIRST 5s : This happens to be Icelandic water. Spring water is the | LAST  8s : You drink coffee. You drink juice. That's not water. Water is water and nothing else in it.
-TEST MODE - passing clips NOT uploaded or queued: KT_SLEEP3
-  test clip kept in previews: TEST_KT_SLEEP3--01_WHAT-IS-THE-BEST-WATER-TO-DRINK_65s.mp4
-
-
-## ep_v5zv1nk_p8: 1 of 1 clip(s) passed every gate
+RENDER ep_v5vyhjt_p3__s0
+  PASS 01_WHAT-IS-THE-BEST-SALT-FOR-YOU_44s.mp4  01_WHAT-IS-THE-BEST-SALT-FOR-YOU_44s.mp4               18 captions vs the sound  median +0
+       FIRST 5s : You can't get organic, but it's not natural sea salt, like from France. | LAST  8s : So they are just taking rock and grinding it up into a powder in the various grinds. That's the two best kinds of salt.
+TEST MODE - passing clips NOT uploaded or queued: KT_THE3
+  test clip kept in previews: TEST_KT_THE3--01_WHAT-IS-THE-BEST-SALT-FOR-YOU_44s.mp4
 
 
-## 2026-12-24 09:57
-  note KT_METABOLISM/STOP-THE-STARVATION-DIET-CYCLE: end snapped 2962.79 -> 2962.66s (after 'miracles happen very effective')
-ep_v5zv1nk_p8__s0 (KT_METABOLISM): 1 of 1 passed pre-render gates
+## ep_v6uxtgp_p5: 1 of 1 clip(s) passed every gate
 
-RENDER ep_v5zv1nk_p8__s0
-  PASS 01_STOP-THE-STARVATION-DIET-CYCLE_51s.mp4  01_STOP-THE-STARVATION-DIET-CYCLE_51s.mp4              19 captions vs the sound  median +0
-       FIRST 5s : If I just did the diet, I'm going to lose weight because it's a low-cal diet. | LAST  8s : It's nothing for weight loss. But when you combine both, that's when the miracles happen. Very effective.
-TEST MODE - passing clips NOT uploaded or queued: KT_METABOLISM
-  test clip kept in previews: TEST_KT_METABOLISM--01_STOP-THE-STARVATION-DIET-CYCLE_51s.mp4
+
+## 2026-12-24 12:39
+  note KT_CELLULAR/HOW-TO-DE-PLASTIC-YOUR-LIFE: end snapped 2662.35 -> 2662.16s (after 'use hammer and nails.')
+ep_v6uxtgp_p5__s0 (KT_CELLULAR): 1 of 1 passed pre-render gates
+
+RENDER ep_v6uxtgp_p5__s0
+  PASS 01_HOW-TO-DE-PLASTIC-YOUR-LIFE_47s.mp4  01_HOW-TO-DE-PLASTIC-YOUR-LIFE_47s.mp4                 52 captions vs the sound (word-refe
+       === 01_HOW-TO-DE-PLASTIC-YOUR-LIFE_47s.mp4  (47s) | FIRST 5s : Don't put hot acid food in plastic. Don't drink out of plastic bottles. | LAST  8s : Remember, if you ask a carpenter to fix something, he is going to use hammer and nails.
+TEST MODE - passing clips NOT uploaded or queued: KT_CELLULAR
+  test clip kept in previews: TEST_KT_CELLULAR--01_HOW-TO-DE-PLASTIC-YOUR-LIFE_47s.mp4
 
 
 ## UPLOAD
 2 clip(s) to add:
-   KT_METABOLISM/01_STOP-THE-STARVATION-DIET-CYCLE_51s.mp4  (41 MB)
-   KT_SLEEP3/01_WHAT-IS-THE-BEST-WATER-TO-DRINK_65s.mp4  (48 MB)
-   added KT_METABOLISM/01_STOP-THE-STARVATION-DIET-CYCLE_51s.mp4  (release media)
-      + 01_WHAT-IS-THE-BEST-WATER-TO-DRINK_65s__story.mp4
-      + 01_WHAT-IS-THE-BEST-WATER-TO-DRINK_65s__yt59.mp4
-   added KT_SLEEP3/01_WHAT-IS-THE-BEST-WATER-TO-DRINK_65s.mp4  (release media)
+   KT_CELLULAR/01_HOW-TO-DE-PLASTIC-YOUR-LIFE_47s.mp4  (37 MB)
+   KT_THE3/01_WHAT-IS-THE-BEST-SALT-FOR-YOU_44s.mp4  (31 MB)
+   added KT_CELLULAR/01_HOW-TO-DE-PLASTIC-YOUR-LIFE_47s.mp4  (release media)
+   added KT_THE3/01_WHAT-IS-THE-BEST-SALT-FOR-YOU_44s.mp4  (release media)
 
-manifest now holds 263 clips
+manifest now holds 265 clips
 commit and push state/manifest.json to let the machine see them
-
-
-- **HELD FOR COMPLIANCE REVIEW** `KT_METABOLISM/01_STOP-THE-STARVATION-DIET-CYCLE_51s.mp4` - hook 'Stop the diet without the HCG': The speaker mentions HCG and weight loss results.
