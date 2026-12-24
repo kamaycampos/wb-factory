@@ -1,27 +1,37 @@
 {
- "at": "2026-12-24T07:39",
+ "at": "2026-12-24T13:19",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 149,
   "following_count": 4,
-  "likes_count": 1990,
-  "video_count": 183
+  "likes_count": 2002,
+  "video_count": 184,
+  "follower_count": 150
  },
  "videos": {
-  "KT_LABELR3/01_DONT-READ-THE-FRONT-OF-THE-LABEL_61s.mp4": {
-   "id": "7722674637351472398",
-   "view_count": 151,
-   "like_count": 10,
+  "KT_BREATHING/01_HOW-TO-GO-INTO-ALPHA_59s.mp4": {
+   "id": "7722741418854255885",
+   "view_count": 8,
+   "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7722741418854255885?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 60,
+   "posted": "2026-12-24T05:41"
+  },
+  "KT_LABELR3/01_DONT-READ-THE-FRONT-OF-THE-LABEL_61s.mp4": {
+   "id": "7722674637351472398",
+   "view_count": 176,
+   "like_count": 13,
+   "comment_count": 0,
+   "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722674637351472398?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 60,
    "posted": "2026-12-24T01:21"
   },
   "KT_BEANSR3/01_THE-NUMBER-ONE-INGREDIENT-YOU-THINK-IS_52s.mp4": {
    "id": "7722627963954482446",
-   "view_count": 101,
-   "like_count": 2,
+   "view_count": 111,
+   "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722627963954482446?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,8 +40,8 @@
   },
   "KT_COFFEE/01_DONT-ADD-ANYTHING-TO-THE-COFFEE_47s.mp4": {
    "id": "7722597002093006094",
-   "view_count": 323,
-   "like_count": 18,
+   "view_count": 417,
+   "like_count": 24,
    "comment_count": 3,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722597002093006094?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,8 +50,8 @@
   },
   "KT_BEEF/01_EAT-AS-MUCH-BEEF-AS-YOU-WANT_60s.mp4": {
    "id": "7722540365227494669",
-   "view_count": 110,
-   "like_count": 5,
+   "view_count": 115,
+   "like_count": 6,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722540365227494669?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +60,7 @@
   },
   "KT_DIET4/01_NEVER-FEEL-LIKE-A-GLUTTON_47s.mp4": {
    "id": "7722313503419190542",
-   "view_count": 172,
+   "view_count": 184,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -60,7 +70,7 @@
   },
   "KT_MOVIES/01_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_49s.mp4": {
    "id": "7722168883414682893",
-   "view_count": 328,
+   "view_count": 331,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
@@ -70,7 +80,7 @@
   },
   "KT_FASTING2/01_THE-SECRET-TO-JUICE-FASTING_52s.mp4": {
    "id": "7722106988364090637",
-   "view_count": 768,
+   "view_count": 770,
    "like_count": 49,
    "comment_count": 0,
    "share_count": 4,
@@ -80,7 +90,7 @@
   },
   "KT_SOILFOOD/01_THE-ONLY-INGREDIENT-SHOULD-BE-FOOD_70s.mp4": {
    "id": "7721994040299818254",
-   "view_count": 774,
+   "view_count": 775,
    "like_count": 72,
    "comment_count": 2,
    "share_count": 2,
@@ -100,8 +110,8 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 888,
-   "like_count": 82,
+   "view_count": 896,
+   "like_count": 83,
    "comment_count": 0,
    "share_count": 3,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721904865546456333?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1260,7 +1270,7 @@
   },
   "KT_NATURALFIXR3/02_WHATS-ABSORBED-THROUGH-YOUR-SKIN_47s.mp4": {
    "id": "7705781305706810637",
-   "view_count": 295,
+   "view_count": 296,
    "like_count": 5,
    "comment_count": 1,
    "share_count": 1,
