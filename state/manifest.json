@@ -6935,14 +6935,28 @@
    "caption": "Kevin Trudeau explains that everything you drink and the water you bathe in can be loaded with toxins. He points out that your skin is the largest eliminative organ in the body, so what you put on it is absorbed. His advice: reduce the amount of toxins you are putting in your body every day. Are you aware of what is in the water you use?\n\n#kevintrudeau #waterquality #toxins #healthtips #wbdaily",
    "hook": "Your skin is the largest eliminative organ",
    "bytes": 32309551,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-24T15:09",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1181617351284624/",
+    "instagram": "https://www.instagram.com/reel/DhWDAJjB8rE/",
+    "youtube": "https://youtube.com/shorts/fCxQ5f-VDJw",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7722968343937961230"
+   },
+   "caption_at_post": "Kevin Trudeau explains that everything you drink and the water you bathe in can be loaded with toxins. He points out that your skin is the largest eliminative organ in the body, so what you put on it is absorbed. His advice: reduce the amount of toxins you are putting in your body every day. Are you aware of what is in the water you use?\n\n#kevintrudeau #waterquality #toxins #healthtips #wbdaily",
+   "posted_at": "2026-12-24T15:23"
   },
   {
    "file": "KT_SLEEP2/01_CLIP_52s.mp4",
