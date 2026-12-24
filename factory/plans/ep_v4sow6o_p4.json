@@ -1,0 +1,20 @@
+{
+ "source": "v4sow6o.mp4",
+ "brand": "KT_MOVIES2",
+ "test": false,
+ "note": "24 Dec 2026 - 'The Books & Movies You Need To Become Successful | The Kevin Trudeau Show | Ep. 11' (Rumble v4sow6o). GitHub planner (gemini-3-flash-preview, gemini-3.5-flash-lite).",
+ "clips": [
+  {
+   "slug": "WHAT-IS-TABLE-SALT",
+   "in": 3407.5,
+   "out": 3450.78,
+   "start_words": "refined table salt is actually",
+   "end_words": "unique in both flavor and health properties",
+   "hook": [
+    "What is refined table salt"
+   ],
+   "send": "Someone doing the grocery shopping sends this to their partner to explain why they are leaving standard table salt on the shelf.",
+   "caption": "Kevin Trudeau breaks down what standard table salt actually is: a man-made chemical blend sold between chemical companies, stripped of trace minerals and bleached with chemicals.\n\nHis view: hand-harvested unrefined sea salt is a completely different story, keeping the natural trace minerals that make each type unique in flavor and properties.\n\nNext time you are in the spice aisle, will your salt choice pass his label test?\n\n#kevintrudeau #saltfacts #tableversusseasalt #healthyeating #wbdaily #readthelabel"
+  }
+ ]
+}
