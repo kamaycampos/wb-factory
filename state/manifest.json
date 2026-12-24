@@ -6833,6 +6833,38 @@
    "cta_keyword": "HEALTH",
    "cta_variant": 1,
    "cta_kind": "offer"
+  },
+  {
+   "file": "KT_BREATHING/01_HOW-TO-GO-INTO-ALPHA_59s.mp4",
+   "caption": "Kevin Trudeau explains how your brain waves change based on your stress levels. He says most people operate in beta waves, which he calls the failure waves. He says billionaires and wealthy people operate in alpha or theta, which are calmer states. His point: when you are stressed, you are in beta, but when you breathe correctly, you can shift into alpha. Do you know what brain wave you are in right now?\n\n#kevintrudeau #brainwaves #stress #breathing #wbdaily",
+   "hook": "Your brain wave is operating in beta",
+   "bytes": 41800459,
+   "done": false,
+   "status": {},
+   "media_tag": "media",
+   "look": "cinema+health"
+  },
+  {
+   "file": "KT_GLOBALISM/01_STOP-EATING-THE-FAST-FOOD_44s.mp4",
+   "caption": "Kevin Trudeau's rule for fast food: it is designed to be addictive. He points out that fast food chains often load their products with monosodium glutamate (MSG) and hydrogenated oils. His view: these ingredients can affect your mood and energy levels. If you want to avoid these additives, his advice is to stay away from fast food restaurants entirely. Have you checked the ingredients in your favorite fast food meal?\n\n#kevintrudeau #fastfood #msg #foodaddiction #wbdaily",
+   "hook": "Stop eating the fast food",
+   "bytes": 32220288,
+   "done": true,
+   "status": {},
+   "media_tag": "media",
+   "look": "cinema+health",
+   "scheduled_at": null,
+   "held": "compliance review: Kevin discusses food addiction and the effects of MSG/fast food on emotions/weight. This is his opinion/observation."
+  },
+  {
+   "file": "KT_HEALTH3/01_SLEEP-ALL-NIGHT-LONG_50s.mp4",
+   "caption": "Kevin Trudeau shares his simple goal for sleep: sleeping through the night without needing to get up. His view: waking up multiple times is a sign that your body is not as healthy as it could be. He explains that most people are so unhealthy they wake up to use the bathroom multiple times a night, often relying on CPAP machines for sleep apnea. Are you sleeping through the night?\n\n#kevintrudeau #sleepbetter #healthyliving #restfulsleep #wbdaily",
+   "hook": "If you wanna have lots of energy",
+   "bytes": 43310476,
+   "done": false,
+   "status": {},
+   "media_tag": "media",
+   "look": "cinema+health"
   }
  ]
 }
