@@ -6915,6 +6915,18 @@
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
    "cta_kind": "offer"
+  },
+  {
+   "file": "KT_SLEEP2/01_CLIP_52s.mp4",
+   "caption": "Kevin Trudeau discusses the common struggle of waking up tired or tossing and turning all night. He emphasizes that quality rest is essential for maintaining energy and vitality. He shares his perspective on why so many people struggle to get the rest they need and how to improve your sleep habits. What is one thing you do to help yourself fall asleep faster?\n\n#kevintrudeau #sleep #rest #energy #vitality",
+   "hook": "The secret to a perfect night sleep",
+   "bytes": 36408303,
+   "done": true,
+   "status": {},
+   "media_tag": "media",
+   "look": "cinema+health",
+   "scheduled_at": null,
+   "held": "compliance review: Speaker uses the word 'heal' in the source audio."
   }
  ]
 }
