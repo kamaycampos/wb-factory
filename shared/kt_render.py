@@ -2672,6 +2672,16 @@ def run_series(key, spec, apply, only):
     cues = burn.parse_srt(srt_for(spec["source"]))
     cx = float(spec.get("cx", 0.5))
     zoom = float(spec.get("zoom", 1.0))
+    # NEVER BLOW THE PICTURE UP (24 Dec 2026, Kamay: WB "looks different ... I mean the quality",
+    # then "just make it the best"). A full-screen 9:16 slice of a 1080p episode is ~608 px wide,
+    # stretched 1.78x - soft next to KT and Awakened Rise, which only ever scale down. So a source
+    # with less width than the frame is shown at its own size (a 1080-wide window, never stretched)
+    # and fill_crop fills the rest of the phone with the same picture, blurred. 4K: unchanged.
+    if not ARCHIVE and os.environ.get("WB_NO_UPSCALE", "1") == "1":
+        _sw, _sh = source_size(src)
+        _cw = min(_sh * 9 / 16, _sw)
+        if _cw < W:
+            zoom = min(zoom, _cw / W)
     brand = spec["brand"]
     n = 0
     for i, c in enumerate(spec["clips"], 1):
