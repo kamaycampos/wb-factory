@@ -902,7 +902,7 @@ def fill_crop(src, cx, zoom=1.0, shots=None):
     return (f"split=2[bg][fg];"
             f"[bg]scale={W}:{H}:force_original_aspect_ratio=increase,"
             f"crop={W}:{H},boxblur=30:2,eq=brightness=-0.12:saturation=0.8[b];"
-            f"[fg]crop={cw2}:{sh}:{x2}:0,scale={W}:{ph}:flags=lanczos[f];"
+            f"[fg]crop={cw2}:{sh}:{x2}:0,scale={W}:{ph}:flags=lanczos,unsharp=5:5:0.6:5:5:0.0[f];"
             f"[b][f]overlay=0:(H-h)/2,setsar=1,fps=30")
 
 
