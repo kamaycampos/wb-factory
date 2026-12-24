@@ -1,16 +1,16 @@
 {
- "at": "2026-12-24T13:19",
+ "at": "2026-12-24T14:23",
  "account": "wb_organics",
  "profile": {
+  "follower_count": 150,
   "following_count": 4,
-  "likes_count": 2002,
-  "video_count": 184,
-  "follower_count": 150
+  "likes_count": 2003,
+  "video_count": 184
  },
  "videos": {
   "KT_BREATHING/01_HOW-TO-GO-INTO-ALPHA_59s.mp4": {
    "id": "7722741418854255885",
-   "view_count": 8,
+   "view_count": 9,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -20,7 +20,7 @@
   },
   "KT_LABELR3/01_DONT-READ-THE-FRONT-OF-THE-LABEL_61s.mp4": {
    "id": "7722674637351472398",
-   "view_count": 176,
+   "view_count": 183,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 1,
@@ -40,8 +40,8 @@
   },
   "KT_COFFEE/01_DONT-ADD-ANYTHING-TO-THE-COFFEE_47s.mp4": {
    "id": "7722597002093006094",
-   "view_count": 417,
-   "like_count": 24,
+   "view_count": 424,
+   "like_count": 25,
    "comment_count": 3,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722597002093006094?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +50,7 @@
   },
   "KT_BEEF/01_EAT-AS-MUCH-BEEF-AS-YOU-WANT_60s.mp4": {
    "id": "7722540365227494669",
-   "view_count": 115,
+   "view_count": 118,
    "like_count": 6,
    "comment_count": 0,
    "share_count": 0,
@@ -60,7 +60,7 @@
   },
   "KT_DIET4/01_NEVER-FEEL-LIKE-A-GLUTTON_47s.mp4": {
    "id": "7722313503419190542",
-   "view_count": 184,
+   "view_count": 196,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -70,7 +70,7 @@
   },
   "KT_MOVIES/01_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_49s.mp4": {
    "id": "7722168883414682893",
-   "view_count": 331,
+   "view_count": 333,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
@@ -80,7 +80,7 @@
   },
   "KT_FASTING2/01_THE-SECRET-TO-JUICE-FASTING_52s.mp4": {
    "id": "7722106988364090637",
-   "view_count": 770,
+   "view_count": 771,
    "like_count": 49,
    "comment_count": 0,
    "share_count": 4,
@@ -90,7 +90,7 @@
   },
   "KT_SOILFOOD/01_THE-ONLY-INGREDIENT-SHOULD-BE-FOOD_70s.mp4": {
    "id": "7721994040299818254",
-   "view_count": 775,
+   "view_count": 776,
    "like_count": 72,
    "comment_count": 2,
    "share_count": 2,
@@ -110,7 +110,7 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 896,
+   "view_count": 898,
    "like_count": 83,
    "comment_count": 0,
    "share_count": 3,
