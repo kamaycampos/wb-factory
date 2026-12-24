@@ -1,16 +1,26 @@
 {
- "at": "2026-12-23T23:29",
+ "at": "2026-12-24T01:59",
  "account": "wb_organics",
  "profile": {
   "follower_count": 145,
   "following_count": 4,
-  "likes_count": 1949,
-  "video_count": 181
+  "likes_count": 1952,
+  "video_count": 182
  },
  "videos": {
+  "KT_BEEF/01_EAT-AS-MUCH-BEEF-AS-YOU-WANT_60s.mp4": {
+   "id": "7722540365227494669",
+   "view_count": 31,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7722540365227494669?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 58,
+   "posted": "2026-12-23T16:41"
+  },
   "KT_BEANSR3/01_THE-NUMBER-ONE-INGREDIENT-YOU-THINK-IS_52s.mp4": {
    "id": "7722627963954482446",
-   "view_count": 0,
+   "view_count": 22,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -20,28 +30,18 @@
   },
   "KT_COFFEE/01_DONT-ADD-ANYTHING-TO-THE-COFFEE_47s.mp4": {
    "id": "7722597002093006094",
-   "view_count": 4,
-   "like_count": 1,
+   "view_count": 60,
+   "like_count": 2,
    "comment_count": 1,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722597002093006094?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 46,
    "posted": "2026-12-23T20:20"
   },
-  "KT_SUPPLEMENTS2/01_WHY-EATING-AN-ORANGE-BEATS-JUICE_58s.mp4": {
-   "id": "7722540365227494669",
-   "view_count": 4,
-   "like_count": 0,
-   "comment_count": 0,
-   "share_count": 0,
-   "share_url": "https://www.tiktok.com/@wb_organics/video/7722540365227494669?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
-   "duration": 58,
-   "posted": "2026-12-23T16:41"
-  },
   "KT_DIET4/01_NEVER-FEEL-LIKE-A-GLUTTON_47s.mp4": {
    "id": "7722313503419190542",
-   "view_count": 163,
-   "like_count": 1,
+   "view_count": 168,
+   "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722313503419190542?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +50,7 @@
   },
   "KT_MOVIES/01_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_49s.mp4": {
    "id": "7722168883414682893",
-   "view_count": 243,
+   "view_count": 278,
    "like_count": 7,
    "comment_count": 0,
    "share_count": 0,
@@ -60,7 +60,7 @@
   },
   "KT_FASTING2/01_THE-SECRET-TO-JUICE-FASTING_52s.mp4": {
    "id": "7722106988364090637",
-   "view_count": 755,
+   "view_count": 765,
    "like_count": 49,
    "comment_count": 0,
    "share_count": 4,
@@ -70,8 +70,8 @@
   },
   "KT_SOILFOOD/01_THE-ONLY-INGREDIENT-SHOULD-BE-FOOD_70s.mp4": {
    "id": "7721994040299818254",
-   "view_count": 766,
-   "like_count": 71,
+   "view_count": 772,
+   "like_count": 72,
    "comment_count": 2,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721994040299818254?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -400,7 +400,7 @@
   },
   "KT_FASTCODE/02_HOW-LONG-YOU-SHOULD-FAST_49s.mp4": {
    "id": "7718636117691469069",
-   "view_count": 413,
+   "view_count": 414,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 5,
