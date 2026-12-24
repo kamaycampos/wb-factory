@@ -6907,14 +6907,28 @@
    "caption": "Kevin Trudeau shares his simple goal for sleep: sleeping through the night without needing to get up. His view: waking up multiple times is a sign that your body is not as healthy as it could be. He explains that most people are so unhealthy they wake up to use the bathroom multiple times a night, often relying on CPAP machines for sleep apnea. Are you sleeping through the night?\n\n#kevintrudeau #sleepbetter #healthyliving #restfulsleep #wbdaily",
    "hook": "If you wanna have lots of energy",
    "bytes": 43310476,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-24T11:30",
    "cta_keyword": "HEALTH",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/3011858615837398/",
+    "instagram": "https://www.instagram.com/reel/DhVpzCXBAB2/",
+    "youtube": "https://youtube.com/shorts/4iPGUiAiV6Y",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7722911745848773902"
+   },
+   "caption_at_post": "Kevin Trudeau shares his simple goal for sleep: sleeping through the night without needing to get up. His view: waking up multiple times is a sign that your body is not as healthy as it could be. He explains that most people are so unhealthy they wake up to use the bathroom multiple times a night, often relying on CPAP machines for sleep apnea. Are you sleeping through the night?\n\n#kevintrudeau #sleepbetter #healthyliving #restfulsleep #wbdaily",
+   "posted_at": "2026-12-24T11:44"
   },
   {
    "file": "KT_SUPPLEMENTS3/01_STOP-PUTTING-TOXINS-IN-YOUR-BODY_46s.mp4",
