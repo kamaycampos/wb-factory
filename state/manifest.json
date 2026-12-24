@@ -6867,14 +6867,28 @@
    "caption": "Kevin Trudeau explains how your brain waves change based on your stress levels. He says most people operate in beta waves, which he calls the failure waves. He says billionaires and wealthy people operate in alpha or theta, which are calmer states. His point: when you are stressed, you are in beta, but when you breathe correctly, you can shift into alpha. Do you know what brain wave you are in right now?\n\n#kevintrudeau #brainwaves #stress #breathing #wbdaily",
    "hook": "Your brain wave is operating in beta",
    "bytes": 41800459,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-24T07:35",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1207158164983527/",
+    "instagram": "https://www.instagram.com/reel/DhVOUTYBJ6i/",
+    "youtube": "https://youtube.com/shorts/S1thOOw0a60",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7722849778463296782"
+   },
+   "caption_at_post": "Kevin Trudeau explains how your brain waves change based on your stress levels. He says most people operate in beta waves, which he calls the failure waves. He says billionaires and wealthy people operate in alpha or theta, which are calmer states. His point: when you are stressed, you are in beta, but when you breathe correctly, you can shift into alpha. Do you know what brain wave you are in right now?\n\n#kevintrudeau #brainwaves #stress #breathing #wbdaily",
+   "posted_at": "2026-12-24T07:42"
   },
   {
    "file": "KT_GLOBALISM/01_STOP-EATING-THE-FAST-FOOD_44s.mp4",
