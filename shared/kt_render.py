@@ -883,8 +883,13 @@ def fill_crop(src, cx, zoom=1.0, shots=None):
     cw = min(int(round(sh * 9 / 16)), sw)
     x = (_x_expr(sw, cw, shots) if shots
          else max(0, min(int(round(sw * cx - cw / 2)), sw - cw)))
+    # SHARPEN WHAT IS BLOWN UP (24 Dec 2026, Kamay: WB "looks different ... I mean the quality").
+    # A full-screen 9:16 window from a 1080p episode is a ~608 px slice scaled up 1.78x, so the
+    # picture goes soft. A light unsharp after the upscale gives back edge detail; a 4K source
+    # (crop wider than the frame) is scaled down and needs none.
+    sharp = "unsharp=5:5:0.7:5:5:0.0," if cw < W else ""
     if zoom >= 0.999:
-        return (f"crop={cw}:{sh}:{x}:0,scale={W}:{H}:flags=lanczos,"
+        return (f"crop={cw}:{sh}:{x}:0,scale={W}:{H}:flags=lanczos,{sharp}"
                 f"setsar=1,fps=30")
     # A WIDER window, not a smaller picture. The first attempt shrank the whole
     # frame and blurred all four sides, which read as a photo in a box - worse
