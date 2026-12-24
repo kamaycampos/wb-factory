@@ -1,27 +1,27 @@
 {
- "at": "2026-12-24T01:59",
+ "at": "2026-12-24T06:41",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 145,
-  "following_count": 4,
-  "likes_count": 1952,
-  "video_count": 182
+  "likes_count": 1988,
+  "video_count": 183,
+  "follower_count": 148,
+  "following_count": 4
  },
  "videos": {
-  "KT_BEEF/01_EAT-AS-MUCH-BEEF-AS-YOU-WANT_60s.mp4": {
-   "id": "7722540365227494669",
-   "view_count": 31,
-   "like_count": 0,
+  "KT_LABELR3/01_DONT-READ-THE-FRONT-OF-THE-LABEL_61s.mp4": {
+   "id": "7722674637351472398",
+   "view_count": 142,
+   "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
-   "share_url": "https://www.tiktok.com/@wb_organics/video/7722540365227494669?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
-   "duration": 58,
-   "posted": "2026-12-23T16:41"
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7722674637351472398?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 60,
+   "posted": "2026-12-24T01:21"
   },
   "KT_BEANSR3/01_THE-NUMBER-ONE-INGREDIENT-YOU-THINK-IS_52s.mp4": {
    "id": "7722627963954482446",
-   "view_count": 22,
-   "like_count": 0,
+   "view_count": 100,
+   "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722627963954482446?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,17 +30,27 @@
   },
   "KT_COFFEE/01_DONT-ADD-ANYTHING-TO-THE-COFFEE_47s.mp4": {
    "id": "7722597002093006094",
-   "view_count": 60,
-   "like_count": 2,
-   "comment_count": 1,
-   "share_count": 0,
+   "view_count": 278,
+   "like_count": 16,
+   "comment_count": 2,
+   "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722597002093006094?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 46,
    "posted": "2026-12-23T20:20"
   },
+  "KT_BEEF/01_EAT-AS-MUCH-BEEF-AS-YOU-WANT_60s.mp4": {
+   "id": "7722540365227494669",
+   "view_count": 107,
+   "like_count": 5,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7722540365227494669?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 58,
+   "posted": "2026-12-23T16:41"
+  },
   "KT_DIET4/01_NEVER-FEEL-LIKE-A-GLUTTON_47s.mp4": {
    "id": "7722313503419190542",
-   "view_count": 168,
+   "view_count": 171,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -50,8 +60,8 @@
   },
   "KT_MOVIES/01_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_49s.mp4": {
    "id": "7722168883414682893",
-   "view_count": 278,
-   "like_count": 7,
+   "view_count": 327,
+   "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722168883414682893?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -60,7 +70,7 @@
   },
   "KT_FASTING2/01_THE-SECRET-TO-JUICE-FASTING_52s.mp4": {
    "id": "7722106988364090637",
-   "view_count": 765,
+   "view_count": 766,
    "like_count": 49,
    "comment_count": 0,
    "share_count": 4,
@@ -70,7 +80,7 @@
   },
   "KT_SOILFOOD/01_THE-ONLY-INGREDIENT-SHOULD-BE-FOOD_70s.mp4": {
    "id": "7721994040299818254",
-   "view_count": 772,
+   "view_count": 773,
    "like_count": 72,
    "comment_count": 2,
    "share_count": 2,
@@ -90,7 +100,7 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 885,
+   "view_count": 888,
    "like_count": 82,
    "comment_count": 0,
    "share_count": 3,
@@ -220,7 +230,7 @@
   },
   "KT_IMPORTCHECK/01_BE-CAREFUL-WITH-IMPORTED-ORGANIC-FOOD_53s.mp4": {
    "id": "7720637006493142286",
-   "view_count": 286,
+   "view_count": 287,
    "like_count": 22,
    "comment_count": 0,
    "share_count": 3,
@@ -400,7 +410,7 @@
   },
   "KT_FASTCODE/02_HOW-LONG-YOU-SHOULD-FAST_49s.mp4": {
    "id": "7718636117691469069",
-   "view_count": 414,
+   "view_count": 415,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 5,
@@ -490,7 +500,7 @@
   },
   "KT_TENFOODSR3HHL/01_WHY-CORN-IS-MAKING-YOU-FAT_49s.mp4": {
    "id": "7716272742009490701",
-   "view_count": 147,
+   "view_count": 148,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -1180,7 +1190,7 @@
   },
   "KT_RIGHTFILE/02_THE-FAKE-ORGANIC-OIL-TRICK_38s.mp4": {
    "id": "7706651903396023582",
-   "view_count": 161,
+   "view_count": 162,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -1270,7 +1280,7 @@
   },
   "KT_BPJUICEFIX/01_WHAT-LOWERS-YOUR-PRESSURE-NATURALLY_61s.mp4": {
    "id": "7705490258732879135",
-   "view_count": 394,
+   "view_count": 395,
    "like_count": 19,
    "comment_count": 0,
    "share_count": 0,
