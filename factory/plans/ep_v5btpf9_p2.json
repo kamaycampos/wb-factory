@@ -1,0 +1,21 @@
+{
+ "source": "v5btpf9.mp4",
+ "brand": "KT_WATER3",
+ "test": false,
+ "note": "25 Dec 2026 - 'The Golden Rule Explained & The Power of Your Words | The Kevin Trudeau Show | Ep. 41' (Rumble v5btpf9). GitHub planner (gemini-3.8-flash, gemini-3-flash-preview, gemini-3.5-flash-lite, gemini-3.1-flash-lite).",
+ "clips": [
+  {
+   "slug": "THE-SCIENCE-OF-WATER-CRYSTALS",
+   "in": 667.0,
+   "out": 707.0,
+   "start_words": "The first water sample was",
+   "end_words": "and there was consistency.",
+   "hook": [
+    "The first water",
+    "sample was tap water"
+   ],
+   "send": "A science-curious friend who likes to see evidence before believing.",
+   "caption": "Kevin Trudeau explains how researcher Masaru Emoto used scientific methods to test water. By freezing different water samples and looking at them under a microscope, he found that tap water and spring water consistently formed different crystal shapes.\n\nHis point: this is empirical evidence that water has a structure that can be observed and documented. It is not just a myth, but a repeatable experiment.\n\nHave you ever looked into the science of water structure?\n\n#kevintrudeau #water #science #emoto #waterquality #wbdaily"
+  }
+ ]
+}
