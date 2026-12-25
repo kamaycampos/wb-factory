@@ -7099,14 +7099,28 @@
    "caption": "Kevin Trudeau explains how researcher Masaru Emoto used scientific methods to test water. By freezing different water samples and looking at them under a microscope, he found that tap water and spring water consistently formed different crystal shapes.\n\nHis point: this is empirical evidence that water has a structure that can be observed and documented. It is not just a myth, but a repeatable experiment.\n\nHave you ever looked into the science of water structure?\n\n#kevintrudeau #water #science #emoto #waterquality",
    "hook": "The first water sample was tap water",
    "bytes": 27966954,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-25T11:56",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1601731852102283/",
+    "instagram": "https://www.instagram.com/reel/DhYQj--Py8y/",
+    "youtube": "https://youtube.com/shorts/Lwz8l363jO0",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7723287054905396494"
+   },
+   "caption_at_post": "Kevin Trudeau explains how researcher Masaru Emoto used scientific methods to test water. By freezing different water samples and looking at them under a microscope, he found that tap water and spring water consistently formed different crystal shapes.\n\nHis point: this is empirical evidence that water has a structure that can be observed and documented. It is not just a myth, but a repeatable experiment.\n\nHave you ever looked into the science of water structure?\n\n#kevintrudeau #water #science #emoto #waterquality",
+   "posted_at": "2026-12-25T12:00"
   },
   {
    "file": "KT_HOW/01_THE-NUMBER-ONE-THING-THAT-TURNS-THE-BODY-ACIDIC_56s.mp4",
