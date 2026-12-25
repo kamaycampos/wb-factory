@@ -5628,7 +5628,7 @@
    "plan": "ep_v5v95gt",
    "source": "v5v95gt.mp4",
    "brand": "KT_THE5",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_YOU-COULD-BE-EATING-BETTER-LOSE-A_58s.mp4: [FAIL] 01_YOU-COULD-BE-EATING-BETTER-LOSE-A_58s.mp4           19 captions vs the sound  median +0.00s  worst-10% 0.56s  | words captioned 100%"
    ],
@@ -5640,6 +5640,60 @@
    "hook": [
     "You could be eating",
     "better lose a ton"
+   ]
+  },
+  "ep_v5j1oyl_p4/THE-CALCIFICATION-IN-YOUR-HEART-IS-LIKE": {
+   "plan": "ep_v5j1oyl_p4",
+   "source": "v5j1oyl.mp4",
+   "brand": "KT_THE9",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-CALCIFICATION-IN-YOUR-HEART-IS-LIKE_49s.mp4: ends off the planned words: plan ends 'I know that this works.', clip ends 'a bunch of us i know'"
+   ],
+   "slug": "THE-CALCIFICATION-IN-YOUR-HEART-IS-LIKE",
+   "in": 286.0,
+   "out": 336.0,
+   "start_words": "the calcification in your heart",
+   "end_words": "I know that this works.",
+   "hook": [
+    "the calcification",
+    "in your heart is like less"
+   ]
+  },
+  "ep_v5kg9ip_p3/A-MEDICAL-DOCTOR-MUST-BE-AN-MD": {
+   "plan": "ep_v5kg9ip_p3",
+   "source": "v5kg9ip.mp4",
+   "brand": "KT_HOW2",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_A-MEDICAL-DOCTOR-MUST-BE-AN-MD_63s.mp4` - ends mid-thought on \"had\"; the spoken word was on screen in only 2 of 3 moments"
+   ],
+   "slug": "A-MEDICAL-DOCTOR-MUST-BE-AN-MD",
+   "in": 1010.52,
+   "out": 1072.52,
+   "start_words": "A medical doctor must be",
+   "end_words": "prescribe any high blood medication.",
+   "hook": [
+    "A medical doctor",
+    "must be an MD"
+   ]
+  },
+  "ep_vyc256647e_p6/YOU-CAN-EAT-LIKE-A-KING-MAN": {
+   "plan": "ep_vyc256647e_p6",
+   "source": "vyc256647e.mp4",
+   "brand": "KT_THE7",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-CAN-EAT-LIKE-A-KING-MAN_63s.mp4: [FAIL] 01_YOU-CAN-EAT-LIKE-A-KING-MAN_63s.mp4                 9 captions vs the sound  median +0.05s  worst-10% 0.55s  | words captioned 96%  UNCAPTIONED SPEECH [(42.9, 44.2), (53.0, 54.3)]"
+   ],
+   "slug": "YOU-CAN-EAT-LIKE-A-KING-MAN",
+   "in": 912.72,
+   "out": 975.72,
+   "start_words": "you can eat like a",
+   "end_words": "It's just the ingredients.",
+   "hook": [
+    "you can eat",
+    "like a king man"
    ]
   }
  },
@@ -5731,8 +5785,10 @@
   "ep_v4sow6o_p4": 2,
   "ep_v5btpf9_p3": 2,
   "ep_v4wdtni_p10": 3,
-  "ep_v5v95gt": 2,
-  "ep_v5j1oyl_p4": 1,
-  "ep_vyc256647e_p6": 1
+  "ep_v5v95gt": 3,
+  "ep_v5j1oyl_p4": 2,
+  "ep_vyc256647e_p6": 2,
+  "ep_v5a1yc5_p4": 1,
+  "ep_v5y9n6n_p3": 1
  }
 }
