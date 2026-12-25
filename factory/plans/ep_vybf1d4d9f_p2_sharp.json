@@ -1,0 +1,23 @@
+{
+ "source": "vybf1d4d9f.mp4",
+ "brand": "KT_ENZYMESS",
+ "test": false,
+ "note": "25 Dec 2026 - re-build of a queued, never-posted clip with the sharper WB render (no stretch + light sharpen, kt_render c87a36e/5a4847d). Same words, same edges, same hook. If it fails a gate the queued clip stays.",
+ "replaces": {
+  "HOW-TO-CHEW-RAW-FOOD": "KT_ENZYMES/01_HOW-TO-CHEW-RAW-FOOD_42s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "HOW-TO-CHEW-RAW-FOOD",
+   "in": 628.0,
+   "out": 670.0,
+   "start_words": "You can eat raw, but",
+   "end_words": "food leaves the stomach.",
+   "hook": [
+    "You can eat raw"
+   ],
+   "send": "Someone who eats too fast sends this to a family member who needs to slow down at meal times.",
+   "caption": "Kevin Trudeau shares a simple rule for eating raw food: chew until it is completely liquid. His view is that this releases enzymes right in the mouth and signals the rest of the body to prepare for digestion so you can actually absorb the nutrients. Next time you sit down for a meal, how many times do you chew before you swallow?\n\n#kevintrudeau #rawfood #digestion #healthytips #wbdaily #healthtruth"
+  }
+ ]
+}

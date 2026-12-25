@@ -1,0 +1,23 @@
+{
+ "source": "v5vyhjt.mp4",
+ "brand": "KT_THE3S",
+ "test": false,
+ "note": "25 Dec 2026 - re-build of a queued, never-posted clip with the sharper WB render (no stretch + light sharpen, kt_render c87a36e/5a4847d). Same words, same edges, same hook. If it fails a gate the queued clip stays.",
+ "replaces": {
+  "WHAT-IS-THE-BEST-SALT-FOR-YOU": "KT_THE3/01_WHAT-IS-THE-BEST-SALT-FOR-YOU_44s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "WHAT-IS-THE-BEST-SALT-FOR-YOU",
+   "in": 1712.0,
+   "out": 1758.0,
+   "start_words": "you can't get organic",
+   "end_words": "the two best kinds",
+   "hook": [
+    "you can't get organic"
+   ],
+   "send": "A home cook sends this to their spouse to justify buying the more expensive pink salt at the grocery store.",
+   "caption": "Kevin Trudeau explains the difference between processed table salt and natural alternatives. He points out that the sodium found in processed foods is often the cheapest, lowest quality version available.\n\nHis recommendation: stick to Himalayan pink salt or natural sea salt. These are minimally processed—either ground from ancient rock or dehydrated from sea water—keeping the natural minerals intact.\n\nIs it time to toss the iodized table salt and switch to a natural option?\n\n#kevintrudeau #seasalt #himalayansalt #pinksalt #realsalt #healthyliving"
+  }
+ ]
+}
