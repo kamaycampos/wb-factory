@@ -7213,7 +7213,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-26T12:04",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE8/01_THE-NUMBER-ONE-REMEDY-ITS-NOT-A_95s.mp4",
@@ -7223,7 +7227,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-26T14:59",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
