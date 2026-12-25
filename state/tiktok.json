@@ -1,16 +1,26 @@
 {
- "at": "2026-12-25T18:58",
+ "at": "2026-12-25T23:21",
  "account": "wb_organics",
  "profile": {
   "follower_count": 152,
   "following_count": 4,
-  "likes_count": 2155,
-  "video_count": 191
+  "likes_count": 2158,
+  "video_count": 192
  },
  "videos": {
+  "KT_THE8/01_THE-NUMBER-ONE-REMEDY-ITS-NOT-A_95s.mp4": {
+   "id": "7723381161824701709",
+   "view_count": 0,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7723381161824701709?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 94,
+   "posted": "2026-12-25T23:03"
+  },
   "KT_WATER3/01_THE-SCIENCE-OF-WATER-CRYSTALS_40s.mp4": {
    "id": "7723220938455584014",
-   "view_count": 2,
+   "view_count": 3,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -20,7 +30,7 @@
   },
   "KT_ENZYMESS/01_HOW-TO-CHEW-RAW-FOOD_42s.mp4": {
    "id": "7723123196760739086",
-   "view_count": 125,
+   "view_count": 130,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -30,8 +40,8 @@
   },
   "KT_CELLULAR/01_HOW-TO-DE-PLASTIC-YOUR-LIFE_47s.mp4": {
    "id": "7722968343937961230",
-   "view_count": 133,
-   "like_count": 8,
+   "view_count": 163,
+   "like_count": 10,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722968343937961230?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,7 +50,7 @@
   },
   "KT_SLEEP3/01_WHAT-IS-THE-BEST-WATER-TO-DRINK_65s.mp4": {
    "id": "7722999384748739853",
-   "view_count": 130,
+   "view_count": 139,
    "like_count": 6,
    "comment_count": 0,
    "share_count": 0,
@@ -50,7 +60,7 @@
   },
   "KT_HEALTH3/01_SLEEP-ALL-NIGHT-LONG_50s.mp4": {
    "id": "7722911745848773902",
-   "view_count": 267,
+   "view_count": 283,
    "like_count": 22,
    "comment_count": 0,
    "share_count": 2,
@@ -60,7 +70,7 @@
   },
   "KT_BREATHING/01_HOW-TO-GO-INTO-ALPHA_59s.mp4": {
    "id": "7722741418854255885",
-   "view_count": 132,
+   "view_count": 137,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -70,7 +80,7 @@
   },
   "KT_LABELR3/01_DONT-READ-THE-FRONT-OF-THE-LABEL_61s.mp4": {
    "id": "7722674637351472398",
-   "view_count": 471,
+   "view_count": 479,
    "like_count": 41,
    "comment_count": 0,
    "share_count": 5,
@@ -80,7 +90,7 @@
   },
   "KT_BEANSR3/01_THE-NUMBER-ONE-INGREDIENT-YOU-THINK-IS_52s.mp4": {
    "id": "7722627963954482446",
-   "view_count": 272,
+   "view_count": 274,
    "like_count": 12,
    "comment_count": 0,
    "share_count": 0,
@@ -90,7 +100,7 @@
   },
   "KT_COFFEE/01_DONT-ADD-ANYTHING-TO-THE-COFFEE_47s.mp4": {
    "id": "7722597002093006094",
-   "view_count": 760,
+   "view_count": 771,
    "like_count": 31,
    "comment_count": 5,
    "share_count": 1,
@@ -160,10 +170,10 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 1007,
-   "like_count": 91,
+   "view_count": 1027,
+   "like_count": 92,
    "comment_count": 0,
-   "share_count": 5,
+   "share_count": 6,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721904865546456333?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 65,
    "posted": "2026-12-21T23:34"
@@ -190,7 +200,7 @@
   },
   "KT_CHOLCOUNT/01_WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES_64s.mp4": {
    "id": "7721519009379683598",
-   "view_count": 372,
+   "view_count": 373,
    "like_count": 20,
    "comment_count": 0,
    "share_count": 0,
@@ -300,7 +310,7 @@
   },
   "KT_COFFEECUP/01_WHY-YOUR-LATTE-ISNT-REALLY-COFFEE_80s.mp4": {
    "id": "7720513536916524301",
-   "view_count": 508,
+   "view_count": 509,
    "like_count": 40,
    "comment_count": 4,
    "share_count": 7,
