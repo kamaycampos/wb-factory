@@ -5551,6 +5551,42 @@
    "hook": [
     "What is refined table salt"
    ]
+  },
+  "ep_v4tz80x/SALT-WATER-AND-NEGATIVE-ENERGY": {
+   "plan": "ep_v4tz80x",
+   "source": "v4tz80x.mp4",
+   "brand": "KT_WHY2",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_SALT-WATER-AND-NEGATIVE-ENERGY_51s.mp4` - phrase scrambled around \"frequency low vibration frequency.\""
+   ],
+   "slug": "SALT-WATER-AND-NEGATIVE-ENERGY",
+   "in": 5559.42,
+   "out": 5621.38,
+   "start_words": "Then when you get into",
+   "end_words": "show you this video.",
+   "hook": [
+    "What salt water",
+    "does for you"
+   ]
+  },
+  "ep_v5btpf9_p3/BLESSING-YOUR-FOOD-AND-WATER": {
+   "plan": "ep_v5btpf9_p3",
+   "source": "v5btpf9.mp4",
+   "brand": "KT_THE4",
+   "tries": 1,
+   "why": [
+    "FAIL 01_BLESSING-YOUR-FOOD-AND-WATER_53s.mp4: [FAIL] 01_BLESSING-YOUR-FOOD-AND-WATER_53s.mp4                9 captions vs the sound  median -0.00s  worst-10% 0.59s  | words captioned 99%"
+   ],
+   "slug": "BLESSING-YOUR-FOOD-AND-WATER",
+   "in": 1340.0,
+   "out": 1395.0,
+   "start_words": "This is why I have",
+   "end_words": "around with my thoughts.",
+   "hook": [
+    "This is why",
+    "I have food"
+   ]
   }
  },
  "attempts": {
@@ -5639,6 +5675,7 @@
   "ep_v4y99ab": 2,
   "ep_v5btpf9": 2,
   "ep_v4sow6o_p4": 2,
-  "ep_v5btpf9_p3": 1
+  "ep_v5btpf9_p3": 2,
+  "ep_v4wdtni_p10": 1
  }
 }
