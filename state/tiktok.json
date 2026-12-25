@@ -1,16 +1,26 @@
 {
- "at": "2026-12-25T06:20",
+ "at": "2026-12-25T06:55",
  "account": "wb_organics",
  "profile": {
   "follower_count": 152,
   "following_count": 4,
-  "likes_count": 2096,
-  "video_count": 188
+  "likes_count": 2102,
+  "video_count": 189
  },
  "videos": {
+  "KT_THE3S/01_WHAT-IS-THE-BEST-SALT-FOR-YOU_44s.mp4": {
+   "id": "7723123196760739086",
+   "view_count": 84,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7723123196760739086?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 44,
+   "posted": "2026-12-25T06:22"
+  },
   "KT_CELLULAR/01_HOW-TO-DE-PLASTIC-YOUR-LIFE_47s.mp4": {
    "id": "7722968343937961230",
-   "view_count": 98,
+   "view_count": 99,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 1,
@@ -20,7 +30,7 @@
   },
   "KT_SLEEP3/01_WHAT-IS-THE-BEST-WATER-TO-DRINK_65s.mp4": {
    "id": "7722999384748739853",
-   "view_count": 101,
+   "view_count": 102,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -30,8 +40,8 @@
   },
   "KT_HEALTH3/01_SLEEP-ALL-NIGHT-LONG_50s.mp4": {
    "id": "7722911745848773902",
-   "view_count": 182,
-   "like_count": 15,
+   "view_count": 201,
+   "like_count": 17,
    "comment_count": 0,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722911745848773902?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,8 +50,8 @@
   },
   "KT_BREATHING/01_HOW-TO-GO-INTO-ALPHA_59s.mp4": {
    "id": "7722741418854255885",
-   "view_count": 23,
-   "like_count": 1,
+   "view_count": 56,
+   "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722741418854255885?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +60,7 @@
   },
   "KT_LABELR3/01_DONT-READ-THE-FRONT-OF-THE-LABEL_61s.mp4": {
    "id": "7722674637351472398",
-   "view_count": 432,
+   "view_count": 435,
    "like_count": 38,
    "comment_count": 0,
    "share_count": 5,
@@ -60,8 +70,8 @@
   },
   "KT_BEANSR3/01_THE-NUMBER-ONE-INGREDIENT-YOU-THINK-IS_52s.mp4": {
    "id": "7722627963954482446",
-   "view_count": 257,
-   "like_count": 11,
+   "view_count": 261,
+   "like_count": 12,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722627963954482446?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -70,7 +80,7 @@
   },
   "KT_COFFEE/01_DONT-ADD-ANYTHING-TO-THE-COFFEE_47s.mp4": {
    "id": "7722597002093006094",
-   "view_count": 677,
+   "view_count": 686,
    "like_count": 30,
    "comment_count": 5,
    "share_count": 1,
@@ -140,7 +150,7 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 970,
+   "view_count": 977,
    "like_count": 89,
    "comment_count": 0,
    "share_count": 5,
