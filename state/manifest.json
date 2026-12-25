@@ -7065,6 +7065,16 @@
    "cta_keyword": "HEALTH",
    "cta_kind": "offer",
    "cta_variant": 1
+  },
+  {
+   "file": "KT_WATER3/01_THE-SCIENCE-OF-WATER-CRYSTALS_40s.mp4",
+   "caption": "Kevin Trudeau explains how researcher Masaru Emoto used scientific methods to test water. By freezing different water samples and looking at them under a microscope, he found that tap water and spring water consistently formed different crystal shapes.\n\nHis point: this is empirical evidence that water has a structure that can be observed and documented. It is not just a myth, but a repeatable experiment.\n\nHave you ever looked into the science of water structure?\n\n#kevintrudeau #water #science #emoto #waterquality",
+   "hook": "The first water sample was tap water",
+   "bytes": 27966954,
+   "done": false,
+   "status": {},
+   "media_tag": "media",
+   "look": "cinema+health"
   }
  ]
 }
