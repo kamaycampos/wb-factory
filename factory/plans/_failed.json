@@ -5587,6 +5587,24 @@
     "This is why",
     "I have food"
    ]
+  },
+  "ep_v4wdtni_p10/STOP-BEING-CONTROLLED-BY-LABELS": {
+   "plan": "ep_v4wdtni_p10",
+   "source": "v4wdtni.mp4",
+   "brand": "KT_SUPPLEMENTS4",
+   "tries": 1,
+   "why": [
+    "FAIL 01_STOP-BEING-CONTROLLED-BY-LABELS_62s.mp4: ends off the planned words: plan ends 'want to have it.', clip ends 'acid that why you do want'"
+   ],
+   "slug": "STOP-BEING-CONTROLLED-BY-LABELS",
+   "in": 1531.0,
+   "out": 1593.0,
+   "start_words": "Stop being a fool.",
+   "end_words": "want to have it.",
+   "hook": [
+    "Stop being controlled",
+    "by the labels"
+   ]
   }
  },
  "attempts": {
@@ -5676,6 +5694,6 @@
   "ep_v5btpf9": 2,
   "ep_v4sow6o_p4": 2,
   "ep_v5btpf9_p3": 2,
-  "ep_v4wdtni_p10": 1
+  "ep_v4wdtni_p10": 2
  }
 }
