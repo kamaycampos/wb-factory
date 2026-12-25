@@ -5730,6 +5730,23 @@
    "hook": [
     "Your digestion will"
    ]
+  },
+  "ep_v4zs6lu/YOUR-BREATHING-IS": {
+   "plan": "ep_v4zs6lu",
+   "source": "v4zs6lu.mp4",
+   "brand": "KT_SUCCESS",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOUR-BREATHING-IS_98s.mp4` - word repeated after one: \"takes something takes\""
+   ],
+   "slug": "YOUR-BREATHING-IS",
+   "in": 3185.54,
+   "out": 3292.42,
+   "start_words": "Your breathing is not hard.",
+   "end_words": "There's cobra over here.",
+   "hook": [
+    "Your breathing is"
+   ]
   }
  },
  "attempts": {
@@ -5824,6 +5841,8 @@
   "ep_v5j1oyl_p4": 3,
   "ep_vyc256647e_p6": 3,
   "ep_v5a1yc5_p4": 2,
-  "ep_v5y9n6n_p3": 2
+  "ep_v5y9n6n_p3": 2,
+  "ep_v5owvgw": 1,
+  "ep_v6qi7zy_p2": 1
  }
 }
