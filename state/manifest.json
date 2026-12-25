@@ -7039,32 +7039,32 @@
    "posted_at": "2026-12-24T21:03"
   },
   {
-   "file": "KT_THE3/01_WHAT-IS-THE-BEST-SALT-FOR-YOU_44s.mp4",
-   "caption": "Kevin Trudeau explains the difference between processed table salt and natural alternatives. He points out that the sodium found in processed foods is often the cheapest, lowest quality version available.\n\nHis recommendation: stick to Himalayan pink salt or natural sea salt. These are minimally processed\u2014either ground from ancient rock or dehydrated from sea water\u2014keeping the natural minerals intact.\n\nIs it time to toss the iodized table salt and switch to a natural option?\n\n#kevintrudeau #seasalt #himalayansalt #pinksalt #realsalt",
-   "hook": "you can't get organic",
-   "bytes": 31355319,
-   "done": false,
-   "status": {},
-   "media_tag": "media",
-   "look": "cinema+health",
-   "scheduled_at": "2026-12-25T01:10",
-   "cta_keyword": "HEALTH",
-   "cta_variant": 1,
-   "cta_kind": "offer"
-  },
-  {
-   "file": "KT_ENZYMES/01_HOW-TO-CHEW-RAW-FOOD_42s.mp4",
+   "file": "KT_ENZYMESS/01_HOW-TO-CHEW-RAW-FOOD_42s.mp4",
    "caption": "Kevin Trudeau shares a simple rule for eating raw food: chew until it is completely liquid. His view is that this releases enzymes right in the mouth and signals the rest of the body to prepare for digestion so you can actually absorb the nutrients. Next time you sit down for a meal, how many times do you chew before you swallow?\n\n#kevintrudeau #rawfood #digestion #healthytips #wbdaily",
    "hook": "You can eat raw",
-   "bytes": 23474000,
+   "bytes": 21226952,
    "done": false,
    "status": {},
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-25T07:22",
    "cta_keyword": "HEALTH",
-   "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "cta_variant": 0
+  },
+  {
+   "file": "KT_THE3S/01_WHAT-IS-THE-BEST-SALT-FOR-YOU_44s.mp4",
+   "caption": "Kevin Trudeau explains the difference between processed table salt and natural alternatives. He points out that the sodium found in processed foods is often the cheapest, lowest quality version available.\n\nHis recommendation: stick to Himalayan pink salt or natural sea salt. These are minimally processed\u2014either ground from ancient rock or dehydrated from sea water\u2014keeping the natural minerals intact.\n\nIs it time to toss the iodized table salt and switch to a natural option?\n\n#kevintrudeau #seasalt #himalayansalt #pinksalt #realsalt",
+   "hook": "you can't get organic",
+   "bytes": 25619216,
+   "done": false,
+   "status": {},
+   "media_tag": "media",
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-25T01:10",
+   "cta_keyword": "HEALTH",
+   "cta_kind": "offer",
+   "cta_variant": 1
   }
  ]
 }

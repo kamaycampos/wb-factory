@@ -5023,7 +5023,8 @@
      "Your skin is the largest",
      "eliminative organ"
     ],
-    "caption": "Kevin Trudeau explains that everything you drink and the water you bathe in can be loaded with toxins. He points out that your skin is the largest eliminative organ in the body, so what you put on it is absorbed. His advice: reduce the amount of toxins you are putting in your body every day. Are you aware of what is in the water you use?\n\n#kevintrudeau #waterquality #toxins #healthtips #wbdaily #wellness"
+    "caption": "Kevin Trudeau explains that everything you drink and the water you bathe in can be loaded with toxins. He points out that your skin is the largest eliminative organ in the body, so what you put on it is absorbed. His advice: reduce the amount of toxins you are putting in your body every day. Are you aware of what is in the water you use?\n\n#kevintrudeau #waterquality #toxins #healthtips #wbdaily #wellness",
+    "locked": true
    }
   ]
  },
@@ -5057,7 +5058,8 @@
      "What is the best",
      "water to drink"
     ],
-    "caption": "Kevin Trudeau explains his simple definition of proper hydration. In his view, real spring water is the gold standard because it comes exactly as nature made it.\n\nHis rule: adding juice, coffee, flavor powders, or lemon means it is no longer pure water to your system. To hydrate effectively and support deep sleep, your body needs clean water with nothing added.\n\nHow much pure, plain water do you drink each day?\n\n#kevintrudeau #springwater #hydrationtips #drinkcleanwater #wbdaily #healthtruth"
+    "caption": "Kevin Trudeau explains his simple definition of proper hydration. In his view, real spring water is the gold standard because it comes exactly as nature made it.\n\nHis rule: adding juice, coffee, flavor powders, or lemon means it is no longer pure water to your system. To hydrate effectively and support deep sleep, your body needs clean water with nothing added.\n\nHow much pure, plain water do you drink each day?\n\n#kevintrudeau #springwater #hydrationtips #drinkcleanwater #wbdaily #healthtruth",
+    "locked": true
    }
   ]
  },
@@ -5107,7 +5109,8 @@
      "Don't put hot acid",
      "food in plastic"
     ],
-    "caption": "Kevin Trudeau's rule for getting chemicals out of your daily routine: start by taking plastic out of your life the best you can.\n\nHis advice: never put hot or acidic food in plastic, and stop drinking out of plastic bottles. Instead, reach for glass or steel alternatives whenever possible.\n\nHis view: you can control what comes into your daily routine by simply making better swaps.\n\nWhat single plastic item in your kitchen can you replace with glass today?\n\n#kevintrudeau #deplastic #healthyliving #toxinfree #wbdaily #healthtruth"
+    "caption": "Kevin Trudeau's rule for getting chemicals out of your daily routine: start by taking plastic out of your life the best you can.\n\nHis advice: never put hot or acidic food in plastic, and stop drinking out of plastic bottles. Instead, reach for glass or steel alternatives whenever possible.\n\nHis view: you can control what comes into your daily routine by simply making better swaps.\n\nWhat single plastic item in your kitchen can you replace with glass today?\n\n#kevintrudeau #deplastic #healthyliving #toxinfree #wbdaily #healthtruth",
+    "locked": true
    }
   ]
  },
@@ -5115,6 +5118,38 @@
   "source": "vybf1d4d9f.mp4",
   "brand": "KT_ENZYMES",
   "note": "24 Dec 2026 - 'Learn The Raw Food Diet Balance That Fits You | TKTS Clips' (Rumble vybf1d4d9f). GitHub planner (gemini-3.7-flash, gemini-3-flash-preview, gemini-3.5-flash-lite).",
+  "clips": [
+   {
+    "slug": "HOW-TO-CHEW-RAW-FOOD",
+    "in": 628.14,
+    "out": 669.97,
+    "hook": [
+     "You can eat raw"
+    ],
+    "caption": "Kevin Trudeau shares a simple rule for eating raw food: chew until it is completely liquid. His view is that this releases enzymes right in the mouth and signals the rest of the body to prepare for digestion so you can actually absorb the nutrients. Next time you sit down for a meal, how many times do you chew before you swallow?\n\n#kevintrudeau #rawfood #digestion #healthytips #wbdaily #healthtruth"
+   }
+  ]
+ },
+ "ep_v5vyhjt_p3_sharp": {
+  "source": "v5vyhjt.mp4",
+  "brand": "KT_THE3S",
+  "note": "25 Dec 2026 - re-build of a queued, never-posted clip with the sharper WB render (no stretch + light sharpen, kt_render c87a36e/5a4847d). Same words, same edges, same hook. If it fails a gate the queued clip stays.",
+  "clips": [
+   {
+    "slug": "WHAT-IS-THE-BEST-SALT-FOR-YOU",
+    "in": 1714.45,
+    "out": 1757.98,
+    "hook": [
+     "you can't get organic"
+    ],
+    "caption": "Kevin Trudeau explains the difference between processed table salt and natural alternatives. He points out that the sodium found in processed foods is often the cheapest, lowest quality version available.\n\nHis recommendation: stick to Himalayan pink salt or natural sea salt. These are minimally processed—either ground from ancient rock or dehydrated from sea water—keeping the natural minerals intact.\n\nIs it time to toss the iodized table salt and switch to a natural option?\n\n#kevintrudeau #seasalt #himalayansalt #pinksalt #realsalt #healthyliving"
+   }
+  ]
+ },
+ "ep_vybf1d4d9f_p2_sharp": {
+  "source": "vybf1d4d9f.mp4",
+  "brand": "KT_ENZYMESS",
+  "note": "25 Dec 2026 - re-build of a queued, never-posted clip with the sharper WB render (no stretch + light sharpen, kt_render c87a36e/5a4847d). Same words, same edges, same hook. If it fails a gate the queued clip stays.",
   "clips": [
    {
     "slug": "HOW-TO-CHEW-RAW-FOOD",

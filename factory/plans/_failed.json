@@ -5534,6 +5534,23 @@
    "hook": [
     "Your body is 70% water"
    ]
+  },
+  "ep_v4sow6o_p4/WHAT-IS-TABLE-SALT": {
+   "plan": "ep_v4sow6o_p4",
+   "source": "v4sow6o.mp4",
+   "brand": "KT_MOVIES2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WHAT-IS-TABLE-SALT_33s.mp4: [FAIL] 01_WHAT-IS-TABLE-SALT_33s.mp4                          8 captions vs the sound  median +0.00s  worst-10% 0.73s  | words captioned 100%"
+   ],
+   "slug": "WHAT-IS-TABLE-SALT",
+   "in": 3407.5,
+   "out": 3450.78,
+   "start_words": "refined table salt is actually",
+   "end_words": "unique in both flavor and health properties",
+   "hook": [
+    "What is refined table salt"
+   ]
   }
  },
  "attempts": {
@@ -5621,6 +5638,6 @@
   "ep_v4wdtni_p8_r5": 2,
   "ep_v4y99ab": 2,
   "ep_v5btpf9": 2,
-  "ep_v4sow6o_p4": 1
+  "ep_v4sow6o_p4": 2
  }
 }
