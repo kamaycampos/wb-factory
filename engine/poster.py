@@ -417,6 +417,20 @@ def brand_offers(brand=""):
         return None
 
 
+def ig_jan2(offers):
+    """True from my_brand/offers.json "instagram_jan2"."from" (New York date) on."""
+    j = (offers or {}).get("instagram_jan2") or {}
+    if not j.get("from") or not j.get("cta_line"):
+        return False
+    import datetime
+    try:
+        from zoneinfo import ZoneInfo
+        today = datetime.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+    except Exception:
+        today = datetime.date.today().isoformat()
+    return today >= j["from"]
+
+
 def ig_link_ban(offers):
     """INSTAGRAM LINK BAN (3 Dec 2026, read in the app's Account Status): wb_organics
     "can't share links" until 2 Jan 2027 ("prohibited commercial practices"). While it
@@ -649,6 +663,8 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
         cta = _eb["cta_lines"][(variant if isinstance(variant, int) else 0) % len(_eb["cta_lines"])]
     if platform == "instagram" and ig_link_ban(offers):
         cta = ""
+    elif platform == "instagram" and ig_jan2(offers):
+        cta = offers["instagram_jan2"]["cta_line"]      # gift first, neutral public words (25 Dec 2026, Kamay)
     last = next((l for l in reversed(body) if l.strip()), "")
     mine_only = cred_prefix(brand) != "AR"          # Yaren's captions are hers to change
     if mine_only and last.rstrip().endswith("?") and cta:

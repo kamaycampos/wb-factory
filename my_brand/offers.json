@@ -46,7 +46,12 @@
       "Comment EBOOK and we'll DM you the free herpes ebook."
     ]
   },
-  "instagram_link_ban_until": "2099-12-31",
+  "instagram_link_ban_until": "2027-01-02",
   "_link_ban_why": "3 Dec 2026, Instagram Account Status (app): wb_organics 'You can't share links', ends 2 Jan 2027, 'may deceive others to take their money' (prohibited commercial practices). Until that date Instagram captions carry no keyword ask and the bot sends no Instagram DM (a DM with a link cannot go out). Facebook/YouTube unchanged. Clear the date (\"\") to end it.",
-  "_link_ban_hold": "25 Dec 2026: Instagram's own ban ends 2 Jan 2027, but the asks stay OFF on Instagram (captions and the DM bot) until Kamay OKs the wording, because the HEALTH supplement and EBOOK asks were what ran right before the 3 Dec ban. To switch Instagram on: set instagram_link_ban_until to \"\" (or 2027-01-02)."
+  "instagram_jan2": {
+    "_why": "25 Dec 2026, Kamay ('give them a free very valuable gift and then the daily', 'yes, on jan 2'): from 2 Jan 2027 every WB Instagram caption asks EBOOK in neutral words (no herpes, health or money words in public); the Instagram DM gives the free ebook first, then World's Best Daily as a P.S. No price, no guarantee, Kevin's name only on his own ebook. Facebook unchanged.",
+    "from": "2027-01-02",
+    "cta_line": "Want the free ebook? Comment EBOOK and I'll send it to you in your messages.",
+    "dm_text": "Thanks for commenting! Here's your free ebook, what Kevin Trudeau found in his research on herpes: {link}\n\nP.S. Also from World's Best: World's Best Daily, a whole-food nutrition system made with 220+ whole-food ingredients: {daily}"
+  }
 }

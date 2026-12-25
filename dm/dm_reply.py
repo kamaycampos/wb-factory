@@ -239,6 +239,25 @@ def facebook_comments(page, tok):
     return out
 
 
+def _ig_jan2_text(link):
+    """From my_brand/offers.json "instagram_jan2"."from" (New York date): the Instagram DM gives the free ebook
+    first, then World's Best Daily (25 Dec 2026, Kamay). Else '' and the usual DM_TEXT goes out."""
+    try:
+        o = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "my_brand", "offers.json")))
+    except (OSError, ValueError):
+        return ""
+    j = o.get("instagram_jan2") or {}
+    try:
+        from zoneinfo import ZoneInfo
+        today = datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+    except Exception:
+        today = datetime.now(timezone.utc).date().isoformat()
+    daily = next((x.get("url") for x in o.get("offers", []) if x.get("name") == "World's Best Daily"), "")
+    if not j.get("from") or today < j["from"] or not j.get("dm_text") or not daily or not link:
+        return ""
+    return j["dm_text"].format(link=link, daily=daily)
+
+
 def _ig_link_ban():
     """The date Instagram's link ban ends (my_brand/offers.json), while it lasts; else ''."""
     try:
@@ -359,7 +378,8 @@ def run(dry=False):
                 print(f"would DM {platform} comment {cid} ({kw})")
                 continue
             try:
-                rec["message"] = private_reply(page, tok, cid, text)
+                rec["message"] = private_reply(page, tok, cid, _ig_jan2_text(link) if platform == "instagram"
+                                               and _ig_jan2_text(link) else text)
                 d["sent"][cid] = rec
                 sent += 1
                 # THE PUBLIC REPLY, like Meta's own rule did (14 Oct 2026, Kamay: "before it
