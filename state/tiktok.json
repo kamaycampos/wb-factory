@@ -1,46 +1,46 @@
 {
- "at": "2026-12-25T00:40",
+ "at": "2026-12-25T06:20",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 151,
+  "follower_count": 152,
   "following_count": 4,
-  "likes_count": 2043,
-  "video_count": 187
+  "likes_count": 2096,
+  "video_count": 188
  },
  "videos": {
+  "KT_CELLULAR/01_HOW-TO-DE-PLASTIC-YOUR-LIFE_47s.mp4": {
+   "id": "7722968343937961230",
+   "view_count": 98,
+   "like_count": 5,
+   "comment_count": 0,
+   "share_count": 1,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7722968343937961230?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 46,
+   "posted": "2026-12-24T20:21"
+  },
   "KT_SLEEP3/01_WHAT-IS-THE-BEST-WATER-TO-DRINK_65s.mp4": {
    "id": "7722999384748739853",
-   "view_count": 11,
-   "like_count": 1,
+   "view_count": 101,
+   "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722999384748739853?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 65,
    "posted": "2026-12-24T22:22"
   },
-  "KT_SUPPLEMENTS3/01_STOP-PUTTING-TOXINS-IN-YOUR-BODY_46s.mp4": {
-   "id": "7722968343937961230",
-   "view_count": 2,
-   "like_count": 0,
-   "comment_count": 0,
-   "share_count": 0,
-   "share_url": "https://www.tiktok.com/@wb_organics/video/7722968343937961230?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
-   "duration": 46,
-   "posted": "2026-12-24T20:21"
-  },
   "KT_HEALTH3/01_SLEEP-ALL-NIGHT-LONG_50s.mp4": {
    "id": "7722911745848773902",
-   "view_count": 6,
-   "like_count": 1,
+   "view_count": 182,
+   "like_count": 15,
    "comment_count": 0,
-   "share_count": 0,
+   "share_count": 2,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722911745848773902?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 50,
    "posted": "2026-12-24T16:42"
   },
   "KT_BREATHING/01_HOW-TO-GO-INTO-ALPHA_59s.mp4": {
    "id": "7722741418854255885",
-   "view_count": 11,
+   "view_count": 23,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -50,8 +50,8 @@
   },
   "KT_LABELR3/01_DONT-READ-THE-FRONT-OF-THE-LABEL_61s.mp4": {
    "id": "7722674637351472398",
-   "view_count": 355,
-   "like_count": 28,
+   "view_count": 432,
+   "like_count": 38,
    "comment_count": 0,
    "share_count": 5,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722674637351472398?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -60,8 +60,8 @@
   },
   "KT_BEANSR3/01_THE-NUMBER-ONE-INGREDIENT-YOU-THINK-IS_52s.mp4": {
    "id": "7722627963954482446",
-   "view_count": 218,
-   "like_count": 10,
+   "view_count": 257,
+   "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722627963954482446?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -70,7 +70,7 @@
   },
   "KT_COFFEE/01_DONT-ADD-ANYTHING-TO-THE-COFFEE_47s.mp4": {
    "id": "7722597002093006094",
-   "view_count": 549,
+   "view_count": 677,
    "like_count": 30,
    "comment_count": 5,
    "share_count": 1,
@@ -80,7 +80,7 @@
   },
   "KT_BEEF/01_EAT-AS-MUCH-BEEF-AS-YOU-WANT_60s.mp4": {
    "id": "7722540365227494669",
-   "view_count": 139,
+   "view_count": 148,
    "like_count": 7,
    "comment_count": 0,
    "share_count": 1,
@@ -90,7 +90,7 @@
   },
   "KT_DIET4/01_NEVER-FEEL-LIKE-A-GLUTTON_47s.mp4": {
    "id": "7722313503419190542",
-   "view_count": 235,
+   "view_count": 241,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -100,7 +100,7 @@
   },
   "KT_MOVIES/01_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_49s.mp4": {
    "id": "7722168883414682893",
-   "view_count": 347,
+   "view_count": 352,
    "like_count": 14,
    "comment_count": 0,
    "share_count": 0,
@@ -110,7 +110,7 @@
   },
   "KT_FASTING2/01_THE-SECRET-TO-JUICE-FASTING_52s.mp4": {
    "id": "7722106988364090637",
-   "view_count": 772,
+   "view_count": 773,
    "like_count": 49,
    "comment_count": 0,
    "share_count": 4,
@@ -130,7 +130,7 @@
   },
   "KT_YOUR/01_WHY-THE-SOIL-HAS-NO-MINERALS_50s.mp4": {
    "id": "7721947076224978189",
-   "view_count": 191,
+   "view_count": 192,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 0,
@@ -140,10 +140,10 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 922,
-   "like_count": 87,
+   "view_count": 970,
+   "like_count": 89,
    "comment_count": 0,
-   "share_count": 4,
+   "share_count": 5,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721904865546456333?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 65,
    "posted": "2026-12-21T23:34"
@@ -430,7 +430,7 @@
   },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 524,
+   "view_count": 525,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 5,
@@ -880,7 +880,7 @@
   },
   "KT_VITAMINFACT/01_WHY-SCURVY-EXPOSED-YOUR-VITAMIN-C_98s.mp4": {
    "id": "7712588285578726670",
-   "view_count": 58,
+   "view_count": 59,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -1000,7 +1000,7 @@
   },
   "KT_SLEEPFILER2/02_HOW-TO-TRIGGER-YOUR-YOUTH-HORMONE_56s.mp4": {
    "id": "7709722250802449677",
-   "view_count": 483,
+   "view_count": 484,
    "like_count": 41,
    "comment_count": 0,
    "share_count": 10,
@@ -1490,8 +1490,8 @@
   },
   "KT_BIOHACK/01_WHY-YOUR-TESTOSTERONE-IS-DROPPING_58s.mp4": {
    "id": "7702260712034340126",
-   "view_count": 169,
-   "like_count": 3,
+   "view_count": 170,
+   "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7702260712034340126?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
