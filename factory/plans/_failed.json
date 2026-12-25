@@ -5646,7 +5646,7 @@
    "plan": "ep_v5j1oyl_p4",
    "source": "v5j1oyl.mp4",
    "brand": "KT_THE9",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_THE-CALCIFICATION-IN-YOUR-HEART-IS-LIKE_49s.mp4: ends off the planned words: plan ends 'I know that this works.', clip ends 'a bunch of us i know'"
    ],
@@ -5664,7 +5664,7 @@
    "plan": "ep_v5kg9ip_p3",
    "source": "v5kg9ip.mp4",
    "brand": "KT_HOW2",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_A-MEDICAL-DOCTOR-MUST-BE-AN-MD_63s.mp4` - ends mid-thought on \"had\"; the spoken word was on screen in only 2 of 3 moments"
    ],
@@ -5682,7 +5682,7 @@
    "plan": "ep_vyc256647e_p6",
    "source": "vyc256647e.mp4",
    "brand": "KT_THE7",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_YOU-CAN-EAT-LIKE-A-KING-MAN_63s.mp4: [FAIL] 01_YOU-CAN-EAT-LIKE-A-KING-MAN_63s.mp4                 9 captions vs the sound  median +0.05s  worst-10% 0.55s  | words captioned 96%  UNCAPTIONED SPEECH [(42.9, 44.2), (53.0, 54.3)]"
    ],
@@ -5694,6 +5694,41 @@
    "hook": [
     "you can eat",
     "like a king man"
+   ]
+  },
+  "ep_v5a1yc5_p4/YOU-DRINK-IT-ON-AN-EMPTY-STOMACH": {
+   "plan": "ep_v5a1yc5_p4",
+   "source": "v5a1yc5.mp4",
+   "brand": "KT_INFLATION",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-DRINK-IT-ON-AN-EMPTY-STOMACH_96s.mp4: [FAIL] 01_YOU-DRINK-IT-ON-AN-EMPTY-STOMACH_96s.mp4            33 captions vs the sound  median +0.00s  worst-10% 0.74s  | words captioned 100%"
+   ],
+   "slug": "YOU-DRINK-IT-ON-AN-EMPTY-STOMACH",
+   "in": 2935.2,
+   "out": 3036.16,
+   "start_words": "You drink it on an",
+   "end_words": "which means they're running around.",
+   "hook": [
+    "You drink",
+    "it on an empty stomach"
+   ]
+  },
+  "ep_v5y9n6n_p3/YOUR-DIGESTION-WILL": {
+   "plan": "ep_v5y9n6n_p3",
+   "source": "v5y9n6n.mp4",
+   "brand": "KT_DELAY",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOUR-DIGESTION-WILL_55s.mp4: [FAIL] 01_YOUR-DIGESTION-WILL_55s.mp4                         20 captions vs the sound  median +0.00s  worst-10% 0.59s  | words captioned 101%"
+   ],
+   "slug": "YOUR-DIGESTION-WILL",
+   "in": 3717.7,
+   "out": 3770.66,
+   "start_words": "Your digestion will be good.",
+   "end_words": "That's not natural.",
+   "hook": [
+    "Your digestion will"
    ]
   }
  },
@@ -5786,9 +5821,9 @@
   "ep_v5btpf9_p3": 2,
   "ep_v4wdtni_p10": 3,
   "ep_v5v95gt": 3,
-  "ep_v5j1oyl_p4": 2,
-  "ep_vyc256647e_p6": 2,
-  "ep_v5a1yc5_p4": 1,
-  "ep_v5y9n6n_p3": 1
+  "ep_v5j1oyl_p4": 3,
+  "ep_vyc256647e_p6": 3,
+  "ep_v5a1yc5_p4": 2,
+  "ep_v5y9n6n_p3": 2
  }
 }
