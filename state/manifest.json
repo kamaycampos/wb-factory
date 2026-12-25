@@ -7057,14 +7057,28 @@
    "caption": "Kevin Trudeau explains the difference between processed table salt and natural alternatives. He points out that the sodium found in processed foods is often the cheapest, lowest quality version available.\n\nHis recommendation: stick to Himalayan pink salt or natural sea salt. These are minimally processed\u2014either ground from ancient rock or dehydrated from sea water\u2014keeping the natural minerals intact.\n\nIs it time to toss the iodized table salt and switch to a natural option?\n\n#kevintrudeau #seasalt #himalayansalt #pinksalt #realsalt",
    "hook": "you can't get organic",
    "bytes": 25619216,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-25T01:10",
    "cta_keyword": "HEALTH",
    "cta_kind": "offer",
-   "cta_variant": 1
+   "cta_variant": 1,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2943920525990569/",
+    "instagram": "https://www.instagram.com/reel/DhXHvcyhf67/",
+    "youtube": "https://youtube.com/shorts/fNPIrIvoxeY",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7723123196760739086"
+   },
+   "caption_at_post": "Kevin Trudeau explains the difference between processed table salt and natural alternatives. He points out that the sodium found in processed foods is often the cheapest, lowest quality version available.\n\nHis recommendation: stick to Himalayan pink salt or natural sea salt. These are minimally processed\u2014either ground from ancient rock or dehydrated from sea water\u2014keeping the natural minerals intact.\n\nIs it time to toss the iodized table salt and switch to a natural option?\n\n#kevintrudeau #seasalt #himalayansalt #pinksalt #realsalt",
+   "posted_at": "2026-12-25T01:23"
   },
   {
    "file": "KT_WATER3/01_THE-SCIENCE-OF-WATER-CRYSTALS_40s.mp4",
