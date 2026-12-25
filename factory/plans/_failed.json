@@ -5592,7 +5592,7 @@
    "plan": "ep_v4wdtni_p10",
    "source": "v4wdtni.mp4",
    "brand": "KT_SUPPLEMENTS4",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_STOP-BEING-CONTROLLED-BY-LABELS_62s.mp4: ends off the planned words: plan ends 'want to have it.', clip ends 'acid that why you do want'"
    ],
@@ -5694,6 +5694,6 @@
   "ep_v5btpf9": 2,
   "ep_v4sow6o_p4": 2,
   "ep_v5btpf9_p3": 2,
-  "ep_v4wdtni_p10": 2
+  "ep_v4wdtni_p10": 3
  }
 }
