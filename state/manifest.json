@@ -7127,14 +7127,27 @@
    "caption": "Kevin Trudeau shares a perspective on health that goes beyond what you eat. While diet and water are important, he discusses how internal states like anger, regret, and bitterness can physically impact the body's pH levels.\n\nHe recounts a conversation with a world-famous doctor who noted that negative thinking and unresolved trauma can be a primary driver of an acidic environment in the body.\n\nDo you believe your mental state has a direct impact on your physical health?\n\n#kevintrudeau #alkalinebody #healthhabits #mindbodyconnection #naturalhealth",
    "hook": "The number one thing that turns the body acidic",
    "bytes": 39312965,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "not for TikTok - health claims (Kamay 25 Dec) (state/tiktok_avoid.json)"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-25T13:50",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1699708074928906/",
+    "instagram": "https://www.instagram.com/reel/DhYeyqfPwfN/",
+    "youtube": "https://youtube.com/shorts/9bWIdJ4KwzI"
+   },
+   "caption_at_post": "Kevin Trudeau shares a perspective on health that goes beyond what you eat. While diet and water are important, he discusses how internal states like anger, regret, and bitterness can physically impact the body's pH levels.\n\nHe recounts a conversation with a world-famous doctor who noted that negative thinking and unresolved trauma can be a primary driver of an acidic environment in the body.\n\nDo you believe your mental state has a direct impact on your physical health?\n\n#kevintrudeau #alkalinebody #healthhabits #mindbodyconnection #naturalhealth",
+   "posted_at": "2026-12-25T14:02"
   },
   {
    "file": "KT_SUPPLEMENTS4R2/01_STOP-BEING-CONTROLLED-BY-LABELS_66s.mp4",
