@@ -32,6 +32,10 @@ jobs:
           GROQ_KEY: ${{ secrets.GROQ_KEY }}
           GHP_URL: ${{ secrets.GHP_URL }}
           GHP_KEY: ${{ secrets.GHP_KEY }}
+          GHP_KEY2: ${{ secrets.GHP_KEY2 }}   # a free key from another Google project = its own daily allowance
+          GHP_KEY3: ${{ secrets.GHP_KEY3 }}
+          GHP_KEY4: ${{ secrets.GHP_KEY4 }}
+          GHP_KEY5: ${{ secrets.GHP_KEY5 }}
           GHP_MODELS: ${{ vars.GHP_MODELS }}
           GH_TOKEN: ${{ github.token }}
           TRANSCRIPT_KEY: ${{ secrets.TRANSCRIPT_KEY }}

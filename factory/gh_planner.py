@@ -23,16 +23,22 @@ PROVIDERS = []
 if os.environ.get("GROQ_KEY"):
     PROVIDERS.append({"name": "groq", "url": "https://api.groq.com/openai/v1/chat/completions", "key": os.environ["GROQ_KEY"],
                       "models": ["openai/gpt-oss-120b", "llama-3.3-70b-versatile"], "prefer": ("gpt-oss-120b", "70b", "gpt-oss-20b")})
-if os.environ.get("GHP_URL") and os.environ.get("GHP_KEY"):
-    PROVIDERS.append({"name": "gemini", "url": os.environ["GHP_URL"], "key": os.environ["GHP_KEY"],
-                      "models": [m.strip() for m in os.environ.get("GHP_MODELS", "").split(",") if m.strip()], "prefer": None})
+# MORE THAN ONE FREE GOOGLE KEY (25 Dec 2026). Gemini's free tier caps each strong model at 20 calls a day PER GOOGLE
+# PROJECT, and those ~60-100 strong calls are where WB's clips come from (Dec 25 09:00 UTC run: 44 strong calls, 3
+# clips, then every strong model 429). A key from a second free Google project (secret GHP_KEY2, up to GHP_KEY5) is a
+# second, separate daily allowance; each key is its own provider, so one key's 429 never marks the others dead.
+for _n, _k in enumerate(["GHP_KEY"] + [f"GHP_KEY{i}" for i in range(2, 6)]):
+    if os.environ.get("GHP_URL") and os.environ.get(_k):
+        PROVIDERS.append({"name": "gemini" if _n == 0 else f"gemini{_n + 1}", "kind": "gemini", "url": os.environ["GHP_URL"],
+                          "key": os.environ[_k], "prefer": None,
+                          "models": [m.strip() for m in os.environ.get("GHP_MODELS", "").split(",") if m.strip()]})
 # GEMINI FIRST, WHOLE EPISODE AT ONCE (16 Dec 2026, Kamay: run fully, never a cent). Gemini's free models read
 # a million tokens per call, so an episode goes in 1-2 calls instead of 7-10 Groq-sized ones: each model's
 # 20 free requests a day plan far more clips. Groq (8K tokens a minute) keeps the small chunks, as fallback.
-PROVIDERS.sort(key=lambda pv: pv["name"] != "gemini")
+PROVIDERS.sort(key=lambda pv: pv.get("kind") != "gemini")
 BIG_CHUNK = int(os.environ.get("GHP_BIG_CHUNK", 60000))
 CHUNK = int(os.environ.get("GHP_CHUNK", 9000))     # chars of blocks per call: Groq free caps tokens PER MINUTE (~8K)
-MAX_CALLS = int(os.environ.get("GHP_MAX_CALLS", 90))   # 21 Dec: each brand has its own free key now
+MAX_CALLS = int(os.environ.get("GHP_MAX_CALLS", 90)) * max(1, sum(pv.get("kind") == "gemini" for pv in PROVIDERS))   # 90 per free key   # 21 Dec: each brand has its own free key now
 # WALL CLOCK (16 Dec 2026): busy (5xx) retries no longer count as calls, so the run also stops asking
 # after GHP_MINUTES and still commits what it planned before the job's 60-minute limit kills it.
 T0 = time.time(); MINUTES = float(os.environ.get("GHP_MINUTES", 42))
@@ -96,8 +102,8 @@ def out_of_models():
 def call(pv, model, messages):
     """One model: returns dict, {} (bad reply), or None (model out for today / broken)."""
     global calls
-    payload = {"model": model, "messages": messages, "temperature": 0.4, "max_tokens": int(os.environ.get("GHP_MAX_TOKENS", 16384 if pv["name"] == "gemini" else 8192)), "response_format": {"type": "json_object"}}
-    if pv["name"] == "gemini":   # thinking eats the reply's room (19 Dec 2026: a 3.7-flash answer was cut mid-JSON)
+    payload = {"model": model, "messages": messages, "temperature": 0.4, "max_tokens": int(os.environ.get("GHP_MAX_TOKENS", 16384 if pv.get("kind") == "gemini" else 8192)), "response_format": {"type": "json_object"}}
+    if pv.get("kind") == "gemini":   # thinking eats the reply's room (19 Dec 2026: a 3.7-flash answer was cut mid-JSON)
         payload["reasoning_effort"] = "low"
     wait = 0; busy = 0
     for attempt in range(6):   # per-minute limits: wait what the server says, never drop the work
@@ -169,7 +175,7 @@ REST = {}   # (provider, model) -> when a busy model may answer again (22 Dec 20
 
 def strong_resting():
     now = time.time()
-    return any(t > now for (pn, m), t in REST.items() if (pn, m) not in dead and pn == "gemini" and not WEAK.search(m))
+    return any(t > now for (pn, m), t in REST.items() if (pn, m) not in dead and pn.startswith("gemini") and not WEAK.search(m))
 
 
 def ask(messages):
@@ -188,9 +194,9 @@ def ask(messages):
                             continue
                         if REST.get(key, 0) > time.time():
                             continue
-                        if not weak_ok and (WEAK.search(model) or pv["name"] != "gemini"):
+                        if not weak_ok and (WEAK.search(model) or pv.get("kind") != "gemini"):
                             continue   # 21 Dec: Groq gave 0 passing clips in ~80 calls - it goes last too
-                        if pv["name"] != "gemini" and sum(len(str(m.get("content", ""))) for m in messages) > len(RULES) + CHUNK * 2:
+                        if pv.get("kind") != "gemini" and sum(len(str(m.get("content", ""))) for m in messages) > len(RULES) + CHUNK * 2:
                             continue   # a whole-episode Gemini prompt would only hit Groq's per-minute token cap
                         r = call(pv, model, messages)
                         if r is not None:
@@ -665,7 +671,7 @@ def plan_episode(v, title):
     words = load_srt(v)
     used = used_ranges(v, blocks)
     chunks, cur = [], []
-    gem = any(pv["name"] == "gemini" and not (pv.get("listed") and all(("gemini", m) in dead for m in pv["models"] if not WEAK.search(m)))
+    gem = any(pv.get("kind") == "gemini" and not (pv.get("listed") and all((pv["name"], m) in dead for m in pv["models"] if not WEAK.search(m)))
               for pv in PROVIDERS)
     size = BIG_CHUNK if gem else CHUNK
     for l in blocks:
@@ -927,7 +933,7 @@ def main():
                   "liver, kidney, blood pressure, cholesterol, diabetes, hormone, inflammation, metabolism, cramp. Choose "
                   "moments whose hook (his own words) is about food, ingredients, labels, cooking, water, sleep or habits.\n")
     for pv in PROVIDERS:   # the live list leads; GHP_MODELS is only the fallback when the list call fails (19 Dec 2026)
-        if pv["name"] == "gemini":
+        if pv.get("kind") == "gemini":
             pv["models"] = [m for m in live_models(pv) if m not in pv["models"]] + pv["models"]; pv["listed"] = True
     gate = sh(sys.executable, os.path.join(HERE, "queue_gate.py"), cwd=ROOT).stdout.strip()
     print("gate:", gate[:200])
