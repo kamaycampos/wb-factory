@@ -1,17 +1,27 @@
 {
- "at": "2026-12-25T12:00",
+ "at": "2026-12-25T17:41",
  "account": "wb_organics",
  "profile": {
-  "likes_count": 2133,
-  "video_count": 189,
   "follower_count": 152,
-  "following_count": 4
+  "following_count": 4,
+  "likes_count": 2153,
+  "video_count": 191
  },
  "videos": {
-  "KT_THE3S/01_WHAT-IS-THE-BEST-SALT-FOR-YOU_44s.mp4": {
+  "KT_WATER3/01_THE-SCIENCE-OF-WATER-CRYSTALS_40s.mp4": {
+   "id": "7723220938455584014",
+   "view_count": 2,
+   "like_count": 1,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7723220938455584014?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 42,
+   "posted": "2026-12-25T12:42"
+  },
+  "KT_ENZYMESS/01_HOW-TO-CHEW-RAW-FOOD_42s.mp4": {
    "id": "7723123196760739086",
-   "view_count": 106,
-   "like_count": 2,
+   "view_count": 122,
+   "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7723123196760739086?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,8 +30,8 @@
   },
   "KT_CELLULAR/01_HOW-TO-DE-PLASTIC-YOUR-LIFE_47s.mp4": {
    "id": "7722968343937961230",
-   "view_count": 116,
-   "like_count": 6,
+   "view_count": 131,
+   "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722968343937961230?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,8 +40,8 @@
   },
   "KT_SLEEP3/01_WHAT-IS-THE-BEST-WATER-TO-DRINK_65s.mp4": {
    "id": "7722999384748739853",
-   "view_count": 113,
-   "like_count": 4,
+   "view_count": 130,
+   "like_count": 6,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722999384748739853?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,7 +50,7 @@
   },
   "KT_HEALTH3/01_SLEEP-ALL-NIGHT-LONG_50s.mp4": {
    "id": "7722911745848773902",
-   "view_count": 231,
+   "view_count": 263,
    "like_count": 22,
    "comment_count": 0,
    "share_count": 2,
@@ -50,7 +60,7 @@
   },
   "KT_BREATHING/01_HOW-TO-GO-INTO-ALPHA_59s.mp4": {
    "id": "7722741418854255885",
-   "view_count": 99,
+   "view_count": 127,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -60,8 +70,8 @@
   },
   "KT_LABELR3/01_DONT-READ-THE-FRONT-OF-THE-LABEL_61s.mp4": {
    "id": "7722674637351472398",
-   "view_count": 449,
-   "like_count": 38,
+   "view_count": 469,
+   "like_count": 41,
    "comment_count": 0,
    "share_count": 5,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722674637351472398?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -70,7 +80,7 @@
   },
   "KT_BEANSR3/01_THE-NUMBER-ONE-INGREDIENT-YOU-THINK-IS_52s.mp4": {
    "id": "7722627963954482446",
-   "view_count": 266,
+   "view_count": 272,
    "like_count": 12,
    "comment_count": 0,
    "share_count": 0,
@@ -80,7 +90,7 @@
   },
   "KT_COFFEE/01_DONT-ADD-ANYTHING-TO-THE-COFFEE_47s.mp4": {
    "id": "7722597002093006094",
-   "view_count": 725,
+   "view_count": 757,
    "like_count": 31,
    "comment_count": 5,
    "share_count": 1,
@@ -90,7 +100,7 @@
   },
   "KT_BEEF/01_EAT-AS-MUCH-BEEF-AS-YOU-WANT_60s.mp4": {
    "id": "7722540365227494669",
-   "view_count": 149,
+   "view_count": 152,
    "like_count": 7,
    "comment_count": 0,
    "share_count": 1,
@@ -100,7 +110,7 @@
   },
   "KT_DIET4/01_NEVER-FEEL-LIKE-A-GLUTTON_47s.mp4": {
    "id": "7722313503419190542",
-   "view_count": 244,
+   "view_count": 246,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -110,7 +120,7 @@
   },
   "KT_MOVIES/01_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_49s.mp4": {
    "id": "7722168883414682893",
-   "view_count": 355,
+   "view_count": 357,
    "like_count": 15,
    "comment_count": 0,
    "share_count": 0,
@@ -120,7 +130,7 @@
   },
   "KT_FASTING2/01_THE-SECRET-TO-JUICE-FASTING_52s.mp4": {
    "id": "7722106988364090637",
-   "view_count": 774,
+   "view_count": 777,
    "like_count": 49,
    "comment_count": 0,
    "share_count": 4,
@@ -130,7 +140,7 @@
   },
   "KT_SOILFOOD/01_THE-ONLY-INGREDIENT-SHOULD-BE-FOOD_70s.mp4": {
    "id": "7721994040299818254",
-   "view_count": 778,
+   "view_count": 779,
    "like_count": 72,
    "comment_count": 2,
    "share_count": 2,
@@ -140,7 +150,7 @@
   },
   "KT_YOUR/01_WHY-THE-SOIL-HAS-NO-MINERALS_50s.mp4": {
    "id": "7721947076224978189",
-   "view_count": 192,
+   "view_count": 193,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 0,
@@ -150,8 +160,8 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 992,
-   "like_count": 90,
+   "view_count": 1006,
+   "like_count": 91,
    "comment_count": 0,
    "share_count": 5,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721904865546456333?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -160,7 +170,7 @@
   },
   "KT_FRYFAT/01_WHAT-FRENCH-FRIES-USED-TO-BE-COOKED-IN_51s.mp4": {
    "id": "7721745987504491789",
-   "view_count": 275,
+   "view_count": 277,
    "like_count": 23,
    "comment_count": 1,
    "share_count": 1,
@@ -170,7 +180,7 @@
   },
   "KT_FOODRATIO/02_WHY-GREAT-INGREDIENTS-MAKE-BAD-SOUP_137s.mp4": {
    "id": "7721576298144877837",
-   "view_count": 223,
+   "view_count": 224,
    "like_count": 11,
    "comment_count": 1,
    "share_count": 0,
@@ -180,7 +190,7 @@
   },
   "KT_CHOLCOUNT/01_WHY-700-CHOLESTEROL-CAN-MEAN-CLEAR-ARTERIES_64s.mp4": {
    "id": "7721519009379683598",
-   "view_count": 371,
+   "view_count": 372,
    "like_count": 20,
    "comment_count": 0,
    "share_count": 0,
@@ -720,7 +730,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 181,
+   "view_count": 182,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
