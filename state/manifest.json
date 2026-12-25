@@ -7241,7 +7241,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-26T17:18",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_LEARN/01_YOU-WANT-TO-HAVE-YOUR-YOUR-FOOD_94s.mp4",
@@ -7251,7 +7255,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-27T20:06",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 6,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE10/01_DRINK-ONE-GALLON-OF-WATER-A-DAY_96s.mp4",
@@ -7261,7 +7269,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-26T20:13",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE11/01_YOU-EAT-THE-EXACT_98s.mp4",
@@ -7271,7 +7283,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-27T14:01",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE12/01_YOUR-ENERGY-LEVELS-ARE-GOING-TO-SKYROCKET_97s.mp4",
@@ -7281,7 +7297,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-27T08:01",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_THE13/01_WHY-DONT-WE-JUST-FISH-IN-THIS_101s.mp4",
@@ -7291,7 +7311,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-27T16:59",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 5,
+   "cta_kind": "question"
   },
   {
    "file": "KT_YOULL/01_THE-WHOLE-BRAIN-VIBRATES_89s.mp4",
@@ -7301,7 +7325,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-27T11:45",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   }
  ]
 }
