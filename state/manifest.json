@@ -7043,14 +7043,28 @@
    "caption": "Kevin Trudeau shares a simple rule for eating raw food: chew until it is completely liquid. His view is that this releases enzymes right in the mouth and signals the rest of the body to prepare for digestion so you can actually absorb the nutrients. Next time you sit down for a meal, how many times do you chew before you swallow?\n\n#kevintrudeau #rawfood #digestion #healthytips #wbdaily",
    "hook": "You can eat raw",
    "bytes": 21226952,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-25T07:22",
    "cta_keyword": "HEALTH",
    "cta_kind": "offer",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/4888532458138144/",
+    "instagram": "https://www.instagram.com/reel/DhXzPaxACVO/",
+    "youtube": "https://youtube.com/shorts/V4k40yoIJvQ",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7723220938455584014"
+   },
+   "caption_at_post": "Kevin Trudeau shares a simple rule for eating raw food: chew until it is completely liquid. His view is that this releases enzymes right in the mouth and signals the rest of the body to prepare for digestion so you can actually absorb the nutrients. Next time you sit down for a meal, how many times do you chew before you swallow?\n\n#kevintrudeau #rawfood #digestion #healthytips #wbdaily",
+   "posted_at": "2026-12-25T07:43"
   },
   {
    "file": "KT_THE3S/01_WHAT-IS-THE-BEST-SALT-FOR-YOU_44s.mp4",
@@ -7130,7 +7144,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-25T20:30",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
