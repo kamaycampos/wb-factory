@@ -5610,7 +5610,7 @@
    "plan": "ep_v4tz80x_p2",
    "source": "v4tz80x.mp4",
    "brand": "KT_WHY3",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_WHEN-YOU-DO-THIS-ENERGY-THAT-IS_100s.mp4` - opens mid-sentence on \"happen because when\""
    ],
@@ -5622,6 +5622,24 @@
    "hook": [
     "when you do this energy",
     "that is contracted"
+   ]
+  },
+  "ep_v5v95gt/YOU-COULD-BE-EATING-BETTER-LOSE-A": {
+   "plan": "ep_v5v95gt",
+   "source": "v5v95gt.mp4",
+   "brand": "KT_THE5",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-COULD-BE-EATING-BETTER-LOSE-A_58s.mp4: [FAIL] 01_YOU-COULD-BE-EATING-BETTER-LOSE-A_58s.mp4           19 captions vs the sound  median +0.00s  worst-10% 0.56s  | words captioned 100%"
+   ],
+   "slug": "YOU-COULD-BE-EATING-BETTER-LOSE-A",
+   "in": 1859.36,
+   "out": 1923.92,
+   "start_words": "You could be eating better",
+   "end_words": "It's completely filling.",
+   "hook": [
+    "You could be eating",
+    "better lose a ton"
    ]
   }
  },
@@ -5713,6 +5731,8 @@
   "ep_v4sow6o_p4": 2,
   "ep_v5btpf9_p3": 2,
   "ep_v4wdtni_p10": 3,
-  "ep_v5v95gt": 1
+  "ep_v5v95gt": 2,
+  "ep_v5j1oyl_p4": 1,
+  "ep_vyc256647e_p6": 1
  }
 }
