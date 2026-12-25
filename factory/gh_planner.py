@@ -971,6 +971,27 @@ def main():
         tried = {}
     tried0 = dict(tried)
     eps.sort(key=lambda v: time.time() - float(tried.get(v, 0)) < 2 * 86400)
+    if not KT:
+        # HEALTH-DENSE EPISODES FIRST (25 Dec 2026). Dec 24: WB spent ~900 free calls for ~8 clips. The 01:28 UTC run read
+        # 16 episodes, most of them relationships / meditation / money shows with 5-6 health stretches each, and every
+        # pick died as OFF THE HEALTH LANE or a claim (87 + 85 of 261 drops that day). WB's free calls now go to the
+        # episodes with the most unused health talk; one with under 8 such stretches (and under 40% health) is not read at all. A recently
+        # read episode counts half, so rotation still moves on.
+        def _hd(v):
+            n = t = 0
+            for l in open(os.path.join(WORK, f"{v}_blocks.txt"), errors="ignore"):
+                if re.match(r"\d+ ", l) and "===" not in l:
+                    t += 1; n += len(LANE.findall(l)) >= 2
+            return n, t
+        hd, share = {}, {}
+        for v in eps:
+            n, t = _hd(v); hd[v], share[v] = n, n / max(t, 1)
+        thin = [v for v in eps if hd[v] < 8 and share[v] < 0.4]   # a short all-health video (Mac drop) still goes
+        if thin:
+            print(f"WB: not reading {len(thin)} episode(s) with under 8 unused health stretches: {', '.join(thin)}")
+        eps = sorted((v for v in eps if v not in thin),
+                     key=lambda v: -hd[v] / (2 if time.time() - float(tried.get(v, 0)) < 2 * 86400 else 1))
+        print("WB reading order (health stretches): " + ", ".join(f"{v} {hd[v]}" for v in eps))
     total, done = 0, []
     for v in eps:
         if total >= TARGET or out_of_models():
