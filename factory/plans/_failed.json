@@ -5605,6 +5605,24 @@
     "Stop being controlled",
     "by the labels"
    ]
+  },
+  "ep_v4tz80x_p2/WHEN-YOU-DO-THIS-ENERGY-THAT-IS": {
+   "plan": "ep_v4tz80x_p2",
+   "source": "v4tz80x.mp4",
+   "brand": "KT_WHY3",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_WHEN-YOU-DO-THIS-ENERGY-THAT-IS_100s.mp4` - opens mid-sentence on \"happen because when\""
+   ],
+   "slug": "WHEN-YOU-DO-THIS-ENERGY-THAT-IS",
+   "in": 2307.8,
+   "out": 2415.9,
+   "start_words": "when you do this, energy",
+   "end_words": "a singular point, a leaf.",
+   "hook": [
+    "when you do this energy",
+    "that is contracted"
+   ]
   }
  },
  "attempts": {
@@ -5694,6 +5712,7 @@
   "ep_v5btpf9": 2,
   "ep_v4sow6o_p4": 2,
   "ep_v5btpf9_p3": 2,
-  "ep_v4wdtni_p10": 3
+  "ep_v4wdtni_p10": 3,
+  "ep_v5v95gt": 1
  }
 }
