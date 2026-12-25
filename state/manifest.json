@@ -7224,14 +7224,28 @@
    "caption": "Kevin Trudeau says: \"The number one remedy, it's not a drink, it's not a cigarette, you get out of the house and go for a walk, and you look at things far away. This gets you out of your head and gets your essence expanded. So you look at the treetops, you look at a building over there, you look at something over there, you look at something over there.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
    "hook": "The number one remedy it's not a drink",
    "bytes": 35730622,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-25T17:55",
    "cta_keyword": "HEALTH",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1944243510289911/",
+    "instagram": "https://www.instagram.com/reel/DhY6O68q_sG/",
+    "youtube": "https://youtube.com/shorts/aZlNsiAmtLY",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7723381161824701709"
+   },
+   "caption_at_post": "Kevin Trudeau says: \"The number one remedy, it's not a drink, it's not a cigarette, you get out of the house and go for a walk, and you look at things far away. This gets you out of your head and gets your essence expanded. So you look at the treetops, you look at a building over there, you look at something over there, you look at something over there.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2026-12-25T18:06"
   },
   {
    "file": "KT_INSIDER/01_YOU-SEE-ALL-THESE-ADS-FOR-FULL_52s.mp4",
@@ -7339,7 +7353,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-27T23:56",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_INFLATION2/01_YOU-GET-A-BODY-SCRUB-IN-THE_85s.mp4",
@@ -7349,7 +7367,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-28T08:26",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
