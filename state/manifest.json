@@ -7168,14 +7168,28 @@
    "caption": "Kevin Trudeau's rule for eating out: don't drink the tap water at restaurants, anywhere.\n\nHis point: city water has chlorine in it, so the same goes for anything made with it, from the water in a jar of spaghetti sauce or a soup to the coffee at a coffee shop.\n\nHe says you can't be perfect and he isn't fanatical, he just does the best he can and stays away from city water when he can.\n\nDo you ask for bottled or spring water when you eat out?\n\n#kevintrudeau #water #tapwater #realfood #healthyhabits",
    "hook": "Don't drink tap water at restaurants anywhere",
    "bytes": 25069958,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-25T20:30",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/4993952317492842/",
+    "instagram": "https://www.instagram.com/reel/DhZMk0qvVWQ/",
+    "youtube": "https://youtube.com/shorts/VgYz9S9T4_E",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7723422199570369806"
+   },
+   "caption_at_post": "Kevin Trudeau's rule for eating out: don't drink the tap water at restaurants, anywhere.\n\nHis point: city water has chlorine in it, so the same goes for anything made with it, from the water in a jar of spaghetti sauce or a soup to the coffee at a coffee shop.\n\nHe says you can't be perfect and he isn't fanatical, he just does the best he can and stays away from city water when he can.\n\nDo you ask for bottled or spring water when you eat out?\n\n#kevintrudeau #water #tapwater #realfood #healthyhabits",
+   "posted_at": "2026-12-25T20:45"
   },
   {
    "file": "KT_SOYBEAN/01_HOW-TO-CHOOSE-REAL-GRASS-FED-BUTTER_45s.mp4",
@@ -7381,7 +7395,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-28T11:46",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
