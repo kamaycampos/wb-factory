@@ -5747,6 +5747,42 @@
    "hook": [
     "Your breathing is"
    ]
+  },
+  "ep_v5owvgw/A-GOLDEN-TINGLING-SENSATION-FILLED-MY-BODY": {
+   "plan": "ep_v5owvgw",
+   "source": "v5owvgw.mp4",
+   "brand": "KT_WHY4",
+   "tries": 1,
+   "why": [
+    "FAIL 01_A-GOLDEN-TINGLING-SENSATION-FILLED-MY-BODY_74s.mp4: [FAIL] 01_A-GOLDEN-TINGLING-SENSATION-FILLED-MY-BODY_74s.mp   23 captions vs the sound  median +0.00s  worst-10% 0.57s  | words captioned 100%"
+   ],
+   "slug": "A-GOLDEN-TINGLING-SENSATION-FILLED-MY-BODY",
+   "in": 1204.3,
+   "out": 1278.4,
+   "start_words": "A golden tingling sensation filled",
+   "end_words": "different perspective on my life.",
+   "hook": [
+    "A golden tingling",
+    "sensation filled my body"
+   ]
+  },
+  "ep_v6qi7zy_p2/THE-NEXT-TECHNIQUE-IS-SIMPLY-BREATHING": {
+   "plan": "ep_v6qi7zy_p2",
+   "source": "v6qi7zy.mp4",
+   "brand": "KT_HOW3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-NEXT-TECHNIQUE-IS-SIMPLY-BREATHING_93s.mp4: ends off the planned words: plan ends 'but I just remembered this.', clip ends 'in decades but i just remembered'"
+   ],
+   "slug": "THE-NEXT-TECHNIQUE-IS-SIMPLY-BREATHING",
+   "in": 1186.48,
+   "out": 1288.4,
+   "start_words": "The next technique is simply",
+   "end_words": "but I just remembered this.",
+   "hook": [
+    "The next technique",
+    "is simply breathing"
+   ]
   }
  },
  "attempts": {
@@ -5842,7 +5878,7 @@
   "ep_vyc256647e_p6": 3,
   "ep_v5a1yc5_p4": 2,
   "ep_v5y9n6n_p3": 2,
-  "ep_v5owvgw": 1,
-  "ep_v6qi7zy_p2": 1
+  "ep_v5owvgw": 2,
+  "ep_v6qi7zy_p2": 2
  }
 }
