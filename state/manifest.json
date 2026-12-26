@@ -7196,14 +7196,27 @@
    "caption": "Kevin Trudeau explains that dairy products require close attention to labels, noting that standard organic milk isn't enough unless it comes from 100 percent grass-fed cows.\n\nHis view on cheese: avoid American options unless specified as grass-fed, and look instead to raw cheeses from France, Switzerland, or Italy.\n\nNext time you are in the dairy aisle, will your cheese pass the import check?\n\n#kevintrudeau #rawcheese #grassfed #dairychoices #wbdaily",
    "hook": "You can't just get organic milk",
    "bytes": 19500050,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "not for TikTok - health claims (Kamay 25 Dec) (state/tiktok_avoid.json)"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-26T00:44",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1897246641311930/",
+    "instagram": "https://www.instagram.com/reel/DhZqXaNhV4B/",
+    "youtube": "https://youtube.com/shorts/kv0pJA__gB0"
+   },
+   "caption_at_post": "Kevin Trudeau explains that dairy products require close attention to labels, noting that standard organic milk isn't enough unless it comes from 100 percent grass-fed cows.\n\nHis view on cheese: avoid American options unless specified as grass-fed, and look instead to raw cheeses from France, Switzerland, or Italy.\n\nNext time you are in the dairy aisle, will your cheese pass the import check?\n\n#kevintrudeau #rawcheese #grassfed #dairychoices #wbdaily",
+   "posted_at": "2026-12-26T01:02"
   },
   {
    "file": "KT_WATER4/01_WATER-AND-POSITIVE-THOUGHTS_48s.mp4",
