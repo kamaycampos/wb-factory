@@ -7251,14 +7251,28 @@
    "caption": "Kevin Trudeau says: \"When you took polluted water, the structure was all crazy. And then when you put that water next to a flower or next to a beautiful sculpture or next to just a picture, an image of the Mona Lisa or Michelangelo's David, didn't have to be the real sculpture. The water structure changed.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
    "hook": "When you took polluted water the structure",
    "bytes": 36788953,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-26T12:04",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2370242017108804/",
+    "instagram": "https://www.instagram.com/reel/Dha4PcaOULl/",
+    "youtube": "https://youtube.com/shorts/LXdnXig0YIE",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7723664754488790302"
+   },
+   "caption_at_post": "Kevin Trudeau says: \"When you took polluted water, the structure was all crazy. And then when you put that water next to a flower or next to a beautiful sculpture or next to just a picture, an image of the Mona Lisa or Michelangelo's David, didn't have to be the real sculpture. The water structure changed.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2026-12-26T12:26"
   },
   {
    "file": "KT_THE8/01_THE-NUMBER-ONE-REMEDY-ITS-NOT-A_95s.mp4",
