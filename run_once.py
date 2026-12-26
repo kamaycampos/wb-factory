@@ -52,6 +52,42 @@ def log(msg):
 LOG_ASSET = "posted_log.txt"
 
 
+# A REEL THAT PROVES ITSELF ON INSTAGRAM GOES TO TIKTOK (26 Dec 2026, Kamay: "Start all"). WB's health
+# filter (state/tiktok_avoid.json) holds most WB clips back from TikTok. A clip past WINNER_MIN_VIEWS
+# Instagram views (about 8x WB's usual ~120) in its first WINNER_DAYS days has proved itself: it is queued
+# for TikTok first and passes the filter.
+WIN_MIN = int(os.environ.get("WINNER_MIN_VIEWS", "1000"))
+WIN_DAYS = int(os.environ.get("WINNER_DAYS", "30"))
+
+
+def mark_winners(man):
+    """Flag the clips that proved themselves on Instagram and still owe TikTok. Returns how many were new."""
+    try:
+        rows = json.load(open(os.path.join(HERE, "state", "metrics.json")))
+    except (OSError, ValueError):
+        return 0
+    last = {}
+    for e in rows:
+        ig = e.get("instagram") or {}
+        if ig.get("views") is not None and (e["file"] not in last or e.get("at", "") > last[e["file"]][0]):
+            last[e["file"]] = (e.get("at", ""), ig["views"])
+    cut = time.strftime("%Y-%m-%dT%H:%M", time.gmtime(time.time() - WIN_DAYS * 86400))
+    new = 0
+    for c in man["clips"]:
+        v = last.get(c["file"], ("", 0))[1]
+        st = str((c.get("status") or {}).get("tiktok", "")).lower()
+        if (not c.get("posted_at") or c["posted_at"] < cut or v < WIN_MIN or c.get("tiktok_winner")
+                or st == "posted" or "inbox" in st or "processing" in st):
+            continue
+        c["tiktok_winner"] = v
+        c["tiktok_retry"] = True
+        c["tiktok_tries"] = 0
+        c.pop("tiktok_wait_until", None)
+        new += 1
+        log(f"winner for TikTok: {c['file']} ({v:,} Instagram views)")
+    return new
+
+
 def tiktok_failed(status):
     """True when TikTok did not take the clip. Only two answers mean it did:
     it reached the inbox, or TikTok is still processing an upload it accepted."""
@@ -184,7 +220,12 @@ def main():
     # again. A platform that fails alone is now retried alone, on the next run,
     # without republishing anywhere else.
     if not dry:
-        for c in man["clips"]:
+        try:
+            if mark_winners(man):
+                engine.save(man)
+        except Exception as e:
+            log(f"winner check skipped: {type(e).__name__}: {e}")
+        for c in sorted(man["clips"], key=lambda x: -(x.get("tiktok_winner") or 0)):
             # `done` means the clip finished its posting life, which is true of
             # EVERY clip that could need this - the first version of this guard
             # skipped exactly the set it was written for. What must never be
