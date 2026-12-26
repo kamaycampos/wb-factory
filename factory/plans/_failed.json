@@ -5783,6 +5783,24 @@
     "The next technique",
     "is simply breathing"
    ]
+  },
+  "ep_v7afnp8/YOU-COULD-SEE-HOW-THE-ENERGY-WAS": {
+   "plan": "ep_v7afnp8",
+   "source": "v7afnp8.mp4",
+   "brand": "KT_WHY5",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-COULD-SEE-HOW-THE-ENERGY-WAS_100s.mp4: [FAIL] 01_YOU-COULD-SEE-HOW-THE-ENERGY-WAS_100s.mp4           21 captions vs the sound  median -0.00s  worst-10% 0.53s  | words captioned 100%"
+   ],
+   "slug": "YOU-COULD-SEE-HOW-THE-ENERGY-WAS",
+   "in": 1151.0,
+   "out": 1250.8,
+   "start_words": "You could see how the",
+   "end_words": "brain broadcasts and receives frequency.",
+   "hook": [
+    "You could see how",
+    "the energy was all"
+   ]
   }
  },
  "attempts": {
@@ -5880,6 +5898,6 @@
   "ep_v5y9n6n_p3": 2,
   "ep_v5owvgw": 2,
   "ep_v6qi7zy_p2": 2,
-  "ep_v7afnp8": 1
+  "ep_v7afnp8": 2
  }
 }
