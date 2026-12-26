@@ -1,16 +1,16 @@
 {
- "at": "2026-12-26T16:22",
+ "at": "2026-12-26T22:02",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 161,
+  "follower_count": 162,
   "following_count": 4,
-  "likes_count": 2298,
-  "video_count": 194
+  "likes_count": 2314,
+  "video_count": 196
  },
  "videos": {
-  "KT_WATER4/01_WATER-AND-POSITIVE-THOUGHTS_48s.mp4": {
+  "KT_DELAY2/01_YOU-NEED-TO-TAKE-A-BLOOD-PANEL_47s.mp4": {
    "id": "7723607782695439630",
-   "view_count": 7,
+   "view_count": 11,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -18,10 +18,20 @@
    "duration": 48,
    "posted": "2026-12-26T13:43"
   },
+  "KT_THE6/01_WHEN-YOU-TOOK-POLLUTED-WATER-THE-STRUCTURE_90s.mp4": {
+   "id": "7723664754488790302",
+   "view_count": 11,
+   "like_count": 2,
+   "comment_count": 0,
+   "share_count": 1,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7723664754488790302?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 89,
+   "posted": "2026-12-26T17:24"
+  },
   "KT_RESTAURANTWATER/01_DONT-DRINK-TAP-WATER-AT-RESTAURANTS_43s.mp4": {
    "id": "7723422199570369806",
-   "view_count": 944,
-   "like_count": 42,
+   "view_count": 1086,
+   "like_count": 47,
    "comment_count": 0,
    "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7723422199570369806?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,8 +40,8 @@
   },
   "KT_THE8/01_THE-NUMBER-ONE-REMEDY-ITS-NOT-A_95s.mp4": {
    "id": "7723381161824701709",
-   "view_count": 273,
-   "like_count": 26,
+   "view_count": 280,
+   "like_count": 27,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7723381161824701709?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,8 +50,8 @@
   },
   "KT_WATER3/01_THE-SCIENCE-OF-WATER-CRYSTALS_40s.mp4": {
    "id": "7723220938455584014",
-   "view_count": 271,
-   "like_count": 8,
+   "view_count": 302,
+   "like_count": 9,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7723220938455584014?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +60,7 @@
   },
   "KT_ENZYMESS/01_HOW-TO-CHEW-RAW-FOOD_42s.mp4": {
    "id": "7723123196760739086",
-   "view_count": 229,
+   "view_count": 246,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
@@ -60,17 +70,17 @@
   },
   "KT_CELLULAR/01_HOW-TO-DE-PLASTIC-YOUR-LIFE_47s.mp4": {
    "id": "7722968343937961230",
-   "view_count": 391,
-   "like_count": 27,
+   "view_count": 434,
+   "like_count": 28,
    "comment_count": 0,
-   "share_count": 4,
+   "share_count": 5,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722968343937961230?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 46,
    "posted": "2026-12-24T20:21"
   },
   "KT_SLEEP3/01_WHAT-IS-THE-BEST-WATER-TO-DRINK_65s.mp4": {
    "id": "7722999384748739853",
-   "view_count": 248,
+   "view_count": 249,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
@@ -80,8 +90,8 @@
   },
   "KT_HEALTH3/01_SLEEP-ALL-NIGHT-LONG_50s.mp4": {
    "id": "7722911745848773902",
-   "view_count": 354,
-   "like_count": 25,
+   "view_count": 362,
+   "like_count": 26,
    "comment_count": 0,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722911745848773902?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -100,8 +110,8 @@
   },
   "KT_LABELR3/01_DONT-READ-THE-FRONT-OF-THE-LABEL_61s.mp4": {
    "id": "7722674637351472398",
-   "view_count": 513,
-   "like_count": 43,
+   "view_count": 526,
+   "like_count": 44,
    "comment_count": 0,
    "share_count": 7,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722674637351472398?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -110,7 +120,7 @@
   },
   "KT_BEANSR3/01_THE-NUMBER-ONE-INGREDIENT-YOU-THINK-IS_52s.mp4": {
    "id": "7722627963954482446",
-   "view_count": 277,
+   "view_count": 279,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 0,
@@ -120,8 +130,8 @@
   },
   "KT_COFFEE/01_DONT-ADD-ANYTHING-TO-THE-COFFEE_47s.mp4": {
    "id": "7722597002093006094",
-   "view_count": 976,
-   "like_count": 36,
+   "view_count": 1014,
+   "like_count": 37,
    "comment_count": 5,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722597002093006094?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -160,7 +170,7 @@
   },
   "KT_FASTING2/01_THE-SECRET-TO-JUICE-FASTING_52s.mp4": {
    "id": "7722106988364090637",
-   "view_count": 779,
+   "view_count": 780,
    "like_count": 50,
    "comment_count": 0,
    "share_count": 4,
@@ -170,7 +180,7 @@
   },
   "KT_SOILFOOD/01_THE-ONLY-INGREDIENT-SHOULD-BE-FOOD_70s.mp4": {
    "id": "7721994040299818254",
-   "view_count": 790,
+   "view_count": 791,
    "like_count": 73,
    "comment_count": 2,
    "share_count": 2,
@@ -180,7 +190,7 @@
   },
   "KT_YOUR/01_WHY-THE-SOIL-HAS-NO-MINERALS_50s.mp4": {
    "id": "7721947076224978189",
-   "view_count": 193,
+   "view_count": 194,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 0,
@@ -190,8 +200,8 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 1160,
-   "like_count": 102,
+   "view_count": 1194,
+   "like_count": 105,
    "comment_count": 0,
    "share_count": 7,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721904865546456333?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -200,7 +210,7 @@
   },
   "KT_FRYFAT/01_WHAT-FRENCH-FRIES-USED-TO-BE-COOKED-IN_51s.mp4": {
    "id": "7721745987504491789",
-   "view_count": 277,
+   "view_count": 278,
    "like_count": 23,
    "comment_count": 1,
    "share_count": 1,
@@ -400,7 +410,7 @@
   },
   "KT_RAWFOOD/01_WHAT-100-YEAR-OLDS-EAT-COOKED_41s.mp4": {
    "id": "7719945963858644237",
-   "view_count": 287,
+   "view_count": 288,
    "like_count": 9,
    "comment_count": 0,
    "share_count": 1,
@@ -480,7 +490,7 @@
   },
   "KT_GUTCODE/01_THIS-IS-WHY-YOURE-ALWAYS-HUNGRY_58s.mp4": {
    "id": "7718821437196324110",
-   "view_count": 525,
+   "view_count": 526,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 5,
@@ -680,7 +690,7 @@
   },
   "KT_LUNGCODEH/01_THIS-BREATH-STOPS-A-CRAVING_54s.mp4": {
    "id": "7715283365510794509",
-   "view_count": 41,
+   "view_count": 42,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -760,7 +770,7 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 184,
+   "view_count": 187,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -1390,7 +1400,7 @@
   },
   "KT_HORMONEFIX/01_YOUR-TESTOSTERONE-BOOSTER-IS-MARKETING_116s.mp4": {
    "id": "7704873565727821069",
-   "view_count": 171,
+   "view_count": 172,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 1,
@@ -1640,7 +1650,7 @@
   },
   "KT_REALFOOD/02_WHAT-100-HEALTHY-90-YEAR-OLDS-ATE_148s.mp4": {
    "id": "7696998104599514381",
-   "view_count": 1287,
+   "view_count": 1289,
    "like_count": 89,
    "comment_count": 2,
    "share_count": 6,
