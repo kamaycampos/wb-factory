@@ -1,16 +1,16 @@
 {
- "at": "2026-12-27T06:30",
+ "at": "2026-12-27T09:22",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 164,
+  "video_count": 198,
+  "follower_count": 165,
   "following_count": 4,
-  "likes_count": 2413,
-  "video_count": 198
+  "likes_count": 2417
  },
  "videos": {
   "KT_THE10/01_DRINK-ONE-GALLON-OF-WATER-A-DAY_96s.mp4": {
    "id": "7723788897876020493",
-   "view_count": 471,
+   "view_count": 504,
    "like_count": 36,
    "comment_count": 2,
    "share_count": 1,
@@ -20,7 +20,7 @@
   },
   "KT_INSIDER/01_YOU-SEE-ALL-THESE-ADS-FOR-FULL_52s.mp4": {
    "id": "7723742103548873998",
-   "view_count": 118,
+   "view_count": 128,
    "like_count": 6,
    "comment_count": 0,
    "share_count": 0,
@@ -30,8 +30,8 @@
   },
   "KT_DELAY2/01_YOU-NEED-TO-TAKE-A-BLOOD-PANEL_47s.mp4": {
    "id": "7723607782695439630",
-   "view_count": 263,
-   "like_count": 26,
+   "view_count": 295,
+   "like_count": 27,
    "comment_count": 0,
    "share_count": 3,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7723607782695439630?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,8 +50,8 @@
   },
   "KT_RESTAURANTWATER/01_DONT-DRINK-TAP-WATER-AT-RESTAURANTS_43s.mp4": {
    "id": "7723422199570369806",
-   "view_count": 1274,
-   "like_count": 51,
+   "view_count": 1288,
+   "like_count": 52,
    "comment_count": 0,
    "share_count": 4,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7723422199570369806?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -90,7 +90,7 @@
   },
   "KT_CELLULAR/01_HOW-TO-DE-PLASTIC-YOUR-LIFE_47s.mp4": {
    "id": "7722968343937961230",
-   "view_count": 481,
+   "view_count": 489,
    "like_count": 31,
    "comment_count": 0,
    "share_count": 7,
@@ -100,7 +100,7 @@
   },
   "KT_SLEEP3/01_WHAT-IS-THE-BEST-WATER-TO-DRINK_65s.mp4": {
    "id": "7722999384748739853",
-   "view_count": 252,
+   "view_count": 253,
    "like_count": 9,
    "comment_count": 0,
    "share_count": 1,
@@ -110,7 +110,7 @@
   },
   "KT_HEALTH3/01_SLEEP-ALL-NIGHT-LONG_50s.mp4": {
    "id": "7722911745848773902",
-   "view_count": 369,
+   "view_count": 370,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 2,
@@ -130,7 +130,7 @@
   },
   "KT_LABELR3/01_DONT-READ-THE-FRONT-OF-THE-LABEL_61s.mp4": {
    "id": "7722674637351472398",
-   "view_count": 556,
+   "view_count": 557,
    "like_count": 44,
    "comment_count": 0,
    "share_count": 7,
@@ -150,7 +150,7 @@
   },
   "KT_COFFEE/01_DONT-ADD-ANYTHING-TO-THE-COFFEE_47s.mp4": {
    "id": "7722597002093006094",
-   "view_count": 1104,
+   "view_count": 1123,
    "like_count": 37,
    "comment_count": 5,
    "share_count": 1,
@@ -220,8 +220,8 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 1302,
-   "like_count": 112,
+   "view_count": 1308,
+   "like_count": 113,
    "comment_count": 0,
    "share_count": 7,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721904865546456333?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -790,10 +790,10 @@
   },
   "KT_CLEANROUTINE/02_THE-PRE-FAST-RULE-VEGETABLES-THEN-FRUIT_42s.mp4": {
    "id": "7714447727609777439",
-   "view_count": 193,
-   "like_count": 4,
+   "view_count": 194,
+   "like_count": 5,
    "comment_count": 0,
-   "share_count": 0,
+   "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7714447727609777439?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 44,
    "posted": "2026-12-01T21:17"
