@@ -5801,6 +5801,24 @@
     "You could see how",
     "the energy was all"
    ]
+  },
+  "ep_v6rjcpv_p4/THE-KEY-INGREDIENTS-THOUGH-ARE-SPIRULINA": {
+   "plan": "ep_v6rjcpv_p4",
+   "source": "v6rjcpv.mp4",
+   "brand": "KT_NEURO2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-KEY-INGREDIENTS-THOUGH-ARE-SPIRULINA_88s.mp4: [FAIL] 01_THE-KEY-INGREDIENTS-THOUGH-ARE-SPIRULINA_88s.mp4    25 captions vs the sound  median +0.00s  worst-10% 0.58s  | words captioned 101%"
+   ],
+   "slug": "THE-KEY-INGREDIENTS-THOUGH-ARE-SPIRULINA",
+   "in": 1569.72,
+   "out": 1659.4,
+   "start_words": "The key ingredients though are",
+   "end_words": "I know, but it's not.",
+   "hook": [
+    "The key ingredients",
+    "though are spirulina"
+   ]
   }
  },
  "attempts": {
@@ -5899,6 +5917,7 @@
   "ep_v5owvgw": 2,
   "ep_v6qi7zy_p2": 2,
   "ep_v7afnp8": 2,
-  "ep_v6rjcpv_p4": 1
+  "ep_v6rjcpv_p4": 2,
+  "ep_v4wsipz_p10": 1
  }
 }
