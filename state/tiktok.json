@@ -1,17 +1,27 @@
 {
- "at": "2026-12-27T20:46",
+ "at": "2026-12-27T22:38",
  "account": "wb_organics",
  "profile": {
   "follower_count": 167,
   "following_count": 4,
-  "likes_count": 2442,
-  "video_count": 201
+  "likes_count": 2449,
+  "video_count": 202
  },
  "videos": {
+  "KT_THE13/01_WHY-DONT-WE-JUST-FISH-IN-THIS_101s.mp4": {
+   "id": "7724108881508502798",
+   "view_count": 1,
+   "like_count": 1,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7724108881508502798?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 100,
+   "posted": "2026-12-27T22:07"
+  },
   "KT_THE11/01_YOU-EAT-THE-EXACT_98s.mp4": {
    "id": "7723969211004947742",
-   "view_count": 4,
-   "like_count": 0,
+   "view_count": 5,
+   "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7723969211004947742?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,7 +30,7 @@
   },
   "KT_YOULL/01_THE-WHOLE-BRAIN-VIBRATES_89s.mp4": {
    "id": "7724031634781130014",
-   "view_count": 4,
+   "view_count": 5,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +40,7 @@
   },
   "KT_THE10/01_DRINK-ONE-GALLON-OF-WATER-A-DAY_96s.mp4": {
    "id": "7723788897876020493",
-   "view_count": 546,
+   "view_count": 550,
    "like_count": 37,
    "comment_count": 3,
    "share_count": 1,
@@ -40,7 +50,7 @@
   },
   "KT_INSIDER/01_YOU-SEE-ALL-THESE-ADS-FOR-FULL_52s.mp4": {
    "id": "7723742103548873998",
-   "view_count": 171,
+   "view_count": 178,
    "like_count": 9,
    "comment_count": 0,
    "share_count": 0,
@@ -50,7 +60,7 @@
   },
   "KT_DELAY2/01_YOU-NEED-TO-TAKE-A-BLOOD-PANEL_47s.mp4": {
    "id": "7723607782695439630",
-   "view_count": 338,
+   "view_count": 345,
    "like_count": 31,
    "comment_count": 0,
    "share_count": 5,
@@ -60,7 +70,7 @@
   },
   "KT_THE6/01_WHEN-YOU-TOOK-POLLUTED-WATER-THE-STRUCTURE_90s.mp4": {
    "id": "7723664754488790302",
-   "view_count": 116,
+   "view_count": 120,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 1,
@@ -70,7 +80,7 @@
   },
   "KT_RESTAURANTWATER/01_DONT-DRINK-TAP-WATER-AT-RESTAURANTS_43s.mp4": {
    "id": "7723422199570369806",
-   "view_count": 1348,
+   "view_count": 1355,
    "like_count": 55,
    "comment_count": 0,
    "share_count": 4,
@@ -110,8 +120,8 @@
   },
   "KT_CELLULAR/01_HOW-TO-DE-PLASTIC-YOUR-LIFE_47s.mp4": {
    "id": "7722968343937961230",
-   "view_count": 527,
-   "like_count": 33,
+   "view_count": 532,
+   "like_count": 35,
    "comment_count": 0,
    "share_count": 7,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722968343937961230?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -150,7 +160,7 @@
   },
   "KT_LABELR3/01_DONT-READ-THE-FRONT-OF-THE-LABEL_61s.mp4": {
    "id": "7722674637351472398",
-   "view_count": 557,
+   "view_count": 561,
    "like_count": 44,
    "comment_count": 0,
    "share_count": 7,
@@ -170,7 +180,7 @@
   },
   "KT_COFFEE/01_DONT-ADD-ANYTHING-TO-THE-COFFEE_47s.mp4": {
    "id": "7722597002093006094",
-   "view_count": 1167,
+   "view_count": 1176,
    "like_count": 37,
    "comment_count": 5,
    "share_count": 1,
@@ -200,7 +210,7 @@
   },
   "KT_MOVIES/01_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_49s.mp4": {
    "id": "7722168883414682893",
-   "view_count": 360,
+   "view_count": 362,
    "like_count": 15,
    "comment_count": 0,
    "share_count": 0,
@@ -220,7 +230,7 @@
   },
   "KT_SOILFOOD/01_THE-ONLY-INGREDIENT-SHOULD-BE-FOOD_70s.mp4": {
    "id": "7721994040299818254",
-   "view_count": 803,
+   "view_count": 804,
    "like_count": 73,
    "comment_count": 2,
    "share_count": 2,
@@ -240,8 +250,8 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 1360,
-   "like_count": 118,
+   "view_count": 1366,
+   "like_count": 119,
    "comment_count": 0,
    "share_count": 8,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721904865546456333?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
