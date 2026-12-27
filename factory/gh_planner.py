@@ -954,6 +954,10 @@ JUDGE = ("You rate short-video clips of Kevin Trudeau speaking. Rate EVERY numbe
           "money, manifesting, politics and spirituality score 1."))
 
 
+try:   # my_brand/hooks.json {"any_open": true}: any of his words may open the hook (27 Dec 2026, Kamay's yes)
+    ANY_OPEN = bool(json.load(open(os.path.join(ROOT, "my_brand", "hooks.json"))).get("any_open"))
+except (OSError, ValueError, AttributeError):
+    ANY_OPEN = False
 FILLER = re.compile(r"^(?:(?:so|and|but|now|okay|ok|well|yeah|look|listen|alright)[, ]+)+", re.I)
 RIDDLE_OPEN = re.compile(r"(?i)(some|there('s| is| are)|nobody|everyone|no one|this is what|it (is|was)|i )\b")
 STRONG_MID = re.compile(r"(?i)(you (?:can|can't|need|should|have to|want|don't|must|will|are going to|never) |your |how |why |never |stop |don't |do not |if you |be careful|this is why|"
@@ -991,7 +995,9 @@ def _windows(v, used):
         first = ""
         for p_ in range(0, min(len(ws_) - 3, 12)):
             tail = " ".join(ws_[p_:])
-            if (DIRECT_OPEN.match(tail) if p_ == 0 else STRONG_MID.match(tail + " ")) and not WIND_UP.match(tail) \
+            opens = (DIRECT_OPEN.match(tail) or ANY_OPEN) if p_ == 0 else \
+                (STRONG_MID.match(tail + " ") or (ANY_OPEN and HOOK_LANE and HOOK_LANE.match(tail)))
+            if opens and not WIND_UP.match(tail) \
                     and not NOT_YOU.match(tail) and not NUMBER_START.match(tail) and not RIDDLE_OPEN.match(tail):
                 first = tail; break
         if not first:
