@@ -5948,7 +5948,7 @@
    "plan": "ep_v4q0ust",
    "source": "v4q0ust.mp4",
    "brand": "KT_WHY6",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_YOUR-WHOLE-BODY-STINKS_45s.mp4: [FAIL] 01_YOUR-WHOLE-BODY-STINKS_45s.mp4                      9 captions vs the sound  median +0.00s  worst-10% 0.63s  | words captioned 100%"
    ],
@@ -5965,7 +5965,7 @@
    "plan": "ep_v4vdcy0",
    "source": "v4vdcy0.mp4",
    "brand": "KT_THE19",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_YOU-CRITICIZE-YOUR-BODY_89s.mp4: [FAIL] 01_YOU-CRITICIZE-YOUR-BODY_89s.mp4                     24 captions vs the sound  median -0.00s  worst-10% 0.60s  | words captioned 104%"
    ],
@@ -5982,7 +5982,7 @@
    "plan": "ep_v5jqctd_p5",
    "source": "v5jqctd.mp4",
    "brand": "KT_THE24",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_THE-MILK-THAT-HAS-BEEN-MILKED-THE_91s.mp4` - opens mid-sentence on \"for the milk\""
    ],
@@ -6000,7 +6000,7 @@
    "plan": "ep_v5jqctd_p5",
    "source": "v5jqctd.mp4",
    "brand": "KT_THE24",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `02_IF-YOU-GET-BUTTER_46s.mp4` - word repeated after one: \"if get if\""
    ],
@@ -6017,7 +6017,7 @@
    "plan": "ep_v5xlxz8_p2",
    "source": "v5xlxz8.mp4",
    "brand": "KT_THE21",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_YOU-LOOK-YOUNGER-ENERGY-FLOWS-THROUGH_93s.mp4` - ends mid-thought on \"psychologists,\"; sentence starts with no stop: \"blah They\""
    ],
@@ -6035,7 +6035,7 @@
    "plan": "ep_v5zv1nk_p10",
    "source": "v5zv1nk.mp4",
    "brand": "KT_THE22",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_EAT-MORE-AND-I-CANT-AND-I_96s.mp4` - phrase scrambled around \"I'm thinking what I'm\"; word repeated after one: \"I'm gonna I'm\"; word repeated after one: \"gonna I'm gonna\""
    ],
@@ -6053,7 +6053,7 @@
    "plan": "ep_v6y4es4_p4",
    "source": "v6y4es4.mp4",
    "brand": "KT_KEVIN",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_WHERE-BEFORE-WHEN-I-ATE-SOMETHING_83s.mp4` - ends mid-thought on \"down\"; phrase scrambled around \"for 20 minutes for\"; phrase scrambled around \"minutes for 20 minutes.\""
    ],
@@ -6065,6 +6065,166 @@
    "hook": [
     "Where before when",
     "I ate something"
+   ]
+  },
+  "ep_v4n9vuz_p5/HOW-PROCESSED-FOOD-AND-WHAT-THAT-MEANS": {
+   "plan": "ep_v4n9vuz_p5",
+   "source": "v4n9vuz.mp4",
+   "brand": "KT_THE25",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-PROCESSED-FOOD-AND-WHAT-THAT-MEANS_47s.mp4: ends off the planned words: plan ends 'No problem. But', clip ends 'raw pasteurized and homogenized no problem'"
+   ],
+   "slug": "HOW-PROCESSED-FOOD-AND-WHAT-THAT-MEANS",
+   "in": 2994.96,
+   "out": 3048.56,
+   "start_words": "Talks about how processed food",
+   "end_words": "No problem. But",
+   "hook": [
+    "how processed food",
+    "and what that means"
+   ]
+  },
+  "ep_v4xs1cn_p3/YOU-HAVE-TO-KNOW-THE-RECIPE-KNOW": {
+   "plan": "ep_v4xs1cn_p3",
+   "source": "v4xs1cn.mp4",
+   "brand": "KT_THE34",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-HAVE-TO-KNOW-THE-RECIPE-KNOW_101s.mp4` - opens mid-sentence on \"one,\""
+   ],
+   "slug": "YOU-HAVE-TO-KNOW-THE-RECIPE-KNOW",
+   "in": 4252.68,
+   "out": 4359.28,
+   "start_words": "You have to know the",
+   "end_words": "but into all the dimensions.",
+   "hook": [
+    "You have to know",
+    "the recipe know"
+   ]
+  },
+  "ep_v4xs1cn_p3/IT-REDUCES-YOUR-DRIVE-MOTIVATION-AND-ENERGY": {
+   "plan": "ep_v4xs1cn_p3",
+   "source": "v4xs1cn.mp4",
+   "brand": "KT_THE34",
+   "tries": 1,
+   "why": [
+    "drop KT_THE34/IT-REDUCES-YOUR-DRIVE-MOTIVATION-AND-ENERGY: hook - not a direct promise: \"It reduces your drive\""
+   ],
+   "slug": "IT-REDUCES-YOUR-DRIVE-MOTIVATION-AND-ENERGY",
+   "in": 2505.16,
+   "out": 2593.6,
+   "start_words": "It reduces your drive, motivation",
+   "end_words": "be are not the president.",
+   "hook": [
+    "It reduces your drive",
+    "motivation and energy"
+   ]
+  },
+  "ep_v5h647u_p4/THE-CHEMICALS-THAT-ARE-IN-THE-CLOTHES": {
+   "plan": "ep_v5h647u_p4",
+   "source": "v5h647u.mp4",
+   "brand": "KT_KEVINS2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-CHEMICALS-THAT-ARE-IN-THE-CLOTHES_57s.mp4: speaker not in the posted frame (no face in the opening second of the posted frame)"
+   ],
+   "slug": "THE-CHEMICALS-THAT-ARE-IN-THE-CLOTHES",
+   "in": 3366.56,
+   "out": 3423.48,
+   "start_words": "The chemicals that are in",
+   "end_words": "know it gives you psoriasis.",
+   "hook": [
+    "The chemicals",
+    "that are in the clothes"
+   ]
+  },
+  "ep_v5k3hxf_p5/THE-FIRST-ONE-IS-HOMOGENIZED-DAIRY": {
+   "plan": "ep_v5k3hxf_p5",
+   "source": "v5k3hxf.mp4",
+   "brand": "KT_THE30",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-FIRST-ONE-IS-HOMOGENIZED-DAIRY_99s.mp4: [FAIL] 01_THE-FIRST-ONE-IS-HOMOGENIZED-DAIRY_99s.mp4          30 captions vs the sound  median +0.00s  worst-10% 0.91s  | words captioned 99%"
+   ],
+   "slug": "THE-FIRST-ONE-IS-HOMOGENIZED-DAIRY",
+   "in": 33.6,
+   "out": 131.8,
+   "start_words": "The first one is homogenized",
+   "end_words": "used to have a milkman.",
+   "hook": [
+    "The first one",
+    "is homogenized dairy"
+   ]
+  },
+  "ep_v5lvgyl_p2/IF-YOU-HAVE-SOME-COFFEE-OR-TEA": {
+   "plan": "ep_v5lvgyl_p2",
+   "source": "v5lvgyl.mp4",
+   "brand": "KT_THE23",
+   "tries": 1,
+   "why": [
+    "FAIL 01_IF-YOU-HAVE-SOME-COFFEE-OR-TEA_100s.mp4: [FAIL] 01_IF-YOU-HAVE-SOME-COFFEE-OR-TEA_100s.mp4             28 captions vs the sound  median +0.00s  worst-10% 0.63s  | words captioned 99%"
+   ],
+   "slug": "IF-YOU-HAVE-SOME-COFFEE-OR-TEA",
+   "in": 1680.68,
+   "out": 1786.44,
+   "start_words": "It doesn't matter if you",
+   "end_words": "produce a winning great day.",
+   "hook": [
+    "if you have some coffee",
+    "or tea before"
+   ]
+  },
+  "ep_v6s6277/YOUR-BRAIN-HAS-FIVE": {
+   "plan": "ep_v6s6277",
+   "source": "v6s6277.mp4",
+   "brand": "KT_THE33",
+   "tries": 1,
+   "why": [
+    "FAIL 02_YOUR-BRAIN-HAS-FIVE_57s.mp4: ends off the planned words: plan ends 'that happen to the brain.', clip ends 'all the different things that happen'"
+   ],
+   "slug": "YOUR-BRAIN-HAS-FIVE",
+   "in": 279.68,
+   "out": 345.12,
+   "start_words": "Your brain has five frequencies",
+   "end_words": "that happen to the brain.",
+   "hook": [
+    "Your brain has five"
+   ]
+  },
+  "ep_v6w8h8e/YOU-WANT-FOOD-YOU-PUSH-A-BUTTON": {
+   "plan": "ep_v6w8h8e",
+   "source": "v6w8h8e.mp4",
+   "brand": "KT_WHY7",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-WANT-FOOD-YOU-PUSH-A-BUTTON_68s.mp4: [FAIL] 01_YOU-WANT-FOOD-YOU-PUSH-A-BUTTON_68s.mp4             17 captions vs the sound  median -0.00s  worst-10% 0.53s  | words captioned 98%"
+   ],
+   "slug": "YOU-WANT-FOOD-YOU-PUSH-A-BUTTON",
+   "in": 1715.44,
+   "out": 1789.2,
+   "start_words": "You want food, you push",
+   "end_words": "the people we associate with.",
+   "hook": [
+    "You want food",
+    "you push a button food"
+   ]
+  },
+  "ep_vy7cb76ccc_p2/YOUR-BRAIN-WILL-WORK": {
+   "plan": "ep_vy7cb76ccc_p2",
+   "source": "vy7cb76ccc.mp4",
+   "brand": "KT_I",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOUR-BRAIN-WILL-WORK_51s.mp4` - opens mid-sentence on \"function.\""
+   ],
+   "slug": "YOUR-BRAIN-WILL-WORK",
+   "in": 15.0,
+   "out": 72.0,
+   "start_words": "Your brain will work better.",
+   "end_words": "things, they just don't know.",
+   "hook": [
+    "Your brain will work"
    ]
   }
  },
@@ -6166,12 +6326,17 @@
   "ep_v7afnp8": 2,
   "ep_v6rjcpv_p4": 2,
   "ep_v4wsipz_p10": 2,
-  "ep_v4q0ust": 2,
-  "ep_v4vdcy0": 2,
-  "ep_v4n9vuz_p5": 1,
-  "ep_v5h647u_p4": 1,
-  "ep_v5k3hxf_p5": 1,
-  "ep_v5lvgyl_p2": 1,
-  "ep_v6w8h8e": 1
+  "ep_v4q0ust": 3,
+  "ep_v4vdcy0": 3,
+  "ep_v4n9vuz_p5": 2,
+  "ep_v5h647u_p4": 2,
+  "ep_v5k3hxf_p5": 2,
+  "ep_v5lvgyl_p2": 2,
+  "ep_v6w8h8e": 2,
+  "ep_v4tz80x_p3": 1,
+  "ep_v5zv1nk_p11": 1,
+  "ep_v64asb7_p10": 1,
+  "ep_v6tccff_p2": 1,
+  "ep_vyc35284ba_p4": 1
  }
 }

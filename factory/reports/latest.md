@@ -1,7 +1,7 @@
 ## ep_v4n9vuz_p5: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 20:12
+## 2026-12-27 22:20
   note KT_THE25/HOW-PROCESSED-FOOD-AND-WHAT-THAT-MEANS: start snapped 3001.58 -> 3001.11s (before 'Talks about how processed food')
   note KT_THE25/HOW-PROCESSED-FOOD-AND-WHAT-THAT-MEANS: end snapped 3048.28 -> 3047.87s (after 'No problem. But')
 ep_v4n9vuz_p5__s0 (KT_THE25): 1 of 1 passed pre-render gates
@@ -11,10 +11,12 @@ RENDER ep_v4n9vuz_p5__s0
   FAIL 01_HOW-PROCESSED-FOOD-AND-WHAT-THAT-MEANS_47s.mp4: ends off the planned words: plan ends 'No problem. But', clip ends 'raw pasteurized and homogenized no problem'
 
 
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+
 ## ep_v4q0ust: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 20:09
+## 2026-12-27 22:19
   note KT_WHY6/YOUR-WHOLE-BODY-STINKS: start snapped 3847.34 -> 3846.92s (before 'Oh, your whole body stinks.')
   note KT_WHY6/YOUR-WHOLE-BODY-STINKS: ending kept on the planner's words 'body's toxic, full of toxins.' (next line completes it)
 ep_v4q0ust__s0 (KT_WHY6): 1 of 1 passed pre-render gates
@@ -24,12 +26,21 @@ RENDER ep_v4q0ust__s0
   FAIL 01_YOUR-WHOLE-BODY-STINKS_45s.mp4: [FAIL] 01_YOUR-WHOLE-BODY-STINKS_45s.mp4                      9 captions vs the sound  median +0.00s  worst-10% 0.63s  | words captioned 100%
 
 
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+- **RETIRED** after 3 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+
+## ep_v4tz80x_p3: 0 of 1 clip(s) passed every gate
+
+
+## 2026-12-27 22:11
+  drop KT_WHY8/IT-DOESNT-MATTER-IF-YOU-HAVE-SOME: hook - not a direct promise: "It doesn't matter"
+ep_v4tz80x_p3__s0 (KT_WHY8): 0 of 1 passed pre-render gates
+nothing to build
+
 
 ## ep_v4vdcy0: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 20:17
+## 2026-12-27 22:26
   note KT_THE19/YOU-CRITICIZE-YOUR-BODY: end snapped 2157.85 -> 2159.46s (after 'reduce your level of happiness.')
 ep_v4vdcy0__s0 (KT_THE19): 1 of 1 passed pre-render gates
 
@@ -38,12 +49,12 @@ RENDER ep_v4vdcy0__s0
   FAIL 01_YOU-CRITICIZE-YOUR-BODY_89s.mp4: [FAIL] 01_YOU-CRITICIZE-YOUR-BODY_89s.mp4                     24 captions vs the sound  median -0.00s  worst-10% 0.60s  | words captioned 104%
 
 
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+- **RETIRED** after 3 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
 
 ## ep_v4wdtni_p11: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 20:02
+## 2026-12-27 22:15
   note KT_YOUR4/WHEN-THE-COMPUTER-LOOKS-AT-THE-FOOD: end snapped 2859.39 -> 2859.14s (after 'food that you absolutely need.')
 ep_v4wdtni_p11__s0 (KT_YOUR4): 1 of 1 passed pre-render gates
 
@@ -54,29 +65,28 @@ TEST MODE - passing clips NOT uploaded or queued: KT_YOUR4
   test clip kept in previews: TEST_KT_YOUR4--01_WHEN-THE-COMPUTER-LOOKS-AT-THE-FOOD_46s.mp4
 
 
-## ep_v4xs1cn_p2: 1 of 2 clip(s) passed every gate
+## ep_v4xs1cn_p3: 1 of 2 clip(s) passed every gate
 
 
-## 2026-12-27 20:34
-  note KT_THE17/YOU-NEVER-WONDERED-WHY-I-DRINK-ONLY: end snapped 2828.31 -> 2828.37s (after 'It's making you docile.')
-  note KT_THE17/DRINK-WATER-99-OF-THE-TIME: start snapped 3276.34 -> 3276.25s (before 'I drink water 99% of')
-  note KT_THE17/DRINK-WATER-99-OF-THE-TIME: end snapped 3372.39 -> 3372.92s (after 'can't be fanatical about it.')
-  note KT_THE17/DRINK-WATER-99-OF-THE-TIME: ending kept on the planner's words 'can't be fanatical about it.' (cuts mid-sentence)
-ep_v4xs1cn_p2__s0 (KT_THE17): 2 of 2 passed pre-render gates
+## 2026-12-27 22:31
+  note KT_THE34/YOU-HAVE-TO-KNOW-THE-RECIPE-KNOW: end snapped 4357.27 -> 4357.58s (after 'but into all the dimensions.')
+  note KT_THE34/YOU-HAVE-TO-KNOW-THE-RECIPE-KNOW: ending kept on the planner's words 'but into all the dimensions.' (cuts mid-sentence)
+  drop KT_THE34/IT-REDUCES-YOUR-DRIVE-MOTIVATION-AND-ENERGY: hook - not a direct promise: "It reduces your drive"
+ep_v4xs1cn_p3__s0 (KT_THE34): 1 of 2 passed pre-render gates
 
-RENDER ep_v4xs1cn_p2__s0
-  FAIL 01_YOU-NEVER-WONDERED-WHY-I-DRINK-ONLY_100s.mp4: [FAIL] 01_YOU-NEVER-WONDERED-WHY-I-DRINK-ONLY_100s.mp4        11 captions vs the sound  median +0.08s  worst-10% 0.14s  | words captioned 101%  UNCAPTIONED SPEECH [(43.8, 50.4)]
-  WARP 02_DRINK-WATER-99-OF-THE-TIME_97s.mp4: 99-OF-THE-TIME_97s.mp4                  17 captions vs the sound  median +0.29s  worst-10% 0.70s  | words captioned 101% - re-timing each caption once
-  PASS 02_DRINK-WATER-99-OF-THE-TIME_97s.mp4  02_DRINK-WATER-99-OF-THE-TIME_97s.mp4                  17 captions vs the sound  median -0
-       FIRST 5s : I drink water 99% of the time. Sometimes I put some tea | LAST  8s : The water has fluoride in it. Yeah. So here's the answer. You can't be perfect and you can't be fanatical about it.
-TEST MODE - passing clips NOT uploaded or queued: KT_THE17
-  test clip kept in previews: TEST_KT_THE17--02_DRINK-WATER-99-OF-THE-TIME_97s.mp4
+RENDER ep_v4xs1cn_p3__s0
+  PASS 01_YOU-HAVE-TO-KNOW-THE-RECIPE-KNOW_101s.mp4  01_YOU-HAVE-TO-KNOW-THE-RECIPE-KNOW_101s.mp4           15 captions vs the sound  median +0
+       FIRST 5s : Everyone, you have to apply the method of manifesting, the recipe. | LAST  8s : It is your pineal gland, and your teeth have to be decalcified so you can broadcast not just into the physical universe, but into all the dimensions so you can.
+TEST MODE - passing clips NOT uploaded or queued: KT_THE34
+  test clip kept in previews: TEST_KT_THE34--01_YOU-HAVE-TO-KNOW-THE-RECIPE-KNOW_101s.mp4
 
+
+- **NOT QUEUED** `01_YOU-HAVE-TO-KNOW-THE-RECIPE-KNOW_101s.mp4` - opens mid-sentence on "one,"
 
 ## ep_v596rrd_p5: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 20:06
+## 2026-12-27 22:20
   note KT_HOW4/YOU-KNOW-WITH-A-LITTLE-EXTRA-VIRGIN: end snapped 2063.79 -> 2064.75s (after 'quantum nutritionals and Premier Labs.')
   note KT_HOW4/YOU-KNOW-WITH-A-LITTLE-EXTRA-VIRGIN: ending kept on the planner's words 'quantum nutritionals and Premier Labs.' (cuts mid-sentence)
 ep_v596rrd_p5__s0 (KT_HOW4): 1 of 1 passed pre-render gates
@@ -88,26 +98,10 @@ TEST MODE - passing clips NOT uploaded or queued: KT_HOW4
   test clip kept in previews: TEST_KT_HOW4--01_YOU-KNOW-WITH-A-LITTLE-EXTRA-VIRGIN_63s.mp4
 
 
-## ep_v5btpf9_p6: 1 of 1 clip(s) passed every gate
-
-
-## 2026-12-27 20:12
-  note KT_THE15/THE-CRYSTALS-IN-A-WATER-SAMPLE-ARE: end snapped 810.25 -> 810.12s (after 'crystal of the water sample.')
-ep_v5btpf9_p6__s0 (KT_THE15): 1 of 1 passed pre-render gates
-
-RENDER ep_v5btpf9_p6__s0
-  PASS 01_THE-CRYSTALS-IN-A-WATER-SAMPLE-ARE_92s.mp4  01_THE-CRYSTALS-IN-A-WATER-SAMPLE-ARE_92s.mp4          37 captions vs the sound  median +0
-       FIRST 5s : The crystals in a water sample are always consistent, and depending | LAST  8s : It takes a sliver out, looks under a microscope. The crystals now no longer looked like the normal crystal of the water sample.
-TEST MODE - passing clips NOT uploaded or queued: KT_THE15
-  test clip kept in previews: TEST_KT_THE15--01_THE-CRYSTALS-IN-A-WATER-SAMPLE-ARE_92s.mp4
-
-
-- **NOT QUEUED** `01_THE-CRYSTALS-IN-A-WATER-SAMPLE-ARE_92s.mp4` - the spoken word was on screen in only 1 of 3 moments
-
 ## ep_v5cg1y5: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 20:14
+## 2026-12-27 22:21
   note KT_IS/IF-YOURE-GOING-TO-EAT-FRUITS-AND: end snapped 3492.71 -> 3492.56s (after 'conglomerates, it's loaded with toxins.')
 ep_v5cg1y5__s0 (KT_IS): 1 of 1 passed pre-render gates
 
@@ -119,25 +113,10 @@ TEST MODE - passing clips NOT uploaded or queued: KT_IS
   test clip kept in previews: TEST_KT_IS--01_IF-YOURE-GOING-TO-EAT-FRUITS-AND_58s.mp4
 
 
-## ep_v5h647u_p3: 1 of 1 clip(s) passed every gate
-
-
-## 2026-12-27 20:07
-  note KT_KEVINS/DONT-WANT-PLASTIC-AROUND-MY-FOOD: end snapped 1692.83 -> 1693.33s (after 'and to destroy the environment.')
-ep_v5h647u_p3__s0 (KT_KEVINS): 1 of 1 passed pre-render gates
-
-RENDER ep_v5h647u_p3__s0
-  WARP 01_DONT-WANT-PLASTIC-AROUND-MY-FOOD_50s.mp4: ASTIC-AROUND-MY-FOOD_50s.mp4            16 captions vs the sound  median +0.06s  worst-10% 0.61s  | words captioned 101% - re-timing each caption once
-  PASS 01_DONT-WANT-PLASTIC-AROUND-MY-FOOD_50s.mp4  01_DONT-WANT-PLASTIC-AROUND-MY-FOOD_50s.mp4            16 captions vs the sound  median -0
-       === 01_DONT-WANT-PLASTIC-AROUND-MY-FOOD_50s.mp4  (50s) | FIRST 5s : I go, "I don't want plastic around my food. I want paper bags." | LAST  8s : Now, when you go to the grocery store, they give you paper because they don't want the plastic to go into the landfills and to destroy the environment.
-TEST MODE - passing clips NOT uploaded or queued: KT_KEVINS
-  test clip kept in previews: TEST_KT_KEVINS--01_DONT-WANT-PLASTIC-AROUND-MY-FOOD_50s.mp4
-
-
 ## ep_v5h647u_p4: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 20:14
+## 2026-12-27 22:28
 ep_v5h647u_p4__s0 (KT_KEVINS2): 1 of 1 passed pre-render gates
 
 RENDER ep_v5h647u_p4__s0
@@ -146,10 +125,12 @@ RENDER ep_v5h647u_p4__s0
   FAIL 01_THE-CHEMICALS-THAT-ARE-IN-THE-CLOTHES_57s.mp4: speaker not in the posted frame (no face in the opening second of the posted frame)
 
 
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+
 ## ep_v5ic3lf_p7: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 20:18
+## 2026-12-27 22:23
   note KT_THE27/A-PIG-WILL-EAT-ANYTHING-IN-ITS: end snapped 653.63 -> 652.58s (after 'wouldn't eat the filthy motherfuckers.')
   note KT_THE27/A-PIG-WILL-EAT-ANYTHING-IN-ITS: ending kept on the planner's words 'wouldn't eat the filthy motherfuckers.' (cuts mid-sentence)
 ep_v5ic3lf_p7__s0 (KT_THE27): 1 of 1 passed pre-render gates
@@ -162,28 +143,10 @@ TEST MODE - passing clips NOT uploaded or queued: KT_THE27
   test clip kept in previews: TEST_KT_THE27--01_A-PIG-WILL-EAT-ANYTHING-IN-ITS_45s.mp4
 
 
-## ep_v5in731_p2: 1 of 1 clip(s) passed every gate
-
-
-## 2026-12-27 20:29
-  note KT_INSIDER2/STOP-MY-THYROID-FROM-PRODUCING-THYROID: end snapped 1613.75 -> 1612.80s (after 'Good for you.')
-  note KT_INSIDER2/STOP-MY-THYROID-FROM-PRODUCING-THYROID: ending kept on the planner's words 'Good for you.' (cuts mid-sentence)
-ep_v5in731_p2__s0 (KT_INSIDER2): 1 of 1 passed pre-render gates
-
-RENDER ep_v5in731_p2__s0
-  WARP 01_STOP-MY-THYROID-FROM-PRODUCING-THYROID_65s.mp4: OID-FROM-PRODUCING-THYROID_65s.mp4      17 captions vs the sound  median +0.13s  worst-10% 0.94s  | words captioned 100% - re-timing each caption once
-  PASS 01_STOP-MY-THYROID-FROM-PRODUCING-THYROID_65s.mp4  01_STOP-MY-THYROID-FROM-PRODUCING-THYROID_65s.mp4      17 captions vs the sound  median +0
-       FIRST 5s : I want something that is going to make me fat, stop my thyroid from producing thyroid. | LAST  8s : Birth control pill substances in the water. So, guys, you're taking -- Esther, you're good. Good for you.
-TEST MODE - passing clips NOT uploaded or queued: KT_INSIDER2
-  test clip kept in previews: TEST_KT_INSIDER2--01_STOP-MY-THYROID-FROM-PRODUCING-THYROID_65s.mp4
-
-
-- **NOT QUEUED** `01_STOP-MY-THYROID-FROM-PRODUCING-THYROID_65s.mp4` - phrase scrambled around "thyroid from producing thyroid"
-
 ## ep_v5jqctd_p5: 2 of 2 clip(s) passed every gate
 
 
-## 2026-12-27 20:32
+## 2026-12-27 22:47
   note KT_THE24/THE-MILK-THAT-HAS-BEEN-MILKED-THE: start snapped 1237.88 -> 1236.20s (before 'the milk that has been')
   note KT_THE24/THE-MILK-THAT-HAS-BEEN-MILKED-THE: end snapped 1326.31 -> 1327.28s (after 'got rotten, it got spoiled.')
   note KT_THE24/THE-MILK-THAT-HAS-BEEN-MILKED-THE: ending kept on the planner's words 'got rotten, it got spoiled.' (cuts mid-sentence)
@@ -209,7 +172,7 @@ TEST MODE - passing clips NOT uploaded or queued: KT_THE24
 ## ep_v5jqctd_p6: 2 of 2 clip(s) passed every gate
 
 
-## 2026-12-27 20:51
+## 2026-12-27 22:40
   note KT_THE28/YOUR-RESTING-HEART-RATE-IS-LIKE-AN: end snapped 2974.22 -> 2973.61s (after 'in and get intravenous chelation.')
   note KT_THE28/THE-FOOD-INDUSTRY-IS-SHAKING-IN-THE: end snapped 224.61 -> 223.63s (after 'have a low LDL count.')
   note KT_THE28/THE-FOOD-INDUSTRY-IS-SHAKING-IN-THE: ending kept on the planner's words 'have a low LDL count.' (cuts mid-sentence)
@@ -228,7 +191,7 @@ TEST MODE - passing clips NOT uploaded or queued: KT_THE28
 ## ep_v5k3hxf_p5: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 20:35
+## 2026-12-27 22:41
 ep_v5k3hxf_p5__s0 (KT_THE30): 1 of 1 passed pre-render gates
 
 RENDER ep_v5k3hxf_p5__s0
@@ -236,30 +199,12 @@ RENDER ep_v5k3hxf_p5__s0
   FAIL 01_THE-FIRST-ONE-IS-HOMOGENIZED-DAIRY_99s.mp4: [FAIL] 01_THE-FIRST-ONE-IS-HOMOGENIZED-DAIRY_99s.mp4          30 captions vs the sound  median +0.00s  worst-10% 0.91s  | words captioned 99%
 
 
-## ep_v5lvgyl: 1 of 2 clip(s) passed every gate
-
-
-## 2026-12-27 20:52
-  note KT_THE20/YOU-DONT-WANT-TO-EAT-BEFORE: end snapped 2357.55 -> 2359.06s (after 'So set a timer.')
-  note KT_THE20/YOU-DONT-WANT-TO-EAT-BEFORE: ending kept on the planner's words 'So set a timer.' (cuts mid-sentence)
-  note KT_THE20/YOUR-BODY-BREATHE: end snapped 2852.63 -> 2852.54s (after 'is what's called a mantra.')
-ep_v5lvgyl__s0 (KT_THE20): 2 of 2 passed pre-render gates
-
-RENDER ep_v5lvgyl__s0
-  PASS 01_YOU-DONT-WANT-TO-EAT-BEFORE_95s.mp4  01_YOU-DONT-WANT-TO-EAT-BEFORE_95s.mp4                 25 captions vs the sound  median +0
-       FIRST 5s : Or ideally, no, you don't want to eat before, but you also don't want to be hungry because then your stomachs have to be gone. | LAST  8s : Or some birds or something. Or a little beeping, you know. So set a timer.
-  WARP 02_YOUR-BODY-BREATHE_104s.mp4: EATHE_104s.mp4                          28 captions vs the sound  median +0.11s  worst-10% 1.28s  | words captioned 100% - re-timing each caption once
-  FAIL 02_YOUR-BODY-BREATHE_104s.mp4: [FAIL] 02_YOUR-BODY-BREATHE_104s.mp4                          28 captions vs the sound  median +0.00s  worst-10% 0.67s  | words captioned 100%
-TEST MODE - passing clips NOT uploaded or queued: KT_THE20
-  test clip kept in previews: TEST_KT_THE20--01_YOU-DONT-WANT-TO-EAT-BEFORE_95s.mp4
-
-
-- **NOT QUEUED** `01_YOU-DONT-WANT-TO-EAT-BEFORE_95s.mp4` - opens mid-sentence on "or"
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
 
 ## ep_v5lvgyl_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 20:46
+## 2026-12-27 22:51
   note KT_THE23/IF-YOU-HAVE-SOME-COFFEE-OR-TEA: start snapped 1687.02 -> 1685.98s (before 'It doesn't matter if you')
   note KT_THE23/IF-YOU-HAVE-SOME-COFFEE-OR-TEA: end snapped 1786.53 -> 1786.32s (after 'produce a winning great day.')
   note KT_THE23/IF-YOU-HAVE-SOME-COFFEE-OR-TEA: ending kept on the planner's words 'produce a winning great day.' (ends inside a quote)
@@ -270,27 +215,12 @@ RENDER ep_v5lvgyl_p2__s0
   FAIL 01_IF-YOU-HAVE-SOME-COFFEE-OR-TEA_100s.mp4: [FAIL] 01_IF-YOU-HAVE-SOME-COFFEE-OR-TEA_100s.mp4             28 captions vs the sound  median +0.00s  worst-10% 0.63s  | words captioned 99%
 
 
-## ep_v5vyhjt_p4: 1 of 1 clip(s) passed every gate
-
-
-## 2026-12-27 20:31
-  note KT_THE16/YOU-SHOULD-EAT: start snapped 291.41 -> 290.94s (before 'forget exercise, the food you')
-  note KT_THE16/YOU-SHOULD-EAT: end snapped 348.66 -> 349.62s (after 'not as clean a fish.')
-  note KT_THE16/YOU-SHOULD-EAT: ending kept on the planner's words 'not as clean a fish.' (cuts mid-sentence)
-ep_v5vyhjt_p4__s0 (KT_THE16): 1 of 1 passed pre-render gates
-
-RENDER ep_v5vyhjt_p4__s0
-  WARP 01_YOU-SHOULD-EAT_59s.mp4: AT_59s.mp4                              19 captions vs the sound  median +0.22s  worst-10% 0.74s  | words captioned 105% - re-timing each caption once
-  PASS 01_YOU-SHOULD-EAT_59s.mp4  01_YOU-SHOULD-EAT_59s.mp4                              18 captions vs the sound  median -0
-       FIRST 5s : But forget exercise. The foods you should eat are salmon. | LAST  8s : They're swimming in a cesspool, so it's just not as clean a fish.
-TEST MODE - passing clips NOT uploaded or queued: KT_THE16
-  test clip kept in previews: TEST_KT_THE16--01_YOU-SHOULD-EAT_59s.mp4
-
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
 
 ## ep_v5vyhjt_p5: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 20:35
+## 2026-12-27 22:39
   note KT_THE26/YOUR-COLON-AND-IT-MAKES-YOU-GAIN: end snapped 1058.04 -> 1057.75s (after 'whatever, completely unhealthy for you.')
 ep_v5vyhjt_p5__s0 (KT_THE26): 1 of 1 passed pre-render gates
 
@@ -304,7 +234,7 @@ TEST MODE - passing clips NOT uploaded or queued: KT_THE26
 ## ep_v5xlxz8_p2: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 20:53
+## 2026-12-27 22:51
   note KT_THE21/YOU-LOOK-YOUNGER-ENERGY-FLOWS-THROUGH: end snapped 2270.39 -> 2270.46s (after 'did two psychiatrists and psychologists.')
   note KT_THE21/YOU-LOOK-YOUNGER-ENERGY-FLOWS-THROUGH: ending kept on the planner's words 'did two psychiatrists and psychologists.' (cuts mid-sentence)
 ep_v5xlxz8_p2__s0 (KT_THE21): 1 of 1 passed pre-render gates
@@ -322,7 +252,7 @@ TEST MODE - passing clips NOT uploaded or queued: KT_THE21
 ## ep_v5zv1nk_p10: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 21:06
+## 2026-12-27 22:45
   note KT_THE22/EAT-MORE-AND-I-CANT-AND-I: start snapped 2231.42 -> 2231.27s (before 'I'm trying to eat more')
   note KT_THE22/EAT-MORE-AND-I-CANT-AND-I: end snapped 2327.91 -> 2326.95s (after 'tomorrow and watch what happens.')
   note KT_THE22/EAT-MORE-AND-I-CANT-AND-I: ending kept on the planner's words 'tomorrow and watch what happens.' (cuts mid-sentence)
@@ -338,10 +268,46 @@ TEST MODE - passing clips NOT uploaded or queued: KT_THE22
 
 - **NOT QUEUED** `01_EAT-MORE-AND-I-CANT-AND-I_96s.mp4` - phrase scrambled around "I'm thinking what I'm"; word repeated after one: "I'm gonna I'm"; word repeated after one: "gonna I'm gonna"
 
+## ep_v5zv1nk_p11: 0 of 1 clip(s) passed every gate
+
+
+## 2026-12-27 22:32
+  drop KT_THE32/NO-YOU-EAT-LIKE-A-PIG: hook - not a direct promise: "No you eat"
+ep_v5zv1nk_p11__s0 (KT_THE32): 0 of 1 passed pre-render gates
+nothing to build
+
+
+## ep_v64asb7_p10: 0 of 1 clip(s) passed every gate
+
+
+## 2026-12-27 22:45
+  note KT_THE31/A-GALLON-OF-WATER: start snapped 3465.50 -> 3465.20s (before 'A gallon of water a')
+  note KT_THE31/A-GALLON-OF-WATER: end snapped 3507.23 -> 3507.36s (after 'let's talk about how long.')
+ep_v64asb7_p10__s0 (KT_THE31): 1 of 1 passed pre-render gates
+
+RENDER ep_v64asb7_p10__s0
+  WARP 01_A-GALLON-OF-WATER_42s.mp4: WATER_42s.mp4                           18 captions vs the sound  median +0.11s  worst-10% 0.61s  | words captioned 100% - re-timing each caption once
+  FAIL 01_A-GALLON-OF-WATER_42s.mp4: [FAIL] 01_A-GALLON-OF-WATER_42s.mp4                           18 captions vs the sound  median +0.00s  worst-10% 0.57s  | words captioned 100%
+
+
+## ep_v69n40y: 1 of 1 clip(s) passed every gate
+
+
+## 2026-12-27 22:56
+  note KT_BRAINWAVE/THE-RECIPE-IS-PERFECT: end snapped 2289.59 -> 2290.24s (after 'tapping into the infinite intelligence.')
+ep_v69n40y__s0 (KT_BRAINWAVE): 1 of 1 passed pre-render gates
+
+RENDER ep_v69n40y__s0
+  PASS 01_THE-RECIPE-IS-PERFECT_98s.mp4  01_THE-RECIPE-IS-PERFECT_98s.mp4                       20 captions vs the sound  median +0
+       FIRST 5s : The recipe is perfect. The formula is perfect. There's nothing like it. It's a workable plan. | LAST  8s : We are tapping into the ether, different words. Tapping into source, tapping into the infinite intelligence.
+TEST MODE - passing clips NOT uploaded or queued: KT_BRAINWAVE
+  test clip kept in previews: TEST_KT_BRAINWAVE--01_THE-RECIPE-IS-PERFECT_98s.mp4
+
+
 ## ep_v6qunfi: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 20:46
+## 2026-12-27 22:47
   note KT_FROM/EAT-THAT-EVERY-DAY-BECAUSE-THATS-MY: end snapped 1878.35 -> 1877.79s (after 'Does that make sense?')
 ep_v6qunfi__s0 (KT_FROM): 1 of 1 passed pre-render gates
 
@@ -352,10 +318,36 @@ TEST MODE - passing clips NOT uploaded or queued: KT_FROM
   test clip kept in previews: TEST_KT_FROM--01_EAT-THAT-EVERY-DAY-BECAUSE-THATS-MY_57s.mp4
 
 
+## ep_v6s6277: 1 of 2 clip(s) passed every gate
+
+
+## 2026-12-27 23:12
+  note KT_THE33/YOUR-BRAIN-HAS-FIVE: start snapped 288.02 -> 286.66s (before 'Your brain has five frequencies')
+  note KT_THE33/YOUR-BRAIN-HAS-FIVE: end snapped 343.91 -> 343.18s (after 'that happen to the brain.')
+  note KT_THE33/YOU-WILL-WAKE-UP-WITH-MORE-PHYSICAL: end snapped 164.39 -> 163.96s (after 'one particular form of meditation.')
+ep_v6s6277__s0 (KT_THE33): 2 of 2 passed pre-render gates
+
+RENDER ep_v6s6277__s0
+  PASS 01_YOU-WILL-WAKE-UP-WITH-MORE-PHYSICAL_99s.mp4  01_YOU-WILL-WAKE-UP-WITH-MORE-PHYSICAL_99s.mp4         17 captions vs the sound  median +0
+       FIRST 5s : Therefore, you will wake up with more physical energy. | LAST  8s : It is a meditation that people get. It is not me saying it. Transcendental meditation is one particular form of meditation.
+  FAIL 02_YOUR-BRAIN-HAS-FIVE_57s.mp4: ends off the planned words: plan ends 'that happen to the brain.', clip ends 'all the different things that happen'
+TEST MODE - passing clips NOT uploaded or queued: KT_THE33
+  test clip kept in previews: TEST_KT_THE33--01_YOU-WILL-WAKE-UP-WITH-MORE-PHYSICAL_99s.mp4
+
+
+## ep_v6tccff_p2: 0 of 1 clip(s) passed every gate
+
+
+## 2026-12-27 22:46
+  drop KT_ONEMAN/IM-ALSO-EAT: hook - not a direct promise: "I'm also eat"
+ep_v6tccff_p2__s0 (KT_ONEMAN): 0 of 1 passed pre-render gates
+nothing to build
+
+
 ## ep_v6w8h8e: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 21:02
+## 2026-12-27 23:09
   note KT_WHY7/YOU-WANT-FOOD-YOU-PUSH-A-BUTTON: start snapped 1718.12 -> 1717.94s (before 'You want food, you push')
   note KT_WHY7/YOU-WANT-FOOD-YOU-PUSH-A-BUTTON: end snapped 1786.39 -> 1786.12s (after 'the people we associate with.')
   note KT_WHY7/YOU-WANT-FOOD-YOU-PUSH-A-BUTTON: ending kept on the planner's words 'the people we associate with.' (ends on 'with')
@@ -366,10 +358,12 @@ RENDER ep_v6w8h8e__s0
   FAIL 01_YOU-WANT-FOOD-YOU-PUSH-A-BUTTON_68s.mp4: [FAIL] 01_YOU-WANT-FOOD-YOU-PUSH-A-BUTTON_68s.mp4             17 captions vs the sound  median -0.00s  worst-10% 0.53s  | words captioned 98%
 
 
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+
 ## ep_v6y4es4_p4: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 20:51
+## 2026-12-27 23:04
   note KT_KEVIN/WHERE-BEFORE-WHEN-I-ATE-SOMETHING: start snapped 2380.70 -> 2380.52s (before 'Where before when I ate')
   note KT_KEVIN/WHERE-BEFORE-WHEN-I-ATE-SOMETHING: end snapped 2463.27 -> 2463.70s (after 'you and pulling you down.')
   note KT_KEVIN/WHERE-BEFORE-WHEN-I-ATE-SOMETHING: ending kept on the planner's words 'you and pulling you down.' (introduces, does not claim)
@@ -384,10 +378,25 @@ TEST MODE - passing clips NOT uploaded or queued: KT_KEVIN
 
 - **NOT QUEUED** `01_WHERE-BEFORE-WHEN-I-ATE-SOMETHING_83s.mp4` - ends mid-thought on "down"; phrase scrambled around "for 20 minutes for"; phrase scrambled around "minutes for 20 minutes."
 
+## ep_v7fa774_p2: 1 of 1 clip(s) passed every gate
+
+
+## 2026-12-27 23:13
+  note KT_YOULL2/HOW-ABOUT-LETS-LOOK-AT-YOUR-GUT: end snapped 2317.15 -> 2317.30s (after 'so let's do an X-ray.')
+  note KT_YOULL2/HOW-ABOUT-LETS-LOOK-AT-YOUR-GUT: ending kept on the planner's words 'so let's do an X-ray.' (cuts mid-sentence)
+ep_v7fa774_p2__s0 (KT_YOULL2): 1 of 1 passed pre-render gates
+
+RENDER ep_v7fa774_p2__s0
+  PASS 01_HOW-ABOUT-LETS-LOOK-AT-YOUR-GUT_99s.mp4  01_HOW-ABOUT-LETS-LOOK-AT-YOUR-GUT_99s.mp4             152 captions vs the sound (word-ref
+       FIRST 5s : How about let's look at your gut microbiome. Let's look at these different factors. | LAST  8s : Yeah. So I went in Chicago, and I said, yeah, I got a little pain here in my right hip. I think it's my right hip. I'm not sure. All right, so let's do an x-ray
+TEST MODE - passing clips NOT uploaded or queued: KT_YOULL2
+  test clip kept in previews: TEST_KT_YOULL2--01_HOW-ABOUT-LETS-LOOK-AT-YOUR-GUT_99s.mp4
+
+
 ## ep_vy0994aa86_p2: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 20:48
+## 2026-12-27 22:58
   note KT_THESE/ONE-OF-THE-INGREDIENTS: start snapped 211.84 -> 211.70s (before 'One of the ingredients that')
   note KT_THESE/ONE-OF-THE-INGREDIENTS: end snapped 252.81 -> 252.62s (after 'This is back in 2014.')
 ep_vy0994aa86_p2__s0 (KT_THESE): 1 of 1 passed pre-render gates
@@ -399,33 +408,27 @@ TEST MODE - passing clips NOT uploaded or queued: KT_THESE
   test clip kept in previews: TEST_KT_THESE--01_ONE-OF-THE-INGREDIENTS_41s.mp4
 
 
-## ep_vy56592830_p3: 2 of 2 clip(s) passed every gate
+## ep_vy7cb76ccc_p2: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 21:25
-  note KT_THE18/EAT-LIKE-A-PIG: end snapped 299.09 -> 298.64s (after 'to work into the system.')
-  note KT_THE18/HOW-I-PREFERRED-TO-EAT-MINE: start snapped 453.40 -> 452.88s (before 'That's how I preferred to')
-  note KT_THE18/HOW-I-PREFERRED-TO-EAT-MINE: end snapped 546.55 -> 544.92s (after 'your stored brown fat cells.')
-ep_vy56592830_p3__s0 (KT_THE18): 2 of 2 passed pre-render gates
+## 2026-12-27 22:55
+  note KT_I/YOUR-BRAIN-WILL-WORK: end snapped 69.15 -> 71.38s (after 'things, they just don't know.')
+  note KT_I/YOUR-BRAIN-WILL-WORK: ending kept on the planner's words 'things, they just don't know.' (next line completes it)
+ep_vy7cb76ccc_p2__s0 (KT_I): 1 of 1 passed pre-render gates
 
-RENDER ep_vy56592830_p3__s0
-  WARP 01_EAT-LIKE-A-PIG_41s.mp4: PIG_41s.mp4                              12 captions vs the sound  median +0.05s  worst-10% 0.51s  | words captioned 99% - re-timing each caption once
-  PASS 01_EAT-LIKE-A-PIG_41s.mp4  01_EAT-LIKE-A-PIG_41s.mp4                              12 captions vs the sound  median +0
-       FIRST 5s : No, you eat like a pig. You become a glutton. | LAST  8s : You are a glutton. You fill your body. Why do you do this? Number one, it takes a couple of days for the HGG to work into the system.
-  WARP 02_HOW-I-PREFERRED-TO-EAT-MINE_92s.mp4: RED-TO-EAT-MINE_92s.mp4                 27 captions vs the sound  median +0.15s  worst-10% 0.68s  | words captioned 104% - re-timing each caption once
-  PASS 02_HOW-I-PREFERRED-TO-EAT-MINE_92s.mp4  02_HOW-I-PREFERRED-TO-EAT-MINE_92s.mp4                 26 captions vs the sound  median +0
-       FIRST 5s : That is how I prefer to eat mine. | LAST  8s : It is going to release 2,000 calories out of your stored brown fat cells.
-TEST MODE - passing clips NOT uploaded or queued: KT_THE18
-  test clip kept in previews: TEST_KT_THE18--01_EAT-LIKE-A-PIG_41s.mp4
-  test clip kept in previews: TEST_KT_THE18--02_HOW-I-PREFERRED-TO-EAT-MINE_92s.mp4
+RENDER ep_vy7cb76ccc_p2__s0
+  PASS 01_YOUR-BRAIN-WILL-WORK_51s.mp4  01_YOUR-BRAIN-WILL-WORK_51s.mp4                        6 captions vs the sound  median +0.
+       FIRST 5s : You will be happier. You won't be depressed. | LAST  8s : And dig deep and find answers that some of the people that went to school for these things, they just don't know.
+TEST MODE - passing clips NOT uploaded or queued: KT_I
+  test clip kept in previews: TEST_KT_I--01_YOUR-BRAIN-WILL-WORK_51s.mp4
 
 
-- **NOT QUEUED** `01_EAT-LIKE-A-PIG_41s.mp4` - sentence starts with no stop: "pig And"
+- **NOT QUEUED** `01_YOUR-BRAIN-WILL-WORK_51s.mp4` - opens mid-sentence on "function."
 
 ## ep_vyc256647e_p7: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 21:02
+## 2026-12-27 23:03
   note KT_THE29/YOU-CAN-USE-GHEE-WHICH-IS-CLARIFIED: start snapped 1351.44 -> 1350.93s (before 'Butter will burn so you')
   note KT_THE29/YOU-CAN-USE-GHEE-WHICH-IS-CLARIFIED: end snapped 1430.55 -> 1431.02s (after 'number up on the screen.')
 ep_vyc256647e_p7__s0 (KT_THE29): 1 of 1 passed pre-render gates
@@ -437,38 +440,29 @@ TEST MODE - passing clips NOT uploaded or queued: KT_THE29
   test clip kept in previews: TEST_KT_THE29--01_YOU-CAN-USE-GHEE-WHICH-IS-CLARIFIED_80s.mp4
 
 
-## UPLOAD
-10 clip(s) to add:
-   KT_FROM/01_EAT-THAT-EVERY-DAY-BECAUSE-THATS-MY_57s.mp4  (38 MB)
-   KT_HOW4/01_YOU-KNOW-WITH-A-LITTLE-EXTRA-VIRGIN_63s.mp4  (44 MB)
-   KT_IS/01_IF-YOURE-GOING-TO-EAT-FRUITS-AND_58s.mp4  (42 MB)
-   KT_THE26/01_YOUR-COLON-AND-IT-MAKES-YOU-GAIN_70s.mp4  (37 MB)
-   KT_THE27/01_A-PIG-WILL-EAT-ANYTHING-IN-ITS_45s.mp4  (19 MB)
-   KT_THE28/01_THE-FOOD-INDUSTRY-IS-SHAKING-IN-THE_99s.mp4  (57 MB)
-   KT_THE28/02_YOUR-RESTING-HEART-RATE-IS-LIKE-AN_95s.mp4  (53 MB)
-   KT_THE29/01_YOU-CAN-USE-GHEE-WHICH-IS-CLARIFIED_80s.mp4  (30 MB)
-   KT_THESE/01_ONE-OF-THE-INGREDIENTS_41s.mp4  (23 MB)
-   KT_YOUR4/01_WHEN-THE-COMPUTER-LOOKS-AT-THE-FOOD_46s.mp4  (22 MB)
-   added KT_FROM/01_EAT-THAT-EVERY-DAY-BECAUSE-THATS-MY_57s.mp4  (release media)
-      + 01_YOU-KNOW-WITH-A-LITTLE-EXTRA-VIRGIN_63s__story.mp4
-      + 01_YOU-KNOW-WITH-A-LITTLE-EXTRA-VIRGIN_63s__yt59.mp4
-   added KT_HOW4/01_YOU-KNOW-WITH-A-LITTLE-EXTRA-VIRGIN_63s.mp4  (release media)
-   added KT_IS/01_IF-YOURE-GOING-TO-EAT-FRUITS-AND_58s.mp4  (release media)
-      + 01_YOUR-COLON-AND-IT-MAKES-YOU-GAIN_70s__story.mp4
-      + 01_YOUR-COLON-AND-IT-MAKES-YOU-GAIN_70s__yt59.mp4
-   added KT_THE26/01_YOUR-COLON-AND-IT-MAKES-YOU-GAIN_70s.mp4  (release media)
-   added KT_THE27/01_A-PIG-WILL-EAT-ANYTHING-IN-ITS_45s.mp4  (release media)
-      + 01_THE-FOOD-INDUSTRY-IS-SHAKING-IN-THE_99s__story.mp4
-      + 01_THE-FOOD-INDUSTRY-IS-SHAKING-IN-THE_99s__yt59.mp4
-   added KT_THE28/01_THE-FOOD-INDUSTRY-IS-SHAKING-IN-THE_99s.mp4  (release media)
-      + 02_YOUR-RESTING-HEART-RATE-IS-LIKE-AN_95s__story.mp4
-      + 02_YOUR-RESTING-HEART-RATE-IS-LIKE-AN_95s__yt59.mp4
-   added KT_THE28/02_YOUR-RESTING-HEART-RATE-IS-LIKE-AN_95s.mp4  (release media)
-      + 01_YOU-CAN-USE-GHEE-WHICH-IS-CLARIFIED_80s__story.mp4
-      + 01_YOU-CAN-USE-GHEE-WHICH-IS-CLARIFIED_80s__yt59.mp4
-   added KT_THE29/01_YOU-CAN-USE-GHEE-WHICH-IS-CLARIFIED_80s.mp4  (release media)
-   added KT_THESE/01_ONE-OF-THE-INGREDIENTS_41s.mp4  (release media)
-   added KT_YOUR4/01_WHEN-THE-COMPUTER-LOOKS-AT-THE-FOOD_46s.mp4  (release media)
+## ep_vyc35284ba_p4: 0 of 1 clip(s) passed every gate
 
-manifest now holds 301 clips
+
+## 2026-12-27 22:58
+  drop KT_EAT/SALT-WHICH-MEANS-YOU-TAKE-IT-WITH: hook - not a direct promise: "salt which means you take"
+ep_vyc35284ba_p4__s0 (KT_EAT): 0 of 1 passed pre-render gates
+nothing to build
+
+
+## UPLOAD
+3 clip(s) to add:
+   KT_BRAINWAVE/01_THE-RECIPE-IS-PERFECT_98s.mp4  (34 MB)
+   KT_THE33/01_YOU-WILL-WAKE-UP-WITH-MORE-PHYSICAL_99s.mp4  (82 MB)
+   KT_YOULL2/01_HOW-ABOUT-LETS-LOOK-AT-YOUR-GUT_99s.mp4  (51 MB)
+      + 01_THE-RECIPE-IS-PERFECT_98s__story.mp4
+      + 01_THE-RECIPE-IS-PERFECT_98s__yt59.mp4
+   added KT_BRAINWAVE/01_THE-RECIPE-IS-PERFECT_98s.mp4  (release media)
+      + 01_YOU-WILL-WAKE-UP-WITH-MORE-PHYSICAL_99s__story.mp4
+      + 01_YOU-WILL-WAKE-UP-WITH-MORE-PHYSICAL_99s__yt59.mp4
+   added KT_THE33/01_YOU-WILL-WAKE-UP-WITH-MORE-PHYSICAL_99s.mp4  (release media)
+      + 01_HOW-ABOUT-LETS-LOOK-AT-YOUR-GUT_99s__story.mp4
+      + 01_HOW-ABOUT-LETS-LOOK-AT-YOUR-GUT_99s__yt59.mp4
+   added KT_YOULL2/01_HOW-ABOUT-LETS-LOOK-AT-YOUR-GUT_99s.mp4  (release media)
+
+manifest now holds 304 clips
 commit and push state/manifest.json to let the machine see them
