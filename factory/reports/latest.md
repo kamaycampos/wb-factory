@@ -1,14 +1,22 @@
-## ep_v4wsipz_p10: 0 of 1 clip(s) passed every gate
+## ep_v728q1q: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-27 15:09
-  note KT_YOUR3/ONE-OF-THE-THINGS-I-TALKED-ABOUT: end snapped 2335.03 -> 2334.23s (after 'they're not stimulating their brain.')
-  note KT_YOUR3/ONE-OF-THE-THINGS-I-TALKED-ABOUT: ending kept on the planner's words 'they're not stimulating their brain.' (cuts mid-sentence)
-ep_v4wsipz_p10__s0 (KT_YOUR3): 1 of 1 passed pre-render gates
+## 2026-12-27 15:37
+  note KT_THE14/YOU-CAN-LOOK-AT-THE-WATER: start snapped 769.90 -> 769.75s (before 'You can look at the')
+  note KT_THE14/YOU-CAN-LOOK-AT-THE-WATER: end snapped 816.75 -> 816.56s (after 'affect everything in your reality.')
+ep_v728q1q__s0 (KT_THE14): 1 of 1 passed pre-render gates
 
-RENDER ep_v4wsipz_p10__s0
-  REAIM 01_ONE-OF-THE-THINGS-I-TALKED-ABOUT_85s.mp4: no face in the opening second of the posted frame - crop moved to the speaker at x=0.49, rendering once more
-  FAIL 01_ONE-OF-THE-THINGS-I-TALKED-ABOUT_85s.mp4: speaker not in the posted frame (no face in the opening second of the posted frame)
+RENDER ep_v728q1q__s0
+  PASS 01_YOU-CAN-LOOK-AT-THE-WATER_47s.mp4  01_YOU-CAN-LOOK-AT-THE-WATER_47s.mp4                   52 captions vs the sound (word-refe
+       FIRST 5s : You can look at the water and change it with your thoughts. | LAST  8s : 70% of your body. So your thoughts, your feelings, your emotions affect everything in your reality.
+TEST MODE - passing clips NOT uploaded or queued: KT_THE14
+  test clip kept in previews: TEST_KT_THE14--01_YOU-CAN-LOOK-AT-THE-WATER_47s.mp4
 
 
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+## UPLOAD
+1 clip(s) to add:
+   KT_THE14/01_YOU-CAN-LOOK-AT-THE-WATER_47s.mp4  (37 MB)
+   added KT_THE14/01_YOU-CAN-LOOK-AT-THE-WATER_47s.mp4  (release media)
+
+manifest now holds 287 clips
+commit and push state/manifest.json to let the machine see them
