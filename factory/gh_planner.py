@@ -957,7 +957,7 @@ JUDGE = ("You rate short-video clips of Kevin Trudeau speaking. Rate EVERY numbe
 FILLER = re.compile(r"^(?:(?:so|and|but|now|okay|ok|well|yeah|look|listen|alright)[, ]+)+", re.I)
 RIDDLE_OPEN = re.compile(r"(?i)(some|there('s| is| are)|nobody|everyone|no one|this is what|it (is|was)|i )\b")
 STRONG_MID = re.compile(r"(?i)(you (?:can|can't|need|should|have to|want|don't|must|will|are going to|never) |your |how |why |never |stop |don't |do not |if you |be careful|this is why|"
-                        r"eat |drink |avoid |the reason |the secret |the number one |the best |the worst )")
+                        r"avoid |the reason |the secret |the number one |the best |the worst )")
 NOT_YOU = re.compile(r"(?i)(he|she|they|them|his|her|their|him|my wife|my son|my daughter|this guy|this lady)\b")
 NUMBER_START = re.compile(r"(?i)(\d|one|two|three|four|five|six|seven|eight|nine|ten|half|a third|a quarter)[- ]\w*\s+(of|percent)\b")
 try:
@@ -1022,7 +1022,7 @@ def _windows(v, used):
             j += 1; body.append(ss[j])
         if body[-1][2] - a < 40 or any(a < y and body[-1][2] > x for x, y in used):
             continue
-        out.append({"hook": hk, "src": src, "start": a, "body": body, "strong": bool(STRONG_OPEN.match(q))})
+        out.append({"hook": hk, "src": src, "whole": len(first.split()) <= 14, "start": a, "body": body, "strong": bool(STRONG_OPEN.match(q))})
         used = used + [(a, a + 45)]   # windows of one episode do not start on top of each other
     out.sort(key=lambda x: not x["strong"])
     return out
@@ -1076,6 +1076,25 @@ def _plan_slugs():
     return seen
 
 
+PHRASE_NEXT = {"and", "but", "because", "which", "so", "that", "who", "where", "when", "then", "or", "while", "until",
+               "if", "unless", "since", "after", "before", "like", "than", "every", "all", "right", "okay", "you", "i"}
+
+
+def code_span(src, whole=False):
+    """The longest 4-9-word start of his line that ENDS WHERE HIS PHRASE ENDS (a comma, the sentence end, or before
+    and/but/because/which...), names the subject and fits the screen. None rather than a half phrase."""
+    for n in range(min(9, len(src)), 3, -1):
+        ww = [y.strip('",') for y in src[:n]]
+        natural = src[n - 1].endswith((",", ";", ":")) or (n == len(src) and whole) \
+            or (n < len(src) and re.sub(r"[^a-z']", "", src[n].lower()) in PHRASE_NEXT)
+        if not natural or re.sub(r"[^a-z']", "", ww[-1].lower()) in STOP_END | DANGLE | WEAK_BREAK:
+            continue
+        hk = _lines(ww)
+        if hk and (not HOOK_LANE or HOOK_LANE.search(" ".join(hk))) and (KT or not AVOID_WORDS.search(" ".join(hk).lower())):
+            return hk
+    return None
+
+
 def judge_library(pool, titles, target):
     """EVERY WINDOW IS JUDGED ONCE, ACROSS THE WHOLE LIBRARY (27 Dec 2026). The 26-27 Dec runs re-asked the same ~95
     windows of the same ~20 episodes every 3 hours (v5vyhjt, v5i1vo4, v4xs1cn... in 10 of 10 runs), so 54 free calls
@@ -1085,7 +1104,7 @@ def judge_library(pool, titles, target):
         judged = json.load(open(JUDGED))
     except (OSError, ValueError):
         judged = {}
-    seen, allw = _plan_slugs(), []
+    seen, allw, cached = _plan_slugs(), [], []
     for v in pool:
         if not os.path.exists(os.path.join(WORK, f"{v}.srt")):
             continue
@@ -1096,8 +1115,15 @@ def judge_library(pool, titles, target):
             slug = "-".join(re.sub(r"[^A-Za-z0-9 ]", "", " ".join(w["hook"] or w["src"])).upper().split()[:7])
             if key not in judged and slug not in seen:
                 w.update(v=v, key=key); allw.append(w)
-    print(f"library: {len(allw)} code windows no run has judged yet ({len(judged)} judged before)")
+            elif isinstance(judged.get(key), int) and judged[key] >= 7 and slug not in seen:
+                w.update(v=v, key=key); w["hook"] = w["hook"] or code_span(w["src"], w.get("whole"))
+                if w["hook"]:
+                    cached.append(w)     # rated 7+ before and never planned: used now, at no new call
+    print(f"library: {len(allw)} code windows no run has judged yet ({len(judged)} judged before), "
+          f"{len(cached)} rated 7+ earlier and still unused")
     picks, nkept = {}, 0
+    for w in cached:
+        picks.setdefault(w["v"], []).append((w, len(w["body"]) - 1)); nkept += 1
     for k in range(0, len(allw), 8):
         if out_of_models() or calls >= MAX_CALLS * 0.75 or nkept >= target * 3:
             break
@@ -1132,13 +1158,13 @@ def judge_library(pool, titles, target):
                         and (KT or not AVOID_WORDS.search(" ".join(hk2).lower())):
                     w["hook"] = hk2          # every word his, from the start of his line; the gates check it again
             if not w["hook"]:
+                w["hook"] = code_span(w["src"], w.get("whole"))
+            if not w["hook"]:
                 continue
             if sc >= 7 and 0 < e and w["body"][e][2] - w["start"] >= 40:
                 picks.setdefault(w["v"], []).append((w, e)); nkept += 1
         for w in batch:
             judged.setdefault(w["key"], 0)   # answered without it: counts as a no
-    os.makedirs(os.path.dirname(JUDGED), exist_ok=True)
-    json.dump(judged, open(JUDGED, "w"), indent=0, sort_keys=True)
     print(f"library: {nkept} windows scored 7+ in {len(picks)} episodes")
     total = 0
     for v, pk in picks.items():
@@ -1148,6 +1174,10 @@ def judge_library(pool, titles, target):
             total += build_plan(v, titles.get(v, v), pk, min(6, target - total), seen)
         except Exception as x:
             print(f"  {v} plan skipped ({type(x).__name__}: {x})")
+        for w, _ in pk:      # tried in a plan: planned (now in seen) or refused by a check - not offered again
+            judged[w["key"]] = -1
+    os.makedirs(os.path.dirname(JUDGED), exist_ok=True)
+    json.dump(judged, open(JUDGED, "w"), indent=0, sort_keys=True)
     return total
 
 
