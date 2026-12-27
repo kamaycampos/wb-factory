@@ -1,16 +1,16 @@
 {
- "at": "2026-12-27T15:03",
+ "at": "2026-12-27T20:46",
  "account": "wb_organics",
  "profile": {
+  "follower_count": 167,
   "following_count": 4,
-  "likes_count": 2429,
-  "video_count": 199,
-  "follower_count": 166
+  "likes_count": 2442,
+  "video_count": 201
  },
  "videos": {
-  "KT_THE12/01_YOUR-ENERGY-LEVELS-ARE-GOING-TO-SKYROCKET_97s.mp4": {
+  "KT_THE11/01_YOU-EAT-THE-EXACT_98s.mp4": {
    "id": "7723969211004947742",
-   "view_count": 2,
+   "view_count": 4,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -18,9 +18,19 @@
    "duration": 97,
    "posted": "2026-12-27T13:05"
   },
+  "KT_YOULL/01_THE-WHOLE-BRAIN-VIBRATES_89s.mp4": {
+   "id": "7724031634781130014",
+   "view_count": 4,
+   "like_count": 1,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7724031634781130014?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 89,
+   "posted": "2026-12-27T17:08"
+  },
   "KT_THE10/01_DRINK-ONE-GALLON-OF-WATER-A-DAY_96s.mp4": {
    "id": "7723788897876020493",
-   "view_count": 525,
+   "view_count": 546,
    "like_count": 37,
    "comment_count": 3,
    "share_count": 1,
@@ -30,8 +40,8 @@
   },
   "KT_INSIDER/01_YOU-SEE-ALL-THESE-ADS-FOR-FULL_52s.mp4": {
    "id": "7723742103548873998",
-   "view_count": 148,
-   "like_count": 6,
+   "view_count": 171,
+   "like_count": 9,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7723742103548873998?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,8 +50,8 @@
   },
   "KT_DELAY2/01_YOU-NEED-TO-TAKE-A-BLOOD-PANEL_47s.mp4": {
    "id": "7723607782695439630",
-   "view_count": 316,
-   "like_count": 28,
+   "view_count": 338,
+   "like_count": 31,
    "comment_count": 0,
    "share_count": 5,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7723607782695439630?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +60,7 @@
   },
   "KT_THE6/01_WHEN-YOU-TOOK-POLLUTED-WATER-THE-STRUCTURE_90s.mp4": {
    "id": "7723664754488790302",
-   "view_count": 97,
+   "view_count": 116,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 1,
@@ -60,7 +70,7 @@
   },
   "KT_RESTAURANTWATER/01_DONT-DRINK-TAP-WATER-AT-RESTAURANTS_43s.mp4": {
    "id": "7723422199570369806",
-   "view_count": 1318,
+   "view_count": 1348,
    "like_count": 55,
    "comment_count": 0,
    "share_count": 4,
@@ -80,7 +90,7 @@
   },
   "KT_WATER3/01_THE-SCIENCE-OF-WATER-CRYSTALS_40s.mp4": {
    "id": "7723220938455584014",
-   "view_count": 307,
+   "view_count": 308,
    "like_count": 9,
    "comment_count": 0,
    "share_count": 0,
@@ -90,7 +100,7 @@
   },
   "KT_ENZYMESS/01_HOW-TO-CHEW-RAW-FOOD_42s.mp4": {
    "id": "7723123196760739086",
-   "view_count": 248,
+   "view_count": 249,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
@@ -100,8 +110,8 @@
   },
   "KT_CELLULAR/01_HOW-TO-DE-PLASTIC-YOUR-LIFE_47s.mp4": {
    "id": "7722968343937961230",
-   "view_count": 505,
-   "like_count": 31,
+   "view_count": 527,
+   "like_count": 33,
    "comment_count": 0,
    "share_count": 7,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722968343937961230?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -110,7 +120,7 @@
   },
   "KT_SLEEP3/01_WHAT-IS-THE-BEST-WATER-TO-DRINK_65s.mp4": {
    "id": "7722999384748739853",
-   "view_count": 256,
+   "view_count": 259,
    "like_count": 9,
    "comment_count": 0,
    "share_count": 2,
@@ -120,7 +130,7 @@
   },
   "KT_HEALTH3/01_SLEEP-ALL-NIGHT-LONG_50s.mp4": {
    "id": "7722911745848773902",
-   "view_count": 374,
+   "view_count": 378,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 2,
@@ -160,7 +170,7 @@
   },
   "KT_COFFEE/01_DONT-ADD-ANYTHING-TO-THE-COFFEE_47s.mp4": {
    "id": "7722597002093006094",
-   "view_count": 1149,
+   "view_count": 1167,
    "like_count": 37,
    "comment_count": 5,
    "share_count": 1,
@@ -190,7 +200,7 @@
   },
   "KT_MOVIES/01_WHAT-TYPE-OF-SALT-SHOULD-YOU-EAT_49s.mp4": {
    "id": "7722168883414682893",
-   "view_count": 359,
+   "view_count": 360,
    "like_count": 15,
    "comment_count": 0,
    "share_count": 0,
@@ -200,7 +210,7 @@
   },
   "KT_FASTING2/01_THE-SECRET-TO-JUICE-FASTING_52s.mp4": {
    "id": "7722106988364090637",
-   "view_count": 780,
+   "view_count": 782,
    "like_count": 50,
    "comment_count": 0,
    "share_count": 4,
@@ -210,7 +220,7 @@
   },
   "KT_SOILFOOD/01_THE-ONLY-INGREDIENT-SHOULD-BE-FOOD_70s.mp4": {
    "id": "7721994040299818254",
-   "view_count": 801,
+   "view_count": 803,
    "like_count": 73,
    "comment_count": 2,
    "share_count": 2,
@@ -230,10 +240,10 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 1336,
-   "like_count": 117,
+   "view_count": 1360,
+   "like_count": 118,
    "comment_count": 0,
-   "share_count": 7,
+   "share_count": 8,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721904865546456333?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 65,
    "posted": "2026-12-21T23:34"
@@ -330,7 +340,7 @@
   },
   "KT_SLEEPROOM/01_NEVER-GUESS-HOW-MUCH-WATER-YOU-NEED_41s.mp4": {
    "id": "7721054893968002318",
-   "view_count": 8,
+   "view_count": 9,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -1300,8 +1310,8 @@
   },
   "KT_BRAINHACKS/01_WHAT-MUSIC-DOES-TO-YOUR-BRAIN_98s.mp4": {
    "id": "7706945250840841503",
-   "view_count": 338,
-   "like_count": 28,
+   "view_count": 339,
+   "like_count": 29,
    "comment_count": 0,
    "share_count": 9,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7706945250840841503?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1580,7 +1590,7 @@
   },
   "KT_BIOHACK/01_WHY-YOUR-TESTOSTERONE-IS-DROPPING_58s.mp4": {
    "id": "7702260712034340126",
-   "view_count": 170,
+   "view_count": 171,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -1640,7 +1650,7 @@
   },
   "KT_CHOLESTEROLR2/01_WHAT-YOUR-CHOLESTEROL-IS-REALLY-DOING_113s.mp4": {
    "id": "7699286475640179982",
-   "view_count": 2716,
+   "view_count": 2717,
    "like_count": 83,
    "comment_count": 14,
    "share_count": 33,
