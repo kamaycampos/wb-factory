@@ -145,10 +145,15 @@ def main():
     # deliberate 720p/360p choice: WB's 360p test episode (v4ka7rn) and KT's 720p money
     # shows were never downloaded, and both queues ran low. The factory's gates judge the
     # finished clip; a listed episode only needs to be watchable.
-    hfloor = lambda u: 360 if vid_of(u) in listed else 1080
+    # EVERY KEVIN EPISODE ON RUMBLE IS OPEN TO THE FACTORY (27 Dec 2026, Kamay: "make sure the factory and system have
+    # complete access to absolutely ALL episodes in rumble ... there is same or more episodes in rumble than yt").
+    # The automatic pick refused every show under 1080p (KT: 720p) - 116 of Kevin's 272 full episodes, his older
+    # ones, were never downloaded. Now any watchable show (360p+) is stocked; the sharpest go first.
+    hfloor = lambda u: 360
     pick = [(u, e) for u, e in sorted(cat.items(), key=lambda x: x[1]["date"], reverse=True)
             if not e["short"] and e["dur"] >= floor(u, e) and e["height"] >= hfloor(u)
             and u not in have and norm(e["title"])[:40] not in used]
+    pick.sort(key=lambda ue: -(ue[1].get("height") or 0))   # sharpest first, then the orders below
     # THE MONTH'S LISTS COME FIRST - both of them, alternating, so neither
     # account waits behind the other: Kamay's money lane (source_plan.json) and
     # Yaren's hidden/esoteric lane (ar_source_plan.json). A source is still cut

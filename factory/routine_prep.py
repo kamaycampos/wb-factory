@@ -132,7 +132,7 @@ if LANE:
             _c = (e["source"], e.get("slug") or k.split("/")[-1])
             _nchain[_c] = _nchain.get(_c, 0) + 1
     _worn = {c for c in _nchain if _nchain[c] >= MAX_TRIES or _chain[c] >= MAX_TRIES}
-    _low = {v for v in again if idx.get(v, {}).get("height", 0) < 720}
+    _low = {v for v in again if idx.get(v, {}).get("height", 0) < 360}
     again = {v: [(k, e) for k, e in items if (e["source"], e.get("slug") or k.split("/")[-1]) not in _worn]
              for v, items in again.items() if v not in _low}
     again = {v: items for v, items in again.items() if items}
@@ -279,7 +279,7 @@ if not AR:
                     _gone_src.append(v)
             _qsrc = {_bsrc.get(c["file"].split("/")[0]) for c in queue}
             _gone_src = [v for v in _gone_src if v in idx and idx[v].get("transcript")
-                         and idx[v].get("height", 0) >= 720 and v not in _qsrc and v not in again and v not in ready
+                         and idx[v].get("height", 0) >= 360 and v not in _qsrc and v not in again and v not in ready
                          and (_hdense(v) is None or len(_hdense(v)[0]) >= 4)]   # used up: the next takedown comes up
             for _i, v in enumerate(_gone_src[:2]):
                 second[v] = sorted((float(c["in"]), float(c["out"]), c["slug"]) for k, q in _allplans.items()
@@ -323,7 +323,7 @@ if not AR:
                 t += max(0.0, a - end); end = max(end, b)
             return t + max(0.0, idx[v].get("duration", 0) - 60 - end)
         _cand = sorted(((_free(v), v) for v in _used
-                        if v in idx and idx[v].get("transcript") and idx[v].get("height", 0) >= 1080
+                        if v in idx and idx[v].get("transcript") and idx[v].get("height", 0) >= 360
                         and idx[v].get("duration", 0) >= SECOND_MIN_EP * 60
                         and v not in _busy and v not in _fenced and v not in ready), reverse=True)
         _cand = [(t, v) for t, v in _cand if t >= SECOND_FREE * 60]
@@ -363,7 +363,7 @@ if not AR:
             # 16 Dec 2026 (Kamay: "hundreds of hours of KT ... make infinite clips"): an episode WB already
             # cut is offered again for the health stretches no clip has used; never-cut episodes still go first.
             if (v in ready or v in _theirs or not e.get("transcript") or e.get("test")
-                    or e.get("height", 0) < 1080 or e.get("status") in ("fetch_failed", "rejected")
+                    or e.get("height", 0) < 360 or e.get("status") in ("fetch_failed", "rejected")
                     or v in (globals().get("_busy") or set()) or v in _hbusy):
                 continue
             r = _hdense(v)
@@ -502,7 +502,7 @@ if len(_left) < 6:
         _other = set()
     # An episode he named may be short; one stocked by hand for a list may be too.
     # Listed episodes only need to hold a clip (rumble_stock.py takes 3 min and up).
-    cands = [(e["date"], u, e) for u, e in cat.items() if not e["short"] and e["dur"] >= 300 and e["height"] >= 1080
+    cands = [(e["date"], u, e) for u, e in cat.items() if not e["short"] and e["dur"] >= 300 and e["height"] >= 360
              and norm(e["title"]) not in used and re.search(r"/(v[a-z0-9]+)-", u)[1] not in order
              and re.search(r"/(v[a-z0-9]+)-", u)[1] not in _other
              and f'"{re.search(r"/(v[a-z0-9]+)-", u)[1]}.mp4"' not in plans_txt]
