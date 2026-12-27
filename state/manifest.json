@@ -7433,14 +7433,28 @@
    "caption": "Kevin Trudeau says: \"Why don't we just fish in this lake? I go, no, but the lodge is on another lake. It's a private lake. I mean, it's like in secluded, it's in the middle of nowhere. He says, why do we have to leave? I bet there's fish in this lake. I go, Archie, the lodge is not on this lake. The lodge that we're going to is got world-class walleye fishing. It's that way. Well, I don't realize he is petrified of flying. That's why he drove from Florida to Canada.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
    "hook": "Why don't we just fish in this lake",
    "bytes": 63709755,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-27T16:59",
    "cta_keyword": "HEALTH",
    "cta_variant": 5,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/3142170119454069/",
+    "instagram": "https://www.instagram.com/reel/Dhd9Xs7z7mN/",
+    "youtube": "https://youtube.com/shorts/EHcDGHMcH9k",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7724108881508502798"
+   },
+   "caption_at_post": "Kevin Trudeau says: \"Why don't we just fish in this lake? I go, no, but the lodge is on another lake. It's a private lake. I mean, it's like in secluded, it's in the middle of nowhere. He says, why do we have to leave? I bet there's fish in this lake. I go, Archie, the lodge is not on this lake. The lodge that we're going to is got world-class walleye fishing. It's that way. Well, I don't realize he is petrified of flying. That's why he drove from Florida to Canada.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2026-12-27T17:09"
   },
   {
    "file": "KT_YOULL/01_THE-WHOLE-BRAIN-VIBRATES_89s.mp4",
@@ -7632,7 +7646,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-30T14:24",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 5,
+   "cta_kind": "question"
   },
   {
    "file": "KT_HOW4/01_YOU-KNOW-WITH-A-LITTLE-EXTRA-VIRGIN_63s.mp4",
@@ -7642,7 +7660,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-29T20:03",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_IS/01_IF-YOURE-GOING-TO-EAT-FRUITS-AND_58s.mp4",
@@ -7652,7 +7674,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-31T01:07",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 8,
+   "cta_kind": "question"
   },
   {
    "file": "KT_THE26/01_YOUR-COLON-AND-IT-MAKES-YOU-GAIN_70s.mp4",
@@ -7662,7 +7688,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-29T23:55",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_THE27/01_A-PIG-WILL-EAT-ANYTHING-IN-ITS_45s.mp4",
@@ -7672,7 +7702,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-30T20:58",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 7,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE28/01_THE-FOOD-INDUSTRY-IS-SHAKING-IN-THE_99s.mp4",
@@ -7682,7 +7716,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-30T07:49",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE28/02_YOUR-RESTING-HEART-RATE-IS-LIKE-AN_95s.mp4",
@@ -7692,7 +7730,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-29T17:49",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE29/01_YOU-CAN-USE-GHEE-WHICH-IS-CLARIFIED_80s.mp4",
@@ -7702,7 +7744,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-30T16:51",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 6,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THESE/01_ONE-OF-THE-INGREDIENTS_41s.mp4",
@@ -7712,7 +7758,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-30T11:48",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_YOUR4/01_WHEN-THE-COMPUTER-LOOKS-AT-THE-FOOD_46s.mp4",
@@ -7722,7 +7772,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2026-12-31T07:57",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 9,
+   "cta_kind": "offer"
   }
  ]
 }
