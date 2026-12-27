@@ -5819,6 +5819,24 @@
     "The key ingredients",
     "though are spirulina"
    ]
+  },
+  "ep_v4wsipz_p10/ONE-OF-THE-THINGS-I-TALKED-ABOUT": {
+   "plan": "ep_v4wsipz_p10",
+   "source": "v4wsipz.mp4",
+   "brand": "KT_YOUR3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_ONE-OF-THE-THINGS-I-TALKED-ABOUT_85s.mp4: speaker not in the posted frame (no face in the opening second of the posted frame)"
+   ],
+   "slug": "ONE-OF-THE-THINGS-I-TALKED-ABOUT",
+   "in": 2246.32,
+   "out": 2338.16,
+   "start_words": "One of the things I",
+   "end_words": "they're not stimulating their brain.",
+   "hook": [
+    "One of the things I",
+    "talked about breathing"
+   ]
   }
  },
  "attempts": {
@@ -5918,6 +5936,6 @@
   "ep_v6qi7zy_p2": 2,
   "ep_v7afnp8": 2,
   "ep_v6rjcpv_p4": 2,
-  "ep_v4wsipz_p10": 1
+  "ep_v4wsipz_p10": 2
  }
 }
