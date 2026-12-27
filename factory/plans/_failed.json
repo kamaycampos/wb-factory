@@ -5837,6 +5837,112 @@
     "One of the things I",
     "talked about breathing"
    ]
+  },
+  "ep_v4xs1cn_p2/YOU-NEVER-WONDERED-WHY-I-DRINK-ONLY": {
+   "plan": "ep_v4xs1cn_p2",
+   "source": "v4xs1cn.mp4",
+   "brand": "KT_THE17",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-NEVER-WONDERED-WHY-I-DRINK-ONLY_100s.mp4: [FAIL] 01_YOU-NEVER-WONDERED-WHY-I-DRINK-ONLY_100s.mp4        11 captions vs the sound  median +0.08s  worst-10% 0.14s  | words captioned 101%  UNCAPTIONED SPEECH [(43.8, 50.4)]"
+   ],
+   "slug": "YOU-NEVER-WONDERED-WHY-I-DRINK-ONLY",
+   "in": 2728.12,
+   "out": 2828.12,
+   "start_words": "Mandrake, Mandrake, have you never",
+   "end_words": "It's making you docile.",
+   "hook": [
+    "you never wondered why I",
+    "drink only distilled water"
+   ]
+  },
+  "ep_v5btpf9_p6/THE-CRYSTALS-IN-A-WATER-SAMPLE-ARE": {
+   "plan": "ep_v5btpf9_p6",
+   "source": "v5btpf9.mp4",
+   "brand": "KT_THE15",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-CRYSTALS-IN-A-WATER-SAMPLE-ARE_92s.mp4` - the spoken word was on screen in only 1 of 3 moments"
+   ],
+   "slug": "THE-CRYSTALS-IN-A-WATER-SAMPLE-ARE",
+   "in": 718.0,
+   "out": 810.0,
+   "start_words": "The crystals in a water",
+   "end_words": "crystal of the water sample.",
+   "hook": [
+    "The crystals in a water",
+    "sample are always"
+   ]
+  },
+  "ep_v5in731_p2/STOP-MY-THYROID-FROM-PRODUCING-THYROID": {
+   "plan": "ep_v5in731_p2",
+   "source": "v5in731.mp4",
+   "brand": "KT_INSIDER2",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_STOP-MY-THYROID-FROM-PRODUCING-THYROID_65s.mp4` - phrase scrambled around \"thyroid from producing thyroid\""
+   ],
+   "slug": "STOP-MY-THYROID-FROM-PRODUCING-THYROID",
+   "in": 1547.0,
+   "out": 1612.0,
+   "start_words": "I want something that's going",
+   "end_words": "Good for you.",
+   "hook": [
+    "stop my thyroid",
+    "from producing thyroid"
+   ]
+  },
+  "ep_v5lvgyl/YOU-DONT-WANT-TO-EAT-BEFORE": {
+   "plan": "ep_v5lvgyl",
+   "source": "v5lvgyl.mp4",
+   "brand": "KT_THE20",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-DONT-WANT-TO-EAT-BEFORE_95s.mp4` - opens mid-sentence on \"or\""
+   ],
+   "slug": "YOU-DONT-WANT-TO-EAT-BEFORE",
+   "in": 2261.88,
+   "out": 2358.48,
+   "start_words": "Ideally, no, you don't want",
+   "end_words": "So set a timer.",
+   "hook": [
+    "you don't want",
+    "to eat before"
+   ]
+  },
+  "ep_v5lvgyl/YOUR-BODY-BREATHE": {
+   "plan": "ep_v5lvgyl",
+   "source": "v5lvgyl.mp4",
+   "brand": "KT_THE20",
+   "tries": 1,
+   "why": [
+    "FAIL 02_YOUR-BODY-BREATHE_104s.mp4: [FAIL] 02_YOUR-BODY-BREATHE_104s.mp4                          28 captions vs the sound  median +0.00s  worst-10% 0.67s  | words captioned 100%"
+   ],
+   "slug": "YOUR-BODY-BREATHE",
+   "in": 2751.72,
+   "out": 2852.94,
+   "start_words": "You're just letting your body",
+   "end_words": "is what's called a mantra.",
+   "hook": [
+    "your body breathe"
+   ]
+  },
+  "ep_vy56592830_p3/EAT-LIKE-A-PIG": {
+   "plan": "ep_vy56592830_p3",
+   "source": "vy56592830.mp4",
+   "brand": "KT_THE18",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_EAT-LIKE-A-PIG_41s.mp4` - sentence starts with no stop: \"pig And\""
+   ],
+   "slug": "EAT-LIKE-A-PIG",
+   "in": 249.52,
+   "out": 303.68,
+   "start_words": "No, you eat like a",
+   "end_words": "to work into the system.",
+   "hook": [
+    "eat like a pig"
+   ]
   }
  },
  "attempts": {
@@ -5936,6 +6042,8 @@
   "ep_v6qi7zy_p2": 2,
   "ep_v7afnp8": 2,
   "ep_v6rjcpv_p4": 2,
-  "ep_v4wsipz_p10": 2
+  "ep_v4wsipz_p10": 2,
+  "ep_v4q0ust": 1,
+  "ep_v4vdcy0": 1
  }
 }
