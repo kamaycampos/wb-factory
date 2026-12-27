@@ -944,8 +944,10 @@ def fallback_clips(v, used):
 JUDGE = ("You rate short-video clips of Kevin Trudeau speaking. Rate EVERY numbered window from 1 to 10: 10 = one "
          "complete, valuable, self-contained teaching moment that pays off what its first sentence promises; 1 = a story "
          "that needs earlier context, an advert, a guest speaking, or off the page's topic. Also give the sentence number "
-         "that ends it best (a finished thought, the clip at least 40 s). Reply JSON only, one entry per window: "
-         '{"windows": [{"id": <window id>, "score": <1-10>, "end": <sentence number>}]}. ' +
+         "that ends it best (a finished thought, the clip at least 40 s), and how many words from the START of its HOOK LINE "
+         "make the strongest on-screen hook (4-9 words, ending where a phrase ends, naming the subject). Reply JSON only, "
+         'one entry per window: {"windows": [{"id": <window id>, "score": <1-10>, "end": <sentence number>, '
+         '"words": <4-9>}]}. ' +
          ("This is a MONEY and SUCCESS page: money, business, wealth habits and the success mindset score high; "
           "health, food, politics and spirituality score 1." if KT else
           "This is a HEALTH page: food, water, the body, sleep, toxins and daily health habits score high; "
@@ -994,27 +996,33 @@ def _windows(v, used):
                 first = tail; break
         if not first:
             continue
+        # HIS WHOLE OPENING LINE IS OFFERED (27 Dec 2026): the code cut only at the first comma/"and", which threw out
+        # ~10,000 lines where the promise runs longer. The line (from the promise word, up to 14 words) goes to the
+        # free AI, which says how many of its first words make the hook (4-9); code checks every word is his.
+        src = first.split()[:14]
+        lane_at = next((n for n in range(len(src)) if HOOK_LANE and HOOK_LANE.search(src[n])), 0 if not HOOK_LANE else None)
+        if lane_at is None or lane_at > 8 or len(src) < 4:
+            continue
+        if not KT and AVOID_WORDS.search(" ".join(src[:9]).lower()):
+            continue                     # TikTok's hold list reads the hook: a held hook sinks a one-clip plan
+        if KT and (OFF_LANE.search(" ".join(src[:9])) or not LANE.search(txt)):
+            continue
+        hk = None
         if re.match(r"(?i)(if|when|unless|once|whenever)\b", first):
             clause = first if len(first.split()) <= 9 else ""
         else:
             clause = re.split(r",|\s(?:and|but|because|which|so|that|who|where|when|then|or|while|until)\s", first)[0]
         w = clause.split()
-        if not 4 <= len(w) <= 9 or re.sub(r"[^a-z']", "", w[-1].lower()) in STOP_END | DANGLE | WEAK_BREAK:
-            continue
-        hk = _lines([x.strip('",') for x in w])
-        if not hk:
-            continue
-        hook_txt = " ".join(hk)          # the lane word must survive the line break
-        if not KT and AVOID_WORDS.search(hook_txt.lower()):
-            continue                     # TikTok's hold list reads the hook: a held hook sinks a one-clip plan
-        if (HOOK_LANE and not HOOK_LANE.search(hook_txt)) or (KT and (OFF_LANE.search(hook_txt) or not LANE.search(txt))):
-            continue
+        if 4 <= len(w) <= 9 and re.sub(r"[^a-z']", "", w[-1].lower()) not in STOP_END | DANGLE | WEAK_BREAK:
+            hk = _lines([x.strip('",') for x in w])
+            if hk and HOOK_LANE and not HOOK_LANE.search(" ".join(hk)):
+                hk = None
         j, body = i, [(q, a, b)]
         while j + 1 < len(ss) and ss[j + 1][2] - a <= 100 and clean_s(ss[j + 1][0]):
             j += 1; body.append(ss[j])
         if body[-1][2] - a < 40 or any(a < y and body[-1][2] > x for x, y in used):
             continue
-        out.append({"hook": hk, "start": a, "body": body, "strong": bool(STRONG_OPEN.match(q))})
+        out.append({"hook": hk, "src": src, "start": a, "body": body, "strong": bool(STRONG_OPEN.match(q))})
         used = used + [(a, a + 45)]   # windows of one episode do not start on top of each other
     out.sort(key=lambda x: not x["strong"])
     return out
@@ -1085,7 +1093,7 @@ def judge_library(pool, titles, target):
         blocks = [l for l in open(bl, errors="ignore").read().splitlines() if l.strip()] if os.path.exists(bl) else []
         for w in _windows(v, used_ranges(v, blocks)):
             key = f"{v}@{int(w['start'])}"
-            slug = "-".join(re.sub(r"[^A-Za-z0-9 ]", "", " ".join(w["hook"])).upper().split()[:7])
+            slug = "-".join(re.sub(r"[^A-Za-z0-9 ]", "", " ".join(w["hook"] or w["src"])).upper().split()[:7])
             if key not in judged and slug not in seen:
                 w.update(v=v, key=key); allw.append(w)
     print(f"library: {len(allw)} code windows no run has judged yet ({len(judged)} judged before)")
@@ -1095,6 +1103,7 @@ def judge_library(pool, titles, target):
             break
         batch = allw[k:k + 8]
         text = "\n\n".join(f"WINDOW {k + n} (episode '{titles.get(w['v'], w['v'])[:70]}'):\n"
+                            + f"  HOOK LINE: {' '.join(w['src'])}\n"
                             + "\n".join(f"  [{m}] {x[0]}" for m, x in enumerate(w["body"])) for n, w in enumerate(batch))
         r = ask([{"role": "system", "content": JUDGE}, {"role": "user", "content": text}])
         got = (r or {}).get("windows") or (r or {}).get("keep") or (r or {}).get("clips") or []
@@ -1112,6 +1121,18 @@ def judge_library(pool, titles, target):
             if w not in batch:
                 continue
             judged[w["key"]] = int(sc)
+            try:
+                nw = int(re.sub(r"\D", "", str(x.get("words", ""))) or 0)
+            except ValueError:
+                nw = 0
+            if 4 <= nw <= 9 and nw <= len(w["src"]):
+                ww = [y.strip('",') for y in w["src"][:nw]]
+                hk2 = _lines(ww) if re.sub(r"[^a-z']", "", ww[-1].lower()) not in STOP_END | DANGLE | WEAK_BREAK else []
+                if hk2 and (not HOOK_LANE or HOOK_LANE.search(" ".join(hk2))) \
+                        and (KT or not AVOID_WORDS.search(" ".join(hk2).lower())):
+                    w["hook"] = hk2          # every word his, from the start of his line; the gates check it again
+            if not w["hook"]:
+                continue
             if sc >= 7 and 0 < e and w["body"][e][2] - w["start"] >= 40:
                 picks.setdefault(w["v"], []).append((w, e)); nkept += 1
         for w in batch:
