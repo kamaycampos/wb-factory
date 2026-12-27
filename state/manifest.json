@@ -7377,14 +7377,28 @@
    "caption": "Kevin Trudeau says: \"You eat the exact same food, but now you can have as much as you want. So you can have the same protein, which means you don't have to have 100 grams. You can have as much protein as you want, as much vegetables as you want, as many apples and strawberries as you want. You can eat as much as you want and you can have breakfast as well. You just don't change the food. Just increase the quantity. Okay.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
    "hook": "You eat the exact",
    "bytes": 57088721,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-27T14:01",
    "cta_keyword": "HEALTH",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1933959747748929/",
+    "instagram": "https://www.instagram.com/reel/DhdooXduUEB/",
+    "youtube": "https://youtube.com/shorts/QGqt74NDHx8",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7724062171067387150"
+   },
+   "caption_at_post": "Kevin Trudeau says: \"You eat the exact same food, but now you can have as much as you want. So you can have the same protein, which means you don't have to have 100 grams. You can have as much protein as you want, as much vegetables as you want, as many apples and strawberries as you want. You can eat as much as you want and you can have breakfast as well. You just don't change the food. Just increase the quantity. Okay.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2026-12-27T14:08"
   },
   {
    "file": "KT_THE12/01_YOUR-ENERGY-LEVELS-ARE-GOING-TO-SKYROCKET_97s.mp4",
