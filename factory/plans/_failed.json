@@ -5842,7 +5842,7 @@
    "plan": "ep_v4xs1cn_p2",
    "source": "v4xs1cn.mp4",
    "brand": "KT_THE17",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_YOU-NEVER-WONDERED-WHY-I-DRINK-ONLY_100s.mp4: [FAIL] 01_YOU-NEVER-WONDERED-WHY-I-DRINK-ONLY_100s.mp4        11 captions vs the sound  median +0.08s  worst-10% 0.14s  | words captioned 101%  UNCAPTIONED SPEECH [(43.8, 50.4)]"
    ],
@@ -5860,7 +5860,7 @@
    "plan": "ep_v5btpf9_p6",
    "source": "v5btpf9.mp4",
    "brand": "KT_THE15",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_THE-CRYSTALS-IN-A-WATER-SAMPLE-ARE_92s.mp4` - the spoken word was on screen in only 1 of 3 moments"
    ],
@@ -5878,7 +5878,7 @@
    "plan": "ep_v5in731_p2",
    "source": "v5in731.mp4",
    "brand": "KT_INSIDER2",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_STOP-MY-THYROID-FROM-PRODUCING-THYROID_65s.mp4` - phrase scrambled around \"thyroid from producing thyroid\""
    ],
@@ -5896,7 +5896,7 @@
    "plan": "ep_v5lvgyl",
    "source": "v5lvgyl.mp4",
    "brand": "KT_THE20",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_YOU-DONT-WANT-TO-EAT-BEFORE_95s.mp4` - opens mid-sentence on \"or\""
    ],
@@ -5914,7 +5914,7 @@
    "plan": "ep_v5lvgyl",
    "source": "v5lvgyl.mp4",
    "brand": "KT_THE20",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 02_YOUR-BODY-BREATHE_104s.mp4: [FAIL] 02_YOUR-BODY-BREATHE_104s.mp4                          28 captions vs the sound  median +0.00s  worst-10% 0.67s  | words captioned 100%"
    ],
@@ -5931,7 +5931,7 @@
    "plan": "ep_vy56592830_p3",
    "source": "vy56592830.mp4",
    "brand": "KT_THE18",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_EAT-LIKE-A-PIG_41s.mp4` - sentence starts with no stop: \"pig And\""
    ],
@@ -5942,6 +5942,129 @@
    "end_words": "to work into the system.",
    "hook": [
     "eat like a pig"
+   ]
+  },
+  "ep_v4q0ust/YOUR-WHOLE-BODY-STINKS": {
+   "plan": "ep_v4q0ust",
+   "source": "v4q0ust.mp4",
+   "brand": "KT_WHY6",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOUR-WHOLE-BODY-STINKS_45s.mp4: [FAIL] 01_YOUR-WHOLE-BODY-STINKS_45s.mp4                      9 captions vs the sound  median +0.00s  worst-10% 0.63s  | words captioned 100%"
+   ],
+   "slug": "YOUR-WHOLE-BODY-STINKS",
+   "in": 3846.12,
+   "out": 3890.72,
+   "start_words": "Oh, your whole body stinks.",
+   "end_words": "body's toxic, full of toxins.",
+   "hook": [
+    "your whole body stinks"
+   ]
+  },
+  "ep_v4vdcy0/YOU-CRITICIZE-YOUR-BODY": {
+   "plan": "ep_v4vdcy0",
+   "source": "v4vdcy0.mp4",
+   "brand": "KT_THE19",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-CRITICIZE-YOUR-BODY_89s.mp4: [FAIL] 01_YOU-CRITICIZE-YOUR-BODY_89s.mp4                     24 captions vs the sound  median -0.00s  worst-10% 0.60s  | words captioned 104%"
+   ],
+   "slug": "YOU-CRITICIZE-YOUR-BODY",
+   "in": 2066.36,
+   "out": 2160.62,
+   "start_words": "You criticize your body.",
+   "end_words": "reduce your level of happiness.",
+   "hook": [
+    "You criticize your body"
+   ]
+  },
+  "ep_v5jqctd_p5/THE-MILK-THAT-HAS-BEEN-MILKED-THE": {
+   "plan": "ep_v5jqctd_p5",
+   "source": "v5jqctd.mp4",
+   "brand": "KT_THE24",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-MILK-THAT-HAS-BEEN-MILKED-THE_91s.mp4` - opens mid-sentence on \"for the milk\""
+   ],
+   "slug": "THE-MILK-THAT-HAS-BEEN-MILKED-THE",
+   "in": 1235.46,
+   "out": 1326.62,
+   "start_words": "the milk that has been",
+   "end_words": "got rotten, it got spoiled.",
+   "hook": [
+    "the milk that has",
+    "been milked the milk"
+   ]
+  },
+  "ep_v5jqctd_p5/IF-YOU-GET-BUTTER": {
+   "plan": "ep_v5jqctd_p5",
+   "source": "v5jqctd.mp4",
+   "brand": "KT_THE24",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_IF-YOU-GET-BUTTER_46s.mp4` - word repeated after one: \"if get if\""
+   ],
+   "slug": "IF-YOU-GET-BUTTER",
+   "in": 1678.14,
+   "out": 1724.06,
+   "start_words": "if you get butter non-homogenized",
+   "end_words": "worst food on the planet.",
+   "hook": [
+    "if you get butter"
+   ]
+  },
+  "ep_v5xlxz8_p2/YOU-LOOK-YOUNGER-ENERGY-FLOWS-THROUGH": {
+   "plan": "ep_v5xlxz8_p2",
+   "source": "v5xlxz8.mp4",
+   "brand": "KT_THE21",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-LOOK-YOUNGER-ENERGY-FLOWS-THROUGH_93s.mp4` - ends mid-thought on \"psychologists,\"; sentence starts with no stop: \"blah They\""
+   ],
+   "slug": "YOU-LOOK-YOUNGER-ENERGY-FLOWS-THROUGH",
+   "in": 2174.4,
+   "out": 2271.76,
+   "start_words": "You look younger, energy flows",
+   "end_words": "did two psychiatrists and psychologists.",
+   "hook": [
+    "You look younger",
+    "energy flows through"
+   ]
+  },
+  "ep_v5zv1nk_p10/EAT-MORE-AND-I-CANT-AND-I": {
+   "plan": "ep_v5zv1nk_p10",
+   "source": "v5zv1nk.mp4",
+   "brand": "KT_THE22",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_EAT-MORE-AND-I-CANT-AND-I_96s.mp4` - phrase scrambled around \"I'm thinking what I'm\"; word repeated after one: \"I'm gonna I'm\"; word repeated after one: \"gonna I'm gonna\""
+   ],
+   "slug": "EAT-MORE-AND-I-CANT-AND-I",
+   "in": 2224.84,
+   "out": 2332.12,
+   "start_words": "I'm trying to eat more",
+   "end_words": "tomorrow and watch what happens.",
+   "hook": [
+    "eat more and I",
+    "can't and I have"
+   ]
+  },
+  "ep_v6y4es4_p4/WHERE-BEFORE-WHEN-I-ATE-SOMETHING": {
+   "plan": "ep_v6y4es4_p4",
+   "source": "v6y4es4.mp4",
+   "brand": "KT_KEVIN",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_WHERE-BEFORE-WHEN-I-ATE-SOMETHING_83s.mp4` - ends mid-thought on \"down\"; phrase scrambled around \"for 20 minutes for\"; phrase scrambled around \"minutes for 20 minutes.\""
+   ],
+   "slug": "WHERE-BEFORE-WHEN-I-ATE-SOMETHING",
+   "in": 2378.96,
+   "out": 2463.12,
+   "start_words": "Where before when I ate",
+   "end_words": "you and pulling you down.",
+   "hook": [
+    "Where before when",
+    "I ate something"
    ]
   }
  },
@@ -6043,7 +6166,12 @@
   "ep_v7afnp8": 2,
   "ep_v6rjcpv_p4": 2,
   "ep_v4wsipz_p10": 2,
-  "ep_v4q0ust": 1,
-  "ep_v4vdcy0": 1
+  "ep_v4q0ust": 2,
+  "ep_v4vdcy0": 2,
+  "ep_v4n9vuz_p5": 1,
+  "ep_v5h647u_p4": 1,
+  "ep_v5k3hxf_p5": 1,
+  "ep_v5lvgyl_p2": 1,
+  "ep_v6w8h8e": 1
  }
 }
