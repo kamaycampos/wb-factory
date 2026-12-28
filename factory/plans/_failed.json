@@ -6525,6 +6525,250 @@
     "Today there are ads",
     "all over for full-body"
    ]
+  },
+  "ep_v4jhas6/IT-INCLUDES-35-FOOD-GRADE-HYDROGEN-PEROXIDE": {
+   "plan": "ep_v4jhas6",
+   "source": "v4jhas6.mp4",
+   "brand": "KT_KEVIN2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_IT-INCLUDES-35-FOOD-GRADE-HYDROGEN-PEROXIDE_100s.mp4: ends off the planned words: plan ends 'fact, you have Maria's interview.', clip ends 'we going to talk about money'"
+   ],
+   "slug": "IT-INCLUDES-35-FOOD-GRADE-HYDROGEN-PEROXIDE",
+   "in": 39.0,
+   "out": 141.0,
+   "start_words": "It includes 35% food grade",
+   "end_words": "fact, you have Maria's interview.",
+   "hook": [
+    "It includes 35% food",
+    "grade hydrogen peroxide"
+   ]
+  },
+  "ep_v4n9vuz_p6/MONSANTO-CORN-WHICH-IS-ALMOST-ALL-THE": {
+   "plan": "ep_v4n9vuz_p6",
+   "source": "v4n9vuz.mp4",
+   "brand": "KT_THE41",
+   "tries": 1,
+   "why": [
+    "drop KT_THE41/MONSANTO-CORN-WHICH-IS-ALMOST-ALL-THE: hook - not a direct promise: \"Monsanto corn which\""
+   ],
+   "slug": "MONSANTO-CORN-WHICH-IS-ALMOST-ALL-THE",
+   "in": 3549.92,
+   "out": 3665.08,
+   "start_words": "Monsanto corn, which is almost",
+   "end_words": "This is the best part.",
+   "hook": [
+    "Monsanto corn which",
+    "is almost all the corn"
+   ]
+  },
+  "ep_v5a1yc5_p6/THE-BEST-SWEETENER-THAT-YOU-CAN-USE": {
+   "plan": "ep_v5a1yc5_p6",
+   "source": "v5a1yc5.mp4",
+   "brand": "KT_INFLATION3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-BEST-SWEETENER-THAT-YOU-CAN-USE_99s.mp4: [FAIL] 01_THE-BEST-SWEETENER-THAT-YOU-CAN-USE_99s.mp4         40 captions vs the sound  median +0.00s  worst-10% 0.58s  | words captioned 99%"
+   ],
+   "slug": "THE-BEST-SWEETENER-THAT-YOU-CAN-USE",
+   "in": 2816.56,
+   "out": 2925.64,
+   "start_words": "The best sweetener that you",
+   "end_words": "to caffeine called tannic acid.",
+   "hook": [
+    "The best sweetener",
+    "that you can use is pure"
+   ]
+  },
+  "ep_v5btpf9_p8/YOUR-BODY-IS-70": {
+   "plan": "ep_v5btpf9_p8",
+   "source": "v5btpf9.mp4",
+   "brand": "KT_THE38",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOUR-BODY-IS-70_93s.mp4: [FAIL] 01_YOUR-BODY-IS-70_93s.mp4                             35 captions vs the sound  median -0.00s  worst-10% 0.73s  | words captioned 101%"
+   ],
+   "slug": "YOUR-BODY-IS-70",
+   "in": 434.0,
+   "out": 526.0,
+   "start_words": "Your body is 70% water.",
+   "end_words": "of the other books there.",
+   "hook": [
+    "Your body is 70%"
+   ]
+  },
+  "ep_v5h647u_p5/IT-RELAXES-THE-BRAIN": {
+   "plan": "ep_v5h647u_p5",
+   "source": "v5h647u.mp4",
+   "brand": "KT_KEVINS3",
+   "tries": 1,
+   "why": [
+    "drop KT_KEVINS3/IT-RELAXES-THE-BRAIN: hook - not a direct promise: \"It relaxes the brain\""
+   ],
+   "slug": "IT-RELAXES-THE-BRAIN",
+   "in": 2697.88,
+   "out": 2793.08,
+   "start_words": "It relaxes the brain, just",
+   "end_words": "into Kevin was right file.",
+   "hook": [
+    "It relaxes the brain"
+   ]
+  },
+  "ep_v5k35fh_p5/THE-DOCTORS-WILL-TELL": {
+   "plan": "ep_v5k35fh_p5",
+   "source": "v5k35fh.mp4",
+   "brand": "KT_THE39",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-DOCTORS-WILL-TELL_50s.mp4: ends off the planned words: plan ends 'You get cold feet.', clip ends 'talk about money health and success'"
+   ],
+   "slug": "THE-DOCTORS-WILL-TELL",
+   "in": 94.0,
+   "out": 149.0,
+   "start_words": "the doctors will tell you",
+   "end_words": "You get cold feet.",
+   "hook": [
+    "the doctors will tell"
+   ]
+  },
+  "ep_v5kwynq_p4/STRESS-CAUSES-HIGH-BLOOD": {
+   "plan": "ep_v5kwynq_p4",
+   "source": "v5kwynq.mp4",
+   "brand": "KT_WHAT",
+   "tries": 1,
+   "why": [
+    "drop KT_WHAT/STRESS-CAUSES-HIGH-BLOOD: hook - not a direct promise: \"Stress causes high blood\""
+   ],
+   "slug": "STRESS-CAUSES-HIGH-BLOOD",
+   "in": 252.0,
+   "out": 352.0,
+   "start_words": "Stress causes high blood pressure.",
+   "end_words": "predisposed to high blood pressure.",
+   "hook": [
+    "Stress causes high blood"
+   ]
+  },
+  "ep_v6pdgp9_p4/UNLESS-YOURE-FEEDING-YOURSELF-SUGAR-LIKE-RED": {
+   "plan": "ep_v6pdgp9_p4",
+   "source": "v6pdgp9.mp4",
+   "brand": "KT_HOW7",
+   "tries": 1,
+   "why": [
+    "drop KT_HOW7/UNLESS-YOURE-FEEDING-YOURSELF-SUGAR-LIKE-RED: hook - not a direct promise: \"unless you're feeding\""
+   ],
+   "slug": "UNLESS-YOURE-FEEDING-YOURSELF-SUGAR-LIKE-RED",
+   "in": 685.0,
+   "out": 765.0,
+   "start_words": "unless you're feeding yourself sugar",
+   "end_words": "with it, the encapsulated emotion.",
+   "hook": [
+    "unless you're feeding",
+    "yourself sugar like red"
+   ]
+  },
+  "ep_v6pdgp9_p4/WALKING-THE-ACT-OF-WALKING-GETS-BLOOD": {
+   "plan": "ep_v6pdgp9_p4",
+   "source": "v6pdgp9.mp4",
+   "brand": "KT_HOW7",
+   "tries": 1,
+   "why": [
+    "drop KT_HOW7/WALKING-THE-ACT-OF-WALKING-GETS-BLOOD: opens on B-roll, no face - dropped"
+   ],
+   "slug": "WALKING-THE-ACT-OF-WALKING-GETS-BLOOD",
+   "in": 1824.0,
+   "out": 1882.0,
+   "start_words": "walking, the act of walking",
+   "end_words": "Big, huge difference.",
+   "hook": [
+    "walking the act",
+    "of walking gets blood"
+   ]
+  },
+  "ep_v6pdgp9_p4/YOURE-FLOODING-YOUR-BODY": {
+   "plan": "ep_v6pdgp9_p4",
+   "source": "v6pdgp9.mp4",
+   "brand": "KT_HOW7",
+   "tries": 1,
+   "why": [
+    "drop KT_HOW7/YOURE-FLOODING-YOUR-BODY: hook - not a direct promise: \"You're flooding your body\""
+   ],
+   "slug": "YOURE-FLOODING-YOUR-BODY",
+   "in": 1995.0,
+   "out": 2047.0,
+   "start_words": "You're flooding your body with",
+   "end_words": "just going to feel better.",
+   "hook": [
+    "You're flooding your body"
+   ]
+  },
+  "ep_vy56592830_p4/YOURE-LOSING-BROWN-FAT": {
+   "plan": "ep_vy56592830_p4",
+   "source": "vy56592830.mp4",
+   "brand": "KT_THE40",
+   "tries": 1,
+   "why": [
+    "drop KT_THE40/YOURE-LOSING-BROWN-FAT: hook - not a direct promise: \"You're losing brown fat\""
+   ],
+   "slug": "YOURE-LOSING-BROWN-FAT",
+   "in": 637.28,
+   "out": 739.2,
+   "start_words": "You're losing brown fat, not",
+   "end_words": "I was working.",
+   "hook": [
+    "You're losing brown fat"
+   ]
+  },
+  "ep_vy56592830_p4/YOURE-NOT-GOING-TO-BE-ABLE-TO": {
+   "plan": "ep_vy56592830_p4",
+   "source": "vy56592830.mp4",
+   "brand": "KT_THE40",
+   "tries": 1,
+   "why": [
+    "drop KT_THE40/YOURE-NOT-GOING-TO-BE-ABLE-TO: hook - not a direct promise: \"You're not going\""
+   ],
+   "slug": "YOURE-NOT-GOING-TO-BE-ABLE-TO",
+   "in": 1055.52,
+   "out": 1129.04,
+   "start_words": "You're not going to be",
+   "end_words": "like I was depriving myself.",
+   "hook": [
+    "You're not going",
+    "to be able to eat"
+   ]
+  },
+  "ep_vy56592830_p4/IM-EATING-BECAUSE": {
+   "plan": "ep_vy56592830_p4",
+   "source": "vy56592830.mp4",
+   "brand": "KT_THE40",
+   "tries": 1,
+   "why": [
+    "drop KT_THE40/IM-EATING-BECAUSE: hook - not a direct promise: \"I'm eating because\""
+   ],
+   "slug": "IM-EATING-BECAUSE",
+   "in": 1249.6,
+   "out": 1353.52,
+   "start_words": "I'm eating because I know",
+   "end_words": "two days a week now.",
+   "hook": [
+    "I'm eating because"
+   ]
+  },
+  "ep_vy73c3197e_p4/THE-HACK-IS-DRINK": {
+   "plan": "ep_vy73c3197e_p4",
+   "source": "vy73c3197e.mp4",
+   "brand": "KT_HOW8",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-HACK-IS-DRINK_99s.mp4` - sentence starts with no stop: \"your That\"; the spoken word was on screen in only 8 of 11 moments"
+   ],
+   "slug": "THE-HACK-IS-DRINK",
+   "in": 426.14,
+   "out": 529.76,
+   "start_words": "The hack is drink water.",
+   "end_words": "Hi, I'm Kevin Trudeau.",
+   "hook": [
+    "The hack is drink"
+   ]
   }
  },
  "attempts": {
@@ -6646,12 +6890,17 @@
   "ep_v5in731_p3": 2,
   "ep_v733zpw": 2,
   "ep_vyb15ca586_p2": 2,
-  "ep_v4jhas6": 1,
-  "ep_v5btpf9_p8": 1,
-  "ep_v5h647u_p5": 1,
-  "ep_v5k35fh_p5": 1,
-  "ep_v5kwynq_p4": 1,
-  "ep_v6pdgp9_p4": 1,
-  "ep_vy56592830_p4": 1
+  "ep_v4jhas6": 2,
+  "ep_v5btpf9_p8": 2,
+  "ep_v5h647u_p5": 2,
+  "ep_v5k35fh_p5": 2,
+  "ep_v5kwynq_p4": 2,
+  "ep_v6pdgp9_p4": 2,
+  "ep_vy56592830_p4": 2,
+  "ep_v4q0ust_p3": 1,
+  "ep_v4tz80x_p4": 1,
+  "ep_v4wdtni_p12": 1,
+  "ep_v5lvgyl_p3": 1,
+  "ep_v5xlxz8_p3": 1
  }
 }
