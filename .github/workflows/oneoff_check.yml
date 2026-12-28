@@ -14,18 +14,18 @@ jobs:
           python - <<'P'
           import io, json, os, requests
           from PIL import Image
-          lib = {"water-splash":"ohDusJpJVzs","water-glass-dark":"35YkonDwBiA","energy-sunrise":"s5KzUtOsplg",
-                 "sleep-bed":"rUc9hVE-L-E","vegetables-pile":"QvkAQTNj4zk","vegetables-assorted":"KSa66AYiqnk",
-                 "vegetables-tomato":"IhgdJavmiXQ","sugar-cubes":"VoQ4kqDSFxg"}
+          lib = {"water-splash":"1589295926521-49b366c49767","water-glass-dark":"1763619814029-fb9763f509c8",
+                 "energy-sunrise":"1694858343391-711261726cc2","sleep-bed":"1531353826977-0941b4779a1c",
+                 "vegetables-pile":"1579113800032-c38bd7635818","vegetables-assorted":"1553787434-45e1d245bfbb",
+                 "vegetables-tomato":"1592924802543-809bfeee53fb","sugar-cubes":"1553747069-aefa5a5c9bad"}
           os.makedirs("my_brand/cover_photos", exist_ok=True); res={}
           for name, pid in lib.items():
               try:
-                  r = requests.get(f"https://unsplash.com/photos/{pid}/download", params={"w":"1600"}, headers={"User-Agent":"Mozilla/5.0"}, timeout=60, allow_redirects=True)
+                  r = requests.get(f"https://images.unsplash.com/photo-{pid}", params={"w":"1600","q":"88","fm":"jpg"}, timeout=60)
                   ok = r.ok and r.headers.get("content-type","").startswith("image")
                   if ok:
-                      im = Image.open(io.BytesIO(r.content)).convert("RGB"); im.thumbnail((1600,1600))
-                      im.save(f"my_brand/cover_photos/{name}.jpg", quality=90)
-                  res[name] = [r.status_code, r.url[:80], ok]
+                      im = Image.open(io.BytesIO(r.content)).convert("RGB"); im.save(f"my_brand/cover_photos/{name}.jpg", quality=90)
+                  res[name] = [r.status_code, ok]
               except Exception as e:
                   res[name] = str(e)[:120]
           json.dump({"photos": res, "source": "unsplash.com (Unsplash License: free to use)", "ids": lib}, open("my_brand/cover_photos/library.json","w"), indent=1)
