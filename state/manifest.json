@@ -7531,14 +7531,28 @@
    "caption": "Kevin Trudeau says: \"You get a body scrub in the week. They have sauna, steam, hot tub. They have lap pool. It is magnificent. It is absolutely magnificent and all day you can do as much or as little as you want. Start early in the morning with meditation. Then you can go for a hike. They have three different hikes. They have a long hike, a mountain hike, which is about an hour and a half. They have a medium hike and then just a meadow walk.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
    "hook": "You get a body scrub in the week",
    "bytes": 49752432,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-28T08:26",
    "cta_keyword": "HEALTH",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1167538292586734/",
+    "instagram": "https://www.instagram.com/reel/DhfpIf4s3tQ/",
+    "youtube": "https://youtube.com/shorts/SaDzSHP-NFk",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7724351092141722894"
+   },
+   "caption_at_post": "Kevin Trudeau says: \"You get a body scrub in the week. They have sauna, steam, hot tub. They have lap pool. It is magnificent. It is absolutely magnificent and all day you can do as much or as little as you want. Start early in the morning with meditation. Then you can go for a hike. They have three different hikes. They have a long hike, a mountain hike, which is about an hour and a half. They have a medium hike and then just a meadow walk.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2026-12-28T08:50"
   },
   {
    "file": "KT_NEURO/01_THE-WATER-WAS-FROZEN_95s.mp4",
