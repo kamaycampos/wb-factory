@@ -6769,6 +6769,130 @@
    "hook": [
     "The hack is drink"
    ]
+  },
+  "ep_v4q0ust_p3/DOCTOR-THE-OTHER-DAY": {
+   "plan": "ep_v4q0ust_p3",
+   "source": "v4q0ust.mp4",
+   "brand": "KT_WHY10",
+   "tries": 1,
+   "why": [
+    "drop KT_WHY10/DOCTOR-THE-OTHER-DAY: hook - not a direct promise: \"doctor the other day\""
+   ],
+   "slug": "DOCTOR-THE-OTHER-DAY",
+   "in": 1854.12,
+   "out": 1897.96,
+   "start_words": "I just went into the",
+   "end_words": "done on my head, why?",
+   "hook": [
+    "doctor the other day"
+   ]
+  },
+  "ep_v4tz80x_p4/BLOOD-WORK-DONE-AN-MRI-OF-MY": {
+   "plan": "ep_v4tz80x_p4",
+   "source": "v4tz80x.mp4",
+   "brand": "KT_WHY11",
+   "tries": 1,
+   "why": [
+    "drop KT_WHY11/BLOOD-WORK-DONE-AN-MRI-OF-MY: hook - not a direct promise: \"blood work done\"",
+    "drop KT_WHY11/BLOOD-WORK-DONE-AN-MRI-OF-MY: end words 'right?\" And we both giggle.' dropped - ending moved off them"
+   ],
+   "slug": "BLOOD-WORK-DONE-AN-MRI-OF-MY",
+   "in": 3392.4,
+   "out": 3472.28,
+   "start_words": "I went in and got",
+   "end_words": "right?\" And we both giggle.",
+   "hook": [
+    "blood work done",
+    "an MRI of my brain"
+   ]
+  },
+  "ep_v4wdtni_p12/THIS-WAY-YOU-GET-THE-FOOD-FROM": {
+   "plan": "ep_v4wdtni_p12",
+   "source": "v4wdtni.mp4",
+   "brand": "KT_YOUR5",
+   "tries": 1,
+   "why": [
+    "drop KT_YOUR5/THIS-WAY-YOU-GET-THE-FOOD-FROM: hook - not a direct promise: \"This way you get the food\""
+   ],
+   "slug": "THIS-WAY-YOU-GET-THE-FOOD-FROM",
+   "in": 2545.0,
+   "out": 2618.0,
+   "start_words": "This way you get the",
+   "end_words": "How good is that?",
+   "hook": [
+    "This way you get the food",
+    "from different sources"
+   ]
+  },
+  "ep_v5lvgyl_p3/FRIENDS-FAMILY-LOVED-ONES-DOGS-CATS-FISH": {
+   "plan": "ep_v5lvgyl_p3",
+   "source": "v5lvgyl.mp4",
+   "brand": "KT_THE42",
+   "tries": 1,
+   "why": [
+    "drop KT_THE42/FRIENDS-FAMILY-LOVED-ONES-DOGS-CATS-FISH: hook - not a direct promise: \"Friends family loved ones\""
+   ],
+   "slug": "FRIENDS-FAMILY-LOVED-ONES-DOGS-CATS-FISH",
+   "in": 1821.92,
+   "out": 1924.8,
+   "start_words": "Friends, family, loved ones, dogs",
+   "end_words": "20 minutes are incrementally smaller.",
+   "hook": [
+    "Friends family loved ones",
+    "dogs cats fish pet snakes"
+   ]
+  },
+  "ep_v5lvgyl_p3/SHOULD-I-EAT-BEFORE": {
+   "plan": "ep_v5lvgyl_p3",
+   "source": "v5lvgyl.mp4",
+   "brand": "KT_THE42",
+   "tries": 1,
+   "why": [
+    "drop KT_THE42/SHOULD-I-EAT-BEFORE: hook - not a direct promise: \"Should I eat before\""
+   ],
+   "slug": "SHOULD-I-EAT-BEFORE",
+   "in": 2257.44,
+   "out": 2363.04,
+   "start_words": "Should I eat before?",
+   "end_words": "how long you've been meditating.",
+   "hook": [
+    "Should I eat before"
+   ]
+  },
+  "ep_v5lvgyl_p3/NO-YOURE-JUST-BREATHING": {
+   "plan": "ep_v5lvgyl_p3",
+   "source": "v5lvgyl.mp4",
+   "brand": "KT_THE42",
+   "tries": 1,
+   "why": [
+    "drop KT_THE42/NO-YOURE-JUST-BREATHING: hook - not a direct promise: \"No you're just breathing\""
+   ],
+   "slug": "NO-YOURE-JUST-BREATHING",
+   "in": 2751.72,
+   "out": 2852.94,
+   "start_words": "No, you're just breathing.",
+   "end_words": "is what's called a mantra.",
+   "hook": [
+    "No you're just breathing"
+   ]
+  },
+  "ep_v5xlxz8_p3/BREATHING-NORMALLY-NOT-JUST-BREATHING-NORMALLY": {
+   "plan": "ep_v5xlxz8_p3",
+   "source": "v5xlxz8.mp4",
+   "brand": "KT_THE43",
+   "tries": 1,
+   "why": [
+    "drop KT_THE43/BREATHING-NORMALLY-NOT-JUST-BREATHING-NORMALLY: hook - not a direct promise: \"Breathing normally not\""
+   ],
+   "slug": "BREATHING-NORMALLY-NOT-JUST-BREATHING-NORMALLY",
+   "in": 2995.84,
+   "out": 3073.76,
+   "start_words": "Breathing normally, not just breathing",
+   "end_words": "answer is zero, you're done.",
+   "hook": [
+    "Breathing normally not",
+    "just breathing normally"
+   ]
   }
  },
  "attempts": {
@@ -6897,10 +7021,20 @@
   "ep_v5kwynq_p4": 2,
   "ep_v6pdgp9_p4": 2,
   "ep_vy56592830_p4": 2,
-  "ep_v4q0ust_p3": 1,
-  "ep_v4tz80x_p4": 1,
-  "ep_v4wdtni_p12": 1,
-  "ep_v5lvgyl_p3": 1,
-  "ep_v5xlxz8_p3": 1
+  "ep_v4q0ust_p3": 2,
+  "ep_v4tz80x_p4": 2,
+  "ep_v4wdtni_p12": 2,
+  "ep_v5lvgyl_p3": 2,
+  "ep_v5xlxz8_p3": 2,
+  "ep_v596rrd_p6": 1,
+  "ep_v5jqctd_p7": 1,
+  "ep_v5o7ea5": 1,
+  "ep_v5zv1nk_p12": 1,
+  "ep_v6v9urd": 1,
+  "ep_v6xt8s2": 1,
+  "ep_v6y4es4_p5": 1,
+  "ep_v7afnp8_p2": 1,
+  "ep_vy9fd1f1e8_p5": 1,
+  "ep_vybf1d4d9f_p4": 1
  }
 }
