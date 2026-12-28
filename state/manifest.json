@@ -7897,7 +7897,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-01T12:09",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE49/01_YOU-MAY-NOTICE-SOMETHING-IN-YOUR-PHYSICAL_97s.mp4",
@@ -7907,7 +7911,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-01T17:10",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_YOUR6/01_IF-YOU-KNOW-THE-RECIPE-AND-KNOW_92s.mp4",
@@ -7917,7 +7925,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-01T15:00",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
