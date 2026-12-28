@@ -6071,7 +6071,7 @@
    "plan": "ep_v4n9vuz_p5",
    "source": "v4n9vuz.mp4",
    "brand": "KT_THE25",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_HOW-PROCESSED-FOOD-AND-WHAT-THAT-MEANS_47s.mp4: ends off the planned words: plan ends 'No problem. But', clip ends 'raw pasteurized and homogenized no problem'"
    ],
@@ -6089,7 +6089,7 @@
    "plan": "ep_v4xs1cn_p3",
    "source": "v4xs1cn.mp4",
    "brand": "KT_THE34",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_YOU-HAVE-TO-KNOW-THE-RECIPE-KNOW_101s.mp4` - opens mid-sentence on \"one,\""
    ],
@@ -6107,7 +6107,7 @@
    "plan": "ep_v4xs1cn_p3",
    "source": "v4xs1cn.mp4",
    "brand": "KT_THE34",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "drop KT_THE34/IT-REDUCES-YOUR-DRIVE-MOTIVATION-AND-ENERGY: hook - not a direct promise: \"It reduces your drive\""
    ],
@@ -6125,7 +6125,7 @@
    "plan": "ep_v5h647u_p4",
    "source": "v5h647u.mp4",
    "brand": "KT_KEVINS2",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_THE-CHEMICALS-THAT-ARE-IN-THE-CLOTHES_57s.mp4: speaker not in the posted frame (no face in the opening second of the posted frame)"
    ],
@@ -6143,7 +6143,7 @@
    "plan": "ep_v5k3hxf_p5",
    "source": "v5k3hxf.mp4",
    "brand": "KT_THE30",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_THE-FIRST-ONE-IS-HOMOGENIZED-DAIRY_99s.mp4: [FAIL] 01_THE-FIRST-ONE-IS-HOMOGENIZED-DAIRY_99s.mp4          30 captions vs the sound  median +0.00s  worst-10% 0.91s  | words captioned 99%"
    ],
@@ -6161,7 +6161,7 @@
    "plan": "ep_v5lvgyl_p2",
    "source": "v5lvgyl.mp4",
    "brand": "KT_THE23",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_IF-YOU-HAVE-SOME-COFFEE-OR-TEA_100s.mp4: [FAIL] 01_IF-YOU-HAVE-SOME-COFFEE-OR-TEA_100s.mp4             28 captions vs the sound  median +0.00s  worst-10% 0.63s  | words captioned 99%"
    ],
@@ -6179,7 +6179,7 @@
    "plan": "ep_v6s6277",
    "source": "v6s6277.mp4",
    "brand": "KT_THE33",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 02_YOUR-BRAIN-HAS-FIVE_57s.mp4: ends off the planned words: plan ends 'that happen to the brain.', clip ends 'all the different things that happen'"
    ],
@@ -6196,7 +6196,7 @@
    "plan": "ep_v6w8h8e",
    "source": "v6w8h8e.mp4",
    "brand": "KT_WHY7",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_YOU-WANT-FOOD-YOU-PUSH-A-BUTTON_68s.mp4: [FAIL] 01_YOU-WANT-FOOD-YOU-PUSH-A-BUTTON_68s.mp4             17 captions vs the sound  median -0.00s  worst-10% 0.53s  | words captioned 98%"
    ],
@@ -6214,7 +6214,7 @@
    "plan": "ep_vy7cb76ccc_p2",
    "source": "vy7cb76ccc.mp4",
    "brand": "KT_I",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "NOT QUEUED** `01_YOUR-BRAIN-WILL-WORK_51s.mp4` - opens mid-sentence on \"function.\""
    ],
@@ -6225,6 +6225,94 @@
    "end_words": "things, they just don't know.",
    "hook": [
     "Your brain will work"
+   ]
+  },
+  "ep_v4tz80x_p3/IT-DOESNT-MATTER-IF-YOU-HAVE-SOME": {
+   "plan": "ep_v4tz80x_p3",
+   "source": "v4tz80x.mp4",
+   "brand": "KT_WHY8",
+   "tries": 1,
+   "why": [
+    "drop KT_WHY8/IT-DOESNT-MATTER-IF-YOU-HAVE-SOME: hook - not a direct promise: \"It doesn't matter\""
+   ],
+   "slug": "IT-DOESNT-MATTER-IF-YOU-HAVE-SOME",
+   "in": 1520.36,
+   "out": 1626.64,
+   "start_words": "It doesn't matter if you",
+   "end_words": "produce a winning great day.",
+   "hook": [
+    "It doesn't matter",
+    "if you have some coffee"
+   ]
+  },
+  "ep_v5zv1nk_p11/NO-YOU-EAT-LIKE-A-PIG": {
+   "plan": "ep_v5zv1nk_p11",
+   "source": "v5zv1nk.mp4",
+   "brand": "KT_THE32",
+   "tries": 1,
+   "why": [
+    "drop KT_THE32/NO-YOU-EAT-LIKE-A-PIG: hook - not a direct promise: \"No you eat\""
+   ],
+   "slug": "NO-YOU-EAT-LIKE-A-PIG",
+   "in": 1512.4,
+   "out": 1580.88,
+   "start_words": "No, you eat like a",
+   "end_words": "jacking up that metabolic rate.",
+   "hook": [
+    "No you eat",
+    "like a pig"
+   ]
+  },
+  "ep_v64asb7_p10/A-GALLON-OF-WATER": {
+   "plan": "ep_v64asb7_p10",
+   "source": "v64asb7.mp4",
+   "brand": "KT_THE31",
+   "tries": 1,
+   "why": [
+    "FAIL 01_A-GALLON-OF-WATER_42s.mp4: [FAIL] 01_A-GALLON-OF-WATER_42s.mp4                           18 captions vs the sound  median +0.00s  worst-10% 0.57s  | words captioned 100%"
+   ],
+   "slug": "A-GALLON-OF-WATER",
+   "in": 3457.76,
+   "out": 3508.08,
+   "start_words": "A gallon of water a",
+   "end_words": "let's talk about how long.",
+   "hook": [
+    "A gallon of water"
+   ]
+  },
+  "ep_v6tccff_p2/IM-ALSO-EAT": {
+   "plan": "ep_v6tccff_p2",
+   "source": "v6tccff.mp4",
+   "brand": "KT_ONEMAN",
+   "tries": 1,
+   "why": [
+    "drop KT_ONEMAN/IM-ALSO-EAT: hook - not a direct promise: \"I'm also eat\""
+   ],
+   "slug": "IM-ALSO-EAT",
+   "in": 2918.0,
+   "out": 3006.0,
+   "start_words": "I'm also eat a cheeseburger",
+   "end_words": "about this for a second.",
+   "hook": [
+    "I'm also eat"
+   ]
+  },
+  "ep_vyc35284ba_p4/SALT-WHICH-MEANS-YOU-TAKE-IT-WITH": {
+   "plan": "ep_vyc35284ba_p4",
+   "source": "vyc35284ba.mp4",
+   "brand": "KT_EAT",
+   "tries": 1,
+   "why": [
+    "drop KT_EAT/SALT-WHICH-MEANS-YOU-TAKE-IT-WITH: hook - not a direct promise: \"salt which means you take\""
+   ],
+   "slug": "SALT-WHICH-MEANS-YOU-TAKE-IT-WITH",
+   "in": 890.16,
+   "out": 954.08,
+   "start_words": "It is a table salt",
+   "end_words": "Why is that important?",
+   "hook": [
+    "salt which means you take",
+    "it with your fingers"
    ]
   }
  },
@@ -6328,15 +6416,24 @@
   "ep_v4wsipz_p10": 2,
   "ep_v4q0ust": 3,
   "ep_v4vdcy0": 3,
-  "ep_v4n9vuz_p5": 2,
-  "ep_v5h647u_p4": 2,
-  "ep_v5k3hxf_p5": 2,
-  "ep_v5lvgyl_p2": 2,
-  "ep_v6w8h8e": 2,
-  "ep_v4tz80x_p3": 1,
-  "ep_v5zv1nk_p11": 1,
-  "ep_v64asb7_p10": 1,
-  "ep_v6tccff_p2": 1,
-  "ep_vyc35284ba_p4": 1
+  "ep_v4n9vuz_p5": 3,
+  "ep_v5h647u_p4": 3,
+  "ep_v5k3hxf_p5": 3,
+  "ep_v5lvgyl_p2": 3,
+  "ep_v6w8h8e": 3,
+  "ep_v4tz80x_p3": 2,
+  "ep_v5zv1nk_p11": 2,
+  "ep_v64asb7_p10": 2,
+  "ep_v6tccff_p2": 2,
+  "ep_vyc35284ba_p4": 2,
+  "ep_v4oml32_p3": 1,
+  "ep_v4q0ust_p2": 1,
+  "ep_v58xdrp_p6": 1,
+  "ep_v5btpf9_p7": 1,
+  "ep_v5hg63e": 1,
+  "ep_v5i1vo4_p5": 1,
+  "ep_v5in731_p3": 1,
+  "ep_v733zpw": 1,
+  "ep_vyb15ca586_p2": 1
  }
 }
