@@ -145,11 +145,12 @@ def main():
     # deliberate 720p/360p choice: WB's 360p test episode (v4ka7rn) and KT's 720p money
     # shows were never downloaded, and both queues ran low. The factory's gates judge the
     # finished clip; a listed episode only needs to be watchable.
-    # EVERY KEVIN EPISODE ON RUMBLE IS OPEN TO THE FACTORY (27 Dec 2026, Kamay: "make sure the factory and system have
-    # complete access to absolutely ALL episodes in rumble ... there is same or more episodes in rumble than yt").
-    # The automatic pick refused every show under 1080p (KT: 720p) - 116 of Kevin's 272 full episodes, his older
-    # ones, were never downloaded. Now any watchable show (360p+) is stocked; the sharpest go first.
-    hfloor = lambda u: 360
+    # EVERY KEVIN EPISODE ON RUMBLE THAT CAN MAKE A SHARP CLIP (27 Dec 2026, Kamay: "make sure the factory and system
+    # have complete access to absolutely ALL episodes in rumble"). The automatic pick wanted 1080p on WB, so Kevin's
+    # 720p shows were never stocked there. 720p is the build gate (build_shard.py, his rule since the blurry 480p clip
+    # of 18 Sept; 1 Dec: "720p is enough for the automatic pick too"): every show at 720p+ is now taken, sharpest
+    # first. His older shows exist on Rumble only at 480p or lower; a listed one still comes in at 360p+.
+    hfloor = lambda u: 360 if vid_of(u) in listed else 720
     pick = [(u, e) for u, e in sorted(cat.items(), key=lambda x: x[1]["date"], reverse=True)
             if not e["short"] and e["dur"] >= floor(u, e) and e["height"] >= hfloor(u)
             and u not in have and norm(e["title"])[:40] not in used]
