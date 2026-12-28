@@ -7123,6 +7123,149 @@
     "Thus we should only",
     "be eating raw food"
    ]
+  },
+  "ep_v5ao7jx_p4/OH-I-WANT-SOME-SPARKLING-WATER": {
+   "plan": "ep_v5ao7jx_p4",
+   "source": "v5ao7jx.mp4",
+   "brand": "KT_GOVERNMENT",
+   "tries": 1,
+   "why": [
+    "drop KT_GOVERNMENT/OH-I-WANT-SOME-SPARKLING-WATER: hook - not a direct promise: \"Oh I want\""
+   ],
+   "slug": "OH-I-WANT-SOME-SPARKLING-WATER",
+   "in": 3386.22,
+   "out": 3451.0,
+   "start_words": "Oh, I want some sparkling",
+   "end_words": "will suppress your immune system.",
+   "hook": [
+    "Oh I want",
+    "some sparkling water"
+   ]
+  },
+  "ep_v5ao7jx_p4/PURE-WATER-HAS-NOTHING-IN-IT-EXCEPT": {
+   "plan": "ep_v5ao7jx_p4",
+   "source": "v5ao7jx.mp4",
+   "brand": "KT_GOVERNMENT",
+   "tries": 1,
+   "why": [
+    "drop KT_GOVERNMENT/PURE-WATER-HAS-NOTHING-IN-IT-EXCEPT: hook - not a direct promise: \"Pure water has nothing\""
+   ],
+   "slug": "PURE-WATER-HAS-NOTHING-IN-IT-EXCEPT",
+   "in": 3505.02,
+   "out": 3561.18,
+   "start_words": "Pure water has nothing in",
+   "end_words": "from all over the world.",
+   "hook": [
+    "Pure water has nothing",
+    "in it except water"
+   ]
+  },
+  "ep_v5ixx3h_p7/WHEN-YOU-PUT-ONIONS-IN-FOOD": {
+   "plan": "ep_v5ixx3h_p7",
+   "source": "v5ixx3h.mp4",
+   "brand": "KT_HOW11",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WHEN-YOU-PUT-ONIONS-IN-FOOD_93s.mp4: ends off the planned words: plan ends 'something called the dust bowl.', clip ends 'called the 30s we something called'"
+   ],
+   "slug": "WHEN-YOU-PUT-ONIONS-IN-FOOD",
+   "in": 3522.0,
+   "out": 3614.0,
+   "start_words": "when you put onions in",
+   "end_words": "something called the dust bowl.",
+   "hook": [
+    "when you put",
+    "onions in food"
+   ]
+  },
+  "ep_v5k3hxf_p6/ITS-GENERALLY-DIFFICULT-TO-FIND-MILK": {
+   "plan": "ep_v5k3hxf_p6",
+   "source": "v5k3hxf.mp4",
+   "brand": "KT_THE47",
+   "tries": 1,
+   "why": [
+    "drop KT_THE47/ITS-GENERALLY-DIFFICULT-TO-FIND-MILK: hook - not a direct promise: \"It's generally difficult\""
+   ],
+   "slug": "ITS-GENERALLY-DIFFICULT-TO-FIND-MILK",
+   "in": 424.8,
+   "out": 487.7,
+   "start_words": "It's generally difficult to find",
+   "end_words": "That's 100% organic.",
+   "hook": [
+    "It's generally difficult",
+    "to find milk"
+   ]
+  },
+  "ep_v5k3hxf_p6/HYDROGENATED-OIL-HAS-ALL-THESE-TYPE-OF": {
+   "plan": "ep_v5k3hxf_p6",
+   "source": "v5k3hxf.mp4",
+   "brand": "KT_THE47",
+   "tries": 1,
+   "why": [
+    "drop KT_THE47/HYDROGENATED-OIL-HAS-ALL-THESE-TYPE-OF: hook - not a direct promise: \"Hydrogenated oil has all\""
+   ],
+   "slug": "HYDROGENATED-OIL-HAS-ALL-THESE-TYPE-OF",
+   "in": 715.8,
+   "out": 757.9,
+   "start_words": "Hydrogenated oil has all these",
+   "end_words": "trans fats are in it?",
+   "hook": [
+    "Hydrogenated oil has all",
+    "these type of negative"
+   ]
+  },
+  "ep_v5k3hxf_p6/WATER-WHICH-IS-WHY": {
+   "plan": "ep_v5k3hxf_p6",
+   "source": "v5k3hxf.mp4",
+   "brand": "KT_THE47",
+   "tries": 1,
+   "why": [
+    "drop KT_THE47/WATER-WHICH-IS-WHY: hook - not a direct promise: \"water which is why\""
+   ],
+   "slug": "WATER-WHICH-IS-WHY",
+   "in": 1270.7,
+   "out": 1368.3,
+   "start_words": "I prefer spring water which",
+   "end_words": "the store in a jar.",
+   "hook": [
+    "water which is why"
+   ]
+  },
+  "ep_v66j311/THAT-IS-THE-EXPLANATION-OF-HOW-THE": {
+   "plan": "ep_v66j311",
+   "source": "v66j311.mp4",
+   "brand": "KT_YOUR7",
+   "tries": 1,
+   "why": [
+    "drop KT_YOUR7/THAT-IS-THE-EXPLANATION-OF-HOW-THE: hook - not a direct promise: \"that is the explanation\"",
+    "drop KT_YOUR7/THAT-IS-THE-EXPLANATION-OF-HOW-THE: end words 'cell phone, I have signal.' dropped - ending moved off them"
+   ],
+   "slug": "THAT-IS-THE-EXPLANATION-OF-HOW-THE",
+   "in": 2814.88,
+   "out": 2922.84,
+   "start_words": "that is the explanation of",
+   "end_words": "cell phone, I have signal.",
+   "hook": [
+    "that is the explanation",
+    "of how the brain works"
+   ]
+  },
+  "ep_vyc256647e_p8/YOU-WANT-PEANUT-BUTTER": {
+   "plan": "ep_vyc256647e_p8",
+   "source": "vyc256647e.mp4",
+   "brand": "KT_THE46",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-WANT-PEANUT-BUTTER_53s.mp4: ends off the planned words: plan ends 'Beef. If you', clip ends 'it just the ingredients next beef'"
+   ],
+   "slug": "YOU-WANT-PEANUT-BUTTER",
+   "in": 924.72,
+   "out": 978.72,
+   "start_words": "You want peanut butter?",
+   "end_words": "Beef. If you",
+   "hook": [
+    "You want peanut butter"
+   ]
   }
  },
  "attempts": {
@@ -7266,10 +7409,19 @@
   "ep_v7afnp8_p2": 2,
   "ep_vy9fd1f1e8_p5": 2,
   "ep_vybf1d4d9f_p4": 2,
-  "ep_v5ao7jx_p4": 1,
-  "ep_v5ixx3h_p7": 1,
-  "ep_v5k3hxf_p6": 1,
-  "ep_v66j311": 1,
-  "ep_vyc256647e_p8": 1
+  "ep_v5ao7jx_p4": 2,
+  "ep_v5ixx3h_p7": 2,
+  "ep_v5k3hxf_p6": 2,
+  "ep_v66j311": 2,
+  "ep_vyc256647e_p8": 2,
+  "ep_v4xs1cn_p4": 1,
+  "ep_v5hfvas": 1,
+  "ep_v5kg9ip_p4": 1,
+  "ep_v5v95gt_p2": 1,
+  "ep_v5vyhjt_p6": 1,
+  "ep_v77w5tc": 1,
+  "ep_vy0fe7d6f8_p2": 1,
+  "ep_vyc35284ba_p5": 1,
+  "ep_vyde2909d2_p3": 1
  }
 }
