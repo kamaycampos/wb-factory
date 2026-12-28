@@ -1,167 +1,115 @@
-## ep_v4oml32_p3: 0 of 1 clip(s) passed every gate
+## ep_v4jhas6: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-28 00:57
-  drop KT_REMOVE/ENERGY-PERMEATES-PHYSICAL: hook - not a direct promise: "Energy permeates physical"
-ep_v4oml32_p3__s0 (KT_REMOVE): 0 of 1 passed pre-render gates
+## 2026-12-28 02:12
+  note KT_KEVIN2/IT-INCLUDES-35-FOOD-GRADE-HYDROGEN-PEROXIDE: end snapped 139.95 -> 140.00s (after 'fact, you have Maria's interview.')
+  note KT_KEVIN2/IT-INCLUDES-35-FOOD-GRADE-HYDROGEN-PEROXIDE: ending kept on the planner's words 'fact, you have Maria's interview.' (cuts mid-sentence)
+ep_v4jhas6__s0 (KT_KEVIN2): 1 of 1 passed pre-render gates
+
+RENDER ep_v4jhas6__s0
+  WARP 01_IT-INCLUDES-35-FOOD-GRADE-HYDROGEN-PEROXIDE_100s.mp4: 35-FOOD-GRADE-HYDROGEN-PEROXIDE_100s.   37 captions vs the sound  median +0.05s  worst-10% 0.85s  | words captioned 102% - re-timing each caption once
+  FAIL 01_IT-INCLUDES-35-FOOD-GRADE-HYDROGEN-PEROXIDE_100s.mp4: ends off the planned words: plan ends 'fact, you have Maria's interview.', clip ends 'we going to talk about money'
+
+
+## ep_v5btpf9_p8: 0 of 1 clip(s) passed every gate
+
+
+## 2026-12-28 02:15
+ep_v5btpf9_p8__s0 (KT_THE38): 1 of 1 passed pre-render gates
+
+RENDER ep_v5btpf9_p8__s0
+  WARP 01_YOUR-BODY-IS-70_93s.mp4: -70_93s.mp4                             36 captions vs the sound  median +0.10s  worst-10% 1.02s  | words captioned 101% - re-timing each caption once
+  FAIL 01_YOUR-BODY-IS-70_93s.mp4: [FAIL] 01_YOUR-BODY-IS-70_93s.mp4                             35 captions vs the sound  median -0.00s  worst-10% 0.73s  | words captioned 101%
+
+
+## ep_v5h647u_p5: 0 of 1 clip(s) passed every gate
+
+
+## 2026-12-28 01:48
+  drop KT_KEVINS3/IT-RELAXES-THE-BRAIN: hook - not a direct promise: "It relaxes the brain"
+ep_v5h647u_p5__s0 (KT_KEVINS3): 0 of 1 passed pre-render gates
 nothing to build
 
 
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_v4q0ust_p2: 0 of 1 clip(s) passed every gate
+## ep_v5k35fh_p5: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-28 00:56
-  drop KT_WHY9/OH-YOUR-WHOLE-BODY: hook - not a direct promise: "Oh your whole body"
-ep_v4q0ust_p2__s0 (KT_WHY9): 0 of 1 passed pre-render gates
+## 2026-12-28 01:57
+  note KT_THE39/THE-DOCTORS-WILL-TELL: start snapped 94.02 -> 93.60s (before 'the doctors will tell you')
+  note KT_THE39/THE-DOCTORS-WILL-TELL: end snapped 143.26 -> 143.69s (after 'You get cold feet.')
+  note KT_THE39/THE-DOCTORS-WILL-TELL: ending kept on the planner's words 'You get cold feet.' (cuts mid-sentence)
+ep_v5k35fh_p5__s0 (KT_THE39): 1 of 1 passed pre-render gates
+
+RENDER ep_v5k35fh_p5__s0
+  FAIL 01_THE-DOCTORS-WILL-TELL_50s.mp4: ends off the planned words: plan ends 'You get cold feet.', clip ends 'talk about money health and success'
+
+
+## ep_v5kwynq_p4: 0 of 1 clip(s) passed every gate
+
+
+## 2026-12-28 01:51
+  drop KT_WHAT/STRESS-CAUSES-HIGH-BLOOD: hook - not a direct promise: "Stress causes high blood"
+ep_v5kwynq_p4__s0 (KT_WHAT): 0 of 1 passed pre-render gates
 nothing to build
 
 
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_v4tz80x_p3: 0 of 1 clip(s) passed every gate
+## ep_v64asb7_p11: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-28 00:58
-  drop KT_WHY8/IT-DOESNT-MATTER-IF-YOU-HAVE-SOME: hook - not a direct promise: "It doesn't matter"
-ep_v4tz80x_p3__s0 (KT_WHY8): 0 of 1 passed pre-render gates
-nothing to build
+## 2026-12-28 02:15
+  note KT_THE37/YOU-WANTED-TO-DRINK: end snapped 1869.30 -> 1869.73s (after 'that was very good too.')
+  note KT_THE37/YOU-WANTED-TO-DRINK: ending kept on the planner's words 'that was very good too.' (next line completes it)
+ep_v64asb7_p11__s0 (KT_THE37): 1 of 1 passed pre-render gates
+
+RENDER ep_v64asb7_p11__s0
+  WARP 01_YOU-WANTED-TO-DRINK_91s.mp4: O-DRINK_91s.mp4                         29 captions vs the sound  median +0.24s  worst-10% 0.84s  | words captioned 100% - re-timing each caption once
+  PASS 01_YOU-WANTED-TO-DRINK_91s.mp4  01_YOU-WANTED-TO-DRINK_91s.mp4                         29 captions vs the sound  median -0
+       FIRST 5s : So you wanted to drink pure water. What kind of water? They said for the first time, | LAST  8s : And then you can drink that. Oh, one of the other teas was ginger tea. And that was very stimulatory, so that was very good, too.
+TEST MODE - passing clips NOT uploaded or queued: KT_THE37
+  test clip kept in previews: TEST_KT_THE37--01_YOU-WANTED-TO-DRINK_91s.mp4
 
 
-- **RETIRED** after 3 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_v58xdrp_p6: 0 of 1 clip(s) passed every gate
+## ep_v6pdgp9_p4: 0 of 3 clip(s) passed every gate
 
 
-## 2026-12-28 01:00
-ep_v58xdrp_p6__s0 (KT_HOW5): 0 of 0 passed pre-render gates
-nothing to build
-
-  drop KT_HOW5/WATER-VOLLEYBALL-GAME-EVERY-DAY-AT-NOON: opens on B-roll, no face - dropped
-
-
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_v5btpf9_p7: 0 of 3 clip(s) passed every gate
-
-
-## 2026-12-28 00:57
-  drop KT_THE36/IT-POSITIVELY-IMPACTS-YOUR-BODY-EVEN-MORE: hook - not a direct promise: "It positively impacts"
-ep_v5btpf9_p7__s1 (KT_THE36): 0 of 1 passed pre-render gates
+## 2026-12-28 01:51
+  drop KT_HOW7/YOURE-FLOODING-YOUR-BODY: hook - not a direct promise: "You're flooding your body"
+ep_v6pdgp9_p4__s1 (KT_HOW7): 0 of 1 passed pre-render gates
 nothing to build
 
 
 
-## 2026-12-28 01:02
-  drop KT_THE36/THIS-IS-THE-BASIC-BASELINE-TAP-WATER: hook - not a direct promise: "This is the basic"
-  drop KT_THE36/YOUVE-CURSED-THE-WATER: hook - not a direct promise: "You've cursed the water"
-ep_v5btpf9_p7__s0 (KT_THE36): 0 of 2 passed pre-render gates
+## 2026-12-28 01:59
+  drop KT_HOW7/UNLESS-YOURE-FEEDING-YOURSELF-SUGAR-LIKE-RED: hook - not a direct promise: "unless you're feeding"
+ep_v6pdgp9_p4__s0 (KT_HOW7): 0 of 1 passed pre-render gates
+nothing to build
+
+  drop KT_HOW7/WALKING-THE-ACT-OF-WALKING-GETS-BLOOD: opens on B-roll, no face - dropped
+
+
+## ep_vy56592830_p4: 0 of 3 clip(s) passed every gate
+
+
+## 2026-12-28 01:48
+  drop KT_THE40/IM-EATING-BECAUSE: hook - not a direct promise: "I'm eating because"
+ep_vy56592830_p4__s1 (KT_THE40): 0 of 1 passed pre-render gates
 nothing to build
 
 
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
 
-## ep_v5hg63e: 0 of 1 clip(s) passed every gate
-
-
-## 2026-12-28 00:57
-  drop KT_THREE/IT-RELAXES-THE-BRAIN-JUST-LIKE-TAKING: hook - not a direct promise: "It relaxes the brain just"
-ep_v5hg63e__s0 (KT_THREE): 0 of 1 passed pre-render gates
+## 2026-12-28 02:00
+  drop KT_THE40/YOURE-LOSING-BROWN-FAT: hook - not a direct promise: "You're losing brown fat"
+  drop KT_THE40/YOURE-NOT-GOING-TO-BE-ABLE-TO: hook - not a direct promise: "You're not going"
+ep_vy56592830_p4__s0 (KT_THE40): 0 of 2 passed pre-render gates
 nothing to build
 
 
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+## UPLOAD
+1 clip(s) to add:
+   KT_THE37/01_YOU-WANTED-TO-DRINK_91s.mp4  (79 MB)
+      + 01_YOU-WANTED-TO-DRINK_91s__story.mp4
+      + 01_YOU-WANTED-TO-DRINK_91s__yt59.mp4
+   added KT_THE37/01_YOU-WANTED-TO-DRINK_91s.mp4  (release media)
 
-## ep_v5i1vo4_p5: 0 of 1 clip(s) passed every gate
-
-
-## 2026-12-28 00:57
-  drop KT_THE35/LETS-PUT-CERTAIN-FOOD-ADDITIVES-IN-THE: hook - not a direct promise: "Let's put certain food"
-ep_v5i1vo4_p5__s0 (KT_THE35): 0 of 1 passed pre-render gates
-nothing to build
-
-
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_v5in731_p3: 0 of 2 clip(s) passed every gate
-
-
-## 2026-12-28 01:07
-  drop KT_INSIDER3/WATER-EXPERT-AT-EWATER: hook - not a direct promise: "water expert at ewater"
-  drop KT_INSIDER3/ITS-CALLED-ONE-OF-THE-FOREVER-CHEMICALS: hook - not a direct promise: "It's called one"
-ep_v5in731_p3__s0 (KT_INSIDER3): 0 of 2 passed pre-render gates
-nothing to build
-
-
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_v5zv1nk_p11: 0 of 1 clip(s) passed every gate
-
-
-## 2026-12-28 00:57
-  drop KT_THE32/NO-YOU-EAT-LIKE-A-PIG: hook - not a direct promise: "No you eat"
-ep_v5zv1nk_p11__s0 (KT_THE32): 0 of 1 passed pre-render gates
-nothing to build
-
-
-- **RETIRED** after 3 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_v64asb7_p10: 0 of 1 clip(s) passed every gate
-
-
-## 2026-12-28 01:14
-  note KT_THE31/A-GALLON-OF-WATER: start snapped 3465.50 -> 3465.20s (before 'A gallon of water a')
-  note KT_THE31/A-GALLON-OF-WATER: end snapped 3507.23 -> 3507.36s (after 'let's talk about how long.')
-ep_v64asb7_p10__s0 (KT_THE31): 1 of 1 passed pre-render gates
-
-RENDER ep_v64asb7_p10__s0
-  WARP 01_A-GALLON-OF-WATER_42s.mp4: WATER_42s.mp4                           18 captions vs the sound  median +0.11s  worst-10% 0.61s  | words captioned 100% - re-timing each caption once
-  FAIL 01_A-GALLON-OF-WATER_42s.mp4: [FAIL] 01_A-GALLON-OF-WATER_42s.mp4                           18 captions vs the sound  median +0.00s  worst-10% 0.57s  | words captioned 100%
-
-
-- **RETIRED** after 3 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_v6tccff_p2: 0 of 1 clip(s) passed every gate
-
-
-## 2026-12-28 01:04
-  drop KT_ONEMAN/IM-ALSO-EAT: hook - not a direct promise: "I'm also eat"
-ep_v6tccff_p2__s0 (KT_ONEMAN): 0 of 1 passed pre-render gates
-nothing to build
-
-
-- **RETIRED** after 3 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_v733zpw: 0 of 1 clip(s) passed every gate
-
-
-## 2026-12-28 01:06
-  drop KT_BEYOND/BODY-THAT-I-WANTED: hook - not a direct promise: "body that I wanted"
-ep_v733zpw__s0 (KT_BEYOND): 0 of 1 passed pre-render gates
-nothing to build
-
-
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_vyb15ca586_p2: 0 of 1 clip(s) passed every gate
-
-
-## 2026-12-28 01:04
-  drop KT_HOW6/TODAY-THERE-ARE-ADS-ALL-OVER-FOR: hook - not a direct promise: "Today there are ads"
-ep_vyb15ca586_p2__s0 (KT_HOW6): 0 of 1 passed pre-render gates
-nothing to build
-
-
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_vyc35284ba_p4: 0 of 1 clip(s) passed every gate
-
-
-## 2026-12-28 01:05
-  drop KT_EAT/SALT-WHICH-MEANS-YOU-TAKE-IT-WITH: hook - not a direct promise: "salt which means you take"
-ep_vyc35284ba_p4__s0 (KT_EAT): 0 of 1 passed pre-render gates
-nothing to build
-
-
-- **RETIRED** after 3 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+manifest now holds 305 clips
+commit and push state/manifest.json to let the machine see them
