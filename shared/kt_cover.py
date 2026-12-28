@@ -259,6 +259,18 @@ def make(src, t_in, t_out, hook_lines, stem, cover=None):
     square), so the face and every word sit between y=440 and y=1480.
     """
     import cv2
+    # THE TOPIC COVER (28 Dec 2026, Kamay on WB): a photo of the clip's topic, Kevin's head and
+    # shoulders on a gold card, his own words. Only where my_brand/cover.json says {"style": "topic"};
+    # if it cannot be made (no photo, no face) the house cover below is made as before.
+    try:
+        import kt_cover_topic
+        if kt_cover_topic.enabled():
+            _ct = kt_cover_topic.make(src, t_in, t_out, [l for l in cover if l] if cover and cover[0] else hook_lines,
+                                      stem, best_frame)
+            if _ct and _ct[0]:
+                return _ct
+    except Exception as _e:
+        print(f"      topic cover skipped: {type(_e).__name__}: {_e}")
     im, face = best_frame(src, t_in, t_out)
     if im is None:
         return None, None

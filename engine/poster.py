@@ -922,6 +922,53 @@ def _ig_permalink(media_id, tok):
 LAST_MEDIA_ID = None
 
 
+
+# THE TOPIC COVER GOES ON EVERY POST (28 Dec 2026, Kamay on WB: "I like those thumbnails ... add them
+# live"). When my_brand/cover.json says {"style": "topic"}, the factory builds "<clip>__cover.jpg" (a
+# photo of the clip's topic, Kevin on a gold card, his own words - shared/kt_cover_topic.py) and it is
+# stored beside the clip. Instagram takes it as cover_url, Facebook as the reel's thumbnail (tested on
+# 3 live WB reels the same day), TikTok as the painted first frame, YouTube as the custom thumbnail.
+def _topic_on():
+    try:
+        p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "my_brand", "cover.json")
+        return json.load(open(p)).get("style") == "topic"
+    except Exception:
+        return False
+
+
+def topic_cover_url(public_url):
+    """Public address of this clip's topic cover, or '' when there is none (or the style is off)."""
+    if not _topic_on() or not str(public_url or "").startswith("https://"):
+        return ""
+    u = re.sub(r"__(yt59|ytfull_regular|ytfull)(?=\.mp4$)", "", str(public_url))[:-4] + "__tcover.jpg"
+    try:
+        r = requests.get(u, timeout=60, stream=True)
+        ok = r.status_code == 200 and r.headers.get("content-type", "").startswith(("image", "application/octet"))
+        r.close()
+        return u if ok else ""
+    except Exception:
+        return ""
+
+
+def facebook_cover(link, public_url, clip=None):
+    """Put the topic cover on a Facebook reel that just posted. Silent: a cover never fails a post."""
+    u = topic_cover_url(public_url)
+    m = re.search(r"/reel/(\d+)|/(\d{6,})", str(link or ""))
+    if not u or not m:
+        return ""
+    try:
+        (page, tok), missing = _cfg("FB_PAGE_ID", "FB_ACCESS_TOKEN", brand=brand_of(clip))
+        if missing:
+            return ""
+        img = requests.get(u, timeout=60).content
+        r = requests.post(f"https://graph.facebook.com/v21.0/{m.group(1) or m.group(2)}/thumbnails", timeout=T,
+                          data={"is_preferred": "true", "access_token": tok},
+                          files={"source": ("cover.jpg", img, "image/jpeg")})
+        return "cover set" if r.ok else f"cover refused {r.status_code}"
+    except Exception as e:
+        return f"cover skipped {type(e).__name__}"
+
+
 def instagram(path, caption, public_url, clip=None, trial=False):
     """Publish a Reel. `trial=True` makes it a TRIAL REEL.
 
@@ -985,6 +1032,10 @@ def instagram(path, caption, public_url, clip=None, trial=False):
                                                HOOK_FULL_MS))
     except Exception:
         pass                       # a cover is a nice-to-have, never a failure
+    _tc = topic_cover_url(public_url)
+    if _tc:                        # the topic cover (28 Dec 2026) instead of a frame of the clip
+        body["cover_url"] = _tc
+        body.pop("thumb_offset", None)
     if trial:
         # share_to_feed is meaningless for a trial - it has no followers to
         # share to - and sending both is how you get a container that is
@@ -1305,8 +1356,10 @@ def tiktok_cover_first(path, public_url, clip):
     try:
         import subprocess
         cover = None
-        if (clip or {}).get("cover") and str(public_url).startswith("https://"):
+        if ((clip or {}).get("cover") or _topic_on()) and str(public_url).startswith("https://"):
             cu = re.sub(r"__yt59(?=\.mp4$)", "", str(public_url))[:-4] + "__cover.jpg"
+            if not (clip or {}).get("cover"):
+                cu = topic_cover_url(public_url)          # only a topic cover (28 Dec 2026), never an old one
             try:
                 cr = requests.get(cu, timeout=T)
                 if cr.status_code == 200 and len(cr.content) > 5000:
@@ -2044,6 +2097,10 @@ def publish(clip, path, public_url, only=None):
             out[name], links[name] = res[0], res[1]
         else:
             out[name] = res
+        if name == "facebook" and out.get(name) == "posted" and links.get(name):
+            _fc = facebook_cover(links[name], public_url, clip)   # the topic cover (28 Dec 2026)
+            if _fc:
+                print(f"  facebook {_fc}", flush=True)
         # A reel that posted also goes to stories. Bonus, never fatal - wrapped
         # so a story failure cannot turn a good reel into a bad status.
         if (name == "instagram" and out.get(name) == "posted" and STORIES_ON
