@@ -7443,6 +7443,23 @@
     "It's probably available",
     "in the local Whole Foods"
    ]
+  },
+  "ep_v5vyhjt_p7/WHEAT-IN-AMERICA": {
+   "plan": "ep_v5vyhjt_p7",
+   "source": "v5vyhjt.mp4",
+   "brand": "KT_THE56",
+   "tries": 1,
+   "why": [
+    "drop KT_THE56/WHEAT-IN-AMERICA: hook - not a direct promise: \"Wheat in America\""
+   ],
+   "slug": "WHEAT-IN-AMERICA",
+   "in": 1204.0,
+   "out": 1250.0,
+   "start_words": "Wheat in America is hybrid.",
+   "end_words": "It messes up the digestion.",
+   "hook": [
+    "Wheat in America"
+   ]
   }
  },
  "attempts": {
@@ -7600,6 +7617,6 @@
   "ep_vy0fe7d6f8_p2": 2,
   "ep_vyc35284ba_p5": 2,
   "ep_vyde2909d2_p3": 2,
-  "ep_v5vyhjt_p7": 1
+  "ep_v5vyhjt_p7": 2
  }
 }
