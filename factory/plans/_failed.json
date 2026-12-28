@@ -6231,7 +6231,7 @@
    "plan": "ep_v4tz80x_p3",
    "source": "v4tz80x.mp4",
    "brand": "KT_WHY8",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "drop KT_WHY8/IT-DOESNT-MATTER-IF-YOU-HAVE-SOME: hook - not a direct promise: \"It doesn't matter\""
    ],
@@ -6249,7 +6249,7 @@
    "plan": "ep_v5zv1nk_p11",
    "source": "v5zv1nk.mp4",
    "brand": "KT_THE32",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "drop KT_THE32/NO-YOU-EAT-LIKE-A-PIG: hook - not a direct promise: \"No you eat\""
    ],
@@ -6267,7 +6267,7 @@
    "plan": "ep_v64asb7_p10",
    "source": "v64asb7.mp4",
    "brand": "KT_THE31",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "FAIL 01_A-GALLON-OF-WATER_42s.mp4: [FAIL] 01_A-GALLON-OF-WATER_42s.mp4                           18 captions vs the sound  median +0.00s  worst-10% 0.57s  | words captioned 100%"
    ],
@@ -6284,7 +6284,7 @@
    "plan": "ep_v6tccff_p2",
    "source": "v6tccff.mp4",
    "brand": "KT_ONEMAN",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "drop KT_ONEMAN/IM-ALSO-EAT: hook - not a direct promise: \"I'm also eat\""
    ],
@@ -6301,7 +6301,7 @@
    "plan": "ep_vyc35284ba_p4",
    "source": "vyc35284ba.mp4",
    "brand": "KT_EAT",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "drop KT_EAT/SALT-WHICH-MEANS-YOU-TAKE-IT-WITH: hook - not a direct promise: \"salt which means you take\""
    ],
@@ -6313,6 +6313,217 @@
    "hook": [
     "salt which means you take",
     "it with your fingers"
+   ]
+  },
+  "ep_v4oml32_p3/ENERGY-PERMEATES-PHYSICAL": {
+   "plan": "ep_v4oml32_p3",
+   "source": "v4oml32.mp4",
+   "brand": "KT_REMOVE",
+   "tries": 1,
+   "why": [
+    "drop KT_REMOVE/ENERGY-PERMEATES-PHYSICAL: hook - not a direct promise: \"Energy permeates physical\""
+   ],
+   "slug": "ENERGY-PERMEATES-PHYSICAL",
+   "in": 1231.92,
+   "out": 1336.38,
+   "start_words": "Energy permeates physical objects, but",
+   "end_words": "changing other people, you can't.",
+   "hook": [
+    "Energy permeates physical"
+   ]
+  },
+  "ep_v4q0ust_p2/OH-YOUR-WHOLE-BODY": {
+   "plan": "ep_v4q0ust_p2",
+   "source": "v4q0ust.mp4",
+   "brand": "KT_WHY9",
+   "tries": 1,
+   "why": [
+    "drop KT_WHY9/OH-YOUR-WHOLE-BODY: hook - not a direct promise: \"Oh your whole body\""
+   ],
+   "slug": "OH-YOUR-WHOLE-BODY",
+   "in": 3846.12,
+   "out": 3890.72,
+   "start_words": "Oh, your whole body stinks.",
+   "end_words": "body's toxic, full of toxins.",
+   "hook": [
+    "Oh your whole body"
+   ]
+  },
+  "ep_v58xdrp_p6/WATER-VOLLEYBALL-GAME-EVERY-DAY-AT-NOON": {
+   "plan": "ep_v58xdrp_p6",
+   "source": "v58xdrp.mp4",
+   "brand": "KT_HOW5",
+   "tries": 1,
+   "why": [
+    "drop KT_HOW5/WATER-VOLLEYBALL-GAME-EVERY-DAY-AT-NOON: opens on B-roll, no face - dropped"
+   ],
+   "slug": "WATER-VOLLEYBALL-GAME-EVERY-DAY-AT-NOON",
+   "in": 3766.0,
+   "out": 3860.0,
+   "start_words": "There's a great water volleyball",
+   "end_words": "every day if you want.",
+   "hook": [
+    "water volleyball game",
+    "every day at noon"
+   ]
+  },
+  "ep_v5btpf9_p7/THIS-IS-THE-BASIC-BASELINE-TAP-WATER": {
+   "plan": "ep_v5btpf9_p7",
+   "source": "v5btpf9.mp4",
+   "brand": "KT_THE36",
+   "tries": 1,
+   "why": [
+    "drop KT_THE36/THIS-IS-THE-BASIC-BASELINE-TAP-WATER: hook - not a direct promise: \"This is the basic\""
+   ],
+   "slug": "THIS-IS-THE-BASIC-BASELINE-TAP-WATER",
+   "in": 877.0,
+   "out": 965.0,
+   "start_words": "This is the basic baseline",
+   "end_words": "can't speak all the languages.",
+   "hook": [
+    "This is the basic",
+    "baseline tap water"
+   ]
+  },
+  "ep_v5btpf9_p7/YOUVE-CURSED-THE-WATER": {
+   "plan": "ep_v5btpf9_p7",
+   "source": "v5btpf9.mp4",
+   "brand": "KT_THE36",
+   "tries": 1,
+   "why": [
+    "drop KT_THE36/YOUVE-CURSED-THE-WATER: hook - not a direct promise: \"You've cursed the water\""
+   ],
+   "slug": "YOUVE-CURSED-THE-WATER",
+   "in": 1041.0,
+   "out": 1103.0,
+   "start_words": "You've cursed the water.",
+   "end_words": "the positive or the negative.",
+   "hook": [
+    "You've cursed the water"
+   ]
+  },
+  "ep_v5btpf9_p7/IT-POSITIVELY-IMPACTS-YOUR-BODY-EVEN-MORE": {
+   "plan": "ep_v5btpf9_p7",
+   "source": "v5btpf9.mp4",
+   "brand": "KT_THE36",
+   "tries": 1,
+   "why": [
+    "drop KT_THE36/IT-POSITIVELY-IMPACTS-YOUR-BODY-EVEN-MORE: hook - not a direct promise: \"It positively impacts\""
+   ],
+   "slug": "IT-POSITIVELY-IMPACTS-YOUR-BODY-EVEN-MORE",
+   "in": 1281.0,
+   "out": 1345.0,
+   "start_words": "It positively impacts your body",
+   "end_words": "Polluted water after prayer.",
+   "hook": [
+    "It positively impacts",
+    "your body even more"
+   ]
+  },
+  "ep_v5hg63e/IT-RELAXES-THE-BRAIN-JUST-LIKE-TAKING": {
+   "plan": "ep_v5hg63e",
+   "source": "v5hg63e.mp4",
+   "brand": "KT_THREE",
+   "tries": 1,
+   "why": [
+    "drop KT_THREE/IT-RELAXES-THE-BRAIN-JUST-LIKE-TAKING: hook - not a direct promise: \"It relaxes the brain just\""
+   ],
+   "slug": "IT-RELAXES-THE-BRAIN-JUST-LIKE-TAKING",
+   "in": 682.0,
+   "out": 778.0,
+   "start_words": "It relaxes the brain just",
+   "end_words": "into Kevin was right file.",
+   "hook": [
+    "It relaxes the brain just",
+    "like taking L-theanine"
+   ]
+  },
+  "ep_v5i1vo4_p5/LETS-PUT-CERTAIN-FOOD-ADDITIVES-IN-THE": {
+   "plan": "ep_v5i1vo4_p5",
+   "source": "v5i1vo4.mp4",
+   "brand": "KT_THE35",
+   "tries": 1,
+   "why": [
+    "drop KT_THE35/LETS-PUT-CERTAIN-FOOD-ADDITIVES-IN-THE: hook - not a direct promise: \"Let's put certain food\""
+   ],
+   "slug": "LETS-PUT-CERTAIN-FOOD-ADDITIVES-IN-THE",
+   "in": 2381.3,
+   "out": 2482.56,
+   "start_words": "Let's put certain food additives",
+   "end_words": "I mean, picking up.",
+   "hook": [
+    "Let's put certain food",
+    "additives in the food"
+   ]
+  },
+  "ep_v5in731_p3/WATER-EXPERT-AT-EWATER": {
+   "plan": "ep_v5in731_p3",
+   "source": "v5in731.mp4",
+   "brand": "KT_INSIDER3",
+   "tries": 1,
+   "why": [
+    "drop KT_INSIDER3/WATER-EXPERT-AT-EWATER: hook - not a direct promise: \"water expert at ewater\""
+   ],
+   "slug": "WATER-EXPERT-AT-EWATER",
+   "in": 2454.0,
+   "out": 2498.0,
+   "start_words": "I think he's the water",
+   "end_words": "out any maybe charcoal dust.",
+   "hook": [
+    "water expert at ewater"
+   ]
+  },
+  "ep_v5in731_p3/ITS-CALLED-ONE-OF-THE-FOREVER-CHEMICALS": {
+   "plan": "ep_v5in731_p3",
+   "source": "v5in731.mp4",
+   "brand": "KT_INSIDER3",
+   "tries": 1,
+   "why": [
+    "drop KT_INSIDER3/ITS-CALLED-ONE-OF-THE-FOREVER-CHEMICALS: hook - not a direct promise: \"It's called one\""
+   ],
+   "slug": "ITS-CALLED-ONE-OF-THE-FOREVER-CHEMICALS",
+   "in": 1525.0,
+   "out": 1612.0,
+   "start_words": "It's called one of the",
+   "end_words": "So guys, you're taking estrogen.",
+   "hook": [
+    "It's called one",
+    "of the forever chemicals"
+   ]
+  },
+  "ep_v733zpw/BODY-THAT-I-WANTED": {
+   "plan": "ep_v733zpw",
+   "source": "v733zpw.mp4",
+   "brand": "KT_BEYOND",
+   "tries": 1,
+   "why": [
+    "drop KT_BEYOND/BODY-THAT-I-WANTED: hook - not a direct promise: \"body that I wanted\""
+   ],
+   "slug": "BODY-THAT-I-WANTED",
+   "in": 116.48,
+   "out": 190.56,
+   "start_words": "I could generate as much",
+   "end_words": "hey, you were unjustly accused.",
+   "hook": [
+    "body that I wanted"
+   ]
+  },
+  "ep_vyb15ca586_p2/TODAY-THERE-ARE-ADS-ALL-OVER-FOR": {
+   "plan": "ep_vyb15ca586_p2",
+   "source": "vyb15ca586.mp4",
+   "brand": "KT_HOW6",
+   "tries": 1,
+   "why": [
+    "drop KT_HOW6/TODAY-THERE-ARE-ADS-ALL-OVER-FOR: hook - not a direct promise: \"Today there are ads\""
+   ],
+   "slug": "TODAY-THERE-ARE-ADS-ALL-OVER-FOR",
+   "in": 29.92,
+   "out": 124.72,
+   "start_words": "Today, there are ads all",
+   "end_words": "consume, it affects your smell.",
+   "hook": [
+    "Today there are ads",
+    "all over for full-body"
    ]
   }
  },
@@ -6421,19 +6632,19 @@
   "ep_v5k3hxf_p5": 3,
   "ep_v5lvgyl_p2": 3,
   "ep_v6w8h8e": 3,
-  "ep_v4tz80x_p3": 2,
-  "ep_v5zv1nk_p11": 2,
-  "ep_v64asb7_p10": 2,
-  "ep_v6tccff_p2": 2,
-  "ep_vyc35284ba_p4": 2,
-  "ep_v4oml32_p3": 1,
-  "ep_v4q0ust_p2": 1,
-  "ep_v58xdrp_p6": 1,
-  "ep_v5btpf9_p7": 1,
-  "ep_v5hg63e": 1,
-  "ep_v5i1vo4_p5": 1,
-  "ep_v5in731_p3": 1,
-  "ep_v733zpw": 1,
-  "ep_vyb15ca586_p2": 1
+  "ep_v4tz80x_p3": 3,
+  "ep_v5zv1nk_p11": 3,
+  "ep_v64asb7_p10": 3,
+  "ep_v6tccff_p2": 3,
+  "ep_vyc35284ba_p4": 3,
+  "ep_v4oml32_p3": 2,
+  "ep_v4q0ust_p2": 2,
+  "ep_v58xdrp_p6": 2,
+  "ep_v5btpf9_p7": 2,
+  "ep_v5hg63e": 2,
+  "ep_v5i1vo4_p5": 2,
+  "ep_v5in731_p3": 2,
+  "ep_v733zpw": 2,
+  "ep_vyb15ca586_p2": 2
  }
 }
