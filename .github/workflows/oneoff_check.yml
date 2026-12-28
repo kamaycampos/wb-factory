@@ -1,0 +1,44 @@
+name: oneoff check
+on:
+  push:
+    paths: [".github/workflows/oneoff_check.yml"]
+permissions: { contents: write }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - name: New WB covers on 3 live clips; test two free photo sources (no secrets written)
+        run: |
+          python - <<'P'
+          import json, os, requests
+          D="state/oneoff_thumbs/"; out={"youtube":{}, "facebook":{}, "sources":{}}
+          t=requests.post("https://oauth2.googleapis.com/token",data={"client_id":os.environ["YT_CLIENT_ID"],"client_secret":os.environ["YT_CLIENT_SECRET"],"refresh_token":os.environ["YT_REFRESH_TOKEN"],"grant_type":"refresh_token"}).json().get("access_token")
+          jobs=[("4iPGUiAiV6Y","3011858615837398","wb-thumb-1-energy"),("VgYz9S9T4_E","4993952317492842","wb-thumb-2-tap-water"),("5wBAHVESlfw","4806610759558397","wb-thumb-3-how-much-water")]
+          for yt,fb,n in jobs:
+              r=requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set",params={"videoId":yt},headers={"Authorization":"Bearer "+str(t),"Content-Type":"image/jpeg"},data=open(D+n+"-youtube.jpg","rb").read())
+              out["youtube"][n]=[r.status_code, r.text[:160] if r.status_code>=300 else "ok"]
+              r=requests.post(f"https://graph.facebook.com/v21.0/{fb}/thumbnails",data={"is_preferred":"true","access_token":os.environ["FB_ACCESS_TOKEN"]},files={"source":(n+".jpg",open(D+n+".jpg","rb"),"image/jpeg")})
+              out["facebook"][n]=[r.status_code, r.text[:200]]
+          for q in ("glass of water","sunrise","vegetables"):
+              try:
+                  r=requests.get("https://api.openverse.org/v1/images/",params={"q":q,"license_type":"commercial,modification","aspect_ratio":"tall","size":"large","page_size":5},timeout=30)
+                  out["sources"]["openverse "+q]=[r.status_code,[ (x.get("source"),x.get("license"),x.get("width"),x.get("height"),x.get("url")) for x in (r.json().get("results") or [])][:5] if r.ok else r.text[:150]]
+              except Exception as e: out["sources"]["openverse "+q]=str(e)[:150]
+              try:
+                  r=requests.get("https://unsplash.com/napi/search/photos",params={"query":q,"per_page":5,"orientation":"portrait"},headers={"User-Agent":"Mozilla/5.0"},timeout=30)
+                  j=r.json() if r.headers.get("content-type","").startswith("application/json") else {}
+                  out["sources"]["unsplash "+q]=[r.status_code,[ (x.get("premium"),x.get("plus"),x.get("urls",{}).get("raw","")[:90]) for x in (j.get("results") or [])][:5] if j else r.text[:120]]
+              except Exception as e: out["sources"]["unsplash "+q]=str(e)[:150]
+          json.dump(out,open("state/oneoff_check.json","w"),indent=1)
+          P
+      - run: |
+          git config user.name factory; git config user.email noreply@github.com
+          git add state/oneoff_check.json; git commit -q -m "oneoff check"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 3; done
