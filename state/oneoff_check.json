@@ -1,0 +1,1451 @@
+{
+ "youtube": {
+  "channel": {
+   "status": {
+    "privacyStatus": "public",
+    "isLinked": true,
+    "longUploadsStatus": "eligible",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "isChannelMonetizationEnabled": false
+   },
+   "stats": {
+    "viewCount": "13424",
+    "subscriberCount": "13",
+    "hiddenSubscriberCount": false,
+    "videoCount": "276"
+   },
+   "kids": null,
+   "err": null
+  },
+  "videos": [
+   {
+    "id": "EHcDGHMcH9k",
+    "at": "2026-12-27T22:05:46Z",
+    "title": "Why don't we just fish in this lake #Shorts",
+    "views": "0",
+    "privacy": "public",
+    "upload": "uploaded",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "P0D",
+    "licensed": false
+   },
+   {
+    "id": "QGqt74NDHx8",
+    "at": "2026-12-27T19:05:11Z",
+    "title": "You eat the exact #Shorts",
+    "views": "0",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT1M38S",
+    "licensed": false
+   },
+   {
+    "id": "ZBwVvFT1hzc",
+    "at": "2026-12-27T17:05:54Z",
+    "title": "the whole brain vibrates #Shorts",
+    "views": "7",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT1M30S",
+    "licensed": false
+   },
+   {
+    "id": "accz4HmcEoI",
+    "at": "2026-12-27T13:04:51Z",
+    "title": "your energy levels are going to skyrocket #Shorts",
+    "views": "2",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT1M38S",
+    "licensed": false
+   },
+   {
+    "id": "HPOwF8fGLUg",
+    "at": "2026-12-27T01:24:33Z",
+    "title": "drink one gallon of water a day #Shorts",
+    "views": "3",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT1M37S",
+    "licensed": false
+   },
+   {
+    "id": "3KbDasu1TWA",
+    "at": "2026-12-26T22:24:11Z",
+    "title": "You see all these ads for full body deodorants #Sh",
+    "views": "0",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT53S",
+    "licensed": false
+   },
+   {
+    "id": "DRmspkMkTGM",
+    "at": "2026-12-26T20:03:19Z",
+    "title": "you need to take a blood panel #Shorts",
+    "views": "1",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT48S",
+    "licensed": false
+   },
+   {
+    "id": "LXdnXig0YIE",
+    "at": "2026-12-26T17:23:35Z",
+    "title": "When you took polluted water the structure #Shorts",
+    "views": "0",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT1M30S",
+    "licensed": false
+   },
+   {
+    "id": "WGXFhcaoXxA",
+    "at": "2026-12-26T13:43:26Z",
+    "title": "Your brain is 85% water #Shorts",
+    "views": "0",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT49S",
+    "licensed": false
+   },
+   {
+    "id": "kv0pJA__gB0",
+    "at": "2026-12-26T06:02:46Z",
+    "title": "You can't just get organic milk #Shorts",
+    "views": "2",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT45S",
+    "licensed": false
+   },
+   {
+    "id": "VgYz9S9T4_E",
+    "at": "2026-12-26T01:42:31Z",
+    "title": "Don't drink tap water at restaurants anywhere #Sho",
+    "views": "0",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT43S",
+    "licensed": false
+   },
+   {
+    "id": "aZlNsiAmtLY",
+    "at": "2026-12-25T23:02:34Z",
+    "title": "The number one remedy it's not a drink #Shorts",
+    "views": "1",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT1M35S",
+    "licensed": false
+   },
+   {
+    "id": "9bWIdJ4KwzI",
+    "at": "2026-12-25T19:02:55Z",
+    "title": "The number one thing that turns the body acidic #S",
+    "views": "1",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT56S",
+    "licensed": false
+   },
+   {
+    "id": "Lwz8l363jO0",
+    "at": "2026-12-25T16:58:22Z",
+    "title": "The first water sample was tap water #Shorts",
+    "views": "1",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT41S",
+    "licensed": false
+   },
+   {
+    "id": "V4k40yoIJvQ",
+    "at": "2026-12-25T12:42:02Z",
+    "title": "You can eat raw #Shorts",
+    "views": "12",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT43S",
+    "licensed": false
+   },
+   {
+    "id": "fNPIrIvoxeY",
+    "at": "2026-12-25T06:22:11Z",
+    "title": "you can't get organic #Shorts",
+    "views": "1",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT45S",
+    "licensed": false
+   },
+   {
+    "id": "Pq4LG9Uyrs0",
+    "at": "2026-12-25T02:01:51Z",
+    "title": "Don't put hot acid food in plastic #Shorts",
+    "views": "0",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT48S",
+    "licensed": false
+   },
+   {
+    "id": "Hg5qrBPWYuk",
+    "at": "2026-12-24T22:21:29Z",
+    "title": "What is the best water to drink #Shorts",
+    "views": "2",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT1M6S",
+    "licensed": false
+   },
+   {
+    "id": "fCxQ5f-VDJw",
+    "at": "2026-12-24T20:21:10Z",
+    "title": "Your skin is the largest eliminative organ #Shorts",
+    "views": "2",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT47S",
+    "licensed": false
+   },
+   {
+    "id": "4iPGUiAiV6Y",
+    "at": "2026-12-24T16:41:23Z",
+    "title": "If you wanna have lots of energy #Shorts",
+    "views": "2",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT51S",
+    "licensed": false
+   },
+   {
+    "id": "S1thOOw0a60",
+    "at": "2026-12-24T12:41:02Z",
+    "title": "Your brain wave is operating in beta #Shorts",
+    "views": "4",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT1M",
+    "licensed": false
+   },
+   {
+    "id": "kyZAxHMk--Q",
+    "at": "2026-12-24T05:40:34Z",
+    "title": "Don't read the front of the label #Shorts",
+    "views": "2",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT1M1S",
+    "licensed": false
+   },
+   {
+    "id": "Jrm_8u_7ETw",
+    "at": "2026-12-24T01:21:00Z",
+    "title": "Eat as much beef as you want #Shorts",
+    "views": "3",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT1M1S",
+    "licensed": false
+   },
+   {
+    "id": "4M1F4uXX1Hs",
+    "at": "2026-12-23T22:20:12Z",
+    "title": "The number one ingredient you think is coffee bean",
+    "views": "2",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT52S",
+    "licensed": false
+   },
+   {
+    "id": "kAl-KwzFGhQ",
+    "at": "2026-12-23T20:20:21Z",
+    "title": "Don't add anything to the coffee #Shorts",
+    "views": "0",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT47S",
+    "licensed": false
+   },
+   {
+    "id": "HKwzEC8-1ks",
+    "at": "2026-12-23T16:40:15Z",
+    "title": "This is why eating an orange is better #Shorts",
+    "views": "0",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT59S",
+    "licensed": false
+   },
+   {
+    "id": "l0g9q5ezg3g",
+    "at": "2026-12-23T04:59:21Z",
+    "title": "Never forget it the food #Shorts",
+    "views": "65",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT48S",
+    "licensed": false
+   },
+   {
+    "id": "jccyOv0v3L4",
+    "at": "2026-12-23T01:59:31Z",
+    "title": "How to get salt #Shorts",
+    "views": "0",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT49S",
+    "licensed": false
+   },
+   {
+    "id": "WyF5X526PEY",
+    "at": "2026-12-22T16:39:13Z",
+    "title": "You need to have a water filter #Shorts",
+    "views": "1",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT48S",
+    "licensed": false
+   },
+   {
+    "id": "tlBsYYlwCTw",
+    "at": "2026-12-22T12:39:07Z",
+    "title": "The secret to juice fasting #Shorts",
+    "views": "0",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT53S",
+    "licensed": false
+   },
+   {
+    "id": "xQZTlDQEsoQ",
+    "at": "2026-12-22T05:19:35Z",
+    "title": "The only ingredient you take should be food #Short",
+    "views": "1",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT1M11S",
+    "licensed": false
+   },
+   {
+    "id": "aQYtHcV06xg",
+    "at": "2026-12-22T02:18:05Z",
+    "title": "This is why you need minerals #Shorts",
+    "views": "1",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT51S",
+    "licensed": false
+   },
+   {
+    "id": "YXMXzBZlWtE",
+    "at": "2026-12-21T23:34:01Z",
+    "title": "You should have plants to help you sleep better #S",
+    "views": "0",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT1M6S",
+    "licensed": false
+   },
+   {
+    "id": "oKKqGon7fN8",
+    "at": "2026-12-21T13:17:58Z",
+    "title": "If you want to fry, cook in beef fat #Shorts",
+    "views": "53",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT52S",
+    "licensed": false
+   },
+   {
+    "id": "mekdYInAFS0",
+    "at": "2026-12-21T02:18:23Z",
+    "title": "The secret to great soup is your ingredient ratio ",
+    "views": "2",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT2M18S",
+    "licensed": false
+   },
+   {
+    "id": "oIwNkS3GXFM",
+    "at": "2026-12-20T22:36:59Z",
+    "title": "Never judge your arteries by cholesterol alone #Sh",
+    "views": "0",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT1M4S",
+    "licensed": false
+   },
+   {
+    "id": "h78oCiyPzNQ",
+    "at": "2026-12-20T19:44:08Z",
+    "title": "This is why you should read your dressing label #S",
+    "views": "41",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT59S",
+    "licensed": false
+   },
+   {
+    "id": "ZYQRCrhtFlQ",
+    "at": "2026-12-20T16:37:53Z",
+    "title": "This is why you should stop at one drink #Shorts",
+    "views": "1",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT1M11S",
+    "licensed": false
+   },
+   {
+    "id": "CeqWpFKTXJs",
+    "at": "2026-12-20T13:57:09Z",
+    "title": "How to spot processed food in your kitchen #Shorts",
+    "views": "69",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT46S",
+    "licensed": false
+   },
+   {
+    "id": "Kk6Qs8dOne8",
+    "at": "2026-12-20T06:16:37Z",
+    "title": "This is why you should limit soda and coffee #Shor",
+    "views": "218",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT59S",
+    "licensed": false
+   },
+   {
+    "id": "wIZwVz1hWI0",
+    "at": "2026-12-20T01:56:31Z",
+    "title": "The secret to eating pasta with no bloating #Short",
+    "views": "80",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT55S",
+    "licensed": false
+   },
+   {
+    "id": "7ebTqyuKVpo",
+    "at": "2026-12-19T22:15:41Z",
+    "title": "Never take the herb ginseng every day #Shorts",
+    "views": "21",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT44S",
+    "licensed": false
+   },
+   {
+    "id": "hNmGTFPqO7w",
+    "at": "2026-12-19T19:15:38Z",
+    "title": "Never sleep at night in a hot bedroom #Shorts",
+    "views": "408",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT47S",
+    "licensed": false
+   },
+   {
+    "id": "5wBAHVESlfw",
+    "at": "2026-12-19T16:35:47Z",
+    "title": "Never guess how much water you need #Shorts",
+    "views": "578",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT41S",
+    "licensed": false
+   },
+   {
+    "id": "9TJTDUsSBdg",
+    "at": "2026-12-19T12:35:30Z",
+    "title": "The secret to fewer muscle cramps is your salt #Sh",
+    "views": "1",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT45S",
+    "licensed": false
+   },
+   {
+    "id": "YbVLDFiUFXo",
+    "at": "2026-12-19T05:35:39Z",
+    "title": "Be careful with old filters on your drinking water",
+    "views": "3",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT2M7S",
+    "licensed": false
+   },
+   {
+    "id": "yNvjbPwybns",
+    "at": "2026-12-19T01:34:52Z",
+    "title": "How to check your vitamin capsule #Shorts",
+    "views": "2",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT47S",
+    "licensed": false
+   },
+   {
+    "id": "k6ZTAE33QY0",
+    "at": "2026-12-18T22:16:11Z",
+    "title": "How to get more from your green tea #Shorts",
+    "views": "2",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT1M11S",
+    "licensed": false
+   },
+   {
+    "id": "Aiefgmq5M34",
+    "at": "2026-12-18T19:35:02Z",
+    "title": "Never drink alcohol right before bed #Shorts",
+    "views": "59",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT1M12S",
+    "licensed": false
+   },
+   {
+    "id": "XJCMjRtvav0",
+    "at": "2026-12-18T16:54:47Z",
+    "title": "Be careful: your organic food came from overseas #",
+    "views": "4",
+    "privacy": "public",
+    "upload": "processed",
+    "reject": null,
+    "kids": false,
+    "embeddable": true,
+    "age": null,
+    "region": null,
+    "dur": "PT54S",
+    "licensed": false
+   }
+  ]
+ },
+ "facebook": [
+  {
+   "file": "KT_COFFEE/01_DONT-ADD-ANYTHING-TO-THE-COFFEE_",
+   "at": "2026-12-23T15:22",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 38371508
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-23T20:18:57+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 318,
+   "err": ""
+  },
+  {
+   "file": "KT_BEANSR3/01_THE-NUMBER-ONE-INGREDIENT-YOU-T",
+   "at": "2026-12-23T17:23",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 38647972
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-23T22:19:00+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 158,
+   "err": ""
+  },
+  {
+   "file": "KT_BEEF/01_EAT-AS-MUCH-BEEF-AS-YOU-WANT_60s.m",
+   "at": "2026-12-23T20:24",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 56427035
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-24T01:18:55+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 172,
+   "err": ""
+  },
+  {
+   "file": "KT_LABELR3/01_DONT-READ-THE-FRONT-OF-THE-LABE",
+   "at": "2026-12-24T00:43",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 35962766
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-24T05:39:11+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 177,
+   "err": ""
+  },
+  {
+   "file": "KT_BREATHING/01_HOW-TO-GO-INTO-ALPHA_59s.mp4",
+   "at": "2026-12-24T07:42",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 41800459
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-24T12:39:29+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 0,
+   "err": ""
+  },
+  {
+   "file": "KT_HEALTH3/01_SLEEP-ALL-NIGHT-LONG_50s.mp4",
+   "at": "2026-12-24T11:44",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 43310476
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-24T16:39:40+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 209,
+   "err": ""
+  },
+  {
+   "file": "KT_SUPPLEMENTS3/01_STOP-PUTTING-TOXINS-IN-YOU",
+   "at": "2026-12-24T15:23",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 32309551
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-24T20:19:50+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 201,
+   "err": ""
+  },
+  {
+   "file": "KT_SLEEP3/01_WHAT-IS-THE-BEST-WATER-TO-DRINK_",
+   "at": "2026-12-24T17:24",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 47673732
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-24T22:19:58+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 201,
+   "err": ""
+  },
+  {
+   "file": "KT_CELLULAR/01_HOW-TO-DE-PLASTIC-YOUR-LIFE_47",
+   "at": "2026-12-24T21:03",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 36508418
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-25T02:00:01+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 199,
+   "err": ""
+  },
+  {
+   "file": "KT_THE3S/01_WHAT-IS-THE-BEST-SALT-FOR-YOU_44s",
+   "at": "2026-12-25T01:23",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 25619216
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-25T06:20:25+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 266,
+   "err": ""
+  },
+  {
+   "file": "KT_ENZYMESS/01_HOW-TO-CHEW-RAW-FOOD_42s.mp4",
+   "at": "2026-12-25T07:43",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 21226952
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-25T12:40:39+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 258,
+   "err": ""
+  },
+  {
+   "file": "KT_WATER3/01_THE-SCIENCE-OF-WATER-CRYSTALS_40",
+   "at": "2026-12-25T12:00",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 27966954
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-25T16:56:51+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 202,
+   "err": ""
+  },
+  {
+   "file": "KT_HOW/01_THE-NUMBER-ONE-THING-THAT-TURNS-THE",
+   "at": "2026-12-25T14:02",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 39312965
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-25T19:01:04+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 199,
+   "err": ""
+  },
+  {
+   "file": "KT_THE8/01_THE-NUMBER-ONE-REMEDY-ITS-NOT-A_95",
+   "at": "2026-12-25T18:06",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 35730622
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-25T23:01:00+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 237,
+   "err": ""
+  },
+  {
+   "file": "KT_RESTAURANTWATER/01_DONT-DRINK-TAP-WATER-AT",
+   "at": "2026-12-25T20:45",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 25069958
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-26T01:41:15+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 227,
+   "err": ""
+  },
+  {
+   "file": "KT_SOYBEAN/01_HOW-TO-CHOOSE-REAL-GRASS-FED-BU",
+   "at": "2026-12-26T01:02",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 19500050
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-26T06:01:36+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 139,
+   "err": ""
+  },
+  {
+   "file": "KT_WATER4/01_WATER-AND-POSITIVE-THOUGHTS_48s.",
+   "at": "2026-12-26T08:45",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 29115678
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-26T13:41:56+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 240,
+   "err": ""
+  },
+  {
+   "file": "KT_THE6/01_WHEN-YOU-TOOK-POLLUTED-WATER-THE-S",
+   "at": "2026-12-26T12:26",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 36788953
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-26T17:22:03+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 251,
+   "err": ""
+  },
+  {
+   "file": "KT_DELAY2/01_YOU-NEED-TO-TAKE-A-BLOOD-PANEL_4",
+   "at": "2026-12-26T15:07",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 30197006
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-26T20:02:01+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 140,
+   "err": ""
+  },
+  {
+   "file": "KT_INSIDER/01_YOU-SEE-ALL-THESE-ADS-FOR-FULL_",
+   "at": "2026-12-26T17:26",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 26368030
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-26T22:22:23+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 135,
+   "err": ""
+  },
+  {
+   "file": "KT_THE10/01_DRINK-ONE-GALLON-OF-WATER-A-DAY_9",
+   "at": "2026-12-26T20:28",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 58369405
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-27T01:22:22+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 110,
+   "err": ""
+  },
+  {
+   "file": "KT_THE12/01_YOUR-ENERGY-LEVELS-ARE-GOING-TO-S",
+   "at": "2026-12-27T08:07",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 77067793
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-27T13:02:51+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 111,
+   "err": ""
+  },
+  {
+   "file": "KT_YOULL/01_THE-WHOLE-BRAIN-VIBRATES_89s.mp4",
+   "at": "2026-12-27T12:10",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 48394936
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-27T17:03:14+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 117,
+   "err": ""
+  },
+  {
+   "file": "KT_THE11/01_YOU-EAT-THE-EXACT_98s.mp4",
+   "at": "2026-12-27T14:08",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 57088721
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-27T19:03:09+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 194,
+   "err": ""
+  },
+  {
+   "file": "KT_THE13/01_WHY-DONT-WE-JUST-FISH-IN-THIS_101",
+   "at": "2026-12-27T17:09",
+   "ok": true,
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 63709755
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-27T22:04:29+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "published": true,
+   "views": 136,
+   "err": ""
+  }
+ ]
+}
