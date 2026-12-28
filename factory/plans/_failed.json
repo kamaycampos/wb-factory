@@ -6893,6 +6893,236 @@
     "Breathing normally not",
     "just breathing normally"
    ]
+  },
+  "ep_v596rrd_p6/TEA-AND-ONE-MORE": {
+   "plan": "ep_v596rrd_p6",
+   "source": "v596rrd.mp4",
+   "brand": "KT_HOW10",
+   "tries": 1,
+   "why": [
+    "drop KT_HOW10/TEA-AND-ONE-MORE: hook - not a direct promise: \"tea and one more\""
+   ],
+   "slug": "TEA-AND-ONE-MORE",
+   "in": 2783.4,
+   "out": 2882.36,
+   "start_words": "I got green tea and",
+   "end_words": "Anyways, we took some ginger.",
+   "hook": [
+    "tea and one more"
+   ]
+  },
+  "ep_v5jqctd_p7/MILK-I-THINK-ITS-CALLED-KALATA-KALO": {
+   "plan": "ep_v5jqctd_p7",
+   "source": "v5jqctd.mp4",
+   "brand": "KT_THE45",
+   "tries": 1,
+   "why": [
+    "drop KT_THE45/MILK-I-THINK-ITS-CALLED-KALATA-KALO: hook - not a direct promise: \"milk I think it's called\""
+   ],
+   "slug": "MILK-I-THINK-ITS-CALLED-KALATA-KALO",
+   "in": 1557.74,
+   "out": 1637.02,
+   "start_words": "I happen to buy a",
+   "end_words": "That's 100% organic.",
+   "hook": [
+    "milk I think it's called",
+    "Kalata K-A-L-O something"
+   ]
+  },
+  "ep_v5o7ea5/THIS-IS-A-DEADLY-CHEMICAL-AND-ITS": {
+   "plan": "ep_v5o7ea5",
+   "source": "v5o7ea5.mp4",
+   "brand": "KT_I2",
+   "tries": 1,
+   "why": [
+    "drop KT_I2/THIS-IS-A-DEADLY-CHEMICAL-AND-ITS: hook - not a direct promise: \"This is a deadly chemical\""
+   ],
+   "slug": "THIS-IS-A-DEADLY-CHEMICAL-AND-ITS",
+   "in": 347.2,
+   "out": 398.44,
+   "start_words": "This is a deadly chemical",
+   "end_words": "flow of ideas and opinions.",
+   "hook": [
+    "This is a deadly chemical",
+    "and it's outlawed"
+   ]
+  },
+  "ep_v5y9n6n_p5/THE-ADDITIVE-WILL-GET-IS-ALSO-CHEMICALLY": {
+   "plan": "ep_v5y9n6n_p5",
+   "source": "v5y9n6n.mp4",
+   "brand": "KT_DELAY3",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-ADDITIVE-WILL-GET-IS-ALSO-CHEMICALLY_84s.mp4` - the spoken word was on screen in only 6 of 9 moments"
+   ],
+   "slug": "THE-ADDITIVE-WILL-GET-IS-ALSO-CHEMICALLY",
+   "in": 2761.62,
+   "out": 2843.78,
+   "start_words": "the additive will get, is",
+   "end_words": "It's a beautiful business.",
+   "hook": [
+    "the additive will get",
+    "is also chemically"
+   ]
+  },
+  "ep_v5zv1nk_p12/UNTIL-I-FELT-DISGUSTING-BECAUSE-I-ATE": {
+   "plan": "ep_v5zv1nk_p12",
+   "source": "v5zv1nk.mp4",
+   "brand": "KT_THE44",
+   "tries": 1,
+   "why": [
+    "drop KT_THE44/UNTIL-I-FELT-DISGUSTING-BECAUSE-I-ATE: hook - not a direct promise: \"Until I felt disgusting\""
+   ],
+   "slug": "UNTIL-I-FELT-DISGUSTING-BECAUSE-I-ATE",
+   "in": 1946.08,
+   "out": 2049.32,
+   "start_words": "Until I felt disgusting because",
+   "end_words": "doctor and said, \"I'm done.",
+   "hook": [
+    "Until I felt disgusting",
+    "because I ate so much"
+   ]
+  },
+  "ep_v5zv1nk_p12/THIS-WILL-LOCK-IN-THAT-BODY-SET": {
+   "plan": "ep_v5zv1nk_p12",
+   "source": "v5zv1nk.mp4",
+   "brand": "KT_THE44",
+   "tries": 1,
+   "why": [
+    "drop KT_THE44/THIS-WILL-LOCK-IN-THAT-BODY-SET: hook - not a direct promise: \"This will lock\""
+   ],
+   "slug": "THIS-WILL-LOCK-IN-THAT-BODY-SET",
+   "in": 2207.4,
+   "out": 2312.64,
+   "start_words": "This will lock in that",
+   "end_words": "Martin. I said",
+   "hook": [
+    "This will lock",
+    "in that body set weight"
+   ]
+  },
+  "ep_v6v9urd/WERE-NOT-EXERCISING-OUR-BRAIN-POWER": {
+   "plan": "ep_v6v9urd",
+   "source": "v6v9urd.mp4",
+   "brand": "KT_HOW9",
+   "tries": 1,
+   "why": [
+    "drop KT_HOW9/WERE-NOT-EXERCISING-OUR-BRAIN-POWER: hook - not a direct promise: \"We're not exercising\""
+   ],
+   "slug": "WERE-NOT-EXERCISING-OUR-BRAIN-POWER",
+   "in": 246.72,
+   "out": 345.36,
+   "start_words": "We're not exercising our brain",
+   "end_words": "right at my mental fingertips.",
+   "hook": [
+    "We're not exercising",
+    "our brain power"
+   ]
+  },
+  "ep_v6v9urd/SUNLIGHT-GOOD-FOR-NUMBER": {
+   "plan": "ep_v6v9urd",
+   "source": "v6v9urd.mp4",
+   "brand": "KT_HOW9",
+   "tries": 1,
+   "why": [
+    "drop KT_HOW9/SUNLIGHT-GOOD-FOR-NUMBER: hook - not a direct promise: \"Sunlight good for number\""
+   ],
+   "slug": "SUNLIGHT-GOOD-FOR-NUMBER",
+   "in": 872.72,
+   "out": 964.72,
+   "start_words": "Sunlight good for number five.",
+   "end_words": "fifteen of course was kangaroo.",
+   "hook": [
+    "Sunlight good for number"
+   ]
+  },
+  "ep_v6xt8s2/ENERGY-LEVELS-GET-BETTER": {
+   "plan": "ep_v6xt8s2",
+   "source": "v6xt8s2.mp4",
+   "brand": "KT_INSIDE",
+   "tries": 1,
+   "why": [
+    "drop KT_INSIDE/ENERGY-LEVELS-GET-BETTER: hook - not a direct promise: \"Energy levels get better\""
+   ],
+   "slug": "ENERGY-LEVELS-GET-BETTER",
+   "in": 1552.82,
+   "out": 1649.46,
+   "start_words": "Energy levels get better.",
+   "end_words": "And many times it's irrational.",
+   "hook": [
+    "Energy levels get better"
+   ]
+  },
+  "ep_v6y4es4_p5/WHERE-BEFORE-WHEN-I-ATE-SOMETHING-I": {
+   "plan": "ep_v6y4es4_p5",
+   "source": "v6y4es4.mp4",
+   "brand": "KT_KEVIN3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WHERE-BEFORE-WHEN-I-ATE-SOMETHING-I_96s.mp4: ends off the planned words: plan ends 'So that's why I'm asking.', clip ends 'i still know i just loa'"
+   ],
+   "slug": "WHERE-BEFORE-WHEN-I-ATE-SOMETHING-I",
+   "in": 2378.96,
+   "out": 2476.56,
+   "start_words": "Where before when I ate",
+   "end_words": "So that's why I'm asking.",
+   "hook": [
+    "Where before when I ate",
+    "something I got tired"
+   ]
+  },
+  "ep_v7afnp8_p2/BREATHING-IS-SOMETHING": {
+   "plan": "ep_v7afnp8_p2",
+   "source": "v7afnp8.mp4",
+   "brand": "KT_WHY12",
+   "tries": 1,
+   "why": [
+    "drop KT_WHY12/BREATHING-IS-SOMETHING: hook - not a direct promise: \"Breathing is something\""
+   ],
+   "slug": "BREATHING-IS-SOMETHING",
+   "in": 1217.1,
+   "out": 1316.1,
+   "start_words": "Breathing is something throughout history",
+   "end_words": "us how to do that.",
+   "hook": [
+    "Breathing is something"
+   ]
+  },
+  "ep_vy9fd1f1e8_p5/IF-IT-HAS-CANOLA-OIL-THROW-IT": {
+   "plan": "ep_vy9fd1f1e8_p5",
+   "source": "vy9fd1f1e8.mp4",
+   "brand": "KT_WHY13",
+   "tries": 1,
+   "why": [
+    "drop KT_WHY13/IF-IT-HAS-CANOLA-OIL-THROW-IT: hook - not a direct promise: \"If it has canola\""
+   ],
+   "slug": "IF-IT-HAS-CANOLA-OIL-THROW-IT",
+   "in": 853.36,
+   "out": 951.2,
+   "start_words": "If it has canola oil",
+   "end_words": "delicious. Or I",
+   "hook": [
+    "If it has canola",
+    "oil throw it away"
+   ]
+  },
+  "ep_vybf1d4d9f_p4/THUS-WE-SHOULD-ONLY-BE-EATING-RAW": {
+   "plan": "ep_vybf1d4d9f_p4",
+   "source": "vybf1d4d9f.mp4",
+   "brand": "KT_LEARN2",
+   "tries": 1,
+   "why": [
+    "drop KT_LEARN2/THUS-WE-SHOULD-ONLY-BE-EATING-RAW: hook - not a direct promise: \"Thus we should only\""
+   ],
+   "slug": "THUS-WE-SHOULD-ONLY-BE-EATING-RAW",
+   "in": 210.0,
+   "out": 257.0,
+   "start_words": "Thus, we should only be",
+   "end_words": "plenty of enzymes for you.",
+   "hook": [
+    "Thus we should only",
+    "be eating raw food"
+   ]
   }
  },
  "attempts": {
@@ -7026,15 +7256,20 @@
   "ep_v4wdtni_p12": 2,
   "ep_v5lvgyl_p3": 2,
   "ep_v5xlxz8_p3": 2,
-  "ep_v596rrd_p6": 1,
-  "ep_v5jqctd_p7": 1,
-  "ep_v5o7ea5": 1,
-  "ep_v5zv1nk_p12": 1,
-  "ep_v6v9urd": 1,
-  "ep_v6xt8s2": 1,
-  "ep_v6y4es4_p5": 1,
-  "ep_v7afnp8_p2": 1,
-  "ep_vy9fd1f1e8_p5": 1,
-  "ep_vybf1d4d9f_p4": 1
+  "ep_v596rrd_p6": 2,
+  "ep_v5jqctd_p7": 2,
+  "ep_v5o7ea5": 2,
+  "ep_v5zv1nk_p12": 2,
+  "ep_v6v9urd": 2,
+  "ep_v6xt8s2": 2,
+  "ep_v6y4es4_p5": 2,
+  "ep_v7afnp8_p2": 2,
+  "ep_vy9fd1f1e8_p5": 2,
+  "ep_vybf1d4d9f_p4": 2,
+  "ep_v5ao7jx_p4": 1,
+  "ep_v5ixx3h_p7": 1,
+  "ep_v5k3hxf_p6": 1,
+  "ep_v66j311": 1,
+  "ep_vyc256647e_p8": 1
  }
 }
