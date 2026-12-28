@@ -7266,6 +7266,183 @@
    "hook": [
     "You want peanut butter"
    ]
+  },
+  "ep_v4xs1cn_p4/ITS-NOT-JUST-DRINKING-WATER-ITS-THE": {
+   "plan": "ep_v4xs1cn_p4",
+   "source": "v4xs1cn.mp4",
+   "brand": "KT_THE51",
+   "tries": 1,
+   "why": [
+    "drop KT_THE51/ITS-NOT-JUST-DRINKING-WATER-ITS-THE: hook - not a direct promise: \"it's not just drinking\""
+   ],
+   "slug": "ITS-NOT-JUST-DRINKING-WATER-ITS-THE",
+   "in": 3159.76,
+   "out": 3264.76,
+   "start_words": "it's not just drinking water",
+   "end_words": "mentor, I am drinking water.",
+   "hook": [
+    "it's not just drinking",
+    "water it's the water"
+   ]
+  },
+  "ep_v5hfvas/THATS-IN-EVERYTHING-HIGHFRUCTOSE-CORN-SYRUP": {
+   "plan": "ep_v5hfvas",
+   "source": "v5hfvas.mp4",
+   "brand": "KT_THE54",
+   "tries": 1,
+   "why": [
+    "drop KT_THE54/THATS-IN-EVERYTHING-HIGHFRUCTOSE-CORN-SYRUP: hook - not a direct promise: \"That's in everything\""
+   ],
+   "slug": "THATS-IN-EVERYTHING-HIGHFRUCTOSE-CORN-SYRUP",
+   "in": 40.0,
+   "out": 137.68,
+   "start_words": "That's in everything, high-fructose corn",
+   "end_words": "the Kevin was right file.",
+   "hook": [
+    "That's in everything",
+    "high-fructose corn syrup"
+   ]
+  },
+  "ep_v5kg9ip_p4/ITS-EPSOM-SALTS-WHICH-IS-ITS-NOT": {
+   "plan": "ep_v5kg9ip_p4",
+   "source": "v5kg9ip.mp4",
+   "brand": "KT_HOW12",
+   "tries": 1,
+   "why": [
+    "drop KT_HOW12/ITS-EPSOM-SALTS-WHICH-IS-ITS-NOT: hook - not a direct promise: \"It's Epsom salts\""
+   ],
+   "slug": "ITS-EPSOM-SALTS-WHICH-IS-ITS-NOT",
+   "in": 1434.52,
+   "out": 1509.52,
+   "start_words": "It's Epsom salts, which is",
+   "end_words": "aggression by up to 30%.",
+   "hook": [
+    "It's Epsom salts",
+    "which is it's not salt"
+   ]
+  },
+  "ep_v5v95gt_p2/YOU-COULD-BE-EATING": {
+   "plan": "ep_v5v95gt_p2",
+   "source": "v5v95gt.mp4",
+   "brand": "KT_THE53",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-COULD-BE-EATING_58s.mp4: [FAIL] 01_YOU-COULD-BE-EATING_58s.mp4                         19 captions vs the sound  median +0.00s  worst-10% 0.56s  | words captioned 100%"
+   ],
+   "slug": "YOU-COULD-BE-EATING",
+   "in": 1859.36,
+   "out": 1923.92,
+   "start_words": "You could be eating better",
+   "end_words": "It's completely filling.",
+   "hook": [
+    "You could be eating"
+   ]
+  },
+  "ep_v5vyhjt_p6/IN-THE-PRODUCTION-OF-FRIED-FOOD": {
+   "plan": "ep_v5vyhjt_p6",
+   "source": "v5vyhjt.mp4",
+   "brand": "KT_THE55",
+   "tries": 1,
+   "why": [
+    "drop KT_THE55/IN-THE-PRODUCTION-OF-FRIED-FOOD: hook - not a direct promise: \"in the production\""
+   ],
+   "slug": "IN-THE-PRODUCTION-OF-FRIED-FOOD",
+   "in": 1134.0,
+   "out": 1198.0,
+   "start_words": "in the production of fried",
+   "end_words": "really, really bad for you.",
+   "hook": [
+    "in the production",
+    "of fried food"
+   ]
+  },
+  "ep_v77w5tc/DOCTORS-WILL-SAY-THATS": {
+   "plan": "ep_v77w5tc",
+   "source": "v77w5tc.mp4",
+   "brand": "KT_THE50",
+   "tries": 1,
+   "why": [
+    "drop KT_THE50/DOCTORS-WILL-SAY-THATS: hook - not a direct promise: \"Doctors will say that's\""
+   ],
+   "slug": "DOCTORS-WILL-SAY-THATS",
+   "in": 754.0,
+   "out": 812.0,
+   "start_words": "Doctors will say that's impossible.",
+   "end_words": "about, can affect your body.",
+   "hook": [
+    "Doctors will say that's"
+   ]
+  },
+  "ep_vy0fe7d6f8_p2/WHEN-YOU-ACTUALLY-EAT": {
+   "plan": "ep_vy0fe7d6f8_p2",
+   "source": "vy0fe7d6f8.mp4",
+   "brand": "KT_THE52",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WHEN-YOU-ACTUALLY-EAT_95s.mp4: ends off the planned words: plan ends 'the quality of your life.', clip ends 'what happens when you juice fast'"
+   ],
+   "slug": "WHEN-YOU-ACTUALLY-EAT",
+   "in": 421.6,
+   "out": 526.0,
+   "start_words": "when you actually eat food",
+   "end_words": "the quality of your life.",
+   "hook": [
+    "when you actually eat"
+   ]
+  },
+  "ep_vyc35284ba_p5/ITS-ABOUT-SALT-AND-I-HAVE-SOME": {
+   "plan": "ep_vyc35284ba_p5",
+   "source": "vyc35284ba.mp4",
+   "brand": "KT_EAT2",
+   "tries": 1,
+   "why": [
+    "drop KT_EAT2/ITS-ABOUT-SALT-AND-I-HAVE-SOME: hook - not a direct promise: \"It's about salt\""
+   ],
+   "slug": "ITS-ABOUT-SALT-AND-I-HAVE-SOME",
+   "in": 24.08,
+   "out": 126.4,
+   "start_words": "It's about salt and I",
+   "end_words": "Doesn't sound good, does it?",
+   "hook": [
+    "It's about salt",
+    "and I have some props"
+   ]
+  },
+  "ep_vyc35284ba_p5/IT-LEACHES-ALL-THE-MINERALS-OUT-OF": {
+   "plan": "ep_vyc35284ba_p5",
+   "source": "vyc35284ba.mp4",
+   "brand": "KT_EAT2",
+   "tries": 1,
+   "why": [
+    "drop KT_EAT2/IT-LEACHES-ALL-THE-MINERALS-OUT-OF: hook - not a direct promise: \"It leaches all the minerals\""
+   ],
+   "slug": "IT-LEACHES-ALL-THE-MINERALS-OUT-OF",
+   "in": 237.28,
+   "out": 337.04,
+   "start_words": "It leaches all the minerals",
+   "end_words": "and sold it to us.",
+   "hook": [
+    "It leaches all the minerals",
+    "out of the salt"
+   ]
+  },
+  "ep_vyde2909d2_p3/ITS-PROBABLY-AVAILABLE-IN-THE-LOCAL-WHOLE": {
+   "plan": "ep_vyde2909d2_p3",
+   "source": "vyde2909d2.mp4",
+   "brand": "KT_HOW13",
+   "tries": 1,
+   "why": [
+    "drop KT_HOW13/ITS-PROBABLY-AVAILABLE-IN-THE-LOCAL-WHOLE: hook - not a direct promise: \"It's probably available\""
+   ],
+   "slug": "ITS-PROBABLY-AVAILABLE-IN-THE-LOCAL-WHOLE",
+   "in": 136.0,
+   "out": 196.0,
+   "start_words": "It's probably available in the",
+   "end_words": "It's like a miracle.",
+   "hook": [
+    "It's probably available",
+    "in the local Whole Foods"
+   ]
   }
  },
  "attempts": {
@@ -7414,14 +7591,15 @@
   "ep_v5k3hxf_p6": 2,
   "ep_v66j311": 2,
   "ep_vyc256647e_p8": 2,
-  "ep_v4xs1cn_p4": 1,
-  "ep_v5hfvas": 1,
-  "ep_v5kg9ip_p4": 1,
-  "ep_v5v95gt_p2": 1,
-  "ep_v5vyhjt_p6": 1,
-  "ep_v77w5tc": 1,
-  "ep_vy0fe7d6f8_p2": 1,
-  "ep_vyc35284ba_p5": 1,
-  "ep_vyde2909d2_p3": 1
+  "ep_v4xs1cn_p4": 2,
+  "ep_v5hfvas": 2,
+  "ep_v5kg9ip_p4": 2,
+  "ep_v5v95gt_p2": 2,
+  "ep_v5vyhjt_p6": 2,
+  "ep_v77w5tc": 2,
+  "ep_vy0fe7d6f8_p2": 2,
+  "ep_vyc35284ba_p5": 2,
+  "ep_vyde2909d2_p3": 2,
+  "ep_v5vyhjt_p7": 1
  }
 }
