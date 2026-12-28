@@ -1,0 +1,45 @@
+name: oneoff check
+on:
+  push:
+    paths: [".github/workflows/oneoff_check.yml"]
+permissions: { contents: write }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - name: Take the herpes ebook line off WB's live YouTube descriptions (Kamay 28 Dec)
+        run: |
+          python - <<'P'
+          import json, os, re, requests
+          t=requests.post("https://oauth2.googleapis.com/token",data={"client_id":os.environ["YT_CLIENT_ID"],"client_secret":os.environ["YT_CLIENT_SECRET"],"refresh_token":os.environ["YT_REFRESH_TOKEN"],"grant_type":"refresh_token"}).json()["access_token"]
+          H={"Authorization":"Bearer "+t}; Y="https://www.googleapis.com/youtube/v3"
+          up=requests.get(Y+"/channels",params={"part":"contentDetails","mine":"true"},headers=H).json()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+          ids=[]; tok=None
+          for _ in range(3):
+              pl=requests.get(Y+"/playlistItems",params={"part":"contentDetails","playlistId":up,"maxResults":50,**({"pageToken":tok} if tok else {})},headers=H).json()
+              ids+=[i["contentDetails"]["videoId"] for i in pl.get("items",[]) if i["contentDetails"].get("videoPublishedAt","")>="2026-12-22"]
+              tok=pl.get("nextPageToken")
+              if not tok: break
+          out=[]
+          for i in range(0,len(ids),50):
+              vs=requests.get(Y+"/videos",params={"part":"snippet","id":",".join(ids[i:i+50])},headers=H).json().get("items",[])
+              for v in vs:
+                  sn=v["snippet"]; desc=sn.get("description","")
+                  keep=[l for l in desc.split("\n") if not re.search(r"herpes", l, re.I)]
+                  if len(keep)==len(desc.split("\n")): continue
+                  body={"id":v["id"],"snippet":{"title":sn["title"],"description":"\n".join(keep).strip(),"categoryId":sn.get("categoryId","22"),**({"tags":sn["tags"]} if sn.get("tags") else {})}}
+                  r=requests.put(Y+"/videos",params={"part":"snippet"},headers=H,json=body)
+                  out.append([v["id"],r.status_code,(r.json().get("error") or {}).get("message","")[:100] if r.status_code>=300 else "ok"])
+          json.dump({"checked":len(ids),"changed":out},open("state/oneoff_check.json","w"),indent=1)
+          print(len(ids), out)
+          P
+      - run: |
+          git config user.name factory; git config user.email noreply@github.com
+          git add state/oneoff_check.json; git commit -q -m "oneoff check"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 3; done
