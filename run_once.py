@@ -60,6 +60,12 @@ WIN_MIN = int(os.environ.get("WINNER_MIN_VIEWS", "1000"))
 WIN_DAYS = int(os.environ.get("WINNER_DAYS", "30"))
 
 
+def engine_poster_already(c):
+    sys.path.insert(0, os.path.join(HERE, "engine"))
+    import poster                                       # noqa: E402
+    return poster.tiktok_already(c)
+
+
 def mark_winners(man):
     """Flag the clips that proved themselves on Instagram and still owe TikTok. Returns how many were new."""
     try:
@@ -77,7 +83,8 @@ def mark_winners(man):
         v = last.get(c["file"], ("", 0))[1]
         st = str((c.get("status") or {}).get("tiktok", "")).lower()
         if (not c.get("posted_at") or c["posted_at"] < cut or v < WIN_MIN or c.get("tiktok_winner")
-                or st == "posted" or "inbox" in st or "processing" in st):
+                or st == "posted" or "inbox" in st or "processing" in st
+                or engine_poster_already(c)):           # TikTok already has it (28 Dec 2026)
             continue
         c["tiktok_winner"] = v
         c["tiktok_retry"] = True
