@@ -7760,13 +7760,12 @@
    "done": false,
    "status": {
     "facebook": "posted",
-    "instagram": "timed out waiting for Instagram to fetch the video (3 min)",
     "youtube": "posted",
     "tiktok": "posted"
    },
    "media_tag": "media",
    "look": "cinema+health",
-   "scheduled_at": "2026-12-29T14:14",
+   "scheduled_at": "2026-12-29T15:19",
    "cta_keyword": "HEALTH",
    "cta_variant": 3,
    "cta_kind": "offer",
@@ -7777,7 +7776,11 @@
     "tiktok": "https://tiktok.com/@wb_organics/video/7724810984623181069"
    },
    "caption_at_post": "Kevin Trudeau says: \"That's how I preferred to eat mine. Then one half of an apple or a small handful of strawberries. It sounds terrible, I know, and when I read this and I sat down with Dr. Martin, I thought, \"I'm going to be hungry. I'm going to feel like I'm depriving myself. I'm going to be thinking about food all day long. I'm going to be struggling.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
-   "posted_at": "2026-12-29T14:34"
+   "posted_at": "2026-12-29T14:34",
+   "ig_retried": true,
+   "retry_only": [
+    "instagram"
+   ]
   },
   {
    "file": "KT_FROM/01_EAT-THAT-EVERY-DAY-BECAUSE-THATS-MY_57s.mp4",
