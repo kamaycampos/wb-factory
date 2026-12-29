@@ -1,11 +1,11 @@
 {
- "at": "2026-12-29T01:06",
+ "at": "2026-12-29T06:46",
  "account": "wb_organics",
  "profile": {
-  "video_count": 208,
   "follower_count": 172,
   "following_count": 4,
-  "likes_count": 2584
+  "likes_count": 2634,
+  "video_count": 210
  },
  "videos": {
   "unmatched/7674233462773075214": {
@@ -90,7 +90,7 @@
   },
   "KT_CHOLESTEROLR2/01_WHAT-YOUR-CHOLESTEROL-IS-REALLY-DOING_113s.mp4": {
    "id": "7699286475640179982",
-   "view_count": 2719,
+   "view_count": 2720,
    "like_count": 83,
    "comment_count": 14,
    "share_count": 33,
@@ -430,7 +430,7 @@
   },
   "KT_SCIENCESAYS/01_WHOSE-SCIENCE-ON-YOUR-TAP-WATER_55s.mp4": {
    "id": "7706220050268704030",
-   "view_count": 273,
+   "view_count": 274,
    "like_count": 10,
    "comment_count": 2,
    "share_count": 0,
@@ -660,7 +660,7 @@
   },
   "KT_HYDRATEFIX/01_WHY-YOUR-COFFEE-BLOCKS-YOUR-MUSCLE_163s.mp4": {
    "id": "7708897334675000590",
-   "view_count": 374,
+   "view_count": 375,
    "like_count": 21,
    "comment_count": 0,
    "share_count": 7,
@@ -1150,7 +1150,7 @@
   },
   "KT_GUTFACTS/01_WHY-YOUR-COFFEE-HURTS-GOOD-BACTERIA_111s.mp4": {
    "id": "7715517648343239949",
-   "view_count": 92,
+   "view_count": 93,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 1,
@@ -1530,7 +1530,7 @@
   },
   "KT_COFFEECUP/01_WHY-YOUR-LATTE-ISNT-REALLY-COFFEE_80s.mp4": {
    "id": "7720513536916524301",
-   "view_count": 511,
+   "view_count": 512,
    "like_count": 40,
    "comment_count": 4,
    "share_count": 7,
@@ -1630,7 +1630,7 @@
   },
   "KT_SALTPLASTIC/01_THE-SECRET-TO-FEWER-MUSCLE-CRAMPS_45s.mp4": {
    "id": "7721142356451380494",
-   "view_count": 21,
+   "view_count": 22,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -1670,10 +1670,10 @@
   },
   "unmatched/7721426523122666765": {
    "id": "7721426523122666765",
-   "view_count": 321,
+   "view_count": 322,
    "like_count": 13,
    "comment_count": 2,
-   "share_count": 0,
+   "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721426523122666765?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 70,
    "posted": "2026-12-20T16:39"
@@ -1720,8 +1720,8 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 1486,
-   "like_count": 128,
+   "view_count": 1528,
+   "like_count": 130,
    "comment_count": 0,
    "share_count": 8,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721904865546456333?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1800,8 +1800,8 @@
   },
   "KT_COFFEE/01_DONT-ADD-ANYTHING-TO-THE-COFFEE_47s.mp4": {
    "id": "7722597002093006094",
-   "view_count": 1296,
-   "like_count": 37,
+   "view_count": 1330,
+   "like_count": 38,
    "comment_count": 5,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7722597002093006094?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1810,7 +1810,7 @@
   },
   "KT_BEANSR3/01_THE-NUMBER-ONE-INGREDIENT-YOU-THINK-IS_52s.mp4": {
    "id": "7722627963954482446",
-   "view_count": 280,
+   "view_count": 281,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 0,
@@ -1820,7 +1820,7 @@
   },
   "KT_LABELR3/01_DONT-READ-THE-FRONT-OF-THE-LABEL_61s.mp4": {
    "id": "7722674637351472398",
-   "view_count": 571,
+   "view_count": 572,
    "like_count": 44,
    "comment_count": 0,
    "share_count": 7,
@@ -1860,7 +1860,7 @@
   },
   "KT_CELLULAR/01_HOW-TO-DE-PLASTIC-YOUR-LIFE_47s.mp4": {
    "id": "7722968343937961230",
-   "view_count": 541,
+   "view_count": 542,
    "like_count": 35,
    "comment_count": 0,
    "share_count": 7,
@@ -1930,7 +1930,7 @@
   },
   "KT_RESTAURANTWATER/01_DONT-DRINK-TAP-WATER-AT-RESTAURANTS_43s.mp4": {
    "id": "7723422199570369806",
-   "view_count": 1430,
+   "view_count": 1449,
    "like_count": 60,
    "comment_count": 0,
    "share_count": 4,
@@ -1940,8 +1940,8 @@
   },
   "KT_DELAY2/01_YOU-NEED-TO-TAKE-A-BLOOD-PANEL_47s.mp4": {
    "id": "7723607782695439630",
-   "view_count": 390,
-   "like_count": 34,
+   "view_count": 392,
+   "like_count": 35,
    "comment_count": 0,
    "share_count": 5,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7723607782695439630?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1960,7 +1960,7 @@
   },
   "KT_WATER4/01_WATER-AND-POSITIVE-THOUGHTS_48s.mp4": {
    "id": "7723706083197472013",
-   "view_count": 336,
+   "view_count": 340,
    "like_count": 22,
    "comment_count": 0,
    "share_count": 0,
@@ -1970,7 +1970,7 @@
   },
   "KT_INSIDER/01_YOU-SEE-ALL-THESE-ADS-FOR-FULL_52s.mp4": {
    "id": "7723742103548873998",
-   "view_count": 221,
+   "view_count": 225,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
@@ -1980,8 +1980,8 @@
   },
   "KT_THE10/01_DRINK-ONE-GALLON-OF-WATER-A-DAY_96s.mp4": {
    "id": "7723788897876020493",
-   "view_count": 581,
-   "like_count": 39,
+   "view_count": 587,
+   "like_count": 40,
    "comment_count": 3,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7723788897876020493?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1990,8 +1990,8 @@
   },
   "KT_THE11/01_YOU-EAT-THE-EXACT_98s.mp4": {
    "id": "7723969211004947742",
-   "view_count": 344,
-   "like_count": 25,
+   "view_count": 376,
+   "like_count": 26,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7723969211004947742?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2000,8 +2000,8 @@
   },
   "KT_YOULL/01_THE-WHOLE-BRAIN-VIBRATES_89s.mp4": {
    "id": "7724031634781130014",
-   "view_count": 250,
-   "like_count": 21,
+   "view_count": 258,
+   "like_count": 22,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7724031634781130014?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2010,8 +2010,8 @@
   },
   "KT_THE12/01_YOUR-ENERGY-LEVELS-ARE-GOING-TO-SKYROCKET_97s.mp4": {
    "id": "7724062171067387150",
-   "view_count": 372,
-   "like_count": 25,
+   "view_count": 416,
+   "like_count": 29,
    "comment_count": 2,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7724062171067387150?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2020,7 +2020,7 @@
   },
   "KT_THE13/01_WHY-DONT-WE-JUST-FISH-IN-THIS_101s.mp4": {
    "id": "7724108881508502798",
-   "view_count": 198,
+   "view_count": 213,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
@@ -2030,8 +2030,8 @@
   },
   "KT_LEARN/01_YOU-WANT-TO-HAVE-YOUR-YOUR-FOOD_94s.mp4": {
    "id": "7724160171940875533",
-   "view_count": 259,
-   "like_count": 10,
+   "view_count": 274,
+   "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7724160171940875533?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2040,8 +2040,8 @@
   },
   "KT_THE14/01_YOU-CAN-LOOK-AT-THE-WATER_47s.mp4": {
    "id": "7724217593023745293",
-   "view_count": 171,
-   "like_count": 11,
+   "view_count": 246,
+   "like_count": 16,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7724217593023745293?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2050,8 +2050,8 @@
   },
   "KT_INFLATION2/01_YOU-GET-A-BODY-SCRUB-IN-THE_85s.mp4": {
    "id": "7724351092141722894",
-   "view_count": 42,
-   "like_count": 2,
+   "view_count": 95,
+   "like_count": 4,
    "comment_count": 2,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7724351092141722894?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2060,18 +2060,18 @@
   },
   "KT_NEURO/01_THE-WATER-WAS-FROZEN_95s.mp4": {
    "id": "7724402866978409741",
-   "view_count": 20,
-   "like_count": 1,
+   "view_count": 133,
+   "like_count": 3,
    "comment_count": 0,
-   "share_count": 0,
+   "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7724402866978409741?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 95,
    "posted": "2026-12-28T17:08"
   },
   "KT_YOU/01_TWO-DIFFERENT-PARTS-OF-THE-BRAIN_77s.mp4": {
    "id": "7724449416446233869",
-   "view_count": 54,
-   "like_count": 2,
+   "view_count": 217,
+   "like_count": 23,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7724449416446233869?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2080,13 +2080,33 @@
   },
   "KT_YOUR2/01_YOU-HAVE-A-BRAIN_87s.mp4": {
    "id": "7724480110589480206",
-   "view_count": 17,
-   "like_count": 1,
+   "view_count": 133,
+   "like_count": 8,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7724480110589480206?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 87,
    "posted": "2026-12-28T22:08"
+  },
+  "KT_SUCCESS2/01_YOUR-BODY-WILL-FEEL_95s.mp4": {
+   "id": "7724526913900858654",
+   "view_count": 6,
+   "like_count": 1,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7724526913900858654?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 94,
+   "posted": "2026-12-29T01:09"
+  },
+  "KT_KEVINS/01_DONT-WANT-PLASTIC-AROUND-MY-FOOD_50s.mp4": {
+   "id": "7724587810589625613",
+   "view_count": 6,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@wb_organics/video/7724587810589625613?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 50,
+   "posted": "2026-12-29T05:06"
   }
  }
 }
