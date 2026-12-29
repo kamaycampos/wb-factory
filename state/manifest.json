@@ -7757,9 +7757,10 @@
    "caption": "Kevin Trudeau says: \"That's how I preferred to eat mine. Then one half of an apple or a small handful of strawberries. It sounds terrible, I know, and when I read this and I sat down with Dr. Martin, I thought, \"I'm going to be hungry. I'm going to feel like I'm depriving myself. I'm going to be thinking about food all day long. I'm going to be struggling.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
    "hook": "how I preferred to eat mine",
    "bytes": 48841829,
-   "done": false,
+   "done": true,
    "status": {
     "facebook": "posted",
+    "instagram": "posted",
     "youtube": "posted",
     "tiktok": "posted"
    },
@@ -7773,14 +7774,12 @@
    "links": {
     "facebook": "https://facebook.com/reel/4555938941387560/",
     "youtube": "https://youtube.com/shorts/DNBQPU-KE80",
-    "tiktok": "https://tiktok.com/@wb_organics/video/7724810984623181069"
+    "tiktok": "https://tiktok.com/@wb_organics/video/7724810984623181069",
+    "instagram": "https://www.instagram.com/reel/Dhi7w_ngOfM/"
    },
    "caption_at_post": "Kevin Trudeau says: \"That's how I preferred to eat mine. Then one half of an apple or a small handful of strawberries. It sounds terrible, I know, and when I read this and I sat down with Dr. Martin, I thought, \"I'm going to be hungry. I'm going to feel like I'm depriving myself. I'm going to be thinking about food all day long. I'm going to be struggling.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
-   "posted_at": "2026-12-29T14:34",
-   "ig_retried": true,
-   "retry_only": [
-    "instagram"
-   ]
+   "posted_at": "2026-12-29T15:27",
+   "ig_retried": true
   },
   {
    "file": "KT_FROM/01_EAT-THAT-EVERY-DAY-BECAUSE-THATS-MY_57s.mp4",
