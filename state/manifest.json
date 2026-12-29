@@ -7717,13 +7717,12 @@
    "done": false,
    "status": {
     "facebook": "posted",
-    "instagram": "timed out waiting for Instagram to fetch the video (3 min)",
     "youtube": "posted",
     "tiktok": "posted"
    },
    "media_tag": "media",
    "look": "cinema+health",
-   "scheduled_at": "2026-12-29T07:48",
+   "scheduled_at": "2026-12-29T08:59",
    "cta_keyword": "HEALTH",
    "cta_variant": 1,
    "cta_kind": "offer",
@@ -7734,7 +7733,11 @@
     "tiktok": "https://tiktok.com/@wb_organics/video/7724712898076937485"
    },
    "caption_at_post": "Kevin Trudeau says: \"I drink water 99% of the time. Sometimes I put some tea in the water and drink tea. That's what I drink. That's what I drink. Thank you for asking. So if you're drinking beer, I don't drink American beer because it has rice in it and high fructose corn syrup. I only drink imported German beer, primarily Belgian beer. If I'm drinking scotch or vodka, vodka, I always drink potato vodka. They don't have fluorinated water sources where they come from.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
-   "posted_at": "2026-12-29T08:14"
+   "posted_at": "2026-12-29T08:14",
+   "ig_retried": true,
+   "retry_only": [
+    "instagram"
+   ]
   },
   {
    "file": "KT_THE18/02_HOW-I-PREFERRED-TO-EAT-MINE_92s.mp4",
