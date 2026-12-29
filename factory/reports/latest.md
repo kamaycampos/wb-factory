@@ -1,22 +1,36 @@
-## ep_v4sow6o_p5: 1 of 1 clip(s) passed every gate
+## ep_v4sow6o_p6: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-28 19:01
-  note KT_THE57/THE-TRUTH-ABOUT-TABLE-SALT: end snapped 3391.39 -> 3390.20s (after 'why we're all bloating')
-  note KT_THE57/THE-TRUTH-ABOUT-TABLE-SALT: ending kept on the planner's words 'why we're all bloating' (cuts mid-sentence)
-ep_v4sow6o_p5__s0 (KT_THE57): 1 of 1 passed pre-render gates
+## 2026-12-29 07:34
+  note KT_SUCCESS3/PROPER-SALT-BENEFITS-FOR-DIGESTION: end snapped 4028.84 -> 4027.92s (after 'gas or bloating so the')
+  note KT_SUCCESS3/PROPER-SALT-BENEFITS-FOR-DIGESTION: ending kept on the planner's words 'gas or bloating so the' (introduces, does not claim, next line completes it)
+ep_v4sow6o_p6__s0 (KT_SUCCESS3): 1 of 1 passed pre-render gates
 
-RENDER ep_v4sow6o_p5__s0
-  PASS 01_THE-TRUTH-ABOUT-TABLE-SALT_40s.mp4  01_THE-TRUTH-ABOUT-TABLE-SALT_40s.mp4                  15 captions vs the sound  median +0
-       FIRST 5s : So all of the salt that you get, which is iodized, they put iodine in it. They bleach it, by the way. | LAST  8s : Our hormones get screwed up, we get depressed, we also get hungry, we get stupidly thirsty, and we wonder why we are all bloating.
-TEST MODE - passing clips NOT uploaded or queued: KT_THE57
-  test clip kept in previews: TEST_KT_THE57--01_THE-TRUTH-ABOUT-TABLE-SALT_40s.mp4
+RENDER ep_v4sow6o_p6__s0
+  FAIL 01_PROPER-SALT-BENEFITS-FOR-DIGESTION_89s.mp4: ends off the planned words: plan ends 'gas or bloating so the', clip ends 'do burp and gas or bloating'
 
 
-## UPLOAD
-1 clip(s) to add:
-   KT_THE57/01_THE-TRUTH-ABOUT-TABLE-SALT_40s.mp4  (23 MB)
-   added KT_THE57/01_THE-TRUTH-ABOUT-TABLE-SALT_40s.mp4  (release media)
+## ep_v5bjssb_p4: 0 of 6 clip(s) passed every gate
 
-manifest now holds 314 clips
-commit and push state/manifest.json to let the machine see them
+
+## 2026-12-29 07:37
+  drop KT_LEARN3/FOODS-THAT-OBVIOUSLY-NEED-TO-BE-COOKED: hook - not a direct promise: "foods that obviously"
+  drop KT_LEARN3/ITS-ALL-RAW-VEGETABLES: hook - not a direct promise: "it's all raw vegetables"
+ep_v5bjssb_p4__s0 (KT_LEARN3): 0 of 2 passed pre-render gates
+nothing to build
+
+
+
+## 2026-12-29 07:34
+  drop KT_LEARN3/BOTTOM-LINE-IF-YOURE-GOING-TO-HAVE: hook - not a direct promise: "bottom line if you're"
+  drop KT_LEARN3/LETS-TALK-ABOUT-WATER: hook - not a direct promise: "Let's talk about water"
+ep_v5bjssb_p4__s1 (KT_LEARN3): 0 of 2 passed pre-render gates
+nothing to build
+
+
+
+## 2026-12-29 07:36
+  drop KT_LEARN3/YOURE-FROM-A-FARM: hook - not a direct promise: "You're from a farm"
+  drop KT_LEARN3/JUST-GET-RID-OF-EVERYTHING-OUT-GET: hook - not a direct promise: "Just get rid of everything"
+ep_v5bjssb_p4__s2 (KT_LEARN3): 0 of 2 passed pre-render gates
+nothing to build
