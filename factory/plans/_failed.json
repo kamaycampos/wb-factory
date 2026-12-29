@@ -7460,6 +7460,129 @@
    "hook": [
     "Wheat in America"
    ]
+  },
+  "ep_v4sow6o_p6/PROPER-SALT-BENEFITS-FOR-DIGESTION": {
+   "plan": "ep_v4sow6o_p6",
+   "source": "v4sow6o.mp4",
+   "brand": "KT_SUCCESS3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_PROPER-SALT-BENEFITS-FOR-DIGESTION_89s.mp4: ends off the planned words: plan ends 'gas or bloating so the', clip ends 'do burp and gas or bloating'"
+   ],
+   "slug": "PROPER-SALT-BENEFITS-FOR-DIGESTION",
+   "in": 3937.82,
+   "out": 4033.18,
+   "start_words": "will always help keep the",
+   "end_words": "gas or bloating so the",
+   "hook": [
+    "The proper salt",
+    "helps break down food"
+   ]
+  },
+  "ep_v5bjssb_p4/FOODS-THAT-OBVIOUSLY-NEED-TO-BE-COOKED": {
+   "plan": "ep_v5bjssb_p4",
+   "source": "v5bjssb.mp4",
+   "brand": "KT_LEARN3",
+   "tries": 1,
+   "why": [
+    "drop KT_LEARN3/FOODS-THAT-OBVIOUSLY-NEED-TO-BE-COOKED: hook - not a direct promise: \"foods that obviously\""
+   ],
+   "slug": "FOODS-THAT-OBVIOUSLY-NEED-TO-BE-COOKED",
+   "in": 412.12,
+   "out": 465.56,
+   "start_words": "I mean, look, there's certain",
+   "end_words": "their body and build it.",
+   "hook": [
+    "foods that obviously",
+    "need to be cooked"
+   ]
+  },
+  "ep_v5bjssb_p4/ITS-ALL-RAW-VEGETABLES": {
+   "plan": "ep_v5bjssb_p4",
+   "source": "v5bjssb.mp4",
+   "brand": "KT_LEARN3",
+   "tries": 1,
+   "why": [
+    "drop KT_LEARN3/ITS-ALL-RAW-VEGETABLES: hook - not a direct promise: \"it's all raw vegetables\""
+   ],
+   "slug": "ITS-ALL-RAW-VEGETABLES",
+   "in": 465.56,
+   "out": 520.08,
+   "start_words": "it's all raw vegetables.",
+   "end_words": "your body know what's coming.",
+   "hook": [
+    "it's all raw vegetables"
+   ]
+  },
+  "ep_v5bjssb_p4/BOTTOM-LINE-IF-YOURE-GOING-TO-HAVE": {
+   "plan": "ep_v5bjssb_p4",
+   "source": "v5bjssb.mp4",
+   "brand": "KT_LEARN3",
+   "tries": 1,
+   "why": [
+    "drop KT_LEARN3/BOTTOM-LINE-IF-YOURE-GOING-TO-HAVE: hook - not a direct promise: \"bottom line if you're\""
+   ],
+   "slug": "BOTTOM-LINE-IF-YOURE-GOING-TO-HAVE",
+   "in": 584.88,
+   "out": 636.52,
+   "start_words": "bottom line, if you're going",
+   "end_words": "body can assimilate the nutrients.",
+   "hook": [
+    "bottom line if you're",
+    "going to have raw food"
+   ]
+  },
+  "ep_v5bjssb_p4/LETS-TALK-ABOUT-WATER": {
+   "plan": "ep_v5bjssb_p4",
+   "source": "v5bjssb.mp4",
+   "brand": "KT_LEARN3",
+   "tries": 1,
+   "why": [
+    "drop KT_LEARN3/LETS-TALK-ABOUT-WATER: hook - not a direct promise: \"Let's talk about water\""
+   ],
+   "slug": "LETS-TALK-ABOUT-WATER",
+   "in": 1273.12,
+   "out": 1369.36,
+   "start_words": "Let's talk about water.",
+   "end_words": "Water is water.",
+   "hook": [
+    "Let's talk about water"
+   ]
+  },
+  "ep_v5bjssb_p4/YOURE-FROM-A-FARM": {
+   "plan": "ep_v5bjssb_p4",
+   "source": "v5bjssb.mp4",
+   "brand": "KT_LEARN3",
+   "tries": 1,
+   "why": [
+    "drop KT_LEARN3/YOURE-FROM-A-FARM: hook - not a direct promise: \"You're from a farm\""
+   ],
+   "slug": "YOURE-FROM-A-FARM",
+   "in": 1588.16,
+   "out": 1679.76,
+   "start_words": "You're from a farm, you",
+   "end_words": "arthritis just don't drink water.",
+   "hook": [
+    "You're from a farm"
+   ]
+  },
+  "ep_v5bjssb_p4/JUST-GET-RID-OF-EVERYTHING-OUT-GET": {
+   "plan": "ep_v5bjssb_p4",
+   "source": "v5bjssb.mp4",
+   "brand": "KT_LEARN3",
+   "tries": 1,
+   "why": [
+    "drop KT_LEARN3/JUST-GET-RID-OF-EVERYTHING-OUT-GET: hook - not a direct promise: \"Just get rid of everything\""
+   ],
+   "slug": "JUST-GET-RID-OF-EVERYTHING-OUT-GET",
+   "in": 1728.64,
+   "out": 1804.08,
+   "start_words": "Just get rid of everything",
+   "end_words": "You break down protein.",
+   "hook": [
+    "Just get rid of everything",
+    "out get your tea"
+   ]
   }
  },
  "attempts": {
@@ -7618,7 +7741,7 @@
   "ep_vyc35284ba_p5": 2,
   "ep_vyde2909d2_p3": 2,
   "ep_v5vyhjt_p7": 2,
-  "ep_v4sow6o_p6": 1,
-  "ep_v5bjssb_p4": 1
+  "ep_v4sow6o_p6": 2,
+  "ep_v5bjssb_p4": 2
  }
 }
