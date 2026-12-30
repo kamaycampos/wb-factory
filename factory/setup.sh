@@ -53,6 +53,9 @@ cp factory/kt_series.json "$K/kt_series.json"
 # A MEMBER'S OWN STYLE (Affiliate Factory, 2 Oct 2026). Only a member's copy has
 # my_brand/style.json; without it the renderer keeps every house default.
 if [ -f my_brand/style.json ]; then cp my_brand/style.json "$K/style.json"; fi
+# THE BRAND'S HOOK SWITCH REACHES THE BUILD (30 Dec 2026). kt_hooks.py runs from $K, not from the repo, so it never
+# found my_brand/hooks.json: Kamay's 27 Dec yes held in the planner and not here, and 66 planned WB clips were dropped.
+if [ -f my_brand/hooks.json ]; then mkdir -p "$K/my_brand"; cp my_brand/hooks.json "$K/my_brand/hooks.json"; fi
 ln -sfn "$GITHUB_WORKSPACE" "$K/kt-machine"
 
 # whisper.cpp pinned to the exact commit the Mac runs, so word timings match.

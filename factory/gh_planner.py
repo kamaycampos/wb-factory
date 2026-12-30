@@ -1044,7 +1044,7 @@ def _windows(v, used):
         # free AI, which says how many of its first words make the hook (4-9); code checks every word is his.
         src = first.split()[:14]
         lane_at = next((n for n in range(len(src)) if HOOK_LANE and HOOK_LANE.search(src[n])), 0 if not HOOK_LANE else None)
-        if lane_at is None or lane_at > 8 or len(src) < 4:
+        if lane_at is None or lane_at > 11 or len(src) < 4:   # 30 Dec 2026: compose_hooks writes the hook
             continue
         if not KT and AVOID_WORDS.search(" ".join(src[:9]).lower()):
             continue                     # TikTok's hold list reads the hook: a held hook sinks a one-clip plan
@@ -1138,6 +1138,120 @@ def code_span(src, whole=False):
     return None
 
 
+# A CLEAR HOOK, MADE ONLY OF HIS WORDS (30 Dec 2026). The code took his raw first phrase as the hook ("Where before
+# when I ate something", "It's probably available"), so the gates or the build threw away most of the good moments:
+# 216 clips planned 22-30 Dec, 73 built; 123 health moments rated 6+ sat unused. The clip rule says every hook word
+# is spoken IN the clip, not that the words stand in one row. The free AI now writes the hook from the words he says
+# in that clip and picks the sentence to open on; code checks every word, and a refused hook gets one more try.
+try:
+    import hook_whole
+except Exception:
+    hook_whole = None
+COMPOSE = ("You write the on-screen hook for short health-information clips of Kevin Trudeau. A stranger scrolling must "
+           "understand it in ONE second and want the answer. Openers that win: \"How to ...\", \"Never ...\", \"The best ...\", "
+           "\"What to ...\", \"Why your ...\", \"Stop ...\", \"Don't ...\", \"If you ..., ...\". HARD RULES, checked by code: "
+           "(1) EVERY word of the hook must be a word he says in that clip's sentences (only a, an, the, and, of, to may be "
+           "added); the words may come from different sentences, but the hook must say what he really says. (2) 4-9 words, "
+           "one complete plain thought, no names, no 'he/she/they', it never starts on it/this/that/and/so/because and "
+           "never ends on a small word. (3) It names one everyday thing: a food, a drink, water, a habit. (4) Never a cure, "
+           "a treatment, a disease, weight loss, detox, vitamins or supplements. (5) \"open\" = the number of the sentence the "
+           "clip opens on: a full sentence, near the top, whose first 12 words hold a main word of the hook. (6) \"end\" = the "
+           "sentence that finishes the thought, at least 45 seconds after the opening. If no honest clear hook can be made "
+           "from his words, leave that clip out. Reply JSON only: {\"hooks\": [{\"id\": <clip id>, \"hook\": \"...\", "
+           "\"open\": <n>, \"end\": <n>}]}")
+BUILD_DEAD = re.compile(r"(?i)not kevin|face|b-roll|captions vs the sound|scrambled|guest|another person")
+
+
+def hook_lines(h):
+    w = h.split()
+    if len(w) <= 5 and _fits(h):
+        return [h]
+    ks = [k for k in range(2, len(w) - 1) if re.sub(r"[^a-z']", "", w[k - 1].lower()) not in WEAK_BREAK
+          and _fits(" ".join(w[:k])) and _fits(" ".join(w[k:])) and min(k, len(w) - k) >= (2 if len(w) <= 5 else 3)]
+    if not ks:
+        return []
+    k = min(ks, key=lambda k: abs(len(" ".join(w[:k])) - len(" ".join(w[k:]))))
+    return [" ".join(w[:k]), " ".join(w[k:])]
+
+
+def hook_refusal(h, body, a, z):
+    """'' when the composed hook may go on this cut, else the reason, in words the model can act on."""
+    lines = hook_lines(h)
+    if not lines:
+        return "too wide for the phone: use fewer or shorter words"
+    said = {t for x in body[a:z + 1] for t in _wtok(x[0])}
+    extra = [t for t in dict.fromkeys(_wtok(h)) if t not in GLUE and t not in said]
+    if extra:
+        return "words he does not say in the clip: " + ", ".join(extra)
+    e = (hook_whole.problems(h) if hook_whole else []) + hook_errs(lines)
+    if e:
+        return "; ".join(e)[:200]
+    if (HOOK_LANE and not HOOK_LANE.search(h)) or NOT_YOU.match(h):
+        return "name the food, drink or habit, and speak to the viewer"
+    if REVIEW.search(h) or HEALTH.search(h) or AVOID_WORDS.search(h.lower()) or (CAP_CLAIM and CAP_CLAIM.search(h)):
+        return "holds a health-claim or TikTok-risk word: choose another angle"
+    if hook_sense and hook_sense.vague_health(lines):
+        return "too vague: name one everyday thing"
+    if HS and not HS.spoken(lines, " ".join(" ".join(x[0] for x in body[a:z + 1]).split()[:12])):
+        return "his first 12 words after \"open\" hold no main word of the hook: open on another sentence"
+    return ""
+
+
+def compose_hooks(ws, titles):
+    """[(window, end)] -> the ones that got a clear hook, re-opened on the sentence the hook fits."""
+    done, why = [], {}
+    for round_ in (0, 1):
+        todo = [n for n in range(len(ws)) if n not in {d[0] for d in done} and (round_ == 0 or n in why)]
+        for k in range(0, len(todo), 6):
+            if out_of_models():
+                break
+            batch = todo[k:k + 6]
+            text = "\n\n".join(f"CLIP {n}:\n" + "\n".join(f"  [{m}] ({x[1] - ws[n][0]['start']:.0f}s) {x[0]}"
+                               for m, x in enumerate(ws[n][0]["body"]))
+                               + (f"\n  YOUR LAST HOOK \"{why[n][0]}\" WAS REFUSED: {why[n][1]}" if n in why else "") for n in batch)
+            r = ask([{"role": "system", "content": COMPOSE}, {"role": "user", "content": text}]) or {}
+            for x in r.get("hooks") or []:
+                try:
+                    n = int(re.sub(r"\D", "", str(x["id"]))); w = ws[n][0]
+                    a, z = int(x.get("open", 0)), int(x.get("end", len(w["body"]) - 1))
+                    h = re.sub(r"\s+", " ", str(x["hook"])).strip().strip('"').rstrip(".!")
+                except (KeyError, ValueError, TypeError, IndexError, AttributeError):
+                    continue
+                if n not in batch or not h:
+                    continue
+                h = h[0].upper() + h[1:]
+                body = w["body"]; a = max(0, min(a, len(body) - 1)); z = max(a, min(z, len(body) - 1))
+                while z < len(body) - 1 and body[z][2] - body[a][1] < 42:
+                    z += 1
+                bad = "under 40 seconds left after that opening" if body[z][2] - body[a][1] < 40 else hook_refusal(h, body, a, z)
+                if bad:
+                    why[n] = (h, bad)
+                    if round_:
+                        print(f"    hook refused twice {w['key']}: {h!r} - {bad[:110]}")
+                    continue
+                why.pop(n, None)
+                w2 = dict(w, hook=hook_lines(h), body=body[a:z + 1], start=body[a][1])
+                print(f"    hook {w['key']}: {' / '.join(w2['hook'])}")
+                done.append((n, w2, len(w2["body"]) - 1))
+    return [(w, e) for _, w, e in done]
+
+
+def build_dead():
+    """{episode: [(in, out)]} of cuts the build refused for the picture or the sound: a new hook does not fix those."""
+    out = {}
+    try:
+        for e in json.load(open(os.path.join(PLANS, "_failed.json"))).get("clips", {}).values():
+            if not BUILD_DEAD.search(" ".join(map(str, e.get("why") or []))):
+                continue
+            src = next((c for c in json.load(open(os.path.join(PLANS, f"{e['plan']}.json"))).get("clips", [])
+                        if c.get("slug") == e.get("slug")), None)
+            if src and "in" in src:
+                out.setdefault(str(e.get("source", ""))[:-4], []).append((float(src["in"]), float(src["out"])))
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        pass
+    return out
+
+
 def judge_library(pool, titles, target):
     """EVERY WINDOW IS JUDGED ONCE, ACROSS THE WHOLE LIBRARY (27 Dec 2026). The 26-27 Dec runs re-asked the same ~95
     windows of the same ~20 episodes every 3 hours (v5vyhjt, v5i1vo4, v4xs1cn... in 10 of 10 runs), so 54 free calls
@@ -1148,6 +1262,7 @@ def judge_library(pool, titles, target):
     except (OSError, ValueError):
         judged = {}
     seen, allw, cached = _plan_slugs(), [], []
+    dead_cuts = build_dead()
     for v in pool:
         if not os.path.exists(os.path.join(WORK, f"{v}.srt")):
             continue
@@ -1158,14 +1273,15 @@ def judge_library(pool, titles, target):
             slug = "-".join(re.sub(r"[^A-Za-z0-9 ]", "", " ".join(w["hook"] or w["src"])).upper().split()[:7])
             if key not in judged and slug not in seen:
                 w.update(v=v, key=key); allw.append(w)
-            elif isinstance(judged.get(key), int) and judged[key] >= 7 and slug not in seen:
-                w.update(v=v, key=key); w["hook"] = w["hook"] or code_span(w["src"], w.get("whole"))
-                if w["hook"]:
-                    cached.append(w)     # rated 7+ before and never planned: used now, at no new call
+            elif isinstance(judged.get(key), int) and (judged[key] >= (7 if KT else 6) or judged[key] == -1):
+                if any(w["start"] < y - 10 and w["body"][-1][2] > x + 10 for x, y in dead_cuts.get(v, [])):
+                    continue             # the build refused this picture or sound: a new hook does not fix it
+                w.update(v=v, key=key); cached.append(w)
+    cached.sort(key=lambda w: -(judged[w["key"]] + len(HOOK_LANE.findall(" ".join(x[0] for x in w["body"]))) if HOOK_LANE else 0))
     print(f"library: {len(allw)} code windows no run has judged yet ({len(judged)} judged before), "
           f"{len(cached)} rated 7+ earlier and still unused")
     picks, nkept = {}, 0
-    for w in cached:
+    for w in cached[:target * 2]:        # best first; the rest stay in the pool for the next run
         picks.setdefault(w["v"], []).append((w, len(w["body"]) - 1)); nkept += 1
     for k in range(0, len(allw), 8):
         if out_of_models() or calls >= MAX_CALLS * 0.75 or nkept >= target * 3:
@@ -1200,25 +1316,32 @@ def judge_library(pool, titles, target):
                 if hk2 and (not HOOK_LANE or HOOK_LANE.search(" ".join(hk2))) \
                         and (KT or not AVOID_WORDS.search(" ".join(hk2).lower())):
                     w["hook"] = hk2          # every word his, from the start of his line; the gates check it again
-            if not w["hook"]:
-                w["hook"] = code_span(w["src"], w.get("whole"))
-            if not w["hook"]:
-                continue
             if sc >= 7 and 0 < e and w["body"][e][2] - w["start"] >= 40:
                 picks.setdefault(w["v"], []).append((w, e)); nkept += 1
         for w in batch:
             judged.setdefault(w["key"], 0)   # answered without it: counts as a no
     print(f"library: {nkept} windows scored 7+ in {len(picks)} episodes")
+    if not KT:       # every hook is written from his words in that clip; one with no honest clear hook is not planned
+        flat = [(w, e) for pk in picks.values() for w, e in pk]
+        good = compose_hooks(flat, titles)
+        if len(flat) and not out_of_models():
+            for w in {w["key"] for w, _ in flat} - {w["key"] for w, _ in good}:
+                judged[w] = -2           # two tries, no clear hook: not offered again
+        picks = {}
+        for w, e in good:
+            picks.setdefault(w["v"], []).append((w, e))
+        print(f"library: {len(good)} of {len(flat)} moments got a clear hook made of his words")
     total = 0
     for v, pk in picks.items():
         if total >= target:
-            break
+            break                        # not tried yet: they stay in the pool
+        n0 = total
         try:
             total += build_plan(v, titles.get(v, v), pk, min(6, target - total), seen)
         except Exception as x:
             print(f"  {v} plan skipped ({type(x).__name__}: {x})")
         for w, _ in pk:      # tried in a plan: planned (now in seen) or refused by a check - not offered again
-            judged[w["key"]] = -1
+            judged[w["key"]] = -1 if KT else (judged.get(w["key"], 7) if total == n0 and out_of_models() else -2)
     os.makedirs(os.path.dirname(JUDGED), exist_ok=True)
     json.dump(judged, open(JUDGED, "w"), indent=0, sort_keys=True)
     return total

@@ -87,12 +87,15 @@ RIDDLE = re.compile(r"^(some|there('s| is| are)|nobody|everyone|no one|"
 # Kevin's own words, still only his words and still naming a health topic?"). Under the promise-word opener WB's
 # whole library held ~70 more strong clips. A brand turns this on with my_brand/hooks.json {"any_open": true};
 # the words-he-said, riddle, lane and width checks all still run.
-try:
-    import json as _json, os as _os
-    ANY_OPEN = bool(_json.load(open(_os.path.join(_os.path.dirname(_os.path.dirname(_os.path.dirname(
-        _os.path.abspath(__file__)))), "my_brand", "hooks.json"))).get("any_open"))
-except (OSError, ValueError, AttributeError):
-    ANY_OPEN = False
+ANY_OPEN = False
+import json as _json, os as _os
+_here = _os.path.dirname(_os.path.abspath(__file__))
+for _p in (_os.path.join(_here, "my_brand", "hooks.json"),                                      # the build machine (setup.sh)
+           _os.path.join(_os.path.dirname(_os.path.dirname(_here)), "my_brand", "hooks.json")):   # the repository
+    try:
+        ANY_OPEN = bool(_json.load(open(_p)).get("any_open")); break
+    except (OSError, ValueError, AttributeError):
+        continue
 
 ANNOUNCER = re.compile(r"^(how|why|what|when|where|which)\b", re.I)
 
