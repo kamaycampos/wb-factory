@@ -7786,14 +7786,28 @@
    "caption": "Kevin Trudeau says: \"I am going to eat that every day because that's my favorite food. I have a pint of ice cream at least three or four nights a week. And I have pizza at least three or four times a week. That's what I do. That's what I like. And I like burritos and I like a lot of sour cream on those burritos and a lot of fatty guacamole, too. And that's what I like.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
    "hook": "eat that every day because that's my favorite",
    "bytes": 38370989,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-30T14:24",
    "cta_keyword": "HEALTH",
    "cta_variant": 5,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1704005947769485/",
+    "instagram": "https://www.instagram.com/reel/DhlZ3n0gL6I/",
+    "youtube": "https://youtube.com/shorts/L91KjEqA61Q",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7725181725038447886"
+   },
+   "caption_at_post": "Kevin Trudeau says: \"I am going to eat that every day because that's my favorite food. I have a pint of ice cream at least three or four nights a week. And I have pizza at least three or four times a week. That's what I do. That's what I like. And I like burritos and I like a lot of sour cream on those burritos and a lot of fatty guacamole, too. And that's what I like.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2026-12-30T14:32"
   },
   {
    "file": "KT_HOW4/01_YOU-KNOW-WITH-A-LITTLE-EXTRA-VIRGIN_63s.mp4",
