@@ -7745,6 +7745,24 @@
     "It takes blood",
     "away from the brain"
    ]
+  },
+  "ep_vy73c3197e_p5/THE-HACK-IS-DRINK-WATER": {
+   "plan": "ep_vy73c3197e_p5",
+   "source": "vy73c3197e.mp4",
+   "brand": "KT_HOW14",
+   "tries": 1,
+   "why": [
+    "drop KT_HOW14/THE-HACK-IS-DRINK-WATER: end words 'and work your way up.' dropped - ending moved off them",
+    "NOT QUEUED** `01_THE-HACK-IS-DRINK-WATER_59s.mp4` - sentence starts with no stop: \"your That\""
+   ],
+   "slug": "THE-HACK-IS-DRINK-WATER",
+   "in": 426.14,
+   "out": 481.16,
+   "start_words": "The hack is drink water.",
+   "end_words": "and work your way up.",
+   "hook": [
+    "The hack is drink water"
+   ]
   }
  },
  "attempts": {
@@ -7910,6 +7928,9 @@
   "ep_v5ao7jx_p5": 2,
   "ep_v5btpf9_r2": 2,
   "ep_v5i1vo4_p6": 2,
-  "ep_v4q0ust_p4": 1
+  "ep_v4q0ust_p4": 1,
+  "ep_v5a1yc5_r4": 1,
+  "ep_v5btpf9_r3": 1,
+  "ep_v5ejap5": 1
  }
 }
