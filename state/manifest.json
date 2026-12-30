@@ -8053,14 +8053,28 @@
    "caption": "Kevin Trudeau says: \"you wanted to drink pure water. What kind of water? They said for the first week you could drink steam distilled water because that is leaching. It pulls out and draws out minerals. Those were the two options. Nothing in the water, just pure water. You could drink some tea and the teas were chamomile tea, mint tea, none with it. There was no caffeine, chamomile tea, mint tea.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
    "hook": "you wanted to drink",
    "bytes": 78679702,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-30T16:51",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1746295663801431/",
+    "instagram": "https://www.instagram.com/reel/DhlrGdjg09J/",
+    "youtube": "https://youtube.com/shorts/KZiTkg80vgQ",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7725220663908240653"
+   },
+   "caption_at_post": "Kevin Trudeau says: \"you wanted to drink pure water. What kind of water? They said for the first week you could drink steam distilled water because that is leaching. It pulls out and draws out minerals. Those were the two options. Nothing in the water, just pure water. You could drink some tea and the teas were chamomile tea, mint tea, none with it. There was no caffeine, chamomile tea, mint tea.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2026-12-30T17:03"
   },
   {
    "file": "KT_INFLATION3/02_THE-SIMPLE-SOLUTION-IS-BEFORE-YOU-DRINK_61s.mp4",
