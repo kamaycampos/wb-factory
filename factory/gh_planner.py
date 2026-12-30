@@ -1157,9 +1157,9 @@ COMPOSE = ("You write the on-screen hook for short health-information clips of K
            "a treatment, a disease, weight loss, detox, vitamins or supplements. (5) \"open\" = the number of the sentence the "
            "clip opens on: a full sentence, near the top, whose first 12 words hold a main word of the hook. (6) \"end\" = the "
            "sentence that finishes the thought, at least 45 seconds after the opening. (7) Give THREE different hooks for EVERY "
-           "clip, best first, each on its own angle and opening sentence: the first one that passes is used. Good ones made "
-           "this way: \"The best salt you can eat\", \"Never drink from a plastic bottle\", \"What to put in your water\", "
-           "\"If you eat bread, eat this\". Never leave a clip out. Reply JSON only: {\"hooks\": [{\"id\": <clip id>, "
+           "clip, best first, each on its own angle and opening sentence: the first one that passes is used. First "
+           "list for yourself the clip's own content words, then build only from them: best, never, what, why and how are "
+           "allowed ONLY when he says them in that clip. Correct everyday English, 5-8 short words. Never leave a clip out. Reply JSON only: {\"hooks\": [{\"id\": <clip id>, "
            "\"hook\": \"...\", \"open\": <n>, \"end\": <n>}, ... three per clip]}")
 BUILD_DEAD = re.compile(r"(?i)not kevin|face|b-roll|captions vs the sound|scrambled|guest|another person")
 
@@ -1235,7 +1235,38 @@ def compose_hooks(ws, titles):
                 w2 = dict(w, hook=hook_lines(h), body=body[a:z + 1], start=body[a][1])
                 print(f"    hook {w['key']}: {' / '.join(w2['hook'])}")
                 done.append((n, w2, len(w2["body"]) - 1))
-    return [(w, e) for _, w, e in done]
+    return final_read([(w, e) for _, w, e in done])
+
+
+FINAL = ("You are the last reader before a health-information clip of Kevin Trudeau is made. For each clip you get the words on "
+         "screen and what he says. Score 0-10 as a stranger scrolling: is it correct everyday English, clear alone in one "
+         "second, about the food, water or habit the clip really explains, and worth stopping for? Score 0-3 for: broken or "
+         "odd English (\"What to buy a milk\", \"You want peanut butter I got peanuts\"), a scrap that means nothing alone "
+         "(\"Cheese or milk or yogurt\", \"If you buy running water, that does it\"), a hook the clip does not answer, a "
+         "clip whose point is a joke, a date, war, Nazis, a conspiracy, a drug company, a disease, or fear of air or water. "
+         "Reply JSON only: {\"scores\": [{\"id\": <n>, \"score\": <0-10>}]}")
+
+
+def final_read(good):
+    """30 Dec 2026: code can prove every word is his, not that the line is good English. One more free call reads the
+    finished hooks like a stranger; under 8, or no answer, the moment goes back to the pool instead of the page."""
+    out = []
+    for k in range(0, len(good), 12):
+        batch = good[k:k + 12]
+        text = "\n\n".join(f"CLIP {n}: on screen \"{' '.join(w['hook'])}\"\n  He says: "
+                           + " ".join(x[0] for x in w["body"][:e + 1])[:900] for n, (w, e) in enumerate(batch))
+        got = {}
+        for x in (ask([{"role": "system", "content": FINAL}, {"role": "user", "content": text}]) or {}).get("scores") or []:
+            try:
+                got[int(re.sub(r"\D", "", str(x["id"])))] = float(x["score"])
+            except (KeyError, ValueError, TypeError):
+                continue
+        for n, (w, e) in enumerate(batch):
+            ok = got.get(n, 0) >= 8
+            print(f"    final read {got.get(n, 'none')}: {' '.join(w['hook'])!r}" + ("" if ok else " - back to the pool"))
+            if ok:
+                out.append((w, e))
+    return out
 
 
 def build_dead():
