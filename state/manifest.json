@@ -8238,7 +8238,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-02T17:25",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_EAT3/02_WHAT-IF-YOU-PUT-RICE-IN-SALT_73s.mp4",
@@ -8248,7 +8252,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-03T08:40",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_GOVERNMENT3/01_PURE-WATER-HAS-NOTHING-IN-IT_48s.mp4",
@@ -8258,7 +8266,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-02T20:14",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_INFLATION4/01_NATURAL-SPRING-WATER-IS-MY-IDEAL_42s.mp4",
@@ -8268,7 +8280,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-03T11:27",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE60/01_WHAT-IS-THE-DEFINITION-OF-PROCESSED-FOOD_45s.mp4",
@@ -8278,7 +8294,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-03T00:54",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_THE65/01_CRYSTALS-IN-A-WATER-SAMPLE_43s.mp4",
@@ -8288,7 +8308,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-03T14:10",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 5,
+   "cta_kind": "question"
   }
  ]
 }
