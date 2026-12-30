@@ -7874,7 +7874,7 @@
    "status": {},
    "media_tag": "media",
    "look": "cinema+health",
-   "scheduled_at": "2026-12-30T20:58",
+   "scheduled_at": "2027-01-01T15:00",
    "cta_keyword": "HEALTH",
    "cta_variant": 7,
    "cta_kind": "offer"
@@ -7946,7 +7946,7 @@
    "status": {},
    "media_tag": "media",
    "look": "cinema+health",
-   "scheduled_at": "2026-12-30T16:51",
+   "scheduled_at": "2026-12-31T20:04",
    "cta_keyword": "HEALTH",
    "cta_variant": 6,
    "cta_kind": "offer"
@@ -8030,7 +8030,7 @@
    "status": {},
    "media_tag": "media",
    "look": "cinema+health",
-   "scheduled_at": "2026-12-31T20:04",
+   "scheduled_at": "2026-12-30T16:51",
    "cta_keyword": "HEALTH",
    "cta_variant": 0,
    "cta_kind": "offer"
@@ -8100,7 +8100,7 @@
    "status": {},
    "media_tag": "media",
    "look": "cinema+health",
-   "scheduled_at": "2027-01-01T15:00",
+   "scheduled_at": "2026-12-30T20:58",
    "cta_keyword": "HEALTH",
    "cta_variant": 1,
    "cta_kind": "offer"
