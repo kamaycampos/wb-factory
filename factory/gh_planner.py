@@ -1156,9 +1156,11 @@ COMPOSE = ("You write the on-screen hook for short health-information clips of K
            "never ends on a small word. (3) It names one everyday thing: a food, a drink, water, a habit. (4) Never a cure, "
            "a treatment, a disease, weight loss, detox, vitamins or supplements. (5) \"open\" = the number of the sentence the "
            "clip opens on: a full sentence, near the top, whose first 12 words hold a main word of the hook. (6) \"end\" = the "
-           "sentence that finishes the thought, at least 45 seconds after the opening. If no honest clear hook can be made "
-           "from his words, leave that clip out. Reply JSON only: {\"hooks\": [{\"id\": <clip id>, \"hook\": \"...\", "
-           "\"open\": <n>, \"end\": <n>}]}")
+           "sentence that finishes the thought, at least 45 seconds after the opening. (7) Give THREE different hooks for EVERY "
+           "clip, best first, each on its own angle and opening sentence: the first one that passes is used. Good ones made "
+           "this way: \"The best salt you can eat\", \"Never drink from a plastic bottle\", \"What to put in your water\", "
+           "\"If you eat bread, eat this\". Never leave a clip out. Reply JSON only: {\"hooks\": [{\"id\": <clip id>, "
+           "\"hook\": \"...\", \"open\": <n>, \"end\": <n>}, ... three per clip]}")
 BUILD_DEAD = re.compile(r"(?i)not kevin|face|b-roll|captions vs the sound|scrambled|guest|another person")
 
 
@@ -1201,7 +1203,7 @@ def compose_hooks(ws, titles):
     """[(window, end)] -> the ones that got a clear hook, re-opened on the sentence the hook fits."""
     done, why = [], {}
     for round_ in (0, 1):
-        todo = [n for n in range(len(ws)) if n not in {d[0] for d in done} and (round_ == 0 or n in why)]
+        todo = [n for n in range(len(ws)) if n not in {d[0] for d in done} and (round_ == 0 or n in why)]      # round 2: only the refused, with the reason
         for k in range(0, len(todo), 6):
             if out_of_models():
                 break
@@ -1217,8 +1219,8 @@ def compose_hooks(ws, titles):
                     h = re.sub(r"\s+", " ", str(x["hook"])).strip().strip('"').rstrip(".!")
                 except (KeyError, ValueError, TypeError, IndexError, AttributeError):
                     continue
-                if n not in batch or not h:
-                    continue
+                if n not in batch or not h or n in {d[0] for d in done}:
+                    continue             # its better hook already passed
                 h = h[0].upper() + h[1:]
                 body = w["body"]; a = max(0, min(a, len(body) - 1)); z = max(a, min(z, len(body) - 1))
                 while z < len(body) - 1 and body[z][2] - body[a][1] < 42:
@@ -1226,8 +1228,8 @@ def compose_hooks(ws, titles):
                 bad = "under 40 seconds left after that opening" if body[z][2] - body[a][1] < 40 else hook_refusal(h, body, a, z)
                 if bad:
                     why[n] = (h, bad)
-                    if round_:
-                        print(f"    hook refused twice {w['key']}: {h!r} - {bad[:110]}")
+                    if True:
+                        print(f"    hook refused {w['key']}: {h!r} - {bad[:110]}")
                     continue
                 why.pop(n, None)
                 w2 = dict(w, hook=hook_lines(h), body=body[a:z + 1], start=body[a][1])
@@ -1277,14 +1279,15 @@ def judge_library(pool, titles, target):
                 if any(w["start"] < y - 10 and w["body"][-1][2] > x + 10 for x, y in dead_cuts.get(v, [])):
                     continue             # the build refused this picture or sound: a new hook does not fix it
                 w.update(v=v, key=key); cached.append(w)
-    cached.sort(key=lambda w: -(judged[w["key"]] + len(HOOK_LANE.findall(" ".join(x[0] for x in w["body"]))) if HOOK_LANE else 0))
+    # fewest hook tries first: a moment the model passed over waits behind the ones never asked (30 Dec 2026)
+    cached.sort(key=lambda w: 100 * judged.get("try:" + w["key"], 0) - (judged[w["key"]] + len(HOOK_LANE.findall(" ".join(x[0] for x in w["body"]))) if HOOK_LANE else 0))
     print(f"library: {len(allw)} code windows no run has judged yet ({len(judged)} judged before), "
           f"{len(cached)} rated 7+ earlier and still unused")
     picks, nkept = {}, 0
-    for w in cached[:target * 2]:        # best first; the rest stay in the pool for the next run
+    for w in cached[:target * (2 if KT else 4)]:        # best first; the rest stay in the pool for the next run
         picks.setdefault(w["v"], []).append((w, len(w["body"]) - 1)); nkept += 1
     for k in range(0, len(allw), 8):
-        if out_of_models() or calls >= MAX_CALLS * 0.75 or nkept >= target * 3:
+        if out_of_models() or calls >= MAX_CALLS * 0.75 or nkept >= target * (3 if KT else 4):
             break
         batch = allw[k:k + 8]
         text = "\n\n".join(f"WINDOW {k + n} (episode '{titles.get(w['v'], w['v'])[:70]}'):\n"
@@ -1326,7 +1329,9 @@ def judge_library(pool, titles, target):
         good = compose_hooks(flat, titles)
         if len(flat) and not out_of_models():
             for w in {w["key"] for w, _ in flat} - {w["key"] for w, _ in good}:
-                judged[w] = -2           # two tries, no clear hook: not offered again
+                judged["try:" + w] = judged.get("try:" + w, 0) + 1
+                if judged["try:" + w] >= 4:
+                    judged[w] = -2       # four runs of three hooks each, none clear: not offered again
         picks = {}
         for w, e in good:
             picks.setdefault(w["v"], []).append((w, e))
@@ -1637,6 +1642,11 @@ def main():
     except Exception as x:   # never let the new path stop the old one
         print(f"  library judge skipped ({type(x).__name__}: {x})"); n = 0
     total += n
+    if not KT and total and total < TARGET and not out_of_models():
+        try:                             # a second helping of rated moments beats reading whole episodes (70 calls, 2 clips)
+            total += judge_library(pool, titles, TARGET - total)
+        except Exception as x:
+            print(f"  library, second round skipped ({type(x).__name__}: {x})")
     for v in eps:
         if total >= TARGET or out_of_models():
             break
