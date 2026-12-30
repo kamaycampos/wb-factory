@@ -7956,14 +7956,27 @@
    "caption": "Kevin Trudeau says: \"One of the ingredients that are in food is something I can't even pronounce called Azodicarbonateamide. I butchered that. I'm sure that's not how you pronounce it. But it's an ingredient that is used in yoga mats and in shoe soles. So this is an ingredient that's put in yoga mats, you know, like rubber yoga mats and also in your rubber soles of shoes. It's also put in Subway bread. This is back in 2014.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
    "hook": "One of the ingredients",
    "bytes": 23195615,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "not for TikTok - drugs / FDA / pharma (in what he says) (state/tiktok_avoid.json)"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-30T11:48",
    "cta_keyword": "HEALTH",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1209910935067548/",
+    "instagram": "https://www.instagram.com/reel/DhlHkeihvK9/",
+    "youtube": "https://youtube.com/shorts/Q82VDebGI8I"
+   },
+   "caption_at_post": "Kevin Trudeau says: \"One of the ingredients that are in food is something I can't even pronounce called Azodicarbonateamide. I butchered that. I'm sure that's not how you pronounce it. But it's an ingredient that is used in yoga mats and in shoe soles. So this is an ingredient that's put in yoga mats, you know, like rubber yoga mats and also in your rubber soles of shoes. It's also put in Subway bread. This is back in 2014.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2026-12-30T11:49"
   },
   {
    "file": "KT_YOUR4/01_WHEN-THE-COMPUTER-LOOKS-AT-THE-FOOD_46s.mp4",
