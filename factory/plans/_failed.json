@@ -7673,6 +7673,78 @@
     "That gets the body",
     "waking up to food"
    ]
+  },
+  "ep_v5a1yc5_r3/THE-BEST-SWEETENER-THAT-YOU-CAN-USE": {
+   "plan": "ep_v5a1yc5_r3",
+   "source": "v5a1yc5.mp4",
+   "brand": "KT_COFFEECUPR3",
+   "tries": 2,
+   "why": [
+    "FAIL 01_THE-BEST-SWEETENER-THAT-YOU-CAN-USE_99s.mp4: [FAIL] 01_THE-BEST-SWEETENER-THAT-YOU-CAN-USE_99s.mp4         40 captions vs the sound  median +0.00s  worst-10% 0.58s  | words captioned 99%"
+   ],
+   "slug": "THE-BEST-SWEETENER-THAT-YOU-CAN-USE",
+   "in": 2816.56,
+   "out": 2925.64,
+   "start_words": "The best sweetener that you",
+   "end_words": "to caffeine called tannic acid.",
+   "hook": [
+    "The best sweetener",
+    "that you can use is pure"
+   ]
+  },
+  "ep_v5ao7jx_p5/IF-YOU-DO-YOU-BECOME-A-FAT": {
+   "plan": "ep_v5ao7jx_p5",
+   "source": "v5ao7jx.mp4",
+   "brand": "KT_GOVERNMENT2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_IF-YOU-DO-YOU-BECOME-A-FAT_96s.mp4: [FAIL] 01_IF-YOU-DO-YOU-BECOME-A-FAT_96s.mp4                  28 captions vs the sound  median +0.00s  worst-10% 0.51s  | words captioned 99%"
+   ],
+   "slug": "IF-YOU-DO-YOU-BECOME-A-FAT",
+   "in": 2850.58,
+   "out": 2955.24,
+   "start_words": "if you do, you become",
+   "end_words": "as simple as this trick.",
+   "hook": [
+    "if you do",
+    "you become a fat"
+   ]
+  },
+  "ep_v5btpf9_r2/BLESSING-YOUR-FOOD-AND-WATER": {
+   "plan": "ep_v5btpf9_r2",
+   "source": "v5btpf9.mp4",
+   "brand": "KT_BLESSR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_BLESSING-YOUR-FOOD-AND-WATER_53s.mp4: [FAIL] 01_BLESSING-YOUR-FOOD-AND-WATER_53s.mp4                9 captions vs the sound  median -0.00s  worst-10% 0.59s  | words captioned 99%"
+   ],
+   "slug": "BLESSING-YOUR-FOOD-AND-WATER",
+   "in": 1340.0,
+   "out": 1395.0,
+   "start_words": "This is why I have",
+   "end_words": "around with my thoughts.",
+   "hook": [
+    "This is why",
+    "I have food"
+   ]
+  },
+  "ep_v5i1vo4_p6/IT-TAKES-BLOOD-AWAY-FROM-THE-BRAIN": {
+   "plan": "ep_v5i1vo4_p6",
+   "source": "v5i1vo4.mp4",
+   "brand": "KT_THE58",
+   "tries": 1,
+   "why": [
+    "drop KT_THE58/IT-TAKES-BLOOD-AWAY-FROM-THE-BRAIN: hook - not a direct promise: \"It takes blood\""
+   ],
+   "slug": "IT-TAKES-BLOOD-AWAY-FROM-THE-BRAIN",
+   "in": 4633.94,
+   "out": 4712.9,
+   "start_words": "It takes blood away from",
+   "end_words": "pork as best you can.",
+   "hook": [
+    "It takes blood",
+    "away from the brain"
+   ]
   }
  },
  "attempts": {
@@ -7834,9 +7906,10 @@
   "ep_v4sow6o_p6": 2,
   "ep_v5bjssb_p4": 2,
   "ep_v6uxtgp_p6": 2,
-  "ep_v5a1yc5_r3": 1,
-  "ep_v5ao7jx_p5": 1,
-  "ep_v5btpf9_r2": 1,
-  "ep_v5i1vo4_p6": 1
+  "ep_v5a1yc5_r3": 2,
+  "ep_v5ao7jx_p5": 2,
+  "ep_v5btpf9_r2": 2,
+  "ep_v5i1vo4_p6": 2,
+  "ep_v4q0ust_p4": 1
  }
 }
