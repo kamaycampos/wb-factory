@@ -7750,7 +7750,7 @@
    "plan": "ep_vy73c3197e_p5",
    "source": "vy73c3197e.mp4",
    "brand": "KT_HOW14",
-   "tries": 1,
+   "tries": 2,
    "why": [
     "drop KT_HOW14/THE-HACK-IS-DRINK-WATER: end words 'and work your way up.' dropped - ending moved off them",
     "NOT QUEUED** `01_THE-HACK-IS-DRINK-WATER_59s.mp4` - sentence starts with no stop: \"your That\""
@@ -7762,6 +7762,59 @@
    "end_words": "and work your way up.",
    "hook": [
     "The hack is drink water"
+   ]
+  },
+  "ep_v5a1yc5_r4/THE-BEST-SWEETENER-THAT-YOU-CAN-USE": {
+   "plan": "ep_v5a1yc5_r4",
+   "source": "v5a1yc5.mp4",
+   "brand": "KT_COFFEECUPR4",
+   "tries": 3,
+   "why": [
+    "FAIL 01_THE-BEST-SWEETENER-THAT-YOU-CAN-USE_99s.mp4: [FAIL] 01_THE-BEST-SWEETENER-THAT-YOU-CAN-USE_99s.mp4         40 captions vs the sound  median +0.00s  worst-10% 0.58s  | words captioned 99%"
+   ],
+   "slug": "THE-BEST-SWEETENER-THAT-YOU-CAN-USE",
+   "in": 2816.56,
+   "out": 2925.64,
+   "start_words": "The best sweetener that you",
+   "end_words": "to caffeine called tannic acid.",
+   "hook": [
+    "The best sweetener",
+    "that you can use is pure"
+   ]
+  },
+  "ep_v5btpf9_r3/BLESSING-YOUR-FOOD-AND-WATER": {
+   "plan": "ep_v5btpf9_r3",
+   "source": "v5btpf9.mp4",
+   "brand": "KT_BLESSR3",
+   "tries": 3,
+   "why": [
+    "FAIL 01_BLESSING-YOUR-FOOD-AND-WATER_53s.mp4: [FAIL] 01_BLESSING-YOUR-FOOD-AND-WATER_53s.mp4                9 captions vs the sound  median -0.00s  worst-10% 0.59s  | words captioned 99%"
+   ],
+   "slug": "BLESSING-YOUR-FOOD-AND-WATER",
+   "in": 1340.0,
+   "out": 1395.0,
+   "start_words": "This is why I have",
+   "end_words": "around with my thoughts.",
+   "hook": [
+    "This is why",
+    "I have food"
+   ]
+  },
+  "ep_v5ejap5/HOW-THE-FOOD-IS-PRODUCED": {
+   "plan": "ep_v5ejap5",
+   "source": "v5ejap5.mp4",
+   "brand": "KT_EXCLUSIVE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-THE-FOOD-IS-PRODUCED_50s.mp4: ends off the planned words: plan ends 'I've been in those laboratories.', clip ends 'it to get off the withdrawals'"
+   ],
+   "slug": "HOW-THE-FOOD-IS-PRODUCED",
+   "in": 1312.78,
+   "out": 1362.14,
+   "start_words": "I expose that in the",
+   "end_words": "I've been in those laboratories.",
+   "hook": [
+    "How the food is produced"
    ]
   }
  },
@@ -7929,8 +7982,10 @@
   "ep_v5btpf9_r2": 2,
   "ep_v5i1vo4_p6": 2,
   "ep_v4q0ust_p4": 1,
-  "ep_v5a1yc5_r4": 1,
-  "ep_v5btpf9_r3": 1,
-  "ep_v5ejap5": 1
+  "ep_v5a1yc5_r4": 2,
+  "ep_v5btpf9_r3": 2,
+  "ep_v5ejap5": 2,
+  "ep_v5ixx3h_p8": 1,
+  "ep_vybf1d4d9f_p5": 1
  }
 }
