@@ -7583,6 +7583,42 @@
     "Just get rid of everything",
     "out get your tea"
    ]
+  },
+  "ep_v6uxtgp_p6/IT-CAN-COME-IN-WITH-A-WATERSOLUBLE": {
+   "plan": "ep_v6uxtgp_p6",
+   "source": "v6uxtgp.mp4",
+   "brand": "KT_SILENT",
+   "tries": 1,
+   "why": [
+    "drop KT_SILENT/IT-CAN-COME-IN-WITH-A-WATERSOLUBLE: hook - not a direct promise: \"It can come\""
+   ],
+   "slug": "IT-CAN-COME-IN-WITH-A-WATERSOLUBLE",
+   "in": 875.28,
+   "out": 954.64,
+   "start_words": "It can come in with",
+   "end_words": "be taken in their half-life.",
+   "hook": [
+    "It can come",
+    "in with a water-soluble"
+   ]
+  },
+  "ep_v6uxtgp_p6/AS-YOU-MAKE-CELLULAR-ENERGY-ITS-NOT": {
+   "plan": "ep_v6uxtgp_p6",
+   "source": "v6uxtgp.mp4",
+   "brand": "KT_SILENT",
+   "tries": 1,
+   "why": [
+    "drop KT_SILENT/AS-YOU-MAKE-CELLULAR-ENERGY-ITS-NOT: hook - not a direct promise: \"as you make cellular\""
+   ],
+   "slug": "AS-YOU-MAKE-CELLULAR-ENERGY-ITS-NOT",
+   "in": 1064.08,
+   "out": 1137.92,
+   "start_words": "as you make cellular energy",
+   "end_words": "teaching for a long time.",
+   "hook": [
+    "as you make cellular",
+    "energy it's not leaving"
+   ]
   }
  },
  "attempts": {
@@ -7743,6 +7779,6 @@
   "ep_v5vyhjt_p7": 2,
   "ep_v4sow6o_p6": 2,
   "ep_v5bjssb_p4": 2,
-  "ep_v6uxtgp_p6": 1
+  "ep_v6uxtgp_p6": 2
  }
 }
