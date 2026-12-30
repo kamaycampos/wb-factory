@@ -305,7 +305,7 @@ def _first_words(source, c):
 # to almost infinite clips"). Minutes of a clip POSTED at least RECUT_DAYS ago may be cut again as a NEW clip
 # when it is really different: another start (RECUT_SHIFT s or more away), another hook. The posted clip itself is
 # never touched; a queued, built or recent clip's minutes stay locked.
-RECUT_DAYS = 45
+RECUT_DAYS = 28   # WB 30 Dec 2026 (gh_planner.py says why)
 RECUT_SHIFT = 20.0
 _POSTED = {}
 try:

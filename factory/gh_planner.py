@@ -540,7 +540,7 @@ try:
             _POSTED[_sl] = _m.get("posted_at") or ""
 except Exception:
     pass
-RECUT_DAYS, RECUT_SHIFT = 45, 20.0   # same numbers as check_plan.fresh_recut
+RECUT_DAYS, RECUT_SHIFT = 28, 20.0   # same numbers as check_plan.fresh_recut (WB 28 since 30 Dec 2026: health talk is scarce, a moment comes back sooner, always a new start and hook)
 try:
     _FAILED = set(json.load(open(os.path.join(PLANS, "_failed.json"))).get("clips", {}).keys())
 except Exception:
@@ -1316,6 +1316,114 @@ def fallback_episode(v, title, need):
     return 0
 
 
+SECOND_SKIP = re.compile(r"(?i)not kevin|face|claim|off the health lane|guest|another person|b-roll|^drop ")
+# only refusals a cleaner cut can fix: the edges or the caption timing, not the moment or the hook
+SECOND_FIXABLE = re.compile(r"(?i)ends off the planned words|opens mid-sentence|captions vs the sound|no clip came out|ends mid")
+
+
+def second_chances(lib, target):
+    """FAILED ONCE, TRIED AGAIN - FREE (30 Dec 2026). 250 clips the judge rated 7+ (WHAT-WATER-DID-FOR-N-PATIENTS,
+    WHY-YOUR-FRIES-USE-BAD-OIL ...) failed ONE edge gate at build ("ends off the planned words", "opens mid-sentence",
+    "captions vs the sound") and were never offered again: second chances lived only in the Claude routine, which
+    is off. Most failed before the build learned to snap its edges (place() 23 Dec, the fade tail 23 Dec). Each one
+    is re-placed on his exact words and re-planned as a re-cut of itself (retry_of), at no model call; a clip that
+    fails 3 times in all is never offered again (queue.py counts the tries)."""
+    try:
+        fc = json.load(open(os.path.join(PLANS, "_failed.json"))).get("clips", {})
+    except (OSError, ValueError):
+        return 0
+    taken = set()
+    for f in glob.glob(os.path.join(PLANS, "*.json")):
+        try:
+            taken |= {str(c.get("retry_of")) for c in json.load(open(f)).get("clips", []) if isinstance(c, dict)}
+        except (OSError, ValueError, AttributeError):
+            pass
+    chain = {}
+    for k, e in fc.items():
+        if isinstance(e, dict):
+            ck = (e.get("source"), e.get("slug")); chain[ck] = max(chain.get(ck, 0), int(e.get("tries", 1)))
+    live = {re.sub(r"^\d+_|_\d+s\.mp4$", "", os.path.basename(str(m.get("file", ""))))
+            for m in json.load(open(os.path.join(ROOT, "state", "manifest.json"))).get("clips", [])}
+    by_v = {}
+    for k, e in fc.items():
+        if not isinstance(e, dict) or not k.startswith("ep_") or k in taken:
+            continue
+        v = str(e.get("source", ""))[:-4]
+        if v not in lib or v in NOT_KEVIN or chain.get((e.get("source"), e.get("slug")), 9) >= 3:
+            continue
+        why = " ".join(map(str, e.get("why") or []))
+        if e.get("slug") in live or SECOND_SKIP.search(why) or not SECOND_FIXABLE.search(why) \
+                or re.search(r"(?i)word repeated|scrambled|stray full stop|starts with no stop", why):
+            continue
+        by_v.setdefault(v, []).append((k, e))
+    print(f"second chances: {sum(len(x) for x in by_v.values())} failed clip(s) in {len(by_v)} episode(s) can be tried again")
+    total = 0
+    for v, items in sorted(by_v.items(), key=lambda kv: -len(kv[1])):
+        if total >= target:
+            break
+        words = load_srt(v)
+        orig = {}
+        cand = []
+        for k, e in items:
+            plan_f = os.path.join(PLANS, f"{e['plan']}.json")
+            try:
+                src = next(c for c in json.load(open(plan_f)).get("clips", []) if c.get("slug") == e.get("slug"))
+            except (OSError, ValueError, StopIteration):
+                continue
+            c = dict(src); c["approx_start"] = c.get("in")
+            if place(c, words):
+                continue
+            c = clean(c); c["retry_of"] = k; orig[c["slug"]] = e
+            if own_words(c, words):
+                continue                 # the old hook has words he never says: a weaker rebuilt hook is not worth a post
+            hw = [re.sub(r"[^a-z']", "", x.lower()) for x in " ".join(map(str, c.get("hook") or [])).split()]
+            if not hw or hw[-1] in STOP_END | DANGLE | WEAK_BREAK or len(set(hw)) < len(hw) - 1 \
+                    or (len(hw) != len(set(hw)) and hw[-1] in hw[:-1]):
+                continue                 # a hook that trails off or repeats itself ("the milk ... the milk") is not posted
+            if any(min(float(c["out"]), float(d["out"])) - max(float(c["in"]), float(d["in"])) > 10 for d in cand):
+                continue                 # two failed cuts of one moment: one second chance, not two
+            cand.append(c)
+        cand = [c for c in gate_words(cand, words) if c.get("retry_of")]
+        if not cand:
+            continue
+        base = items[0][1]
+        n = max(int(orig[c["slug"]].get("tries", 1)) for c in cand) + 1
+        b0 = re.sub(r"R\d+$", "", str(base.get("brand") or "KT_RETRY"))
+        name = re.sub(r"_r\d+$", "", str(base["plan"])) + f"_r{n}"
+        while os.path.exists(os.path.join(PLANS, name + ".json")):
+            n += 1; name = re.sub(r"_r\d+$", "", name) + f"_r{n}"
+        used_b = {json.load(open(f)).get("brand") for f in glob.glob(os.path.join(PLANS, "*.json"))
+                  if not os.path.basename(f).startswith("_")}
+        b, m = f"{b0}R{n}", n
+        while b in used_b:
+            m += 1; b = f"{b0}R{m}"
+        path = os.path.join(PLANS, name + ".json")
+        plan = {"source": f"{v}.mp4", "brand": b, "test": False,
+                "note": f"{dt.date.today():%d %b %Y} - second chance for clips that failed one build gate "
+                        f"(GitHub planner, no model call).", "clips": cand[:max(1, target - total)]}
+        for _ in range(12):
+            probs, general = check(path, plan)
+            # "no stakes" only warns at merge (HOOK_STAKES=warn); every other hook rule stays strict
+            probs = {k: v for k, v in ((k, [x for x in v if not x.startswith("hook - no stakes")]) for k, v in probs.items()) if v}
+            if not probs and not general:
+                break
+            bad = set(probs) or {plan["clips"][-1]["slug"]}
+            for sl in bad:
+                print(f"  drop {sl}: " + " | ".join((probs.get(sl) or general or ["?"])[:2])[:200])
+            plan["clips"] = [c for c in plan["clips"] if c["slug"] not in bad]
+            if not plan["clips"]:
+                break
+        if plan["clips"]:
+            check(path, plan)
+            print(f"  {v} (second chance): {len(plan['clips'])} clip(s) -> factory/plans/{name}.json: "
+                  + ", ".join(c["slug"] for c in plan["clips"]))
+            total += len(plan["clips"])
+        else:
+            os.path.exists(path) and os.remove(path)
+            print(f"  {v} (second chance): 0 passed of {len(cand)}")
+    return total
+
+
 def main():
     global RULES
     if not KT:   # 21 Dec 2026: health-word hooks are dropped (gate_words), so the model is told up front
@@ -1397,6 +1505,10 @@ def main():
     titles = {**lib, **titles}
     pool = eps + sorted((v for v in lib if v not in eps), key=lambda v: float(tried.get(v, 0)))
     pool = [v for v in pool if v not in NOT_KEVIN]
+    try:   # free first: clips already judged good that failed one build gate (30 Dec 2026)
+        total += second_chances(set(lib), max(TARGET // 2, TARGET - total))
+    except Exception as x:
+        print(f"  second chances skipped ({type(x).__name__}: {x})")
     try:
         n = judge_library(pool, titles, TARGET - total)
     except Exception as x:   # never let the new path stop the old one
