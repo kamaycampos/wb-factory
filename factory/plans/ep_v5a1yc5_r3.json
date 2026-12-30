@@ -1,0 +1,22 @@
+{
+ "source": "v5a1yc5.mp4",
+ "brand": "KT_COFFEECUPR3",
+ "test": false,
+ "note": "30 Dec 2026 - second chance for clips that failed one build gate (GitHub planner, no model call).",
+ "clips": [
+  {
+   "slug": "THE-BEST-SWEETENER-THAT-YOU-CAN-USE",
+   "in": 2816.56,
+   "out": 2925.64,
+   "start_words": "The best sweetener that you",
+   "end_words": "to caffeine called tannic acid.",
+   "hook": [
+    "The best sweetener",
+    "that you can use is pure"
+   ],
+   "send": "Someone sends this to whoever does the shopping at home - one simple thing to check this week",
+   "caption": "Kevin Trudeau says: \"Good old fashioned cane sugar that's been used for thousands of years. It's been the number one sweetener used around the world and a little bit of cane sugar is perfectly fine to sweeten your coffee. Nothing wrong with that at all. And then somebody says, well, I don't like black coffee. Can I mix a little, you know, milk or cream in it? Absolutely. That's your ideal. If you can get it, that it's not homogenized, it's even better.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness #naturalhealth",
+   "retry_of": "ep_v5a1yc5_p6/THE-BEST-SWEETENER-THAT-YOU-CAN-USE"
+  }
+ ]
+}
