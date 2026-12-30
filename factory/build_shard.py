@@ -102,6 +102,21 @@ else:
         if not hits:
             continue                                # failed a gate (moved to _failed) or dropped
         result["clips"].append(c)
+        # WHAT HE SAYS, FOR THE TIKTOK CHECK (30 Dec 2026). KT_THE28/01's hook and caption were clean, but
+        # the clip itself talks about drug companies and "pharmaceutical scams" - TikTok removed it. The
+        # words spoken inside the clip now go along so queue.py can hold such a clip from TikTok.
+        try:
+            _sp = []
+            for _blk in open(srt, errors="ignore").read().split("\n\n"):
+                _ls = _blk.strip().split("\n")
+                _mm = re.match(r"(\d+):(\d+):(\d+)[,.](\d+)", _ls[1]) if len(_ls) > 2 else None
+                if _mm:
+                    _t = int(_mm[1]) * 3600 + int(_mm[2]) * 60 + int(_mm[3]) + int(_mm[4]) / 1000
+                    if float(c["in"]) - 1 <= _t <= float(c["out"]):
+                        _sp.append(" ".join(_ls[2:]))
+            result.setdefault("spoken", {})[c["slug"]] = " ".join(_sp)[:6000]
+        except Exception as _e:
+            print(f"spoken words not read for {c['slug']}: {type(_e).__name__}: {_e}")
         # YOUTUBE GETS THE FULL-SCREEN CUT (WB 1 Dec 2026, KT since 19-22 Nov). WB Studio, last 28 days:
         # 37.4% of Shorts viewers stayed to watch, 62.6% swiped away, median Short 1 view; KT's
         # full-screen Shorts kept 90-92%. Instagram, Facebook and TikTok keep WB's look; only YouTube

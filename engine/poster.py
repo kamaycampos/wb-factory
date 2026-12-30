@@ -1475,10 +1475,14 @@ def buffer_settle(clips):
                 c.setdefault("links", {})["tiktok"] = n["externalLink"]
                 print(f"  buffer settle: {c['file']} is live on TikTok", flush=True)
             elif n and n.get("status") == "error":
+                # NOT SENT AGAIN (30 Dec 2026). This used to re-send the clip. KT_THE28/01: Buffer's late "error"
+                # ("media hit some delays while processing") came after the video was already live on TikTok,
+                # and the re-send put the same clip up twice. Once Buffer has handed a clip to TikTok, a missed
+                # TikTok post costs one post; a double costs a strike. It stays as it is.
                 msg = ((n.get("error") or {}).get("message") or "")[:100]
-                c["status"]["tiktok"] = f"Buffer refused it later ({msg}) - sending again"
-                c["tiktok_retry"] = True
-                print(f"  buffer settle: {c['file']} refused by Buffer - {msg}", flush=True)
+                c["status"]["tiktok"] = f"Buffer reported a problem after sending ({msg}) - not sent again, so it can never post twice"
+                c.pop("tiktok_retry", None)
+                print(f"  buffer settle: {c['file']} - Buffer reported '{msg}' after sending; not re-sent", flush=True)
             elif c["buffer_checks"] >= 6:
                 c["status"]["tiktok"] = c["status"]["tiktok"].replace(
                     "not confirmed live after 4 min", "Buffer never confirmed it live (checked 6 times)")
@@ -1545,6 +1549,13 @@ def tiktok_via_buffer(path, caption):
                 if n.get("status") == "sent" and need in (n.get("text") or "").lower():
                     print("  buffer: already on TikTok - not posting it twice", flush=True)
                     return "posted", n.get("externalLink") or ""
+                # A POST BUFFER CALLS "ERROR" MAY STILL BE LIVE (30 Dec 2026): KT_THE28/01 was sent at 13:15 UTC,
+                # went live, and TikTok removed it; Buffer then showed "media hit some delays... retry" and
+                # the factory sent it again at 15:13 - a second copy of a removed clip. Any earlier Buffer post
+                # of this caption, whatever Buffer says about it, now means: never send it again.
+                if need in (n.get("text") or "").lower():
+                    print(f"  buffer: this clip was already handed to TikTok once (Buffer says {n.get('status')}) - never twice", flush=True)
+                    return f"not sent again - TikTok already got this clip once through Buffer ({n.get('status')}); never twice"
         asset = _buffer_upload(key, org, path)
         r = _buffer_gql(key, """mutation($t:String!,$c:ChannelId!,$a:AssetId!){ createPost(input:{ text:$t channelId:$c
               schedulingType:automatic mode:shareNow assets:[{ video:{ id:$a metadata:{ thumbnailOffset:__OFF__ } } }] }) {
@@ -1581,6 +1592,13 @@ def tiktok(path, caption, public_url, clip=None):
     if (clip or {}).get("endcard") and not os.path.basename(str(path)).startswith("tt_"):
         # the cut copy failed: the original still ends on the ebook card - never send that to TikTok
         return "not for TikTok - the end card could not be cut off (copy failed)"
+    # NEVER TWICE THROUGH BUFFER (30 Dec 2026): a clip whose TikTok status shows it already reached Buffer
+    # (a Buffer post id, or Buffer's later answer about one) is never handed over again, by any retry path.
+    _prev = str(((clip or {}).get("status") or {}).get("tiktok", ""))
+    if os.environ.get("TIKTOK_VIA", "").lower() == "buffer" and (
+            "Buffer post " in _prev or "after sending" in _prev or "Buffer refused it later" in _prev
+            or "Buffer never confirmed" in _prev or ((clip or {}).get("links") or {}).get("tiktok")):
+        return "not sent again - TikTok already got this clip once through Buffer; never twice"
     _bf = tiktok_via_buffer(path, caption)
     if _bf:
         return _bf
@@ -2012,6 +2030,19 @@ def tiktok_risk(clip):
     for name, rx in topics.items():
         if re.search(rx, text):
             return name
+    return tiktok_body_risk(clip)
+
+
+def tiktok_body_risk(clip):
+    """WHAT HE SAYS INSIDE THE CLIP (30 Dec 2026): state/tt_body.json, written when the clip is queued (and
+    back-filled for the clips already waiting). KT_THE28/01 had a clean hook and caption and was removed
+    for what was said in it."""
+    try:
+        _b = json.load(open(os.path.join(os.path.dirname(_AVOID), "tt_body.json"))).get(str(clip.get("file", "")), "")
+        if _b:
+            return f"{_b} (in what he says)"
+    except (OSError, ValueError):
+        pass
     return ""
 
 
@@ -2055,7 +2086,7 @@ def publish(clip, path, public_url, only=None):
             if _had:
                 out[name] = _had
                 continue
-            risk = "" if clip.get("tiktok_winner") else tiktok_risk(clip)    # a proven winner passes (26 Dec 2026)
+            risk = tiktok_body_risk(clip) if clip.get("tiktok_winner") else tiktok_risk(clip)    # a proven winner passes the hook/caption words (26 Dec 2026), never what he says (30 Dec)
             if risk:
                 out[name] = f"not for TikTok - {risk} (state/tiktok_avoid.json)"
                 continue

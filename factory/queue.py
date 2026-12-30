@@ -8,7 +8,7 @@ Test plans are reported and marked built but never queued.
 
     python factory/queue.py /tmp/shards
 """
-import glob, json, os, shutil, subprocess, sys
+import glob, json, os, re, shutil, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MACHINE = os.path.dirname(HERE)
@@ -33,6 +33,7 @@ brands, kinds, report = set(), {}, []
 # passes every gate the new file takes the old one's slot and the old entry leaves the queue.
 # If it does not pass, nothing changes. A posted clip is never touched.
 replaces = {}
+tt_body = {}   # file -> TikTok hold topic found in what he says ("" = clean)
 # HEALTH HOOKS WAIT FOR A PERSON (20 Dec 2026, Kamay): a plan clip carrying "compliance_review" (gh_planner.py:
 # a health word in the hook, said by the speaker) is queued HELD - done, never scheduled - and named in the report.
 review = {}
@@ -147,6 +148,23 @@ for plan, rs in sorted(by_plan.items()):
             review[(p["brand"], c["slug"])] = _pc["compliance_review"]
         if (p.get("replaces") or {}).get(c["slug"]):
             replaces[(p["brand"], c["slug"])] = p["replaces"][c["slug"]]
+    # WHAT HE SAYS INSIDE THE CLIP, CHECKED FOR TIKTOK (30 Dec 2026, build_shard.py "spoken"). A clip whose
+    # spoken words touch a TikTok hold topic (state/tiktok_avoid.json) is noted in state/tt_body.json and the
+    # poster keeps it off TikTok; it still posts everywhere else.
+    if not p.get("test"):
+        try:
+            _topics = json.load(open(os.path.join(MACHINE, "state", "tiktok_avoid.json"))).get("topics", {})
+            # only the topic groups TikTok actually removed clips for; the wide hook/caption word lists
+            # ("health claims", brand names) would hold almost every WB clip if read over a whole talk
+            _topics = {n: rx for n, rx in _topics.items() if not n.startswith(("health claims", "junk-food"))}
+            for r in rs:
+                for slug, words in (r.get("spoken") or {}).items():
+                    _hit = next((n for n, rx in _topics.items() if re.search(rx, (words or "").lower())), "")
+                    for f in r["files"]:
+                        if f.endswith(".mp4") and "__" not in f and f"_{slug}_" in f:
+                            tt_body[f"{p['brand']}/{f}"] = _hit
+        except Exception as _e:
+            print("tiktok word check skipped:", type(_e).__name__, _e)
     for r in rs:
         for f in r["files"]:
             if any(f.startswith(b[:-4]) for b in blocked):
@@ -170,6 +188,15 @@ for plan, rs in sorted(by_plan.items()):
     except Exception as _e:
         print("end card skipped:", type(_e).__name__, _e)
     brands.add(p["brand"])
+if tt_body:
+    _tp = os.path.join(MACHINE, "state", "tt_body.json")
+    try:
+        _old = json.load(open(_tp))
+    except (OSError, ValueError):
+        _old = {}
+    _old.update(tt_body)
+    json.dump(_old, open(_tp, "w"), indent=0, sort_keys=True)
+    print(f"tiktok word check: {sum(1 for v in tt_body.values() if v)} of {len(tt_body)} new clip(s) held from TikTok")
 json.dump(series, open(SERIES, "w"), indent=1, ensure_ascii=False)
 shutil.copy(SERIES, os.path.join(HERE, "kt_series.json"))
 json.dump(sorted(set(done)), open(os.path.join(HERE, "plans", "_done.json"), "w"), indent=1)
