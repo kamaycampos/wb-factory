@@ -1249,7 +1249,7 @@ FINAL = ("You are the last reader before a health-information clip of Kevin Trud
 
 def final_read(good):
     """30 Dec 2026: code can prove every word is his, not that the line is good English. One more free call reads the
-    finished hooks like a stranger; under 8, or no answer, the moment goes back to the pool instead of the page."""
+    finished hooks like a stranger; under 6, or no answer, the moment goes back to the pool instead of the page."""
     out = []
     for k in range(0, len(good), 12):
         batch = good[k:k + 12]
@@ -1262,7 +1262,7 @@ def final_read(good):
             except (KeyError, ValueError, TypeError):
                 continue
         for n, (w, e) in enumerate(batch):
-            ok = got.get(n, 0) >= 8
+            ok = got.get(n, 0) >= 6        # 8 threw out "What you eat affects your smell" and "Eat an onion like an apple"
             print(f"    final read {got.get(n, 'none')}: {' '.join(w['hook'])!r}" + ("" if ok else " - back to the pool"))
             if ok:
                 out.append((w, e))
