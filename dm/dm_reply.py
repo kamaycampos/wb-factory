@@ -315,7 +315,7 @@ def run(dry=False):
                 c_["_me"] = name
                 json.dump(c_, open(COUNTS, "w"))
             except Exception:
-                name = ""
+                name = name or ""           # a count file that cannot be written never forgets who we are
         me.add(name or "")
     sources = []
     if ig and _ig_link_ban():
@@ -389,8 +389,10 @@ def run(dry=False):
                 # FACEBOOK TOO (6 Dec 2026, Kamay: "should it comment back to who ever comments a key
                 # word?"). On Facebook the answer is a comment under theirs (/{id}/comments), and the DM
                 # lands in Messenger's Message requests, so the reply says where to look.
-                if os.environ.get("DM_PUBLIC_REPLY", "on") != "off":
-                    fb = platform == "facebook"
+                fb = platform == "facebook"
+                # 30 Dec 2026: on Facebook dm/fb_reply.py writes the public answer (name + steps to find the message)
+                if os.environ.get("DM_PUBLIC_REPLY", "on") != "off" and not (
+                        fb and os.path.exists(os.path.join(os.path.dirname(STATE), "fb_reply_config.json"))):
                     try:
                         r = requests.post(f"{G}/{cid}/{'comments' if fb else 'replies'}", timeout=T, params={
                             "message": (os.environ.get("DM_PUBLIC_TEXT_FB") or "Just sent it to you - check your Messenger (Message requests) \U0001F4E9")

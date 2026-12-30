@@ -24,6 +24,14 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      GROQ_KEY: ${{ secrets.GROQ_KEY }}
+      GHP_URL: ${{ secrets.GHP_URL }}
+      GHP_KEY: ${{ secrets.GHP_KEY }}
+      GHP_KEY2: ${{ secrets.GHP_KEY2 }}
+      GHP_MODELS: ${{ vars.GHP_MODELS }}
       # COMMENT "EBOOK" -> THE FREE EBOOK BY DM, WITHIN SECONDS (12 Nov 2026, Kamay: "some of them
       # has to have the supplements and some the herpes [ebook], both for comment"). Meta's own
       # rule answers HEALTH with the supplement link, instantly, and stays as it is. This bot
@@ -70,6 +78,27 @@ jobs:
             cat /tmp/dmf.log
             save_dms
           }
+          fb_pass() {     # Facebook: the designed reply under keyword comments + the code word in Messenger (30 Dec 2026)
+            timeout 60 python dm/fb_reply.py > /tmp/fbr.log 2>&1 || true
+            grep -vE "^facebook replies: 0 comment.*0 Messenger" /tmp/fbr.log || true
+            git add state/fb_replies.json 2>/dev/null || true
+            git diff --staged --quiet && return 0
+            git commit -q -m "fb replies: $(date -u +%FT%TZ)"
+            for k in 1 2 3; do
+              git pull -q --rebase --autostash && git push -q && return 0
+              git rebase --abort 2>/dev/null || true; sleep 3
+            done
+          }
+          yt_pass() {     # YouTube: every comment answered, free AI, every ~8 min (30 Dec 2026)
+            timeout 200 python dm/yt_reply.py || true
+            git add state/yt_replies.json 2>/dev/null || true
+            git diff --staged --quiet && return 0
+            git commit -q -m "yt replies: $(date -u +%FT%TZ)"
+            for k in 1 2 3; do
+              git pull -q --rebase --autostash && git push -q && return 0
+              git rebase --abort 2>/dev/null || true; sleep 3
+            done
+          }
           for i in $(seq 1 17); do
             start=$SECONDS
             gh workflow run post.yml -f dry_run=false || echo "dispatch $i failed - next one in 20 min"
@@ -94,6 +123,8 @@ jobs:
               sleep 5
               n=$((n + 1))
               if [ $((n % 25)) -eq 0 ]; then dm_pass 6; else dm_fast; fi
+              if [ $((n % 3)) -eq 0 ]; then fb_pass; fi
+              if [ $((n % 60)) -eq 5 ]; then yt_pass; fi
             done
             left=$((1200 - (SECONDS - start)))
             if [ $left -gt 0 ]; then sleep $left; fi

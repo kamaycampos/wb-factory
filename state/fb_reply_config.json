@@ -1,0 +1,23 @@
+{
+ "_why": "30 Dec 2026, Kamay (screenshot): the designed Facebook reply for WB too. HEALTH = Meta's own rule sends the DM; EBOOK = our bot. Starts by itself once the WB Page key has pages_messaging, pages_read_user_content and pages_manage_engagement.",
+ "mode": "live",
+ "keywords": [
+  "HEALTH",
+  "EBOOK"
+ ],
+ "dm_text": {
+  "HEALTH": "Here's World's Best Daily, the whole-food supplement Kevin Trudeau created: https://worldsbestnutritionals.com/daily?ref=a43c8j",
+  "EBOOK": "Hey! Here is the free ebook, what Kevin Trudeau found in his research on herpes: https://herpescurebook.com/?ref=a43c8j"
+ },
+ "meta_lines": [
+  "Just sent",
+  "just sent",
+  "Check your messages",
+  "check your messages",
+  "Check your DM",
+  "check your DM"
+ ],
+ "reply": "{name} 📩 Check your DMs, we just sent you the link.\n\nDon't see it? Facebook sometimes puts messages in another folder. Here's where to look:\n\n1️⃣ Open the Messenger app\n2️⃣ Tap ≡ Menu\n3️⃣ Tap Message requests\n4️⃣ Look in both \"You may know\" and \"Spam\"\n5️⃣ Still nothing? Send us the word {word} in Messenger and you'll get it right away",
+ "reply_no_dm": "{name} 📩 Facebook won't let us message you first. Here's the quick way to get your link:\n\n1️⃣ Open our page and tap Message\n2️⃣ Send us the word {word}\n3️⃣ The link comes right back to you in Messenger",
+ "rewrite": false
+}
