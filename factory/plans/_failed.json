@@ -7816,6 +7816,42 @@
    "hook": [
     "How the food is produced"
    ]
+  },
+  "ep_v5ixx3h_p8/THE-INGREDIENTS-HELP-THE-PRODUCT-LAST-LONGER": {
+   "plan": "ep_v5ixx3h_p8",
+   "source": "v5ixx3h.mp4",
+   "brand": "KT_HOW15",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-INGREDIENTS-HELP-THE-PRODUCT-LAST-LONGER_45s.mp4: [FAIL] 01_THE-INGREDIENTS-HELP-THE-PRODUCT-LAST-LONGER_45s.   11 captions vs the sound  median +0.01s  worst-10% 0.55s  | words captioned 97%"
+   ],
+   "slug": "THE-INGREDIENTS-HELP-THE-PRODUCT-LAST-LONGER",
+   "in": 1102.0,
+   "out": 1146.0,
+   "start_words": "These are the ingredients put",
+   "end_words": "from that company ever again.",
+   "hook": [
+    "The ingredients help",
+    "the product last longer"
+   ]
+  },
+  "ep_vybf1d4d9f_p5/WE-SHOULD-ONLY-BE-EATING-RAW-FOOD": {
+   "plan": "ep_vybf1d4d9f_p5",
+   "source": "vybf1d4d9f.mp4",
+   "brand": "KT_LEARN4",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WE-SHOULD-ONLY-BE-EATING-RAW-FOOD_42s.mp4: ends off the planned words: plan ends 'plenty of enzymes for you.', clip ends 'pancreas you know that it produces'"
+   ],
+   "slug": "WE-SHOULD-ONLY-BE-EATING-RAW-FOOD",
+   "in": 210.0,
+   "out": 257.0,
+   "start_words": "Thus, we should only be",
+   "end_words": "plenty of enzymes for you.",
+   "hook": [
+    "We should only be",
+    "eating raw food"
+   ]
   }
  },
  "attempts": {
@@ -7985,7 +8021,7 @@
   "ep_v5a1yc5_r4": 2,
   "ep_v5btpf9_r3": 2,
   "ep_v5ejap5": 2,
-  "ep_v5ixx3h_p8": 1,
-  "ep_vybf1d4d9f_p5": 1
+  "ep_v5ixx3h_p8": 2,
+  "ep_vybf1d4d9f_p5": 2
  }
 }
