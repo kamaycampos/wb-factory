@@ -1322,6 +1322,30 @@ def build_dead():
     return out
 
 
+def _grams(text):
+    t = re.findall(r"[a-z0-9']+", text.lower())
+    return {" ".join(t[k:k + 5]) for k in range(len(t) - 4)}
+
+
+def told_before(pool):
+    """HIS WORDS IN EVERY CLIP ALREADY PLANNED, by show (31 Dec 2026). Kevin puts one talk in several videos (a full show, its
+    "TKTS Clips", the YouTube copy): the same words must not go out again from another video as if they were new."""
+    out = {}
+    for f in glob.glob(os.path.join(PLANS, "ep_*.json")):
+        try:
+            p = json.load(open(f)); v = str(p.get("source", ""))[:-4]
+            if v not in pool or p.get("test"):
+                continue
+            ws = load_srt(v)
+            for c in p.get("clips", []):
+                a, b = float(c["in"]), float(c["out"])
+                for g in _grams(" ".join(w[0] for w in ws if a <= w[1] <= b)):
+                    out.setdefault(g, v)
+        except (OSError, ValueError, KeyError, TypeError):
+            continue
+    return out
+
+
 def judge_library(pool, titles, target):
     """EVERY WINDOW IS JUDGED ONCE, ACROSS THE WHOLE LIBRARY (27 Dec 2026). The 26-27 Dec runs re-asked the same ~95
     windows of the same ~20 episodes every 3 hours (v5vyhjt, v5i1vo4, v4xs1cn... in 10 of 10 runs), so 54 free calls
@@ -1347,6 +1371,18 @@ def judge_library(pool, titles, target):
                 if any(w["start"] < y - 10 and w["body"][-1][2] > x + 10 for x, y in dead_cuts.get(v, [])):
                     continue             # the build refused this picture or sound: a new hook does not fix it
                 w.update(v=v, key=key); cached.append(w)
+    if not KT:
+        told, n0 = told_before(pool), len(allw) + len(cached)
+
+        def fresh(w):
+            g = _grams(" ".join(x[0] for x in w["body"]))
+            if g and sum(told.get(x, w["v"]) != w["v"] for x in g) >= .4 * len(g):
+                return False
+            for x in g:
+                told.setdefault(x, w["v"])
+            return True
+        cached = [w for w in cached if fresh(w)]; allw = [w for w in allw if fresh(w)]
+        print(f"library: {n0 - len(allw) - len(cached)} moment(s) left out: the same talk is already used from another video")
     # fewest hook tries first: a moment the model passed over waits behind the ones never asked (30 Dec 2026)
     cached.sort(key=lambda w: 100 * judged.get("try:" + w["key"], 0) - (judged[w["key"]] + len(HOOK_LANE.findall(" ".join(x[0] for x in w["body"]))) if HOOK_LANE else 0))
     print(f"library: {len(allw)} code windows no run has judged yet ({len(judged)} judged before), "
