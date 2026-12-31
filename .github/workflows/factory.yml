@@ -111,6 +111,7 @@ jobs:
       count: ${{ steps.s.outputs.count }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }
       - id: s
         run: python factory/shard.py
 
@@ -126,6 +127,7 @@ jobs:
         include: ${{ fromJSON(needs.plan.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - uses: actions/cache@v4
