@@ -562,11 +562,14 @@ def _recut_free(slug):
         return False
 
 
+NOT_HIS, VAULT_IDS, LIB = {}, set(), {}
+
+
 def used_ranges(v, blocks):
     """Minutes a new clip may not use. A clip posted 45+ days ago no longer locks its minutes - only a 20 s zone
     around its start, so a fresh cut there has another start and another hook (27 Dec 2026, Kamay: "cut with
     differences and improvements the same videos"). Prep's USED lines carry no slug, so plan files decide here."""
-    r = []
+    r = [(float(a), float(b)) for a, b in NOT_HIS.get(v, [])]      # vault shows: a guest is talking (factory/vault.py)
     planned = False
     for f in glob.glob(os.path.join(PLANS, f"ep_{v}*.json")):
         try:
@@ -1108,8 +1111,13 @@ def all_episodes():
     out = {}
     for v, e in idx.items():
         if not isinstance(e, dict) or e.get("status") != "stocked" or not e.get("transcript") \
-                or v.lower().startswith("ar_") or (e.get("height") or 0) < 720 or GUEST.search(e.get("title", "")):
+                or v.lower().startswith("ar_") or (e.get("height") or 0) < 720 \
+                or (GUEST.search(e.get("title", "")) and not e.get("vault")):      # a vault show is checked voice by voice
             continue
+        if e.get("vault"):
+            VAULT_IDS.add(v); NOT_HIS[v] = e.get("not_kevin") or []
+            if os.environ.get("VAULT") != "on":
+                continue                     # stocked and written down, waiting for Kamay's yes
         srt = os.path.join(WORK, f"{v}.srt")
         if not os.path.exists(srt) and os.environ.get("TRANSCRIPT_KEY"):
             try:
@@ -1398,6 +1406,10 @@ def judge_library(pool, titles, target):
         for w, e in good:
             picks.setdefault(w["v"], []).append((w, e))
         print(f"library: {len(good)} of {len(flat)} moments got a clear hook made of his words")
+    # THE LIBRARY'S COUNT (30 Dec 2026, factory/library.py): what is left decides when more shows come in
+    LIB.update(at=dt.datetime.utcnow().isoformat(timespec="minutes"), episodes=len(pool), vault=len(VAULT_IDS),
+               unread=sum(w["key"] not in judged for w in allw),
+               good=len(cached) + sum(isinstance(judged.get(w["key"]), int) and judged[w["key"]] >= 7 for w in allw))
     total = 0
     for v, pk in picks.items():
         if total >= target:
@@ -1692,6 +1704,7 @@ def main():
     # CODE WINDOWS FIRST (25 Dec 2026): small judged prompts turn free calls into clips; the whole-episode
     # reading below gets the calls that are left.
     lib = all_episodes()
+    eps = [v for v in eps if v not in VAULT_IDS]      # only the moment-by-moment path knows whose voice it is
     titles = {**lib, **titles}
     pool = eps + sorted((v for v in lib if v not in eps), key=lambda v: float(tried.get(v, 0)))
     pool = [v for v in pool if v not in NOT_KEVIN]
@@ -1775,6 +1788,9 @@ def save_and_push(total, done, tried, tried0, tried_path):
                 theirs = {}
             json.dump({**theirs, **judged}, open(JUDGED, "w"), indent=0, sort_keys=True)
             sh("git", "add", JUDGED, cwd=ROOT)
+        if LIB:
+            lp = os.path.join(ROOT, "state", "library.json")
+            json.dump(LIB, open(lp, "w"), indent=1); sh("git", "add", lp, cwd=ROOT)
         if tried != tried0:
             try:
                 theirs = json.load(open(tried_path))

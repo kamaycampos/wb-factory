@@ -31,6 +31,7 @@ env:
   KT_HEAD: ${{ vars.KT_HEAD }}                     # 'health' (with KT_LOOK=cinema) = the measured health look (5 Dec 2026, factory/HEALTH_LOOK.md)
   KT_ARCHIVE_LINE: ${{ vars.KT_ARCHIVE_LINE }}      # the small line under the picture in the wide look (14 Nov 2026)
   KT_COVER: 'off'                                  # designed covers are KT's for now
+  VAULT: ${{ vars.VAULT }}                         # "on" = clips from Kevin's 2009-2012 shows too (factory/vault.py)
   GH_TOKEN: ${{ github.token }}
 jobs:
   stock:

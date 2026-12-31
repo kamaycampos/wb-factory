@@ -37,6 +37,7 @@ jobs:
           GHP_KEY4: ${{ secrets.GHP_KEY4 }}
           GHP_KEY5: ${{ secrets.GHP_KEY5 }}
           GHP_MODELS: ${{ vars.GHP_MODELS }}
+          VAULT: ${{ vars.VAULT }}
           GH_TOKEN: ${{ github.token }}
           TRANSCRIPT_KEY: ${{ secrets.TRANSCRIPT_KEY }}
           GHP_FORCE: ${{ vars.GHP_FORCE }}

@@ -24,6 +24,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
+      VAULT: ${{ vars.VAULT }}
       ENCORE: ${{ vars.ENCORE }}   # Kamay's yes, 30 Dec 2026: old winners only when the queue is empty
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -113,6 +114,7 @@ jobs:
 
             # PLAN NOW (13 Dec; 15 Dec: GitHub Models): queue + plans < 6 -> gh_planner.yml starts at once
             timeout 90 python factory/plan_now.py || echo "plan_now failed - next try in 20 min"
+            timeout 120 python factory/library.py || echo "library count failed - next look in 20 min"
             # ENCORE (15 Dec 2026): queue EMPTY -> re-post top-25% winners 21+ days old. Zero Claude tokens.
             git pull -q --rebase --autostash || git rebase --abort 2>/dev/null || true
             if python factory/encore.py | tee /tmp/enc.log | grep -q "added [1-9]"; then
