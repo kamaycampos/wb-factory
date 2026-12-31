@@ -8321,13 +8321,26 @@
    "hook": "What is the definition of processed food",
    "bytes": 32970914,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "timed out waiting for Instagram to fetch the video (3 min)",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-31T17:37",
    "cta_keyword": "HEALTH",
    "cta_kind": "question",
-   "cta_variant": 2
+   "cta_variant": 2,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1208731984830355/",
+    "youtube": "https://youtube.com/shorts/jEQHYK2_XOU",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7725603422409411854"
+   },
+   "caption_at_post": "Kevin Trudeau says: \"Talks about how processed food and what that means, what's the definition of processed food? Food that has food additives in it. It's the food additives and when food is processed, milk for example, comes out of the cow. We used to have a milk man. The milk used to be milked in the morning, put in a glass bottle.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2026-12-31T17:48"
   },
   {
    "file": "KT_CONQUER/01_WHAT-IS-IN-AMERICAN-FOOD_64s.mp4",
