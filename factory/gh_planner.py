@@ -178,12 +178,14 @@ def strong_resting():
     return any(t > now for (pn, m), t in REST.items() if (pn, m) not in dead and pn.startswith("gemini") and not WEAK.search(m))
 
 
-def ask(messages):
+def ask(messages, strong=False):
     """First live provider/model in the chain answers; JSON object back, or None when all are out.
     22 Dec 2026: a strong model that is only busy (503) rests 4 min and is waited for, instead of handing
     the call to a small model whose clips almost never pass - its daily free calls are the clips."""
+    # strong=True (31 Dec 2026, WB hooks): with the strong models' daily calls gone, no answer beats a weak one -
+    # measured 30 Dec: 11 and 6 clips a run with them, 1 of 48 moments without.
     for attempt in range(3):
-        for weak_ok in (False, True):
+        for weak_ok in ((False,) if strong else (False, True)):
             if weak_ok and attempt < 2 and strong_resting():
                 break
             for pv in PROVIDERS:
@@ -1199,6 +1201,9 @@ def hook_refusal(h, body, a, z):
     return ""
 
 
+ASKED = set()      # moments a strong model really looked at: only those can use up a try
+
+
 def compose_hooks(ws, titles):
     """[(window, end)] -> the ones that got a clear hook, re-opened on the sentence the hook fits."""
     done, why = [], {}
@@ -1211,7 +1216,10 @@ def compose_hooks(ws, titles):
             text = "\n\n".join(f"CLIP {n}:\n" + "\n".join(f"  [{m}] ({x[1] - ws[n][0]['start']:.0f}s) {x[0]}"
                                for m, x in enumerate(ws[n][0]["body"]))
                                + (f"\n  YOUR LAST HOOK \"{why[n][0]}\" WAS REFUSED: {why[n][1]}" if n in why else "") for n in batch)
-            r = ask([{"role": "system", "content": COMPOSE}, {"role": "user", "content": text}]) or {}
+            r = ask([{"role": "system", "content": COMPOSE}, {"role": "user", "content": text}], strong=True)
+            if r is None:
+                print("    no strong free model left today - these moments wait, untouched"); return final_read([(w, e) for _, w, e in done])
+            ASKED.update(ws[n][0]["key"] for n in batch)
             for x in r.get("hooks") or []:
                 try:
                     n = int(re.sub(r"\D", "", str(x["id"]))); w = ws[n][0]
@@ -1255,8 +1263,10 @@ def final_read(good):
         batch = good[k:k + 12]
         text = "\n\n".join(f"CLIP {n}: on screen \"{' '.join(w['hook'])}\"\n  He says: "
                            + " ".join(x[0] for x in w["body"][:e + 1])[:900] for n, (w, e) in enumerate(batch))
-        got = {}
-        for x in (ask([{"role": "system", "content": FINAL}, {"role": "user", "content": text}]) or {}).get("scores") or []:
+        got, ans = {}, ask([{"role": "system", "content": FINAL}, {"role": "user", "content": text}], strong=True)
+        if ans is None:
+            ASKED.difference_update(w["key"] for w, _ in batch); print("    final read: no strong model left - they wait"); continue
+        for x in ans.get("scores") or []:
             try:
                 got[int(re.sub(r"\D", "", str(x["id"])))] = float(x["score"])
             except (KeyError, ValueError, TypeError):
@@ -1358,8 +1368,8 @@ def judge_library(pool, titles, target):
     if not KT:       # every hook is written from his words in that clip; one with no honest clear hook is not planned
         flat = [(w, e) for pk in picks.values() for w, e in pk]
         good = compose_hooks(flat, titles)
-        if len(flat) and not out_of_models():
-            for w in {w["key"] for w, _ in flat} - {w["key"] for w, _ in good}:
+        if len(flat):
+            for w in ({w["key"] for w, _ in flat} & ASKED) - {w["key"] for w, _ in good}:
                 judged["try:" + w] = judged.get("try:" + w, 0) + 1
                 if judged["try:" + w] >= 4:
                     judged[w] = -2       # four runs of three hooks each, none clear: not offered again
