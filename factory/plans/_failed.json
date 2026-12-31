@@ -7904,6 +7904,24 @@
    "hook": [
     "Why we need more water"
    ]
+  },
+  "ep_v4wsipz_p11/THE-SECRET-TO-ALPHA-BRAIN-WAVES": {
+   "plan": "ep_v4wsipz_p11",
+   "source": "v4wsipz.mp4",
+   "brand": "KT_BREATHING2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-SECRET-TO-ALPHA-BRAIN-WAVES_64s.mp4: speaker not in the posted frame (no face in the opening second of the posted frame)"
+   ],
+   "slug": "THE-SECRET-TO-ALPHA-BRAIN-WAVES",
+   "in": 1927.12,
+   "out": 1990.4,
+   "start_words": "The breathing will put you",
+   "end_words": "a hundred years ago.",
+   "hook": [
+    "The breathing will",
+    "put you in alpha"
+   ]
   }
  },
  "attempts": {
@@ -8077,6 +8095,6 @@
   "ep_vybf1d4d9f_p5": 2,
   "ep_v5bjssb_p6": 2,
   "ep_vy73c3197e_p6": 2,
-  "ep_v4wsipz_p11": 1
+  "ep_v4wsipz_p11": 2
  }
 }
