@@ -17,7 +17,8 @@ MAN = os.path.join(ROOT, "state", "manifest.json")
 AR = lambda f: str(f).startswith(("AR_", "ar_"))
 
 # ENCORE OFF (16 Dec 2026, Kamay: "I do not want older clips ... new clips are the ones that produce
-# results, old clips only disrupt"). New clips only. To switch back on: repository variable ENCORE=on.
+# results, old clips only disrupt"). New clips only.
+# 31 Dec 2026, Kamay: "Yes, turn it on" for WB, as the emergency only: repository variable ENCORE=on, empty queue only.
 if os.environ.get("ENCORE", "off") != "on":
     print("encore: off (Kamay 16 Dec 2026: new clips only)"); sys.exit(0)
 
@@ -47,7 +48,12 @@ for c in clips:
     if c.get("posted_at") and not c.get("encore_of"):
         first.setdefault(c["file"], c)
 
-pick = [c for f, c in first.items() if not AR(f) and views.get(f, 0) >= med and age(c["posted_at"]) >= AGE_D
+# One Instagram link stored on several clips = one reel's views counted for all of them: not proof of a winner.
+ig = lambda c: (c.get("links") or {}).get("instagram") or ""
+n_ig = {}
+for c in first.values():
+    n_ig[ig(c)] = n_ig.get(ig(c), 0) + 1
+pick = [c for f, c in first.items() if not AR(f) and ig(c) and n_ig[ig(c)] == 1 and views.get(f, 0) >= med and age(c["posted_at"]) >= AGE_D
         and last_encore.get(f, 999) >= GAP_D and f not in {q["file"] for q in queue}]
 pick.sort(key=lambda c: -views[c["file"]])
 added = []

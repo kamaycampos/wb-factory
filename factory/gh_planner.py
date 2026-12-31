@@ -178,14 +178,16 @@ def strong_resting():
     return any(t > now for (pn, m), t in REST.items() if (pn, m) not in dead and pn.startswith("gemini") and not WEAK.search(m))
 
 
-def ask(messages, strong=False):
+def ask(messages, strong=False, cheap=False):
     """First live provider/model in the chain answers; JSON object back, or None when all are out.
     22 Dec 2026: a strong model that is only busy (503) rests 4 min and is waited for, instead of handing
     the call to a small model whose clips almost never pass - its daily free calls are the clips."""
     # strong=True (31 Dec 2026, WB hooks): with the strong models' daily calls gone, no answer beats a weak one -
     # measured 30 Dec: 11 and 6 clips a run with them, 1 of 48 moments without.
+    # cheap=True (31 Dec 2026, WB ratings): the small Gemini models (500 calls a day) rate the moments, so the strong
+    # models' 20 a day all go to writing hooks. With the small ones gone it falls through to the usual order.
     for attempt in range(3):
-        for weak_ok in ((False,) if strong else (False, True)):
+        for weak_ok in ((False,) if strong else (None, False, True) if cheap else (False, True)):
             if weak_ok and attempt < 2 and strong_resting():
                 break
             for pv in PROVIDERS:
@@ -196,7 +198,9 @@ def ask(messages, strong=False):
                             continue
                         if REST.get(key, 0) > time.time():
                             continue
-                        if not weak_ok and (WEAK.search(model) or pv.get("kind") != "gemini"):
+                        if weak_ok is None and not (WEAK.search(model) and pv.get("kind") == "gemini"):
+                            continue
+                        if weak_ok is False and (WEAK.search(model) or pv.get("kind") != "gemini"):
                             continue   # 21 Dec: Groq gave 0 passing clips in ~80 calls - it goes last too
                         if pv.get("kind") != "gemini" and sum(len(str(m.get("content", ""))) for m in messages) > len(RULES) + CHUNK * 2:
                             continue   # a whole-episode Gemini prompt would only hit Groq's per-minute token cap
@@ -1016,7 +1020,7 @@ def _windows(v, used):
     ~95 windows and lost 82 of the kept ones to checks code can see before any AI call: a TikTok-held word in the clip
     (19), the hook missing a health word after its line break (13), 10-word hooks (12), "So ..." wind-up openings (25),
     he/she/they hooks (8), number fragments (4). Each of those is now ruled out here, so a free call is never spent on it."""
-    ss, out = sentences(v), []
+    ss, out, made = sentences(v), [], list(used)
     clean_s = lambda t: not (CRUDE.search(t) or ADS.search(t) or (not KT and REVIEW.search(t)) or (HARSH and HARSH.search(t)))
     for i, (sen, a, b) in enumerate(ss):
         if any(x - 5 <= a <= y + 5 for x, y in used):
@@ -1069,6 +1073,21 @@ def _windows(v, used):
             continue
         out.append({"hook": hk, "src": src, "whole": len(first.split()) <= 14, "start": a, "body": body, "strong": bool(STRONG_OPEN.match(q))})
         used = used + [(a, a + 45)]   # windows of one episode do not start on top of each other
+    if not KT and HOOK_LANE:             # TOPIC OPENINGS (31 Dec 2026): the rules above want a promise word in his first
+        for i, (sen, a, b) in enumerate(ss):    # line; compose_hooks writes the hook, so a clean health line is enough
+            q = FILLER.sub("", sen.strip().strip('"')); head = " ".join(q.split()[:12])
+            if any(x - 5 <= a <= y + 5 for x, y in used) or len(q.split()) < 5 or LEADIN.match(q) or WIND_UP.match(q) \
+                    or NOT_YOU.match(q) or not clean_s(sen) or not HOOK_LANE.search(head) or AVOID_WORDS.search(head.lower()):
+                continue
+            wall = min([x for x, y in made if x >= a] + [1e9])      # stops before a clip already made there
+            j, body = i, [(q, a, b)]
+            while j + 1 < len(ss) and ss[j + 1][2] - a <= 100 and ss[j + 1][2] <= wall and clean_s(ss[j + 1][0]):
+                j += 1; body.append(ss[j])
+            if body[-1][2] - a < 45 or any(a < y and body[-1][2] > x for x, y in made) \
+                    or len(HOOK_LANE.findall(" ".join(x[0] for x in body))) < 4:
+                continue
+            out.append({"hook": None, "src": q.split()[:14], "whole": len(q.split()) <= 14, "start": a, "body": body, "strong": False})
+            used = used + [(a, a + 45)]
     out.sort(key=lambda x: not x["strong"])
     return out
 
@@ -1325,7 +1344,9 @@ def judge_library(pool, titles, target):
     print(f"library: {len(allw)} code windows no run has judged yet ({len(judged)} judged before), "
           f"{len(cached)} rated 7+ earlier and still unused")
     picks, nkept = {}, 0
-    for w in cached[:target * (2 if KT else 4)]:        # best first; the rest stay in the pool for the next run
+    # UNREAD MOMENTS GET HALF OF EVERY RUN (31 Dec 2026): WB's leftovers filled all 48 places, so the loop below ended
+    # before its first call and the same 139 moments stayed unread run after run.
+    for w in cached[:target * (2 if KT or allw else 4)]:        # best first; the rest stay in the pool for the next run
         picks.setdefault(w["v"], []).append((w, len(w["body"]) - 1)); nkept += 1
     for k in range(0, len(allw), 8):
         if out_of_models() or calls >= MAX_CALLS * 0.75 or nkept >= target * (3 if KT else 4):
@@ -1334,7 +1355,7 @@ def judge_library(pool, titles, target):
         text = "\n\n".join(f"WINDOW {k + n} (episode '{titles.get(w['v'], w['v'])[:70]}'):\n"
                             + f"  HOOK LINE: {' '.join(w['src'])}\n"
                             + "\n".join(f"  [{m}] {x[0]}" for m, x in enumerate(w["body"])) for n, w in enumerate(batch))
-        r = ask([{"role": "system", "content": JUDGE}, {"role": "user", "content": text}])
+        r = ask([{"role": "system", "content": JUDGE}, {"role": "user", "content": text}], cheap=not KT)
         got = (r or {}).get("windows") or (r or {}).get("keep") or (r or {}).get("clips") or []
         if not got:
             continue                     # no answer (quota, error): these windows stay unjudged for the next run
