@@ -1,0 +1,25 @@
+{
+ "source": "v4jvodl.mp4",
+ "test": false,
+ "brand": "KT_KEVIN4T",
+ "same_clip": true,
+ "replaces": {
+  "HOW-FOOD-COMPANIES-SELL-MORE-FOOD": "KT_KEVIN4/01_HOW-FOOD-COMPANIES-SELL-MORE-FOOD_50s.mp4"
+ },
+ "note": "31 Dec 2026 - same clip, title moved off his mouth",
+ "clips": [
+  {
+   "slug": "HOW-FOOD-COMPANIES-SELL-MORE-FOOD",
+   "in": 496.1,
+   "out": 558.1,
+   "start_words": "in order to sell more",
+   "end_words": "fructose corn syrup came in.",
+   "hook": [
+    "How food companies",
+    "sell more food"
+   ],
+   "send": "Someone sends this to whoever does the shopping at home - one simple thing to check this week",
+   "caption": "Kevin Trudeau says: \"Secondly, how do we make the food so it actually increases appetite? And third, how do we make the food so that it actually makes the person fatter? Because if the person becomes fatter, they always eat – fat people always eat more food. So the mission was how do we create and manufacture food to get people physically addicted, increase their appetite, and make them fatter?\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness #naturalhealth"
+  }
+ ]
+}

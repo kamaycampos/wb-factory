@@ -327,13 +327,25 @@ def health_label(lines, path):
     return path, W, hgt
 
 
-def health_label_y(src, t_in, label_h):
-    """On his chest, just under the chin, as the winners place it; never over eyes-to-mouth."""
+def health_label_y(src, t_in, label_h, geo="", dur=0.0):
+    """On his chest, just under the chin, as the winners place it; never over eyes-to-mouth.
+
+    THE PICTURE IS A WINDOW, NOT THE WHOLE PHONE (31 Dec 2026). face_band answers for a full-bleed frame. Backed off
+    (fill_crop zoom < 1) the picture is ph high in the middle, so a face high in the shot sits LOWER on the phone than
+    the band says: the first black and white clips wore the title over his mouth. The band is mapped into the window,
+    and his chin is measured through the whole clip, not only its first 3 seconds (he leans in)."""
     hi = HEALTH_CAP_Y - 70 - label_h          # the title ends above the caption line
     band = face_band(src, t_in)
     if not band:
         return max(700, min(900, hi))
     top, bot = band
+    if dur > 8:
+        more = [b for b in (face_band(src, t_in + dur * k) for k in (0.2, 0.4, 0.6, 0.8)) if b]
+        bot = max(bot, sorted([bot] + [b[1] for b in more])[int(len(more) * 0.8)])
+    m = re.search(rf"\[fg\]crop=[^;]*?scale={W}:(\d+):", geo or "")
+    ph = int(m.group(1)) if m else H
+    if ph < H:
+        top, bot = ((H - ph) / 2 + y * ph / H for y in (top, bot))
     if bot + 24 <= hi:
         return int(max(700, bot + 24))
     core_t, core_b = top + (bot - top) * 0.22, top + (bot - top) * 0.78
@@ -1111,7 +1123,7 @@ def face_band(src, t_in, seconds=3.0):
             tmp = os.path.join(HOME, "work", f"_fb{os.getpid()}.jpg")
             r = subprocess.run([FFMPEG, "-v", "error", "-y", "-ss",
                                 f"{t_in + off:.2f}", "-i", src, "-frames:v", "1",
-                                "-vf", "scale=640:-2", tmp], capture_output=True)
+                                "-vf", "scale=640:-2,format=yuvj420p", tmp], capture_output=True)
             if r.returncode or not os.path.exists(tmp):
                 continue
             img = cv2.imread(tmp)
@@ -2331,7 +2343,7 @@ def render(src, dest, t_in, t_out, hook, cues, cx, apply, zoom=1.0,
     # thumbnail size is not a hook.
     if HEALTH:                     # the health title on his chest, the whole clip (5 Dec 2026)
         card, _cw, _ch = health_label(hlines, cpath)
-        cy_px = health_label_y(src, t_in, _ch)
+        cy_px = health_label_y(src, t_in, _ch, base_geo, t_out - t_in)
         print(f"      health title at y={cy_px} ({_ch}px high), captions at y={HEALTH_CAP_Y}")
     elif CINEMA or WORD:           # the quiet serif label, high, no box (1 Nov 2026); bigger, as written, for E
         if CINEMA and os.environ.get("CINEMA_BOX", "on") != "off":
@@ -2555,7 +2567,7 @@ def render(src, dest, t_in, t_out, hook, cues, cx, apply, zoom=1.0,
                 yhc = [health_ass(ywords, os.path.join(CARDS, (slug or "clip").replace("/", "_") + "_yt_health.ass"),
                                   yd)[0]] if ywords else cinema_caption_chain(yps, HEALTH_CAP_Y)
                 ycard, _ycw, _ych = health_label(_yl, cpath[:-4] + "_yt.png")
-                ycy = health_label_y(src, ys, _ych)
+                ycy = health_label_y(src, ys, _ych, ygeo, yd)
                 yfc = (f"[0:v]{ygeo}," + ",".join(yhc) + f"[yb];[1:v]format=rgba[hk];"
                        f"[yb][hk]overlay=x=(W-w)/2:y={ycy},fade=t=out:st={yd - yfs:.2f}:d={yfs:.2f}[v]")
                 ycmd = [FFMPEG, "-y", "-loglevel", "error", "-ss", f"{ys:.2f}",

@@ -1,0 +1,25 @@
+{
+ "source": "v4n9vuz.mp4",
+ "test": false,
+ "same_clip": true,
+ "brand": "KT_THE41TT",
+ "replaces": {
+  "10-FOODS-YOU-SHOULD": "KT_THE41T/01_10-FOODS-YOU-SHOULD_99s.mp4"
+ },
+ "note": "31 Dec 2026 - same clip, the title stopped mid-sentence",
+ "clips": [
+  {
+   "slug": "10-FOODS-YOU-SHOULD",
+   "in": 3444.44,
+   "out": 3549.92,
+   "start_words": "10 foods you should never",
+   "end_words": "the faster you get fat.",
+   "hook": [
+    "10 foods you",
+    "should never eat"
+   ],
+   "send": "Someone sends this to whoever does the shopping at home - one simple thing to check this week",
+   "caption": "Kevin Trudeau says: \"10 foods you should never eat. If you stay away from these few foods. All right. Never eat. 10 foods you should reduce the amount you eat. Isn't that better? It's not all or nothing. At least reduce. Number one, corn. Well, the American corn association is going to sue me. I know right away. Corn. Stay away from corn. Why? The corn was specifically developed by Monsanto to be fed to cows to make them put on fat very quickly and grow very fast.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness #naturalhealth"
+  }
+ ]
+}
