@@ -143,8 +143,8 @@ CINEMA_SANS = os.path.join(_ASSETS, "cinema_sans_medium.ttf")
 CINEMA_GRADE = ("eq=contrast=1.07:saturation=0.88:brightness=-0.015,"
                 "colorbalance=rs=0.03:gs=0.0:bs=-0.04,vignette=PI/5,noise=alls=3:allf=t")
 # BLACK AND WHITE for Kevin's 2009-2012 shows (Kamay, 30 Dec 2026). Set per clip by factory/vault.py in his own two
-# factories, never by a setting: deep contrast, soft vignette, light grain. Captions and hook keep their colours.
-BW = "hue=s=0,eq=contrast=1.14:gamma=1.12:brightness=-0.02,vignette=PI/6,noise=alls=6:allf=t" if os.environ.get("KT_BW") == "1" else ""
+# factories, never by a setting: deep contrast, soft vignette. No film grain: it made files 4x bigger (93 MB a minute). Captions and hook keep their colours.
+BW = "hue=s=0,eq=contrast=1.14:gamma=1.12:brightness=-0.02,vignette=PI/6" if os.environ.get("KT_BW") == "1" else ""
 if BW:
     CINEMA_GRADE = "null"      # its warm tint would colour the black and white
 CINEMA_LABEL_Y = 250          # the label sits high, over the background, never on the mouth
