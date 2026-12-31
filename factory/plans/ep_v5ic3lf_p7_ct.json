@@ -1,0 +1,25 @@
+{
+ "source": "v5ic3lf.mp4",
+ "test": false,
+ "brand": "KT_THE27T",
+ "note": "31 Dec 2026 - caption timing re-build (Kamay: \"why are the captions timing ... so bad delayed\"). Same edges, words and hook; from ep_v5ic3lf_p7.json",
+ "replaces": {
+  "A-PIG-WILL-EAT-ANYTHING-IN-ITS": "KT_THE27/01_A-PIG-WILL-EAT-ANYTHING-IN-ITS_45s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "A-PIG-WILL-EAT-ANYTHING-IN-ITS",
+   "in": 601.48,
+   "out": 653.72,
+   "start_words": "A pig will eat anything",
+   "end_words": "wouldn't eat the filthy motherfuckers.",
+   "hook": [
+    "A pig will eat",
+    "anything in its path"
+   ],
+   "send": "Someone sends this to whoever does the shopping at home - one simple thing to check this week",
+   "caption": "Kevin Trudeau says: \"A pig will eat anything in its path, including a dead rat. Scientists now know that whatever the pig eats turns to meat on its bones. All right. So you get this teed up now? All right. So let's play this clip. Want some bacon? No, man. Are you Jewish? No, I'm Jewish. I just don't dig all the swine and that's all right. Why not? Think of filthy animals. I don't eat filthy animals. Yeah, my bacon tastes good.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness #naturalhealth"
+  }
+ ],
+ "same_clip": true
+}

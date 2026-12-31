@@ -33,6 +33,8 @@ brands, kinds, report = set(), {}, []
 # passes every gate the new file takes the old one's slot and the old entry leaves the queue.
 # If it does not pass, nothing changes. A posted clip is never touched.
 replaces = {}
+FILE_KEYS = {"file", "bytes", "media_tag", "cover", "look", "done", "status", "posted_at", "posting", "built_look"}
+same_clip = set()                                 # rebuilds that keep the waiting clip's own text
 tt_body = {}   # file -> TikTok hold topic found in what he says ("" = clean)
 # HEALTH HOOKS WAIT FOR A PERSON (20 Dec 2026, Kamay): a plan clip carrying "compliance_review" (gh_planner.py:
 # a health word in the hook, said by the speaker) is queued HELD - done, never scheduled - and named in the report.
@@ -151,6 +153,8 @@ for plan, rs in sorted(by_plan.items()):
             review[(p["brand"], c["slug"])] = _pc["compliance_review"]
         if (p.get("replaces") or {}).get(c["slug"]):
             replaces[(p["brand"], c["slug"])] = p["replaces"][c["slug"]]
+            if p.get("same_clip"):
+                same_clip.add((p["brand"], c["slug"]))
     # WHAT HE SAYS INSIDE THE CLIP, CHECKED FOR TIKTOK (30 Dec 2026, build_shard.py "spoken"). A clip whose
     # spoken words touch a TikTok hold topic (state/tiktok_avoid.json) is noted in state/tt_body.json and the
     # poster keeps it off TikTok; it still posts everywhere else.
@@ -237,6 +241,12 @@ if brands:
         for k in ("cta_keyword", "cta_kind", "cta_variant"):
             if old.get(k) is not None and new.get(k) is None:
                 new[k] = old[k]
+        # THE SAME CLIP, ONLY BUILT AGAIN (31 Dec 2026, caption timing): the text already polished and checked while it
+        # waited stays, word for word. Only what belongs to the new file (its name, address, size) is new.
+        if (brand, slug) in same_clip:
+            for k, v in old.items():
+                if k not in FILE_KEYS:
+                    new[k] = v
         man["clips"].remove(old)
         report.append(f"- REPLACED `{old_file}` with `{new['file']}` in its slot {new.get('scheduled_at')}")
         print(f"  REPLACED {old_file} -> {new['file']}", flush=True)

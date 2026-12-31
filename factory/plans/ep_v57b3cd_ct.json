@@ -1,0 +1,24 @@
+{
+ "source": "v57b3cd.mp4",
+ "test": false,
+ "brand": "KT_THE48T",
+ "note": "31 Dec 2026 - caption timing re-build (Kamay: \"why are the captions timing ... so bad delayed\"). Same edges, words and hook; from ep_v57b3cd.json",
+ "replaces": {
+  "THE-TRAPPED-ENERGY": "KT_THE48/01_THE-TRAPPED-ENERGY_99s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "THE-TRAPPED-ENERGY",
+   "in": 1112.24,
+   "out": 1210.06,
+   "start_words": "The trapped energy, contracted energy",
+   "end_words": "giving you uncontrollable irrational emotions.",
+   "hook": [
+    "The trapped energy"
+   ],
+   "send": "Someone sends this to whoever does the shopping at home - one simple thing to check this week",
+   "caption": "Kevin Trudeau says: \"The trapped energy, contracted energy, that's vibrating at a very low frequency, not helping you in life. They're actually hindering you in life. So when you meditate, you're releasing these bubbles, and this is how you meditate. First, you can meditate with your eyes open by focusing on a point in space. The most common one is a candle flame. So you could sit in a room looking at a candle flame, or you could look at anything, a singular point, a leaf.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness #naturalhealth"
+  }
+ ],
+ "same_clip": true
+}

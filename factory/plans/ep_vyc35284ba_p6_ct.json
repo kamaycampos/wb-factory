@@ -1,0 +1,25 @@
+{
+ "source": "vyc35284ba.mp4",
+ "test": false,
+ "brand": "KT_EAT3T",
+ "note": "31 Dec 2026 - caption timing re-build (Kamay: \"why are the captions timing ... so bad delayed\"). Same edges, words and hook; from ep_vyc35284ba_p6.json",
+ "replaces": {
+  "WHAT-IF-YOU-PUT-RICE-IN-SALT": "KT_EAT3/02_WHAT-IF-YOU-PUT-RICE-IN-SALT_73s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "WHAT-IF-YOU-PUT-RICE-IN-SALT",
+   "in": 249.2,
+   "out": 320.88,
+   "start_words": "In the old days when",
+   "end_words": "it didn't cake up anymore.",
+   "hook": [
+    "What if you put",
+    "rice in salt?"
+   ],
+   "send": "Someone sends this to whoever does the shopping at home - one simple thing to check this week",
+   "caption": "Kevin Trudeau says: \"In the old days when you had a salt shaker, if it was humid outside, let's say it was raining outside today, the salt wouldn't come up because it would clump together. So people had to put rice, bits of rice in the salt shaker and the rice would absorb the moisture and then the salt would shake. Morton then came up with the technique of adding chemicals to the salt so that it didn't cake.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness #naturalhealth"
+  }
+ ],
+ "same_clip": true
+}

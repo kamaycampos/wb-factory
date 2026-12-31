@@ -1,0 +1,25 @@
+{
+ "source": "v5ao7jx.mp4",
+ "test": false,
+ "brand": "KT_GOVERNMENT3T",
+ "note": "31 Dec 2026 - caption timing re-build (Kamay: \"why are the captions timing ... so bad delayed\"). Same edges, words and hook; from ep_v5ao7jx_p6.json",
+ "replaces": {
+  "PURE-WATER-HAS-NOTHING-IN-IT": "KT_GOVERNMENT3/01_PURE-WATER-HAS-NOTHING-IN-IT_48s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "PURE-WATER-HAS-NOTHING-IN-IT",
+   "in": 3505.02,
+   "out": 3561.18,
+   "start_words": "Pure water has nothing in",
+   "end_words": "from all over the world.",
+   "hook": [
+    "Pure water has",
+    "nothing in it"
+   ],
+   "send": "Someone sends this to whoever does the shopping at home - one simple thing to check this week",
+   "caption": "Kevin Trudeau says: \"Pure water has nothing in it except water. Ideally spring water. Water, not distilled water. Water, not water with added minerals. There's a lot of them around. Evian is still a great water. Panafram Italy is a great water. There's water from all across America. There's water from all over the world.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness #naturalhealth"
+  }
+ ],
+ "same_clip": true
+}

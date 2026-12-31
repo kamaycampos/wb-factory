@@ -1,0 +1,25 @@
+{
+ "source": "v64asb7.mp4",
+ "test": false,
+ "brand": "KT_THE59T",
+ "note": "31 Dec 2026 - caption timing re-build (Kamay: \"why are the captions timing ... so bad delayed\"). Same edges, words and hook; from ep_v64asb7_p12.json",
+ "replaces": {
+  "YOU-CANT-TAKE-A-BUNCH-OF-VEGETABLES": "KT_THE59/01_YOU-CANT-TAKE-A-BUNCH-OF-VEGETABLES_57s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "YOU-CANT-TAKE-A-BUNCH-OF-VEGETABLES",
+   "in": 520.06,
+   "out": 584.24,
+   "start_words": "You can't take a bunch",
+   "end_words": "fast or a pure fast.",
+   "hook": [
+    "You can't take",
+    "a bunch of vegetables"
+   ],
+   "send": "Someone sends this to whoever does the shopping at home - one simple thing to check this week",
+   "caption": "Kevin Trudeau says: \"You can't take a bunch of vegetables, throw it in a blender and say, Oh, I'm not chewing. Therefore I'm fasting. No, you're eating, you're just eating liquid food. That's not a fast. A fast is you don't eat anything. And a true fast is all you do is drink pure water, pure spring or filtered water. You drink water like a gallon of water a day and you put nothing else in your body. That's a fast. And matter of fact, you don't even put on any makeup.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness #naturalhealth"
+  }
+ ],
+ "same_clip": true
+}

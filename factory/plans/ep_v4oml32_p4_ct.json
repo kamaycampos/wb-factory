@@ -1,0 +1,25 @@
+{
+ "source": "v4oml32.mp4",
+ "test": false,
+ "brand": "KT_HABITST",
+ "note": "31 Dec 2026 - caption timing re-build (Kamay: \"why are the captions timing ... so bad delayed\"). Same edges, words and hook; from ep_v4oml32_p4.json",
+ "replaces": {
+  "DO-NOT-BE-FANATICAL-ABOUT-HEALTH": "KT_HABITS/01_DO-NOT-BE-FANATICAL-ABOUT-HEALTH_50s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "DO-NOT-BE-FANATICAL-ABOUT-HEALTH",
+   "in": 4388.16,
+   "out": 4449.28,
+   "start_words": "You have to, as my",
+   "end_words": "you care too much.",
+   "hook": [
+    "You have to as my friend",
+    "Herb Cohen Herb"
+   ],
+   "send": "A person sends this to a friend who is getting too stressed out about a new strict diet or health regime.",
+   "caption": "Kevin Trudeau explains why being fanatical about health can actually lead to illness. He shares that the secret to a healthy life is taking things lightly and maintaining a positive attitude rather than being rigid and stressed.\n\nHis view: you have to care about your health, but not that much. When you become a 'health Nazi' or get too intense, the stress itself becomes a problem for your body. Are you taking your health journey too seriously?\n\n#kevintrudeau #healthtips #balance #wellness #naturalcures #wbdaily"
+  }
+ ],
+ "same_clip": true
+}

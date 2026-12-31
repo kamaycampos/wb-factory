@@ -1,0 +1,25 @@
+{
+ "source": "v5a1yc5.mp4",
+ "test": false,
+ "brand": "KT_INFLATION3T",
+ "note": "31 Dec 2026 - caption timing re-build (Kamay: \"why are the captions timing ... so bad delayed\"). Same edges, words and hook; from ep_v5a1yc5_p6.json",
+ "replaces": {
+  "THE-SIMPLE-SOLUTION-IS-BEFORE-YOU-DRINK": "KT_INFLATION3/02_THE-SIMPLE-SOLUTION-IS-BEFORE-YOU-DRINK_61s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "THE-SIMPLE-SOLUTION-IS-BEFORE-YOU-DRINK",
+   "in": 3005.16,
+   "out": 3066.6,
+   "start_words": "The simple solution is before",
+   "end_words": "thing anybody came up with.",
+   "hook": [
+    "The simple solution",
+    "is before you drink"
+   ],
+   "send": "Someone sends this to whoever does the shopping at home - one simple thing to check this week",
+   "caption": "Kevin Trudeau says: \"The simple solution is before you drink your coffee, eat a little bit of protein. Most people drink coffee first thing in the morning, right? Here's a couple of simple tips. Happy eggs, I think is the name of the brand, is an excellent brand, but it has to be free range, which means they're running around. They haven't been irradiated or pasteurized. They're real. That means they have a lot of leficin in it, which breaks down all of the beautiful fats in the egg.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness #naturalhealth"
+  }
+ ],
+ "same_clip": true
+}

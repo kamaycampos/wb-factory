@@ -1,0 +1,25 @@
+{
+ "source": "v4n9vuz.mp4",
+ "test": false,
+ "brand": "KT_THE60T",
+ "note": "31 Dec 2026 - caption timing re-build (Kamay: \"why are the captions timing ... so bad delayed\"). Same edges, words and hook; from ep_v4n9vuz_p7.json",
+ "replaces": {
+  "WHAT-IS-THE-DEFINITION-OF-PROCESSED-FOOD": "KT_THE60/01_WHAT-IS-THE-DEFINITION-OF-PROCESSED-FOOD_45s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "WHAT-IS-THE-DEFINITION-OF-PROCESSED-FOOD",
+   "in": 2994.96,
+   "out": 3048.56,
+   "start_words": "Talks about how processed food",
+   "end_words": "not pasteurized and not homogenized.",
+   "hook": [
+    "What is the definition",
+    "of processed food"
+   ],
+   "send": "Someone sends this to whoever does the shopping at home - one simple thing to check this week",
+   "caption": "Kevin Trudeau says: \"Talks about how processed food and what that means, what's the definition of processed food? It's effectively, I'll give you the definition. Food that has food additives in it. It's the food additives and when food is processed, milk for example, comes out of the cow. We used to have a milk man. The milk used to be milked in the morning, put in a glass bottle.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness #naturalhealth"
+  }
+ ],
+ "same_clip": true
+}
