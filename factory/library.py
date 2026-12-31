@@ -4,7 +4,7 @@ Counts, every 20 minutes (the pulse), everything between Kevin's channel and the
   posts ready  ->  clips planned  ->  good moments  ->  moments nobody has read  ->  shows not brought in yet
 and acts on the FIRST shelf that gets low, not on the last: unread moments low = the factory brings in more shows
 (rumble_stock.py + vault.py), which are written down, read and planned by the jobs that follow. The whole supply under
-60 days = one GitHub issue, two months early.
+14 days = one GitHub issue (email), two weeks early. A clip posted 45+ days ago frees its minutes for a fresh cut on top.
 
     python factory/library.py [--dry]        # counts come from state/library.json (gh_planner.py writes it each run)
 """
@@ -53,8 +53,8 @@ def main():
             print(f"library: bringing in {n} more shows", (gh("workflow", "run", "factory.yml").stderr or "- factory started").strip())
     elif not n:
         print("library: shelves full")
-    if clips / PER_DAY < 60 and vault.ON and lib and "--dry" not in sys.argv:
-        t = "Library: new clips for under 60 days"
+    if clips / PER_DAY < 14 and vault.ON and lib and "--dry" not in sys.argv:
+        t = "Library: new clips for under 14 days"
         if t not in gh("issue", "list", "--state", "open", "--json", "title", "-q", ".[].title").stdout:
             gh("issue", "create", "--title", t, "--body", "Time to add a new source. Counts: the pulse log, line 'library:'.")
 

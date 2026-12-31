@@ -12,13 +12,13 @@ because encores are only added while the queue is short.
 import datetime as dt, json, os, statistics, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MIN, ADD, AGE_D, GAP_D = 1, 6, 21, 45   # MIN 1 (15 Dec 2026): fresh clips flow again - encore only when truly empty
+MIN, ADD, AGE_D, GAP_D = 4, 6, 21, 45   # MIN 4 (31 Dec 2026, Kamay: "it should NEVER go completely empty"): winners line up behind the last new clips # MIN 1 (15 Dec 2026): fresh clips flow again - encore only when truly empty
 MAN = os.path.join(ROOT, "state", "manifest.json")
 AR = lambda f: str(f).startswith(("AR_", "ar_"))
 
 # ENCORE OFF (16 Dec 2026, Kamay: "I do not want older clips ... new clips are the ones that produce
 # results, old clips only disrupt"). New clips only.
-# 31 Dec 2026, Kamay: "Yes, turn it on" for WB, as the emergency only: repository variable ENCORE=on, empty queue only.
+# 31 Dec 2026, Kamay: "Yes, turn it on" for WB, repository variable ENCORE=on.
 if os.environ.get("ENCORE", "off") != "on":
     print("encore: off (Kamay 16 Dec 2026: new clips only)"); sys.exit(0)
 
