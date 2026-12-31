@@ -7883,14 +7883,15 @@
    "caption": "Kevin Trudeau says: \"A pig will eat anything in its path, including a dead rat. Scientists now know that whatever the pig eats turns to meat on its bones. All right. So you get this teed up now? All right. So let's play this clip. Want some bacon? No, man. Are you Jewish? No, I'm Jewish. I just don't dig all the swine and that's all right. Why not? Think of filthy animals. I don't eat filthy animals. Yeah, my bacon tastes good.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
    "hook": "A pig will eat anything in its path",
    "bytes": 18827259,
-   "done": false,
+   "done": true,
    "status": {},
    "media_tag": "media",
    "look": "cinema+health",
-   "scheduled_at": "2027-01-01T15:00",
+   "scheduled_at": null,
    "cta_keyword": "HEALTH",
    "cta_variant": 7,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "held": "ends on a swear word inside a movie scene; Kevin's own part is only 20 s"
   },
   {
    "file": "KT_THE28/01_THE-FOOD-INDUSTRY-IS-SHAKING-IN-THE_99s.mp4",
