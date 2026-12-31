@@ -8378,7 +8378,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-04T21:04",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 6,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_DELAY4/01_WHY-ULTRA-PROCESSED-FOODS-ARE-PRODUCED_76s.mp4",
@@ -8388,7 +8392,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-04T00:12",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_KEVIN4/01_HOW-FOOD-COMPANIES-SELL-MORE-FOOD_50s.mp4",
@@ -8398,7 +8406,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-04T13:59",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_KEVIN5/01_HOW-FOOD-COMPANIES-MAKE-FOOD-CHEAPER_80s.mp4",
@@ -8408,7 +8420,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-01T15:00",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_KEVIN5/02_STOP-EATING-HIGH-FRUCTOSE-CORN-SYRUP_81s.mp4",
@@ -8418,7 +8434,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-04T07:46",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_LEARN5/01_THE-BEST-WATER-TO-DRINK_45s.mp4",
@@ -8428,7 +8448,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-04T17:39",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 5,
+   "cta_kind": "question"
   },
   {
    "file": "KT_THE62/01_DONT-EAT-WHEAT-IN-AMERICA_67s.mp4",
@@ -8438,7 +8462,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-04T11:14",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   }
  ]
 }
