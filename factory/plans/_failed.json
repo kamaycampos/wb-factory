@@ -7852,6 +7852,23 @@
     "We should only be",
     "eating raw food"
    ]
+  },
+  "ep_v4kar2u/WHAT-KIDS-EAT-IN-CHINA": {
+   "plan": "ep_v4kar2u",
+   "source": "v4kar2u.mp4",
+   "brand": "KT_THE63",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_WHAT-KIDS-EAT-IN-CHINA_86s.mp4` - opens mid-sentence on \"curious.\"; phrase scrambled around \"why do kids why\""
+   ],
+   "slug": "WHAT-KIDS-EAT-IN-CHINA",
+   "in": 2826.0,
+   "out": 2913.0,
+   "start_words": "Have you ever been to",
+   "end_words": "and deep fried chicken fingers.",
+   "hook": [
+    "What kids eat in China"
+   ]
   }
  },
  "attempts": {
@@ -8022,6 +8039,8 @@
   "ep_v5btpf9_r3": 2,
   "ep_v5ejap5": 2,
   "ep_v5ixx3h_p8": 2,
-  "ep_vybf1d4d9f_p5": 2
+  "ep_vybf1d4d9f_p5": 2,
+  "ep_v5bjssb_p6": 1,
+  "ep_vy73c3197e_p6": 1
  }
 }
