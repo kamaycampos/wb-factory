@@ -7842,14 +7842,27 @@
    "caption": "Kevin Trudeau says: \"Kevin was right, file. They keep adding. Oh, we didn't see this. We didn't see this amount of lead. Lead causes brain damage. You know, like, lead is illegal. You can't put lead in paint, remember? Because kids who eat it all of a sudden go... What's wrong with your son? Nothing. He just likes to eat paint a lot. Yeah, lead is a problem, man. Cinnamon.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
    "hook": "If you're going to eat fruits and vegetables",
    "bytes": 42009809,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "not for TikTok - drugs / FDA / pharma (in what he says) (state/tiktok_avoid.json)"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2026-12-31T01:07",
    "cta_keyword": "HEALTH",
    "cta_variant": 8,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1486097393714919/",
+    "instagram": "https://www.instagram.com/reel/DhmksSmtxTZ/",
+    "youtube": "https://youtube.com/shorts/yl1zqycnXSY"
+   },
+   "caption_at_post": "Kevin Trudeau says: \"Kevin was right, file. They keep adding. Oh, we didn't see this. We didn't see this amount of lead. Lead causes brain damage. You know, like, lead is illegal. You can't put lead in paint, remember? Because kids who eat it all of a sudden go... What's wrong with your son? Nothing. He just likes to eat paint a lot. Yeah, lead is a problem, man. Cinnamon.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2026-12-31T01:23"
   },
   {
    "file": "KT_THE26/01_YOUR-COLON-AND-IT-MAKES-YOU-GAIN_70s.mp4",
