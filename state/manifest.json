@@ -8320,9 +8320,10 @@
    "caption": "Kevin Trudeau says: \"Talks about how processed food and what that means, what's the definition of processed food? Food that has food additives in it. It's the food additives and when food is processed, milk for example, comes out of the cow. We used to have a milk man. The milk used to be milked in the morning, put in a glass bottle.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
    "hook": "What is the definition of processed food",
    "bytes": 32970914,
-   "done": false,
+   "done": true,
    "status": {
     "facebook": "posted",
+    "instagram": "posted",
     "youtube": "posted",
     "tiktok": "posted"
    },
@@ -8336,14 +8337,12 @@
    "links": {
     "facebook": "https://facebook.com/reel/1208731984830355/",
     "youtube": "https://youtube.com/shorts/jEQHYK2_XOU",
-    "tiktok": "https://tiktok.com/@wb_organics/video/7725603422409411854"
+    "tiktok": "https://tiktok.com/@wb_organics/video/7725603422409411854",
+    "instagram": "https://www.instagram.com/reel/DhobU1LtIaZ/"
    },
    "caption_at_post": "Kevin Trudeau says: \"Talks about how processed food and what that means, what's the definition of processed food? Food that has food additives in it. It's the food additives and when food is processed, milk for example, comes out of the cow. We used to have a milk man. The milk used to be milked in the morning, put in a glass bottle.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
-   "posted_at": "2026-12-31T17:48",
-   "ig_retried": 1,
-   "retry_only": [
-    "instagram"
-   ]
+   "posted_at": "2026-12-31T18:39",
+   "ig_retried": 1
   },
   {
    "file": "KT_CONQUER/01_WHAT-IS-IN-AMERICAN-FOOD_64s.mp4",
