@@ -1,11 +1,11 @@
 {
- "at": "2026-12-31T03:22",
+ "at": "2026-12-31T07:17",
  "account": "wb_organics",
  "profile": {
-  "follower_count": 179,
   "following_count": 4,
-  "likes_count": 2802,
-  "video_count": 219
+  "likes_count": 2816,
+  "video_count": 219,
+  "follower_count": 180
  },
  "videos": {
   "unmatched/7674233462773075214": {
@@ -470,7 +470,7 @@
   },
   "KT_RIGHTFILE/02_THE-FAKE-ORGANIC-OIL-TRICK_38s.mp4": {
    "id": "7706651903396023582",
-   "view_count": 164,
+   "view_count": 165,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -1620,7 +1620,7 @@
   },
   "KT_SLEEPROOM/02_NEVER-SLEEP-IN-A-HOT-BEDROOM_47s.mp4": {
    "id": "7721095990043823390",
-   "view_count": 22,
+   "view_count": 24,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -1720,8 +1720,8 @@
   },
   "KT_SLEEPDARK/02_YOU-SHOULD-HAVE-PLANTS-IN-YOUR-BEDROOM_65s.mp4": {
    "id": "7721904865546456333",
-   "view_count": 1634,
-   "like_count": 143,
+   "view_count": 1650,
+   "like_count": 144,
    "comment_count": 0,
    "share_count": 12,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7721904865546456333?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1740,7 +1740,7 @@
   },
   "KT_SOILFOOD/01_THE-ONLY-INGREDIENT-SHOULD-BE-FOOD_70s.mp4": {
    "id": "7721994040299818254",
-   "view_count": 822,
+   "view_count": 823,
    "like_count": 75,
    "comment_count": 2,
    "share_count": 2,
@@ -1780,7 +1780,7 @@
   },
   "KT_WATER2/01_WATER-FILTER-FOR-YOUR-HOUSE_47s.mp4": {
    "id": "7722359686317542670",
-   "view_count": 152,
+   "view_count": 153,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -1800,7 +1800,7 @@
   },
   "KT_COFFEE/01_DONT-ADD-ANYTHING-TO-THE-COFFEE_47s.mp4": {
    "id": "7722597002093006094",
-   "view_count": 1430,
+   "view_count": 1449,
    "like_count": 39,
    "comment_count": 5,
    "share_count": 2,
@@ -1920,7 +1920,7 @@
   },
   "KT_THE8/01_THE-NUMBER-ONE-REMEDY-ITS-NOT-A_95s.mp4": {
    "id": "7723381161824701709",
-   "view_count": 286,
+   "view_count": 288,
    "like_count": 26,
    "comment_count": 0,
    "share_count": 0,
@@ -1930,7 +1930,7 @@
   },
   "KT_RESTAURANTWATER/01_DONT-DRINK-TAP-WATER-AT-RESTAURANTS_43s.mp4": {
    "id": "7723422199570369806",
-   "view_count": 1541,
+   "view_count": 1550,
    "like_count": 62,
    "comment_count": 0,
    "share_count": 5,
@@ -1940,7 +1940,7 @@
   },
   "KT_DELAY2/01_YOU-NEED-TO-TAKE-A-BLOOD-PANEL_47s.mp4": {
    "id": "7723607782695439630",
-   "view_count": 410,
+   "view_count": 411,
    "like_count": 35,
    "comment_count": 0,
    "share_count": 5,
@@ -2000,7 +2000,7 @@
   },
   "KT_YOULL/01_THE-WHOLE-BRAIN-VIBRATES_89s.mp4": {
    "id": "7724031634781130014",
-   "view_count": 277,
+   "view_count": 278,
    "like_count": 24,
    "comment_count": 0,
    "share_count": 0,
@@ -2040,7 +2040,7 @@
   },
   "KT_THE14/01_YOU-CAN-LOOK-AT-THE-WATER_47s.mp4": {
    "id": "7724217593023745293",
-   "view_count": 328,
+   "view_count": 331,
    "like_count": 20,
    "comment_count": 0,
    "share_count": 1,
@@ -2050,7 +2050,7 @@
   },
   "KT_INFLATION2/01_YOU-GET-A-BODY-SCRUB-IN-THE_85s.mp4": {
    "id": "7724351092141722894",
-   "view_count": 191,
+   "view_count": 196,
    "like_count": 8,
    "comment_count": 2,
    "share_count": 0,
@@ -2070,7 +2070,7 @@
   },
   "KT_YOU/01_TWO-DIFFERENT-PARTS-OF-THE-BRAIN_77s.mp4": {
    "id": "7724449416446233869",
-   "view_count": 327,
+   "view_count": 331,
    "like_count": 36,
    "comment_count": 4,
    "share_count": 0,
@@ -2120,7 +2120,7 @@
   },
   "KT_THE16/01_YOU-SHOULD-EAT_59s.mp4": {
    "id": "7724758625410944269",
-   "view_count": 22,
+   "view_count": 25,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -2130,8 +2130,8 @@
   },
   "KT_THE18/02_HOW-I-PREFERRED-TO-EAT-MINE_92s.mp4": {
    "id": "7724810984623181069",
-   "view_count": 20,
-   "like_count": 1,
+   "view_count": 22,
+   "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7724810984623181069?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2140,8 +2140,8 @@
   },
   "KT_THE28/02_YOUR-RESTING-HEART-RATE-IS-LIKE-AN_95s.mp4": {
    "id": "7724867056365063437",
-   "view_count": 327,
-   "like_count": 15,
+   "view_count": 345,
+   "like_count": 16,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7724867056365063437?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2150,7 +2150,7 @@
   },
   "KT_HOW4/01_YOU-KNOW-WITH-A-LITTLE-EXTRA-VIRGIN_63s.mp4": {
    "id": "7724898200246701326",
-   "view_count": 438,
+   "view_count": 446,
    "like_count": 29,
    "comment_count": 2,
    "share_count": 1,
@@ -2160,8 +2160,8 @@
   },
   "KT_THE26/01_YOUR-COLON-AND-IT-MAKES-YOU-GAIN_70s.mp4": {
    "id": "7724959992331144461",
-   "view_count": 632,
-   "like_count": 39,
+   "view_count": 664,
+   "like_count": 40,
    "comment_count": 0,
    "share_count": 8,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7724959992331144461?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2170,9 +2170,9 @@
   },
   "KT_FROM/01_EAT-THAT-EVERY-DAY-BECAUSE-THATS-MY_57s.mp4": {
    "id": "7725181725038447886",
-   "view_count": 218,
-   "like_count": 8,
-   "comment_count": 1,
+   "view_count": 281,
+   "like_count": 11,
+   "comment_count": 2,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7725181725038447886?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 57,
@@ -2180,8 +2180,8 @@
   },
   "KT_THE37/01_YOU-WANTED-TO-DRINK_91s.mp4": {
    "id": "7725220663908240653",
-   "view_count": 129,
-   "like_count": 6,
+   "view_count": 223,
+   "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7725220663908240653?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2190,8 +2190,8 @@
   },
   "KT_YOUR6/01_IF-YOU-KNOW-THE-RECIPE-AND-KNOW_92s.mp4": {
    "id": "7725286883722398989",
-   "view_count": 102,
-   "like_count": 0,
+   "view_count": 138,
+   "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@wb_organics/video/7725286883722398989?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
