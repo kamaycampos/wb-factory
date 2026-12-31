@@ -7869,6 +7869,41 @@
    "hook": [
     "What kids eat in China"
    ]
+  },
+  "ep_v5bjssb_p6/THE-SECRET-TO-SELF-LOVE-AND-IMMUNITY": {
+   "plan": "ep_v5bjssb_p6",
+   "source": "v5bjssb.mp4",
+   "brand": "KT_ORGANICS",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-SECRET-TO-SELF-LOVE-AND-IMMUNITY_122s.mp4: ends off the planned words: plan ends 'do is practice presence.', clip ends 'how all they to do practice'"
+   ],
+   "slug": "THE-SECRET-TO-SELF-LOVE-AND-IMMUNITY",
+   "in": 3543.2,
+   "out": 3673.6,
+   "start_words": "your spleen is a little",
+   "end_words": "do is practice presence.",
+   "hook": [
+    "your spleen is a little",
+    "red blood cell reservoir"
+   ]
+  },
+  "ep_vy73c3197e_p6/WHY-WE-NEED-MORE-WATER": {
+   "plan": "ep_vy73c3197e_p6",
+   "source": "vy73c3197e.mp4",
+   "brand": "KT_HOW16",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WHY-WE-NEED-MORE-WATER_84s.mp4: ends off the planned words: plan ends 'just like the earth herself.', clip ends 'we do mass which the food'"
+   ],
+   "slug": "WHY-WE-NEED-MORE-WATER",
+   "in": 80.8,
+   "out": 170.88,
+   "start_words": "All I drink is water.\"",
+   "end_words": "just like the earth herself.",
+   "hook": [
+    "Why we need more water"
+   ]
   }
  },
  "attempts": {
@@ -8040,7 +8075,7 @@
   "ep_v5ejap5": 2,
   "ep_v5ixx3h_p8": 2,
   "ep_vybf1d4d9f_p5": 2,
-  "ep_v5bjssb_p6": 1,
-  "ep_vy73c3197e_p6": 1
+  "ep_v5bjssb_p6": 2,
+  "ep_vy73c3197e_p6": 2
  }
 }
