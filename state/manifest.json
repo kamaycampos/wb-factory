@@ -8560,13 +8560,26 @@
    "hook": "You will wake up with more physical energy",
    "bytes": 82348355,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "timed out waiting for Instagram to fetch the video (3 min)",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2027-01-01T15:00",
    "cta_keyword": "HEALTH",
    "cta_kind": "question",
-   "cta_variant": 2
+   "cta_variant": 2,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/4674959582784983/",
+    "youtube": "https://youtube.com/shorts/2TLR9Klat1g",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7725933874533911822"
+   },
+   "caption_at_post": "Kevin Trudeau says: \"You will wake up with more physical energy. You'll have more physical energy throughout the day if you do a simple thing. Uh-oh, here's the dirty word, meditate. But what you think is meditation is not meditation.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2027-01-01T15:11"
   },
   {
    "file": "KT_KEVIN6/01_FOOD-YOU-BUY-IN-THE-GROCERY-STORE_60s.mp4",
@@ -8604,7 +8617,11 @@
    "done": false,
    "status": {},
    "media_tag": "media",
-   "look": "cinema+health"
+   "look": "cinema+health",
+   "scheduled_at": "2027-01-05T10:59",
+   "cta_keyword": "HEALTH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
