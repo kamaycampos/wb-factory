@@ -7940,6 +7940,24 @@
     "Going for a walk",
     "is great exercise"
    ]
+  },
+  "ep_vyb15ca586_p3/WHAT-YOU-CONSUME-AFFECTS-BODY-ODOR": {
+   "plan": "ep_vyb15ca586_p3",
+   "source": "vyb15ca586.mp4",
+   "brand": "KT_HOW18",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WHAT-YOU-CONSUME-AFFECTS-BODY-ODOR_50s.mp4: ends off the planned words: plan ends 'made you wreak a garlic.', clip ends 'garlic made you reek of garlic'"
+   ],
+   "slug": "WHAT-YOU-CONSUME-AFFECTS-BODY-ODOR",
+   "in": 87.04,
+   "out": 136.8,
+   "start_words": "Certain groups, let's say, from",
+   "end_words": "made you wreak a garlic.",
+   "hook": [
+    "What you consume",
+    "affects body odor"
+   ]
   }
  },
  "attempts": {
@@ -8114,6 +8132,6 @@
   "ep_v5bjssb_p6": 2,
   "ep_vy73c3197e_p6": 2,
   "ep_v4wsipz_p11": 2,
-  "ep_vyb15ca586_p3": 1
+  "ep_vyb15ca586_p3": 2
  }
 }
