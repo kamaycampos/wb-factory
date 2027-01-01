@@ -7958,6 +7958,24 @@
     "What you consume",
     "affects body odor"
    ]
+  },
+  "ep_v4n9vuz_p8/MILK-IS-MADE-A-POISON": {
+   "plan": "ep_v4n9vuz_p8",
+   "source": "v4n9vuz.mp4",
+   "brand": "KT_CORRUPTION",
+   "tries": 1,
+   "why": [
+    "drop KT_CORRUPTION/MILK-IS-MADE-A-POISON: he has not finished - he does not stop there (0.24 s before the next word) - dropped"
+   ],
+   "slug": "MILK-IS-MADE-A-POISON",
+   "in": 3079.48,
+   "out": 3139.16,
+   "start_words": "You can have milk and",
+   "end_words": "you know, the BBC.",
+   "hook": [
+    "You can have milk",
+    "and it can last"
+   ]
   }
  },
  "attempts": {
@@ -8133,6 +8151,6 @@
   "ep_vy73c3197e_p6": 2,
   "ep_v4wsipz_p11": 2,
   "ep_vyb15ca586_p3": 2,
-  "ep_v4n9vuz_p8": 1
+  "ep_v4n9vuz_p8": 2
  }
 }
