@@ -43,6 +43,16 @@ FUNC = END_BAD | set("""i me us them him it put take make made go goes going com
 need get up down out off over back now then still even way thing things lot lots""".split())
 
 
+# What a whole thought does with its subject (1 Jan 2027). A wide list on purpose: it only catches bare labels.
+VERB = re.compile(r"(?i)\b(is|are|was|were|be|am|do|does|did|don't|doesn't|didn't|can|can't|cannot|could|will|won't|would|should|"
+                  r"shouldn't|must|has|have|had|need|needs|want|wants|stop|never|always|avoid|eat|eats|eating|ate|drink|drinks|drank|"
+                  r"use|uses|take|takes|took|make|makes|made|get|gets|got|give|gives|gave|keep|keeps|kills?|beats?|helps?|causes?|"
+                  r"changes?|raises?|destroys?|steals?|hides?|works?|cooks?|sleeps?|buys?|bought|puts?|turns?|burns?|feels?|tells?|"
+                  r"lowers?|cleans?|grows?|shows?|sells?|adds?|removes?|means?|comes?|goes|went|starts?|check|read|try|let|look|"
+                  r"throw|choose|pick|walk|cut|boil|i'm|it's|that's|you're|they're|there's|isn't|aren't|wasn't|you'll|\w+ed)\b")
+NAMED = re.compile(r"(?i)^(?!how |why |what |when |where |if )(?:the |your |all )?\w+s? (?:that |which )?(?:you|we|they) \w+ (?:in|at|from|on|with|for) (?:the |your |a )?")
+
+
 def text(hook):
     return " ".join(hook) if isinstance(hook, (list, tuple)) else str(hook or "")
 
@@ -79,6 +89,11 @@ def problems(hook):
         out.append("no clear subject (fewer than 2 real words)")
     if re.search(r"\b(you|he|they|it) put (it|them|that) up\b", t, re.I):
         out.append("names nothing ('it')")
+    if not QUESTION.match(t) and not pattern(t) and not VERB.search(t) and not re.search(r"(?i)\byour?\b", t):
+        out.append("names a thing but says nothing about it (no verb)")   # 1 Jan 2027: "Crystals in a water sample"
+    m = NAMED.match(t)
+    if m and not VERB.search(t[m.end():]):
+        out.append("names a thing but says nothing about it")              # "Food you buy in the grocery store"
     return out
 
 
