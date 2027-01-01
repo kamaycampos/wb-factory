@@ -8264,14 +8264,28 @@
    "caption": "Kevin Trudeau says: \"The simple solution is before you drink your coffee, eat a little bit of protein. Most people drink coffee first thing in the morning, right? Here's a couple of simple tips. Happy eggs, I think is the name of the brand, is an excellent brand, but it has to be free range, which means they're running around. They haven't been irradiated or pasteurized. They're real. That means they have a lot of leficin in it, which breaks down all of the beautiful fats in the egg.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
    "hook": "The simple solution is before you drink",
    "bytes": 30369987,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2027-01-01T00:14",
    "cta_keyword": "HEALTH",
    "cta_kind": "offer",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1496246752103076/",
+    "instagram": "https://www.instagram.com/reel/DhpCwo8hh4I/",
+    "youtube": "https://youtube.com/shorts/zT5TYDAcES8",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7725706054855625997"
+   },
+   "caption_at_post": "Kevin Trudeau says: \"The simple solution is before you drink your coffee, eat a little bit of protein. Most people drink coffee first thing in the morning, right? Here's a couple of simple tips. Happy eggs, I think is the name of the brand, is an excellent brand, but it has to be free range, which means they're running around. They haven't been irradiated or pasteurized. They're real. That means they have a lot of leficin in it, which breaks down all of the beautiful fats in the egg.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2027-01-01T00:27"
   },
   {
    "file": "KT_SUPPLEMENTS4R2T/01_STOP-BEING-CONTROLLED-BY-LABELS_66s.mp4",
