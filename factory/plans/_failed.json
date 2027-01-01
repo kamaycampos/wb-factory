@@ -7922,6 +7922,24 @@
     "The breathing will",
     "put you in alpha"
    ]
+  },
+  "ep_v5kg9ip_p5/GOING-FOR-A-WALK-IS-GREAT-EXERCISE": {
+   "plan": "ep_v5kg9ip_p5",
+   "source": "v5kg9ip.mp4",
+   "brand": "KT_HOW17",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_GOING-FOR-A-WALK-IS-GREAT-EXERCISE_56s.mp4` - the spoken word was on screen in only 3 of 5 moments"
+   ],
+   "slug": "GOING-FOR-A-WALK-IS-GREAT-EXERCISE",
+   "in": 1806.52,
+   "out": 1865.52,
+   "start_words": "Exercise. And here's",
+   "end_words": "a great form of exercise.",
+   "hook": [
+    "Going for a walk",
+    "is great exercise"
+   ]
   }
  },
  "attempts": {
@@ -8095,6 +8113,7 @@
   "ep_vybf1d4d9f_p5": 2,
   "ep_v5bjssb_p6": 2,
   "ep_vy73c3197e_p6": 2,
-  "ep_v4wsipz_p11": 2
+  "ep_v4wsipz_p11": 2,
+  "ep_vyb15ca586_p3": 1
  }
 }
