@@ -8307,13 +8307,26 @@
    "hook": "The trapped energy",
    "bytes": 58225336,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "timed out waiting for Instagram to fetch the video (3 min)",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2027-01-01T12:09",
    "cta_keyword": "HEALTH",
    "cta_kind": "offer",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/5540027636223000/",
+    "youtube": "https://youtube.com/shorts/RKiA2acAU6A",
+    "tiktok": "https://tiktok.com/@wb_organics/video/7725892438086159630"
+   },
+   "caption_at_post": "Kevin Trudeau says: \"The trapped energy, contracted energy, that's vibrating at a very low frequency, not helping you in life. They're actually hindering you in life. So when you meditate, you're releasing these bubbles, and this is how you meditate. First, you can meditate with your eyes open by focusing on a point in space. The most common one is a candle flame. So you could sit in a room looking at a candle flame, or you could look at anything, a singular point, a leaf.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2027-01-01T12:31"
   },
   {
    "file": "KT_THE59T/01_YOU-CANT-TAKE-A-BUNCH-OF-VEGETABLES_57s.mp4",
