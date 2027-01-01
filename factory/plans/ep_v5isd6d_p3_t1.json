@@ -1,0 +1,24 @@
+{
+ "source": "v5isd6d.mp4",
+ "test": false,
+ "brand": "KT_WHAT2N1",
+ "replaces": {
+  "DONT-WANT-CHEMICALS": "KT_WHAT2/01_DONT-WANT-CHEMICALS_75s.mp4"
+ },
+ "note": "1 Jan 2027 - same clip, its title was a half-thought: a whole, clear one instead",
+ "clips": [
+  {
+   "slug": "DONT-WANT-CHEMICALS",
+   "in": 585.92,
+   "out": 664.52,
+   "start_words": "I don't want chemicals and",
+   "end_words": "at one o'clock Chicago time.",
+   "hook": [
+    "This is why you should",
+    "drink spring water"
+   ],
+   "send": "Someone sends this to whoever does the shopping at home - one simple thing to check this week",
+   "caption": "Kevin Trudeau says: \"I don't want chemicals and contaminants. I drink Icelandic water and water. There's also another water here that I'm drinking today. It's that water from Hawaii. There's a lot of good waters out there. So I drink spring water. I think it's better. Look, I'm going to do a whole show on water. But the point is I don't drink soda. I drink some beer. It's from Germany because it has three ingredients.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness"
+  }
+ ]
+}

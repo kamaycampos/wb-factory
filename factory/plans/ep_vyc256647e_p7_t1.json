@@ -1,0 +1,24 @@
+{
+ "source": "vyc256647e.mp4",
+ "test": false,
+ "brand": "KT_THE29N1",
+ "replaces": {
+  "YOU-CAN-USE-GHEE-WHICH-IS-CLARIFIED": "KT_THE29/01_YOU-CAN-USE-GHEE-WHICH-IS-CLARIFIED_80s.mp4"
+ },
+ "note": "1 Jan 2027 - same clip, its title was a half-thought: a whole, clear one instead",
+ "clips": [
+  {
+   "slug": "YOU-CAN-USE-GHEE-WHICH-IS-CLARIFIED",
+   "in": 1350.72,
+   "out": 1430.72,
+   "start_words": "Butter will burn so you",
+   "end_words": "number up on the screen.",
+   "hook": [
+    "This is why you should",
+    "use ghee, not butter"
+   ],
+   "send": "Someone sends this to whoever does the shopping at home - one simple thing to check this week",
+   "caption": "Kevin Trudeau says: \"Butter will burn so you can use ghee, which is clarified butter. That's another great fat to use, ghee. It's butter where they take the water out. It's called clarified butter or ghee, G-H-E-E. Used in Indian cooking quite extensively. It has a high flash point it won't burn and it gives you the buttery taste. Make sure it's ghee from grass-fed cows. But that's very good. That's been used in Asia and Chinese cooking in walks for a long time.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness"
+  }
+ ]
+}
