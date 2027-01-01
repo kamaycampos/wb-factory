@@ -8475,14 +8475,27 @@
    "caption": "Kevin Trudeau says: \"10 foods you should never eat. If you stay away from these few foods. All right. Never eat. 10 foods you should reduce the amount you eat. Isn't that better? It's not all or nothing. At least reduce. Number one, corn. Well, the American corn association is going to sue me. I know right away. Corn. Stay away from corn. Why? The corn was specifically developed by Monsanto to be fed to cows to make them put on fat very quickly and grow very fast.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
    "hook": "10 foods you should never eat",
    "bytes": 74432587,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "not for TikTok - GMO (in what he says) (state/tiktok_avoid.json)"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2027-01-01T08:40",
    "cta_keyword": "HEALTH",
    "cta_kind": "offer",
-   "cta_variant": 1
+   "cta_variant": 1,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1179258571416904/",
+    "instagram": "https://www.instagram.com/reel/Dhp8D-do8_N/",
+    "youtube": "https://youtube.com/shorts/TAwfi0I10L0"
+   },
+   "caption_at_post": "Kevin Trudeau says: \"10 foods you should never eat. If you stay away from these few foods. All right. Never eat. 10 foods you should reduce the amount you eat. Isn't that better? It's not all or nothing. At least reduce. Number one, corn. Well, the American corn association is going to sue me. I know right away. Corn. Stay away from corn. Why? The corn was specifically developed by Monsanto to be fed to cows to make them put on fat very quickly and grow very fast.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2027-01-01T08:45"
   },
   {
    "file": "KT_DELAY4X/01_WHY-ULTRA-PROCESSED-FOODS-ARE-PRODUCED_76s.mp4",
