@@ -7976,6 +7976,24 @@
     "You can have milk",
     "and it can last"
    ]
+  },
+  "ep_v4n9vuz_p9/WHY-YOU-SHOULD-AVOID-HOMOGENIZED-DAIRY": {
+   "plan": "ep_v4n9vuz_p9",
+   "source": "v4n9vuz.mp4",
+   "brand": "KT_THE66",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_WHY-YOU-SHOULD-AVOID-HOMOGENIZED-DAIRY_59s.mp4` - phrase scrambled around \"dairy products and/or dairy\"; phrase scrambled around \"not I did not\""
+   ],
+   "slug": "WHY-YOU-SHOULD-AVOID-HOMOGENIZED-DAIRY",
+   "in": 5383.28,
+   "out": 5446.4,
+   "start_words": "If you're drinking homogenized dairy",
+   "end_words": "and the whole show.",
+   "hook": [
+    "If you are",
+    "drinking homogenized dairy"
+   ]
   }
  },
  "attempts": {
