@@ -1,0 +1,34 @@
+{
+ "source": "v4kar2u.mp4",
+ "brand": "KT_THE64",
+ "test": false,
+ "note": "02 Jan 2027 - 'The Kevin Trudeau Show_ Natural Cures' (Rumble v4kar2u). GitHub planner, code windows judged by gemini-3.5-flash-lite, gemini-3.8-flash, gemini-3.7-flash.",
+ "clips": [
+  {
+   "slug": "TAKE-THE-FOOD-OUT-OF-YOUR-REFRIGERATOR",
+   "in": 10059.62,
+   "out": 10103.62,
+   "start_words": "Open up and take the",
+   "end_words": "and you're ruining your life.",
+   "hook": [
+    "Take the food out",
+    "of your refrigerator"
+   ],
+   "send": "Someone sends this to whoever does the shopping at home - one simple thing to check this week",
+   "caption": "Kevin Trudeau says: \"Open up and take the food out of your cupboards and in your refrigerator, and look. See if it has high fructose corn syrup. See if it has soybean anything, soybean oil, soybeans, whatever. See if it has cottonseed oil. See if it has canola oil, okay? See, just those four things, 90% of the food that you have has high fructose corn syrup – soybean something, cottonseed something. It's in there – canola something.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness #naturalhealth"
+  },
+  {
+   "slug": "THE-WATER-TO-HOOK-TO-YOUR-SINK",
+   "in": 9207.5,
+   "out": 9260.9,
+   "start_words": "It's sometimes referred to as",
+   "end_words": "going to burn your skin.",
+   "hook": [
+    "The water to hook",
+    "to your sink"
+   ],
+   "send": "Someone sends this to whoever does the shopping at home - one simple thing to check this week",
+   "caption": "Kevin Trudeau says: \"It's sometimes referred to as Kengen, water. There are several manufacturers. They range in price. Kengen units is sold through a multi-level marketing company so it's very expensive. There are other ones you can find that give you just the same water for a lot less money so you can do a little research to find it.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness #naturalhealth"
+  }
+ ]
+}
