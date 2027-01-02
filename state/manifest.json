@@ -8633,13 +8633,25 @@
    "hook": "This is why you should drink spring water",
    "bytes": 45886631,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "instagram": "timed out waiting for Instagram to fetch the video (3 min)",
+    "youtube": "posted",
+    "tiktok": "not for TikTok - who owns / hides it (in what he says) (state/tiktok_avoid.json)"
+   },
    "media_tag": "media",
    "look": "cinema+health",
    "scheduled_at": "2027-01-02T00:51",
    "cta_keyword": "HEALTH",
    "cta_kind": "offer",
-   "cta_variant": 1
+   "cta_variant": 1,
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/3111001795904017/",
+    "youtube": "https://youtube.com/shorts/LH9efDU5aGw"
+   },
+   "caption_at_post": "Kevin Trudeau says: \"I don't want chemicals and contaminants. I drink Icelandic water and water. There's also another water here that I'm drinking today. It's that water from Hawaii. There's a lot of good waters out there. So I drink spring water. I think it's better. Look, I'm going to do a whole show on water. But the point is I don't drink soda. I drink some beer. It's from Germany because it has three ingredients.\"\n\nWould you try this?\n\n#kevintrudeau #health #healthyliving #nutrition #wellness",
+   "posted_at": "2027-01-02T01:07"
   }
  ]
 }
